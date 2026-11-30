@@ -1,0 +1,174 @@
+{
+  "id": "juno-beach-mike",
+  "name": "Mike sector, Juno Beach",
+  "kind": "landing",
+  "parent": "juno-beach",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #13. Network (same as the Gold and Utah drafts): this session could reach only en.wikipedia.org, commons.wikimedia.org, www.wikidata.org and tiles.openfreemap.org. Refused: www.ibiblio.org (Ellis, Victory in the West), www.canada.ca (Stacey, The Victory Campaign) and archive.org (no connection, curl exit 000), history.army.mil (HTTP 403). So Stacey, Roy, Zuehlke etc. were NOT read; every cite is to the English Wikipedia Juno Beach article at revision 1386193558, and each locator names the work the article cites so the claims can be upgraded. Geometry: Point, representative, at the shoreline latitude (present-day OSM coastline read from OpenFreeMap tiles; tile feature ids cited as seen, no `osm` field set) at the longitude of the village the article names for this sector. The Mike/Nan boundary is not given by any readable source; the article places Regina Rifles Nan Green at Courseulles although it also says the 7th Brigade, assigned to Mike, was to take Courseulles. Open questions: the article's lead says the first wave was delayed 'until 07:35' whereas § D-Day landings has 07:45 (Mike) and 07:55 (Nan) after a ten-minute delay; this record uses 07:45/07:55 and the first touchdowns the article gives. The article text dates the 8th Brigade's North Shore landing 08:10 and also says AVREs and Sherman tanks were already ashore at Nan Red 'by 08:10'."
+  },
+  "time": {
+    "start": "1944-06-06T07:49",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade; article cites Stacey (1966) p. 104 (rev. 1386193558)",
+        "quote": "The first Winnipegs touched down at 07:49"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -0.45669,
+      49.33632
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § lead and Planning and preparation › Canadian preparations (rev. 1386193558)",
+        "quote": "focusing on Courseulles, Bernières and Saint-Aubin"
+      },
+      {
+        "source": "osm",
+        "locator": "OpenFreeMap planet build 20261122_124456_pt, z14 vector tiles: shoreline (ocean polygon edge) at the longitude of the Courseulles-sur-Mer place node (tile feature 4012506111)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The western of Juno's two assault sectors, in front of Courseulles, assigned to the 7th Canadian Infantry Brigade with the Royal Winnipeg Rifles, a company of the Canadian Scottish Regiment and a squadron of the 1st Hussars, landing on Mike Red and Mike Green. The landing was put back about ten minutes by heavy seas. The first Winnipegs touched down at 07:49 and the rest of the assault companies within seven minutes; the Winnipegs' B Company was engaged about 700 yards out and took heavy casualties landing in front of a strongpoint of three casemates and twelve machine-gun emplacements, and could not advance without armoured support, while D Company, clear of the strongpoint, cleared the beach with light casualties. The 1st Hussars' A Squadron was not fully landed until about six minutes after the Winnipegs were ashore. The strongpoints facing the Canadian Scottish had been eliminated by naval bombardment before their landing. The Winnipegs' A and C Companies, in reserve, landed at 08:05 and moved towards Banville and Sainte-Croix.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade (rev. 1386193558)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § Planning and preparation › Canadian preparations (rev. 1386193558)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § Aftermath › Analysis › Preliminary bombardment (rev. 1386193558)"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "First Winnipegs ashore",
+      "value": "07:49",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade; article cites Stacey (1966) p. 104 (rev. 1386193558)",
+          "quote": "The first Winnipegs touched down at 07:49"
+        }
+      ]
+    },
+    {
+      "label": "Winnipeg reserve companies A and C landed",
+      "value": "08:05",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade; article cites Stacey (1966) p. 104 (rev. 1386193558)",
+          "quote": "\"A\" and \"C\" Companies of the Winnipeg Rifles landed at 08:05"
+        }
+      ]
+    },
+    {
+      "label": "Defences of the strongpoint facing B Company, Royal Winnipeg Rifles",
+      "value": "3 casemates, 12 machine-gun emplacements",
+      "low": 3,
+      "high": 3,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade; article cites Roy (1952) p. 114 (rev. 1386193558)",
+          "quote": "The strongpoint in this area consisted of three casemates and twelve machine-gun emplacements"
+        }
+      ]
+    },
+    {
+      "label": "Royal Winnipeg Rifles casualties (D-Day)",
+      "value": "128",
+      "low": 128,
+      "high": 128,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Aftermath › Casualties; article cites Stacey (1966) p. 650 (rev. 1386193558)",
+          "quote": "The Queen's Own Rifles suffered 143 casualties, the most of any battalion, the Royal Winnipegs 128, the North Shore 125 and the Regina Rifles 108."
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "7th Canadian Infantry Brigade",
+      "side": "allied",
+      "role": "Assault brigade",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Planning and preparation › Canadian preparations (rev. 1386193558)",
+          "quote": "Mike Sector would be attacked by the 7th Canadian Infantry Brigade"
+        }
+      ]
+    },
+    {
+      "name": "Royal Winnipeg Rifles",
+      "side": "allied",
+      "role": "Two assault companies",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade; article cites Stacey (1966) p. 102 (rev. 1386193558)",
+          "quote": "Two assault companies of the Royal Winnipeg Rifles"
+        }
+      ]
+    },
+    {
+      "name": "Canadian Scottish Regiment",
+      "side": "allied",
+      "role": "One assault company; reserve battalion",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade; article cites Stacey (1966) p. 102 (rev. 1386193558)",
+          "quote": "one assault company of the Canadian Scottish Regiment"
+        }
+      ]
+    },
+    {
+      "name": "1st Hussars (one squadron)",
+      "side": "allied",
+      "role": "Armoured support",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade; article cites Stacey (1966) p. 102 (rev. 1386193558)",
+          "quote": "one squadron of the 1st Hussars"
+        }
+      ]
+    },
+    {
+      "name": "German 736th Grenadier Regiment, 7 Kompanie",
+      "side": "axis",
+      "role": "Held the Mike sector",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Planning and preparation › German defences; article cites Saunders (2004) pp. 42–44 (rev. 1386193558)",
+          "quote": "7 Kompanie held what was to become"
+        }
+      ]
+    }
+  ]
+}

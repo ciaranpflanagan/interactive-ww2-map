@@ -1,0 +1,280 @@
+{
+  "id": "juno-beach-nan",
+  "name": "Nan sector, Juno Beach",
+  "kind": "landing",
+  "parent": "juno-beach",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #13. Network (same as the Gold and Utah drafts): this session could reach only en.wikipedia.org, commons.wikimedia.org, www.wikidata.org and tiles.openfreemap.org. Refused: www.ibiblio.org (Ellis, Victory in the West), www.canada.ca (Stacey, The Victory Campaign) and archive.org (no connection, curl exit 000), history.army.mil (HTTP 403). So Stacey, Roy, Zuehlke etc. were NOT read; every cite is to the English Wikipedia Juno Beach article at revision 1386193558, and each locator names the work the article cites so the claims can be upgraded. Geometry: Point, representative, at the shoreline latitude (present-day OSM coastline read from OpenFreeMap tiles; tile feature ids cited as seen, no `osm` field set) at the longitude of the village the article names for this sector. The Mike/Nan boundary is not given by any readable source; the article places Regina Rifles Nan Green at Courseulles although it also says the 7th Brigade, assigned to Mike, was to take Courseulles. Open questions: the article's lead says the first wave was delayed 'until 07:35' whereas § D-Day landings has 07:45 (Mike) and 07:55 (Nan) after a ten-minute delay; this record uses 07:45/07:55 and the first touchdowns the article gives. The article text dates the 8th Brigade's North Shore landing 08:10 and also says AVREs and Sherman tanks were already ashore at Nan Red 'by 08:10'."
+  },
+  "time": {
+    "start": "1944-06-06T08:09",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade; article cites Stacey (1966) p. 105 (rev. 1386193558)",
+        "quote": "\"A\" Company reported touchdown at 08:09"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -0.4234081506729126,
+      49.33565
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § lead and Planning and preparation › Canadian preparations (rev. 1386193558)",
+        "quote": "Nan Sector would be assaulted by the Regina Rifle Regiment of 7th Brigade, as well as the North Shore Regiment and the Queen's Own Rifles of Canada"
+      },
+      {
+        "source": "osm",
+        "locator": "OpenFreeMap planet build 20261122_124456_pt, z14 vector tiles: shoreline (ocean polygon edge) at the longitude of the Bernières-sur-Mer place node (tile feature 4012531941)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The eastern of Juno's two assault sectors, covering Courseulles' eastern side, Bernières and Saint-Aubin, split into Nan Green, Nan White and Nan Red. The Regina Rifles of the 7th Brigade landed on Nan Green to take Courseulles, with A Company reporting touchdown at 08:09 and B Company at 08:15. The 8th Brigade's assault battalions landed about ten minutes late: the Queen's Own Rifles on Nan White at 08:12, in front of the most tenacious defences in the sector at Bernières, and the North Shore Regiment on Nan Red at about 08:10, where the Saint-Aubin strongpoint appeared to have been untouched by the bombardment and was taken with the help of Fort Garry Horse tanks and AVREs of the 80th Assault Squadron RE, 48 German soldiers surrendering. The Chaudière reserve began landing at 08:30, and No. 48 (Royal Marine) Commando, landing after them, lost 120 of 400 men to the unsuppressed strongpoint facing it. Mines and obstacles on Nan Red meant the entire 9th Brigade came ashore on Nan White at Bernières from 11:40, where congestion was heavy.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade (rev. 1386193558)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade (rev. 1386193558)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § D-Day landings › Deploying reinforcements (rev. 1386193558)"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Regina Rifles A Company touched down (Nan Green)",
+      "value": "08:09",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade; article cites Stacey (1966) p. 105 (rev. 1386193558)",
+          "quote": "\"A\" Company reported touchdown at 08:09"
+        }
+      ]
+    },
+    {
+      "label": "Regina Rifles B Company touched down (Nan Green)",
+      "value": "08:15",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade; article cites Stacey (1966) p. 105 (rev. 1386193558)",
+          "quote": "\"B\" Company reported touchdown at 08:15"
+        }
+      ]
+    },
+    {
+      "label": "Queen's Own Rifles landed (Nan White)",
+      "value": "08:12",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade (rev. 1386193558)",
+          "quote": "landed at 08:12 at Nan White"
+        }
+      ]
+    },
+    {
+      "label": "North Shore Regiment A and B Companies touched down (Nan Red)",
+      "value": "08:10",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Zuehlke (2004) p. 198 (rev. 1386193558)",
+          "quote": "touched down on Nan Red at 08:10"
+        }
+      ]
+    },
+    {
+      "label": "German prisoners taken at the Saint-Aubin strongpoint",
+      "value": "48",
+      "low": 48,
+      "high": 48,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Granatstein & Morton (1994) p. 61 (rev. 1386193558)",
+          "quote": "48 German soldiers surrendered"
+        }
+      ]
+    },
+    {
+      "label": "Chaudière reserve began deploying",
+      "value": "08:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade (rev. 1386193558)",
+          "quote": "began deploying to the beaches at 08:30"
+        }
+      ]
+    },
+    {
+      "label": "No. 48 (Royal Marine) Commando casualties on landing",
+      "value": "120 of 400",
+      "low": 120,
+      "high": 120,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Stacey (1966) p. 114 and Zuehlke (2004) p. 208 (rev. 1386193558)",
+          "quote": "120 of the 400-man unit became casualties within seconds of landing"
+        }
+      ]
+    },
+    {
+      "label": "9th Brigade infantry touched down (Nan White)",
+      "value": "11:40",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Deploying reinforcements; article cites Stacey (1966) p. 110 and Saunders (2004) p. 111 (rev. 1386193558)",
+          "quote": "When the 9th Brigade's LCIs touched down at 11:40"
+        }
+      ]
+    },
+    {
+      "label": "Battalion casualties (D-Day)",
+      "value": "Queen's Own Rifles 143; North Shore 125; Regina Rifles 108",
+      "low": 108,
+      "high": 143,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Aftermath › Casualties; article cites Stacey (1966) p. 650 (rev. 1386193558)",
+          "quote": "The Queen's Own Rifles suffered 143 casualties, the most of any battalion, the Royal Winnipegs 128, the North Shore 125 and the Regina Rifles 108."
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Regina Rifle Regiment (7th Brigade)",
+      "side": "allied",
+      "role": "Assault battalion, Nan Green (Courseulles)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Planning and preparation › Canadian preparations (rev. 1386193558)",
+          "quote": "Nan Sector would be assaulted by the Regina Rifle Regiment of 7th Brigade"
+        }
+      ]
+    },
+    {
+      "name": "8th Canadian Infantry Brigade",
+      "side": "allied",
+      "role": "Assault brigade, Bernières and Saint-Aubin",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Planning and preparation › Canadian preparations (rev. 1386193558)",
+          "quote": "The 8th Brigade was to capture Bernières and the western edge of Saint-Aubin"
+        }
+      ]
+    },
+    {
+      "name": "Queen's Own Rifles of Canada",
+      "side": "allied",
+      "role": "Assault battalion, Nan White (Bernières)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade (rev. 1386193558)",
+          "quote": "landed at 08:12 at Nan White"
+        }
+      ]
+    },
+    {
+      "name": "North Shore (New Brunswick) Regiment",
+      "side": "allied",
+      "role": "Assault battalion, Nan Red (Saint-Aubin)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Zuehlke (2004) p. 198 (rev. 1386193558)",
+          "quote": "touched down on Nan Red at 08:10"
+        }
+      ]
+    },
+    {
+      "name": "Le Régiment de la Chaudière",
+      "side": "allied",
+      "role": "Reserve battalion of the 8th Brigade",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade (rev. 1386193558)",
+          "quote": "began deploying to the beaches at 08:30"
+        }
+      ]
+    },
+    {
+      "name": "Fort Garry Horse",
+      "side": "allied",
+      "role": "Armoured support",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Planning and preparation › Canadian preparations (rev. 1386193558)",
+          "quote": "tanks of the Fort Garry Horse provided armoured support"
+        }
+      ]
+    },
+    {
+      "name": "80th Assault Squadron, Royal Engineers (79th Armoured Division)",
+      "side": "allied",
+      "role": "AVRE support at Saint-Aubin",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Roy (1984) p. 17 (rev. 1386193558)",
+          "quote": "AVRE of the 80th Assault Squadron, Royal Engineers"
+        }
+      ]
+    },
+    {
+      "name": "No. 48 (Royal Marine) Commando",
+      "side": "allied",
+      "role": "Landed after the assault battalions; aimed at Langrune-sur-Mer",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Copp (2004) pp. 46–47 (rev. 1386193558)",
+          "quote": "occupy Langrune-sur-Mer on the eastern end of Juno"
+        }
+      ]
+    },
+    {
+      "name": "9th Canadian Infantry Brigade",
+      "side": "allied",
+      "role": "Reserve brigade, landed at Nan White from 11:40",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Deploying reinforcements; article cites Stacey (1966) p. 110 and Saunders (2004) p. 111 (rev. 1386193558)",
+          "quote": "When the 9th Brigade's LCIs touched down at 11:40"
+        }
+      ]
+    }
+  ]
+}

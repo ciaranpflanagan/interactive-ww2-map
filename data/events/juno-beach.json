@@ -9,78 +9,638 @@
     "min": 8
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Summary, parent and participants revised for issue #2 (previously a Wikidata description). Official histories (Harrison, Cross-Channel Attack; Ellis, Victory in the West vol. I; Stacey, The Victory Campaign) could not be fetched from the drafting session: the network proxy refused www.ibiblio.org, www.canada.ca and history.army.mil. Cites are therefore to English Wikipedia at a pinned revision, used only for uncontroversial facts (assaulting formation, location, objectives); they should be upgraded to the official histories once those can be read. Geometry unchanged: Wikidata representative point. Sources checked 2026-11-27 by an independent check-sources agent for PR #8: every cite, quote and section locator verified against the pinned Wikipedia revisions and the Wikidata statements; no history.army.mil citations are present."
+    "status": "unreviewed",
+    "notes": "Revised for issue #13 (Juno and Sword in depth, Juno part); status reset to unreviewed. Network (same as the Gold and Utah drafts): this session could reach only en.wikipedia.org, commons.wikimedia.org, www.wikidata.org and tiles.openfreemap.org. Refused: www.ibiblio.org (Ellis, Victory in the West), www.canada.ca (Stacey, The Victory Campaign) and archive.org (no connection, curl exit 000), history.army.mil (HTTP 403). So Stacey, Roy, Zuehlke etc. were NOT read; every cite is to the English Wikipedia Juno Beach article at revision 1386193558, and each locator names the work the article cites so the claims can be upgraded. Geometry: polygon derived, not drawn from a cited map. Landward edge: the present-day OSM coastline read from OpenFreeMap vector tiles (planet build 20261122_124456_pt, z14), sampled every 0.005° of longitude from the La Rivière place node (-0.50782) to the Saint-Aubin-sur-Mer place node (-0.38861), the end points the article gives in § Background › Juno ('between La Rivière to the west and Saint-Aubin to the east'); seaward edge: the same line offset 0.006° (~670 m) north to stand for the foreshore. Hence `approximate`. The article's lead instead starts Juno at Courseulles; the polygon follows the § Juno description because it matches the quoted length (6 mi ≈ 9.7 km vs ~8.7 km here). The 1944 shoreline and the exact limits of the landing area are not reproduced. Casualties: only one figure was found (3rd Canadian Infantry Division: 340 killed, 574 wounded, 47 taken prisoner, from Stacey p. 112 via Wikipedia; 961 is the article's infobox total, which equals the sum), so no range or `disputed` flag is set; other sources (Ellis, Normandy landings article) were not compared. German casualties are unknown per the article. Open questions: (1) the infobox lists a 'Company, 716th Grenadier Regiment' while the body names the 736th Grenadier Regiment; the body (Saunders pp. 42–44) is followed. (2) The infobox and lead name No. 46 and No. 48 (RM) Commandos; only No. 48 appears in the narrative, so No. 46 is not recorded. (3) Juno Beach Centre coordinates are from the OpenFreeMap POI 'Centre Juno Beach' (feature 696982582); openstreetmap.org was unreachable so the OSM element id was not confirmed. A POI 'La Maison des Canadiens' at Bernières may be the 'Canada House' the article mentions, but this was not confirmed so it is not recorded. (4) battle-of-douvres-radar-station.json and operation-perch etc. were not touched. Image: public-domain photograph by Ken Bell from the Commons file page (licence field 'Public domain', Artist 'Ken Bell', date 'Taken on 6 June 1944'); the file page credit line names Archives Nationales du CANADA as the source; the caption relies on the French file description."
   },
   "time": {
-    "start": "1944-06-06",
-    "precision": "day",
+    "start": "1944-06-06T07:45",
+    "precision": "minute",
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Juno Beach § lead (revision 1386193558)",
-        "quote": "in the Normandy landings on 6 June 1944"
+        "locator": "Juno Beach § D-Day landings › Early bombardment; article cites Zuehlke (2004) p. 158 (rev. 1386193558)",
+        "quote": "landing was delayed by ten minutes, to 07:45 in Mike sector and 07:55 in Nan Sector"
       },
       {
-        "source": "wikidata",
-        "locator": "Q832409 P585"
+        "source": "wikipedia",
+        "locator": "Juno Beach § lead (rev. 1386193558)",
+        "quote": "in the Normandy landings on 6 June 1944"
       }
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "Polygon",
     "coordinates": [
-      -0.452509139,
-      49.335833776
+      [
+        [
+          -0.50782,
+          49.34444
+        ],
+        [
+          -0.505,
+          49.34385
+        ],
+        [
+          -0.5,
+          49.34309
+        ],
+        [
+          -0.495,
+          49.34238
+        ],
+        [
+          -0.49,
+          49.34154
+        ],
+        [
+          -0.485,
+          49.34076
+        ],
+        [
+          -0.48,
+          49.33953
+        ],
+        [
+          -0.475,
+          49.33868
+        ],
+        [
+          -0.47,
+          49.33809
+        ],
+        [
+          -0.465,
+          49.33777
+        ],
+        [
+          -0.46,
+          49.33771
+        ],
+        [
+          -0.455,
+          49.33607
+        ],
+        [
+          -0.45,
+          49.33577
+        ],
+        [
+          -0.445,
+          49.33577
+        ],
+        [
+          -0.44,
+          49.33508
+        ],
+        [
+          -0.435,
+          49.33508
+        ],
+        [
+          -0.43,
+          49.33528
+        ],
+        [
+          -0.425,
+          49.33551
+        ],
+        [
+          -0.42,
+          49.33604
+        ],
+        [
+          -0.415,
+          49.33587
+        ],
+        [
+          -0.41,
+          49.33545
+        ],
+        [
+          -0.405,
+          49.33457
+        ],
+        [
+          -0.4,
+          49.33367
+        ],
+        [
+          -0.395,
+          49.33287
+        ],
+        [
+          -0.39,
+          49.33138
+        ],
+        [
+          -0.38861,
+          49.33101
+        ],
+        [
+          -0.38861,
+          49.33701
+        ],
+        [
+          -0.39,
+          49.33738
+        ],
+        [
+          -0.395,
+          49.33887
+        ],
+        [
+          -0.4,
+          49.33967
+        ],
+        [
+          -0.405,
+          49.34057
+        ],
+        [
+          -0.41,
+          49.34145
+        ],
+        [
+          -0.415,
+          49.34187
+        ],
+        [
+          -0.42,
+          49.34204
+        ],
+        [
+          -0.425,
+          49.34151
+        ],
+        [
+          -0.43,
+          49.34128
+        ],
+        [
+          -0.435,
+          49.34108
+        ],
+        [
+          -0.44,
+          49.34108
+        ],
+        [
+          -0.445,
+          49.34177
+        ],
+        [
+          -0.45,
+          49.34177
+        ],
+        [
+          -0.455,
+          49.34207
+        ],
+        [
+          -0.46,
+          49.34371
+        ],
+        [
+          -0.465,
+          49.34377
+        ],
+        [
+          -0.47,
+          49.34409
+        ],
+        [
+          -0.475,
+          49.34468
+        ],
+        [
+          -0.48,
+          49.34553
+        ],
+        [
+          -0.485,
+          49.34676
+        ],
+        [
+          -0.49,
+          49.34754
+        ],
+        [
+          -0.495,
+          49.34838
+        ],
+        [
+          -0.5,
+          49.34909
+        ],
+        [
+          -0.505,
+          49.34985
+        ],
+        [
+          -0.50782,
+          49.35044
+        ],
+        [
+          -0.50782,
+          49.34444
+        ]
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q832409 P625"
+        "source": "wikipedia",
+        "locator": "Juno Beach § Background › Juno; article cites Granatstein & Morton (1994) p. 56 (rev. 1386193558)",
+        "quote": "between La Rivière to the west and Saint-Aubin to the east"
+      },
+      {
+        "source": "osm",
+        "locator": "OpenFreeMap planet build 20261122_124456_pt, z14 vector tiles: ocean polygon edge (OSM coastline) between the La Rivière place node (tile feature 96998539161) and the Saint-Aubin-sur-Mer place node (tile feature 4012538091)"
       }
     ]
   },
   "summary": {
-    "text": "The landing beach from Courseulles to Saint-Aubin-sur-Mer, between the British beaches Gold and Sword. Under British Second Army, it was assaulted by the 3rd Canadian Infantry Division, with tanks of the 2nd Canadian Armoured Brigade, landing in the Mike and Nan sectors. The D-Day objectives were to cut the Caen–Bayeux road, seize Carpiquet airfield west of Caen and link the two British beaches on either flank.",
+    "text": "The landing area between La Rivière (the eastern end of Gold) and Saint-Aubin-sur-Mer (the western end of Sword), taking in Courseulles and Bernières. Under British Second Army, it was assaulted by the 3rd Canadian Infantry Division (Maj Gen Rod Keller) on two sectors, Mike in the west and Nan in the east: the 7th Canadian Infantry Brigade in Mike and western Nan, the 8th in Nan, with the 9th Brigade held as the reserve. Armour was provided by the 2nd Canadian Armoured Brigade and by specialised vehicles of the British 79th Armoured Division, and No. 48 (Royal Marine) Commando was to link with Sword. Rough seas delayed the landing by about ten minutes and kept most DD tanks from swimming in, so the first infantry were ashore before their armour. The assault companies of the Royal Winnipeg Rifles and Queen's Own Rifles took heavy losses in the opening minutes; strongpoints were cleared within about two hours, and the reserves began landing from about 08:30, the 9th Brigade at 11:40. The division pushed farther inland than any other D-Day landing force but did not reach Carpiquet or the Caen–Bayeux railway line, and contact with Sword was not made on D-Day. The 3rd Canadian Infantry Division's casualties are given as 340 killed, 574 wounded and 47 taken prisoner; German casualties on the beach are unknown.",
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Juno Beach § lead (revision 1386193558)"
+        "locator": "Juno Beach § lead (rev. 1386193558)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § Planning and preparation › Canadian preparations (rev. 1386193558)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § D-Day landings (rev. 1386193558)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § Advance inland (rev. 1386193558)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § Aftermath › Casualties (rev. 1386193558)"
       }
     ]
   },
   "participants": [
     {
-      "name": "3rd Canadian Infantry Division",
+      "name": "British Second Army",
+      "side": "allied",
+      "role": "Army responsible for Juno",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § lead (rev. 1386193558)",
+          "quote": "Taking Juno was the responsibility of the British Second Army"
+        }
+      ]
+    },
+    {
+      "name": "3rd Canadian Infantry Division (Maj Gen Rod Keller)",
       "side": "allied",
       "role": "Assault division",
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Juno Beach § lead (revision 1386193558)"
+          "locator": "Juno Beach § Background › Juno; article cites Granatstein & Morton (1994) p. 56 (rev. 1386193558)",
+          "quote": "assigned to the 3rd Canadian Infantry Division (3rd CID), commanded by Major-General Rod Keller"
         }
       ]
     },
     {
-      "name": "2nd Canadian Armoured Brigade",
+      "name": "7th Canadian Infantry Brigade (Royal Winnipeg Rifles, Regina Rifle Regiment, Canadian Scottish Regiment)",
+      "side": "allied",
+      "role": "Assault brigade, Mike sector and western Nan",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Planning and preparation › Canadian preparations; D-Day landings › Landing: 7th Brigade (rev. 1386193558)",
+          "quote": "Mike Sector would be attacked by the 7th Canadian Infantry Brigade"
+        }
+      ]
+    },
+    {
+      "name": "8th Canadian Infantry Brigade (Queen's Own Rifles, North Shore Regiment, Le Régiment de la Chaudière)",
+      "side": "allied",
+      "role": "Assault brigade, Nan sector (Bernières, Saint-Aubin)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Planning and preparation › Canadian preparations; D-Day landings › Landing: 8th Brigade (rev. 1386193558)",
+          "quote": "The 8th Brigade was to capture Bernières and the western edge of Saint-Aubin"
+        }
+      ]
+    },
+    {
+      "name": "9th Canadian Infantry Brigade",
+      "side": "allied",
+      "role": "Reserve brigade; landed from 11:40",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Deploying reinforcements; article cites Stacey (1966) pp. 110–111 (rev. 1386193558)",
+          "quote": "When the 9th Brigade's LCIs touched down at 11:40"
+        }
+      ]
+    },
+    {
+      "name": "2nd Canadian Armoured Brigade (1st Hussars, Fort Garry Horse, Sherbrooke Fusiliers)",
       "side": "allied",
       "role": "Armoured support",
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Juno Beach § lead (revision 1386193558)"
+          "locator": "Juno Beach § Advance inland › Initial attacks; article cites Stacey (1966) p. 111 (rev. 1386193558)",
+          "quote": "the newly reconstituted 2nd Armoured Brigade (Fort Garry Horse, Sherbrooke Fusiliers, 1st Hussars)"
         }
       ]
     },
     {
-      "name": "German 716th Infantry Division",
-      "side": "axis",
-      "role": "Defence of the beach",
+      "name": "79th Armoured Division (elements, incl. 80th Assault Squadron RE)",
+      "side": "allied",
+      "role": "Specialised armour (AVRE)",
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Juno Beach § lead (revision 1386193558)"
+          "locator": "Juno Beach § Planning and preparation › Canadian preparations (rev. 1386193558)",
+          "quote": "a squadron of specialized Armoured Vehicle Royal Engineers (AVRE) from the British 79th Armoured Division would land on each beach sector"
+        }
+      ]
+    },
+    {
+      "name": "No. 48 (Royal Marine) Commando",
+      "side": "allied",
+      "role": "Reserve; to link with British 3rd Infantry Division on Sword",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Copp (2004) pp. 46–47 (rev. 1386193558)",
+          "quote": "No. 48 (Royal Marine) Commando"
+        }
+      ]
+    },
+    {
+      "name": "Naval Force J (Royal Navy, with Canadian, French and Norwegian destroyers)",
+      "side": "allied",
+      "role": "Transport and bombardment",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Planning and preparation › Canadian preparations (rev. 1386193558)",
+          "quote": "Force J, commanded from"
+        }
+      ]
+    },
+    {
+      "name": "German 716th Static Infantry Division (Gen Wilhelm Richter), incl. 736th Grenadier Regiment",
+      "side": "axis",
+      "role": "Coastal defence of Juno",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Planning and preparation › German defences; article cites Saunders (2004) pp. 42–44 (rev. 1386193558)",
+          "quote": "On Juno the 736th Grenadier Regiment deployed four infantry companies"
+        }
+      ]
+    },
+    {
+      "name": "German 21st Panzer Division",
+      "side": "axis",
+      "role": "Counter-attacks on D-Day",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Aftermath › Analysis; article cites Stacey (1966) p. 114 (rev. 1386193558)",
+          "quote": "Counter-attacks by the 21st Panzer Division in the afternoon"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "Assault landing time (planned, after delay)",
+      "value": "07:45 Mike sector, 07:55 Nan sector, 6 June 1944",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Early bombardment; article cites Zuehlke (2004) p. 158 (rev. 1386193558)",
+          "quote": "landing was delayed by ten minutes, to 07:45 in Mike sector and 07:55 in Nan Sector"
+        }
+      ]
+    },
+    {
+      "label": "First Canadian infantry touched down",
+      "value": "07:49 (Royal Winnipeg Rifles, Mike sector)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade; article cites Stacey (1966) p. 104 (rev. 1386193558)",
+          "quote": "The first Winnipegs touched down at 07:49"
+        }
+      ]
+    },
+    {
+      "label": "Destroyers of Force J moved inshore",
+      "value": "06:10",
+      "low": 11,
+      "high": 11,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Early bombardment; article cites Stacey (1966) p. 97 (rev. 1386193558)",
+          "quote": "At 06:10, the 11 destroyers of Force J moved shoreward"
+        }
+      ]
+    },
+    {
+      "label": "Landing craft lost or damaged on the run-in",
+      "value": "90 of 306",
+      "low": 90,
+      "high": 90,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Aftermath › Casualties; article cites Roy (1984) p. 23 (rev. 1386193558)",
+          "quote": "90 of 306 were lost or damaged"
+        }
+      ]
+    },
+    {
+      "label": "Reserve infantry of the 9th Brigade landed",
+      "value": "11:40",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Deploying reinforcements; article cites Stacey (1966) p. 110 and Saunders (2004) p. 111 (rev. 1386193558)",
+          "quote": "When the 9th Brigade's LCIs touched down at 11:40"
+        }
+      ]
+    },
+    {
+      "label": "Anglo-Canadian operations ordered to halt",
+      "value": "21:00",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § lead (rev. 1386193558)",
+          "quote": "were ordered to halt at 21:00"
+        }
+      ]
+    },
+    {
+      "label": "Predicted Allied casualties (pre-invasion)",
+      "value": "~2,000 including ~600 drowned",
+      "low": 2000,
+      "high": 2000,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Aftermath › Casualties; article cites Bercuson (2004) p. 211 and Keegan (1982) p. 141 (rev. 1386193558)",
+          "quote": "Predictions of the casualties on Juno had been about 2,000 men, including 600 drowned."
+        }
+      ]
+    },
+    {
+      "label": "3rd Canadian Infantry Division killed (D-Day)",
+      "value": "340",
+      "low": 340,
+      "high": 340,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Aftermath › Casualties; article cites Stacey (1966) p. 112 (rev. 1386193558)",
+          "quote": "The 3rd Canadian Infantry Division suffered 340 men killed, 574 wounded and 47 taken prisoner."
+        }
+      ]
+    },
+    {
+      "label": "3rd Canadian Infantry Division wounded (D-Day)",
+      "value": "574",
+      "low": 574,
+      "high": 574,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Aftermath › Casualties; article cites Stacey (1966) p. 112 (rev. 1386193558)",
+          "quote": "The 3rd Canadian Infantry Division suffered 340 men killed, 574 wounded and 47 taken prisoner."
+        }
+      ]
+    },
+    {
+      "label": "3rd Canadian Infantry Division taken prisoner (D-Day)",
+      "value": "47",
+      "low": 47,
+      "high": 47,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Aftermath › Casualties; article cites Stacey (1966) p. 112 (rev. 1386193558)",
+          "quote": "The 3rd Canadian Infantry Division suffered 340 men killed, 574 wounded and 47 taken prisoner."
+        }
+      ]
+    },
+    {
+      "label": "3rd Canadian Infantry Division total casualties (D-Day)",
+      "value": "961 (340 killed + 574 wounded + 47 captured)",
+      "low": 961,
+      "high": 961,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § infobox (rev. 1386193558)",
+          "quote": "961 casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Aftermath › Casualties; article cites Stacey (1966) p. 112 (rev. 1386193558)",
+          "quote": "The 3rd Canadian Infantry Division suffered 340 men killed, 574 wounded and 47 taken prisoner."
+        }
+      ]
+    },
+    {
+      "label": "German 716th Division combat troops before the invasion",
+      "value": "7,771 in six battalions",
+      "low": 7771,
+      "high": 7771,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Planning and preparation › German defences; article cites Saunders (2004) p. 40 (rev. 1386193558)",
+          "quote": "comprising 7,771 combat troops in six battalions"
+        }
+      ]
+    },
+    {
+      "label": "German 716th Division casualties (D-Day)",
+      "value": "Unknown",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Aftermath › Casualties; article cites Roy (1984) p. 23 (rev. 1386193558)",
+          "quote": "Due to the lack of records for D-Day, casualties for the German 716th Infantry Division are unknown."
+        }
+      ]
+    },
+    {
+      "label": "German 716th Division strength by 9 June",
+      "value": "292 officers and men",
+      "low": 292,
+      "high": 292,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Aftermath › Casualties; article cites Keegan (1982) p. 141 (rev. 1386193558)",
+          "quote": "By 9 June, the division had been reduced to a battlegroup of 292 officers and men"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Juno Beach Centre",
+      "kind": "museum",
+      "coordinates": [
+        -0.461667,
+        49.336403
+      ],
+      "cite": [
+        {
+          "source": "osm",
+          "locator": "OpenFreeMap planet build 20261122_124456_pt, z14 vector tiles: poi feature 696982582 'Centre Juno Beach' (museum)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Commemoration (rev. 1386193558)",
+          "quote": "commemorated today by the museum and memorial at the Juno Beach Centre in Courseulles-sur-Mer"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Canadian_Soldiers_Juno_Beach_Town.jpg",
+      "alt": "Canadian infantrymen in helmets and full kit walking across a beach, with the houses of Bernières-sur-Mer in the background.",
+      "caption": "Canadian infantry coming ashore on Juno Beach on 6 June 1944, with Bernières-sur-Mer in the background.",
+      "credit": "Ken Bell",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Canadian_Soldiers_Juno_Beach_Town.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Canadian Soldiers Juno Beach Town.jpg, file description (revision 1274052543): date 'Taken on 6 June 1944'; description (French) gives Canadian infantry landing on Juno Beach with Bernières-sur-Mer in the background"
         }
       ]
     }
