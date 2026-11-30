@@ -10,6 +10,12 @@ export interface WW2Event {
   summary: { text: string; cite: Cite[] };
   facts?: { label: string; value: string; side?: string; disputed?: boolean; cite: Cite[] }[];
   participants?: { name: string; side: string; role?: string; cite: Cite[] }[];
+  images?: EventImage[];
   modern?: { name: string; kind: string; coordinates: [number, number]; osm?: string; url?: string; cite: Cite[] }[];
+}
+export const IMAGE_LICENSES = ['Public domain', 'CC0', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY 3.0', 'CC BY-SA 3.0', 'CC BY-SA 2.0'] as const;
+export interface EventImage {
+  src: string; alt: string; caption: string; credit: string; license: (typeof IMAGE_LICENSES)[number];
+  filePage: string; hero?: boolean; cite: Cite[];
 }
 export interface Source { id: string; title: string; type: string; license: string; url?: string; author?: string; publisher?: string; year?: number; notes?: string }

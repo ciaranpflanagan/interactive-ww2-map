@@ -6,6 +6,7 @@
  *  - parents exist, no cycles
  *  - time window inside WW2 (schema) and start <= end
  *  - approved records name a reviewer and date
+ *  - images: at most one hero, upload.wikimedia.org src, allowed licences
  *  - coordinates are plausible [lon, lat]
  */
 import Ajv2020 from 'ajv/dist/2020.js';
@@ -13,6 +14,8 @@ import addFormats from 'ajv-formats';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, EVENTS_DIR, SOURCES_DIR, readJsonDir, allCites, type EventRecord, type SourceRecord } from './lib.ts';
+
+const IMAGE_LICENSES = ['Public domain', 'CC0', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY 3.0', 'CC BY-SA 3.0', 'CC BY-SA 2.0'];
 
 const ajv = new Ajv2020({ allErrors: true, strict: true });
 addFormats(ajv);
@@ -45,6 +48,16 @@ for (const { file, data } of events) {
   if (data.time.end && data.time.end < data.time.start) err(f, `time.end before time.start`);
   if (data.review.status === 'approved' && (!data.review.by || !data.review.date)) err(f, `approved records need review.by and review.date`);
   if (data.zoom.max !== undefined && data.zoom.max < data.zoom.min) err(f, `zoom.max < zoom.min`);
+
+  const images = (data as { images?: { src: string; license: string; filePage: string; hero?: boolean }[] }).images ?? [];
+  if (images.filter((im) => im.hero).length > 1) err(f, `images: at most one image may have hero: true`);
+  images.forEach((im, i) => {
+    let host = '';
+    try { host = new URL(im.src).host; } catch { /* reported below */ }
+    if (host !== 'upload.wikimedia.org') err(f, `images[${i}].src must be on upload.wikimedia.org`);
+    if (!IMAGE_LICENSES.includes(im.license)) err(f, `images[${i}].license "${im.license}" is not allowed (${IMAGE_LICENSES.join(', ')})`);
+    try { if (new URL(im.filePage).host !== 'commons.wikimedia.org') throw 0; } catch { err(f, `images[${i}].filePage must be a commons.wikimedia.org file page`); }
+  });
 
   const pts: number[][] = [];
   const collect = (c: unknown): void => {
