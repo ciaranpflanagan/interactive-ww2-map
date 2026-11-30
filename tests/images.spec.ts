@@ -38,7 +38,11 @@ test('hero image, credit line, thumbnail width and gallery', async ({ page }, in
   await expect(hero.locator('.img-credit')).toHaveText('Jane Photographer · CC BY-SA 4.0 · Source');
   await expect(hero.getByRole('link', { name: 'Source' })).toHaveAttribute('href', 'https://commons.wikimedia.org/wiki/File:Hero.jpg');
   await expect(panel.getByTestId('gallery-image')).toHaveCount(2);
-  await page.screenshot({ path: test.info().outputPath(`hero-${info.project.name}.png`) });
+  await expect(hero.locator('.cites')).toContainText('[1]'); // caption cite is numbered, never [0]
+  for (const scheme of ['light', 'dark'] as const) {
+    await page.emulateMedia({ colorScheme: scheme });
+    await page.screenshot({ path: info.outputPath(`hero-${scheme}-${info.project.name}.png`) });
+  }
 });
 
 test('lightbox opens, traps focus, closes with Esc and returns focus', async ({ page }) => {
