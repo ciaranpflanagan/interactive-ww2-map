@@ -9,7 +9,11 @@ import type { WW2Event } from '../types';
 import { phase } from '../time';
 
 // OpenFreeMap: free, no API key. Attribution is provided by the style itself.
-const STYLE = import.meta.env.VITE_MAP_STYLE ?? 'https://tiles.openfreemap.org/styles/liberty';
+// Positron (light) and dark are muted basemaps, so the event markers carry the colour; liberty competed with them.
+const STYLE_LIGHT = import.meta.env.VITE_MAP_STYLE ?? 'https://tiles.openfreemap.org/styles/positron';
+const STYLE_DARK = import.meta.env.VITE_MAP_STYLE ?? 'https://tiles.openfreemap.org/styles/dark';
+const darkQuery = () => window.matchMedia('(prefers-color-scheme: dark)');
+const token = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 const NORMANDY: [number, number] = [-0.7, 49.2];
 
 interface Props { events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
@@ -35,57 +39,62 @@ function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: s
 export default function MapView({ events, day, selectedId, onSelect }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const map = useRef<MLMap | null>(null);
-  const [ready, setReady] = useState(false);
+  const [styleVersion, setStyleVersion] = useState(0); // bumps each time the layers are (re)added
+  const ready = styleVersion > 0;
   const [zoom, setZoom] = useState(7);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
 
   useEffect(() => {
-    const m = new maplibregl.Map({ container: container.current!, style: STYLE, center: NORMANDY, zoom: 7, attributionControl: { compact: true } });
+    const m = new maplibregl.Map({ container: container.current!, style: darkQuery().matches ? STYLE_DARK : STYLE_LIGHT, center: NORMANDY, zoom: 7, attributionControl: { compact: true } });
     map.current = m;
     m.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     m.addControl(new maplibregl.ScaleControl({}), 'bottom-left');
     m.on('zoomend', () => setZoom(m.getZoom()));
-    m.on('load', () => {
+    const onScheme = () => m.setStyle(darkQuery().matches ? STYLE_DARK : STYLE_LIGHT);
+    darkQuery().addEventListener('change', onScheme);
+    // Runs on first load and again after a theme switch replaces the style.
+    m.on('style.load', () => {
+      const active = token('--map-active'), past = token('--map-past'), stroke = token('--map-stroke'), selStroke = token('--map-selected-stroke');
       m.addSource('events', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       m.addLayer({
         id: 'events-area', type: 'fill', source: 'events', filter: ['==', ['geometry-type'], 'Polygon'],
-        paint: { 'fill-color': '#b3261e', 'fill-opacity': ['case', ['==', ['get', 'phase'], 'active'], 0.25, 0.08] },
+        paint: { 'fill-color': active, 'fill-opacity': ['case', ['==', ['get', 'phase'], 'active'], 0.25, 0.08] },
       });
       m.addLayer({
         id: 'events-line', type: 'line', source: 'events', filter: ['!=', ['geometry-type'], 'Point'],
-        paint: { 'line-color': '#b3261e', 'line-width': 2, 'line-opacity': ['case', ['==', ['get', 'phase'], 'active'], 0.9, 0.3] },
+        paint: { 'line-color': active, 'line-width': 2, 'line-opacity': ['case', ['==', ['get', 'phase'], 'active'], 0.9, 0.3] },
       });
       m.addLayer({
         id: 'events-point', type: 'circle', source: 'events', filter: ['==', ['geometry-type'], 'Point'],
         paint: {
           'circle-radius': ['case', ['get', 'selected'], 10, ['==', ['get', 'phase'], 'active'], 8, 5],
-          'circle-color': ['case', ['==', ['get', 'phase'], 'active'], '#b3261e', '#7a7a7a'],
+          'circle-color': ['case', ['==', ['get', 'phase'], 'active'], active, past],
           'circle-opacity': ['case', ['==', ['get', 'phase'], 'active'], 0.95, 0.55],
-          'circle-stroke-width': ['case', ['get', 'selected'], 3, 1.5],
-          'circle-stroke-color': ['case', ['get', 'selected'], '#111', '#fff'],
+          'circle-stroke-width': ['case', ['get', 'selected'], 3, 2],
+          'circle-stroke-color': ['case', ['get', 'selected'], selStroke, stroke],
         },
       });
       m.addLayer({
         id: 'events-label', type: 'symbol', source: 'events', filter: ['==', ['get', 'phase'], 'active'],
         layout: { 'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.3], 'text-anchor': 'top', 'text-optional': true },
-        paint: { 'text-color': '#2b0b09', 'text-halo-color': '#fff', 'text-halo-width': 1.5 },
+        paint: { 'text-color': token('--map-label'), 'text-halo-color': token('--map-halo'), 'text-halo-width': 1.5 },
       });
       for (const layer of ['events-point', 'events-area', 'events-line']) {
         m.on('click', layer, (ev: MapLayerMouseEvent) => onSelectRef.current(String(ev.features?.[0]?.properties?.id)));
         m.on('mouseenter', layer, () => (m.getCanvas().style.cursor = 'pointer'));
         m.on('mouseleave', layer, () => (m.getCanvas().style.cursor = ''));
       }
-      setReady(true);
+      setStyleVersion((v) => v + 1);
       (window as unknown as { __mapReady: boolean }).__mapReady = true; // e2e hook
     });
-    return () => m.remove();
+    return () => { darkQuery().removeEventListener('change', onScheme); m.remove(); };
   }, []);
 
   useEffect(() => {
     if (!ready) return;
     (map.current!.getSource('events') as GeoJSONSource).setData(toFeatures(events, day, zoom, selectedId));
-  }, [ready, events, day, zoom, selectedId]);
+  }, [styleVersion, events, day, zoom, selectedId]);
 
   // Fly to a newly selected event.
   useEffect(() => {
