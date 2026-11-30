@@ -46,6 +46,11 @@ fetched, say so in `notes` (see `cmh-*.json`).
   verified every cite) → `approved` (the maintainer personally verified it). Every data change merged to `main` has
   also passed the maintainer's `data:approved` gate. That gate is permission to publish at the stated status.
 - `npm run data:import-wikidata` seeds coarse records and never overwrites existing files.
+- **Images** (`images` on an event, optional). Wikimedia Commons only (`src` on `upload.wikimedia.org`, `filePage` on `commons.wikimedia.org`).
+  Allowed licences: Public domain, CC0, CC BY 4.0, CC BY-SA 4.0, CC BY 3.0, CC BY-SA 3.0, CC BY-SA 2.0. Never use fair-use or
+  unclear-licence images. `alt` is required and describes what is visible. The `caption` (what, where, when) is a claim: it must be cited
+  like any other fact. `credit` and `license` are shown exactly as the file page states them; do not reword them. At most one image per event is `hero`.
+  Fetch the file page (or the Commons API `extmetadata`) in the session; never write a licence or author from memory.
 
 ## Code
 

@@ -1,6 +1,8 @@
-import type { Cite, Source, WW2Event } from '../types';
+import { useState } from 'react';
+import type { Cite, EventImage, Source, WW2Event } from '../types';
 import { fmtRange } from '../time';
 import { CitationList, CiteMarks } from './Citations';
+import { Figure, Lightbox } from './Images';
 
 const REPO = 'https://github.com/ciaranpflanagan/interactive-ww2-map';
 const REVIEW_LABEL = {
@@ -23,6 +25,9 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose 
     if (i < 0) { list.push(c); i = list.length - 1; }
     return i + 1;
   };
+  const [open, setOpen] = useState<{ im: EventImage; el: HTMLElement } | null>(null);
+  const hero = e.images?.find((i) => i.hero);
+  const gallery = e.images?.filter((i) => i !== hero) ?? [];
   const parent = e.parent ? byId.get(e.parent) : undefined;
   const children = [...byId.values()].filter((x) => x.parent === e.id);
   const issueUrl = `${REPO}/issues/new?template=correction.yml&title=${encodeURIComponent(`Correction: ${e.name}`)}&event=${encodeURIComponent(e.id)}`;
@@ -32,6 +37,7 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose 
       <button className="close" onClick={onClose} aria-label="Close">×</button>
       {parent && <button className="breadcrumb link" onClick={() => onSelect(parent.id)}>↑ {parent.name}</button>}
       <h2>{e.name}</h2>
+      {hero && <Figure im={hero} hero index={index} onOpen={(im, el) => setOpen({ im, el })} />}
       <p className="when">{fmtRange(e)}<CiteMarks cites={e.time.cite} index={index} /></p>
       <p className={`review review-${e.review.status}`}>{REVIEW_LABEL[e.review.status]}</p>
 
@@ -56,6 +62,15 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose 
           <ul className="participants">
             {e.participants.map((p, i) => <li key={i} className={`side-${p.side}`}>{p.name}{p.role && ` (${p.role})`}<CiteMarks cites={p.cite} index={index} /></li>)}
           </ul>
+        </>
+      )}
+
+      {!!gallery.length && (
+        <>
+          <h3>Images</h3>
+          <div className="img-gallery">
+            {gallery.map((im) => <Figure key={im.src} im={im} index={index} onOpen={(i, el) => setOpen({ im: i, el })} />)}
+          </div>
         </>
       )}
 
@@ -95,6 +110,7 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose 
         <a href={`${REPO}/blob/main/data/events/${e.id}.json`} target="_blank" rel="noreferrer">Raw record</a> ·{' '}
         <a href={issueUrl} target="_blank" rel="noreferrer">Report a correction</a>
       </p>
+      {open && <Lightbox im={open.im} opener={open.el} onClose={() => setOpen(null)} />}
     </aside>
   );
 }

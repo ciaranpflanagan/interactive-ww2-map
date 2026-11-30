@@ -71,6 +71,23 @@
         "properties": { "name": { "type": "string" }, "side": { "enum": ["allied", "axis", "other"] }, "role": { "type": "string" }, "cite": { "$ref": "#/$defs/cites" } }
       }
     },
+    "images": {
+      "type": "array",
+      "description": "Photographs or maps from Wikimedia Commons. See CLAUDE.md > Images. At most one has hero: true.",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["src", "alt", "caption", "credit", "license", "filePage", "cite"],
+        "properties": {
+          "src": { "type": "string", "format": "uri", "pattern": "^https://upload\\.wikimedia\\.org/", "description": "Direct file URL on upload.wikimedia.org." },
+          "alt": { "type": "string", "minLength": 1, "description": "Describes what is visible, for screen readers." },
+          "caption": { "type": "string", "minLength": 1, "description": "What, where, when. Plain text; supported by `cite`." },
+          "credit": { "type": "string", "minLength": 1, "description": "Author/creator exactly as the file page gives it." },
+          "license": { "enum": ["Public domain", "CC0", "CC BY 4.0", "CC BY-SA 4.0", "CC BY 3.0", "CC BY-SA 3.0", "CC BY-SA 2.0"] },
+          "filePage": { "type": "string", "format": "uri", "pattern": "^https://commons\\.wikimedia\\.org/wiki/File:", "description": "The Commons file description page." },
+          "hero": { "type": "boolean", "description": "Shown under the title. At most one per event." },
+          "cite": { "$ref": "#/$defs/cites" }
+        }
+      }
+    },
     "modern": {
       "type": "array",
       "description": "Present-day places tied to the event (memorials, museums, cemeteries, surviving fortifications).",
