@@ -13,6 +13,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write    # close issues linked with "Closes #N" (not automatic for GITHUB_TOKEN merges)
   actions: write   # dispatch deploy after merging (GITHUB_TOKEN merges don't trigger push workflows)
 
 concurrency: automerge-${{ github.event.pull_request.number || github.event.workflow_run.head_branch }}

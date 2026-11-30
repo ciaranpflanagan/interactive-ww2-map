@@ -27,6 +27,12 @@ for c in "${REQUIRED_CHECKS[@]}"; do
   grep -qx "$c=success" <<<"$checks" || { echo "Check '$c' not green on $sha yet."; exit 0; }
 done
 
+linked=$(gh pr view "$PR" --repo "$REPO" --json closingIssuesReferences --jq '.closingIssuesReferences[].number')
 gh pr merge "$PR" --repo "$REPO" --squash --delete-branch --match-head-commit "$sha"
+
+# GitHub doesn't apply "Closes #N" when the merge is made with GITHUB_TOKEN, so close linked issues here.
+for issue in $linked; do
+  gh issue close "$issue" --repo "$REPO" --reason completed --comment "Fixed by #$PR (merged by automerge)." || true
+done
 echo "Merged #$PR. Dispatching production deploy."
 gh workflow run deploy.yml --repo "$REPO" --ref main
