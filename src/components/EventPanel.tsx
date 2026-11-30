@@ -1,9 +1,10 @@
 import { useState } from 'react';
 import { flushSync } from 'react-dom';
-import type { Cite, Source, WW2Event } from '../types';
+import type { Cite, EventImage, Source, WW2Event } from '../types';
 import { fmtRange } from '../time';
 import { CitationList, CiteMarks } from './Citations';
 import Collapsible from './Collapsible';
+import { Figure, Lightbox } from './Images';
 
 const REPO = 'https://github.com/ciaranpflanagan/interactive-ww2-map';
 const REVIEW_LABEL = {
@@ -18,12 +19,15 @@ interface Props {
 }
 
 export default function EventPanel({ event: e, sources, byId, onSelect, onClose }: Props) {
+  const hero = e.images?.find((i) => i.hero);
+  const gallery = e.images?.filter((i) => i !== hero) ?? [];
+  const [open, setOpen] = useState<{ im: EventImage; el: HTMLElement } | null>(null);
   // Number citations in order of first appearance, walking the record in the order the panel renders it.
   const list: Cite[] = [];
   const key = (c: Cite) => `${c.source}|${c.locator ?? ''}|${c.quote ?? ''}`;
   const add = (c: Cite) => { if (!list.some((x) => key(x) === key(c))) list.push(c); };
-  [e.time.cite, e.summary.cite, ...(e.facts ?? []).map((f) => f.cite), ...(e.participants ?? []).map((p) => p.cite),
-    ...(e.modern ?? []).map((m) => m.cite), e.geometry.cite].forEach((cs) => cs.forEach(add));
+  [...(hero ? [hero.cite] : []), e.time.cite, e.summary.cite, ...(e.facts ?? []).map((f) => f.cite), ...(e.participants ?? []).map((p) => p.cite),
+    ...gallery.map((i) => i.cite), ...(e.modern ?? []).map((m) => m.cite), e.geometry.cite].forEach((cs) => cs.forEach(add));
   // Every field rendered with marks() below must be in this walk, or its markers would read [0].
   const index = (c: Cite) => list.findIndex((x) => key(x) === key(c)) + 1;
 
@@ -47,6 +51,7 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose 
       <button className="close" onClick={onClose} aria-label="Close">×</button>
       {parent && <button className="breadcrumb link" onClick={() => onSelect(parent.id)}>↑ {parent.name}</button>}
       <h2>{e.name}</h2>
+      {hero && <Figure im={hero} hero marks={marks} onOpen={(im, el) => setOpen({ im, el })} />}
       <p className="when">{fmtRange(e)}{marks(e.time.cite)}</p>
       <p className={`review review-${e.review.status}`}>{REVIEW_LABEL[e.review.status]}</p>
 
@@ -71,6 +76,15 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose 
           <ul className="participants">
             {e.participants.map((p, i) => <li key={i} className={`side-${p.side}`}>{p.name}{p.role && ` (${p.role})`}{marks(p.cite)}</li>)}
           </ul>
+        </>
+      )}
+
+      {!!gallery.length && (
+        <>
+          <h3>Images</h3>
+          <div className="img-gallery">
+            {gallery.map((im) => <Figure key={im.src} im={im} marks={marks} onOpen={(i, el) => setOpen({ im: i, el })} />)}
+          </div>
         </>
       )}
 
@@ -112,6 +126,7 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose 
         <a href={`${REPO}/blob/main/data/events/${e.id}.json`} target="_blank" rel="noreferrer">Raw record</a> ·{' '}
         <a href={issueUrl} target="_blank" rel="noreferrer">Report a correction</a>
       </p>
+      {open && <Lightbox im={open.im} opener={open.el} onClose={() => setOpen(null)} />}
     </aside>
   );
 }
