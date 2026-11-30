@@ -7,16 +7,17 @@ import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 maplibregl.setWorkerUrl(workerUrl);
 import type { WW2Event } from '../types';
 import { phase } from '../time';
+import type { Theme } from '../theme';
 
 // OpenFreeMap: free, no API key. Attribution is provided by the style itself.
 // Positron (light) and dark are muted basemaps, so the event markers carry the colour; liberty competed with them.
 const STYLE_LIGHT = import.meta.env.VITE_MAP_STYLE ?? 'https://tiles.openfreemap.org/styles/positron';
 const STYLE_DARK = import.meta.env.VITE_MAP_STYLE ?? 'https://tiles.openfreemap.org/styles/dark';
-const darkQuery = () => window.matchMedia('(prefers-color-scheme: dark)');
+const styleFor = (t: Theme) => (t === 'dark' ? STYLE_DARK : STYLE_LIGHT);
 const token = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 const NORMANDY: [number, number] = [-0.7, 49.2];
 
-interface Props { events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
+interface Props { theme: Theme; events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
 
 function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: string | null): GeoJSON.FeatureCollection {
   return {
@@ -36,7 +37,7 @@ function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: s
   };
 }
 
-export default function MapView({ events, day, selectedId, onSelect }: Props) {
+export default function MapView({ theme, events, day, selectedId, onSelect }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const map = useRef<MLMap | null>(null);
   const [styleVersion, setStyleVersion] = useState(0); // bumps each time the layers are (re)added
@@ -44,15 +45,22 @@ export default function MapView({ events, day, selectedId, onSelect }: Props) {
   const [zoom, setZoom] = useState(7);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
+  const themeRef = useRef(theme);
+  themeRef.current = theme;
+  const [mapTheme, setMapTheme] = useState<Theme | null>(null); // theme of the style currently loaded
 
   useEffect(() => {
-    const m = new maplibregl.Map({ container: container.current!, style: darkQuery().matches ? STYLE_DARK : STYLE_LIGHT, center: NORMANDY, zoom: 7, attributionControl: { compact: true } });
+    const m = new maplibregl.Map({ container: container.current!, style: styleFor(themeRef.current), center: NORMANDY, zoom: 7, attributionControl: { compact: true } });
     map.current = m;
     m.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     m.addControl(new maplibregl.ScaleControl({}), 'bottom-left');
     m.on('zoomend', () => setZoom(m.getZoom()));
-    const onScheme = () => m.setStyle(darkQuery().matches ? STYLE_DARK : STYLE_LIGHT);
-    darkQuery().addEventListener('change', onScheme);
+    // Handlers are registered once: layer-scoped listeners also fire for layers added later, after a style swap.
+    for (const layer of ['events-point', 'events-area', 'events-line']) {
+      m.on('click', layer, (ev: MapLayerMouseEvent) => onSelectRef.current(String(ev.features?.[0]?.properties?.id)));
+      m.on('mouseenter', layer, () => (m.getCanvas().style.cursor = 'pointer'));
+      m.on('mouseleave', layer, () => (m.getCanvas().style.cursor = ''));
+    }
     // Runs on first load and again after a theme switch replaces the style.
     m.on('style.load', () => {
       const active = token('--map-active'), past = token('--map-past'), stroke = token('--map-stroke'), selStroke = token('--map-selected-stroke');
@@ -80,16 +88,19 @@ export default function MapView({ events, day, selectedId, onSelect }: Props) {
         layout: { 'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.3], 'text-anchor': 'top', 'text-optional': true },
         paint: { 'text-color': token('--map-label'), 'text-halo-color': token('--map-halo'), 'text-halo-width': 1.5 },
       });
-      for (const layer of ['events-point', 'events-area', 'events-line']) {
-        m.on('click', layer, (ev: MapLayerMouseEvent) => onSelectRef.current(String(ev.features?.[0]?.properties?.id)));
-        m.on('mouseenter', layer, () => (m.getCanvas().style.cursor = 'pointer'));
-        m.on('mouseleave', layer, () => (m.getCanvas().style.cursor = ''));
-      }
+      setMapTheme(themeRef.current);
       setStyleVersion((v) => v + 1);
       (window as unknown as { __mapReady: boolean }).__mapReady = true; // e2e hook
     });
-    return () => { darkQuery().removeEventListener('change', onScheme); m.remove(); };
+    return () => { m.remove(); };
   }, []);
+
+  // Swap the basemap when the effective theme changes. The style.load handler re-adds the event layers.
+  useEffect(() => {
+    if (!mapTheme || mapTheme === theme) return;
+    (window as unknown as { __mapReady: boolean }).__mapReady = false;
+    map.current!.setStyle(styleFor(theme));
+  }, [theme, mapTheme]);
 
   useEffect(() => {
     if (!ready) return;
@@ -107,5 +118,5 @@ export default function MapView({ events, day, selectedId, onSelect }: Props) {
     if (first) map.current.easeTo({ center: first, zoom: Math.max(map.current.getZoom(), e.zoom.min), duration: 600 });
   }, [selectedId, events]);
 
-  return <div ref={container} className="map" data-testid="map" aria-label="Map of events" />;
+  return <div ref={container} className="map" data-testid="map" data-map-theme={mapTheme ?? undefined} aria-label="Map of events" />;
 }

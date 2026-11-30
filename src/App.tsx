@@ -5,6 +5,8 @@ import MapView from './components/MapView';
 import Timeline from './components/Timeline';
 import EventPanel from './components/EventPanel';
 import AboutDialog from './components/AboutDialog';
+import ThemeSwitch from './components/ThemeSwitch';
+import { useTheme } from './theme';
 
 export default function App() {
   const [events, setEvents] = useState<WW2Event[] | null>(null);
@@ -13,6 +15,7 @@ export default function App() {
   const [day, setDay] = useState(toDay('1944-06-06'));
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [aboutOpen, setAboutOpen] = useState(false);
+  const { pref, setPref, theme } = useTheme();
 
   useEffect(() => {
     Promise.all([fetch('data/events.json').then((r) => r.json()), fetch('data/sources.json').then((r) => r.json())])
@@ -36,11 +39,14 @@ export default function App() {
     <div className="app">
       <header className="topbar">
         <h1>Interactive WW2 Map <span className="scope">Normandy, 1944</span></h1>
-        <button className="link" onClick={() => setAboutOpen(true)}>Sources &amp; method</button>
+        <div className="topbar-actions">
+          <button className="link" onClick={() => setAboutOpen(true)}>Sources &amp; method</button>
+          <ThemeSwitch pref={pref} onChange={setPref} />
+        </div>
       </header>
       {error && <div className="error" role="alert">Could not load data: {error}</div>}
       <main className="stage">
-        <MapView events={events ?? []} day={day} selectedId={selectedId} onSelect={setSelectedId} />
+        <MapView theme={theme} events={events ?? []} day={day} selectedId={selectedId} onSelect={setSelectedId} />
         {selected && (
           <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => setSelectedId(null)} />
         )}
