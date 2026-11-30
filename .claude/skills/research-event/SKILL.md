@@ -25,7 +25,7 @@ Accuracy outranks completeness. A short record that is right beats a rich one wi
    - `review.status`: `"unreviewed"`. Use `review.notes` for open questions.
 4. Correcting an imported record: keep the `id`, replace the Wikidata-only cites with better ones, and record what
    was wrong in the PR body (e.g. "Wikidata placed Totalize at Caen centre; CMH map X shows ...").
-5. `npm run data:validate && npm run check` must pass.
+5. Branch hygiene: work on a branch created from a freshly fetched `origin/main` (fetch first; your starting checkout can be stale); rebase if main moved while you worked. `npm run data:validate && npm run check` must pass.
 6. Open the PR: label `data`, body `Closes #n`, plus a table of claim → source → locator for every number and date.
    List anything you could not source and left out. Do not add `data:approved`, `review:passed` or `needs-human`
    (the checker adds `needs-human` once the PR is verified).

@@ -7,13 +7,13 @@ description: Implement one app/code GitHub issue end to end and open a PR. Use w
 
 1. Read the issue, its comments, `CLAUDE.md` and `ROADMAP.md`. If the acceptance criteria are ambiguous in a way
    that changes the result, comment on the issue with the question, label it `needs-human`, and stop.
-2. Branch `agent/<n>-<slug>` from the latest `main`. (When fixing an existing PR, check out its branch instead.)
+2. `git fetch origin main` and branch from `origin/main`, never from the checkout you started with: it can be stale (PR #29 was built on a week-old main). Name the branch `agent/<n>-<slug>`. (When fixing an existing PR, check out its branch instead.)
 3. Implement the smallest change that meets every acceptance criterion. Follow existing patterns. Don't add dependencies without saying why.
 4. Tests:
    - Logic: add or extend a test.
    - UI: extend `tests/*.spec.ts` with Playwright. Take a screenshot at deviceScaleFactor 1 and **look at it**,
      at desktop and mobile widths, in light and dark mode if you touched styles.
-5. `npm run check && npm run test:e2e` must pass locally.
+5. `git fetch origin main`; if main moved, rebase onto it. Then `npm run check && npm run test:e2e` must pass locally.
 6. Open the PR:
    - Title: imperative, e.g. "Add deep links for selected events"
    - Body: `Closes #n`, what changed, how you verified it (commands, what the screenshot showed), and any follow-ups (open them as issues)
