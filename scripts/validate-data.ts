@@ -13,8 +13,9 @@ import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-const IMAGE_LICENSES = ['Public domain', 'CC0', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY 3.0', 'CC BY-SA 3.0', 'CC BY-SA 2.0'];
 import { ROOT, EVENTS_DIR, SOURCES_DIR, readJsonDir, allCites, type EventRecord, type SourceRecord } from './lib.ts';
+
+const IMAGE_LICENSES = ['Public domain', 'CC0', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY 3.0', 'CC BY-SA 3.0', 'CC BY-SA 2.0'];
 
 const ajv = new Ajv2020({ allErrors: true, strict: true });
 addFormats(ajv);
