@@ -5,7 +5,9 @@ description: Independently review a code PR, fix or request fixes, and mark it r
 
 # Review a code PR
 
-1. Check out the PR branch. Read the linked issue's acceptance criteria.
+1. Check out the PR branch and `git fetch origin main`. If `git merge-base --is-ancestor origin/main HEAD` fails, the branch
+   is behind main: rebase it yourself if that's trivial, otherwise comment asking the author to rebase and stop.
+   A review of a stale branch is void. Read the linked issue's acceptance criteria.
 2. Run the `/code-review` skill at `medium` effort against the PR's diff. Also check:
    - Every acceptance criterion is met (not just "the code looks fine").
    - Tests cover the change, and `npm run check && npm run test:e2e` pass.
