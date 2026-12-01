@@ -9,12 +9,12 @@
     "min": 8
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Summary, parent and participants revised for issue #2 (previously a Wikidata description). Official histories (Harrison, Cross-Channel Attack; Ellis, Victory in the West vol. I; Stacey, The Victory Campaign) could not be fetched from the drafting session: the network proxy refused www.ibiblio.org, www.canada.ca and history.army.mil. Cites are therefore to English Wikipedia at a pinned revision, used only for uncontroversial facts (assaulting formation, location, objectives); they should be upgraded to the official histories once those can be read. Geometry unchanged: Wikidata representative point. Sources checked 2026-11-27 by an independent check-sources agent for PR #8: every cite, quote and section locator verified against the pinned Wikipedia revisions and the Wikidata statements; no history.army.mil citations are present. Hero image added for issue #30 (part of #13's round): public-domain IWM photograph B 5091 by Jim Mapham (AFPU). Licence, author and description read from the Commons file page (revision 1297530194) in the drafting session on 2026-12-01; licence line there reads 'Crown Copyright ... Public domain' (UK Government photograph taken before 1957). Alt text was written after viewing the 960 px rendering of the file (men lying and crouching on a beach, landing craft side in the foreground); it is the drafter's description, not from the file page. Sword's depth (polygon, sectors, units, casualties) is deferred to follow-up issue #33. Hero image checked 2026-12-01 by an independent check-sources agent for PR #34: caption, credit and licence match the Commons file wikitext rev. 1297530194 (description 'D-DAY 6 JUNE 1944 ... Infantry waiting to move off 'Queen White' Beach, SWORD Area', author line verbatim, {{PD-UKGov}}, 'Licence: Crown Copyright. Access: Unrestricted.'); the 960 px rendering was viewed and the alt text now says 'dark metal panel' instead of naming a landing craft, which is not clearly visible. The rest of the record is unchanged since the PR #8 check, so its status returns to agent-checked."
+    "status": "unreviewed",
+    "notes": "Summary, parent and participants revised for issue #2 (previously a Wikidata description). Official histories (Harrison, Cross-Channel Attack; Ellis, Victory in the West vol. I; Stacey, The Victory Campaign) could not be fetched from the drafting session: the network proxy refused www.ibiblio.org, www.canada.ca and history.army.mil. Cites are therefore to English Wikipedia at a pinned revision, used only for uncontroversial facts (assaulting formation, location, objectives); they should be upgraded to the official histories once those can be read. Geometry unchanged: Wikidata representative point. Sources checked 2026-11-27 by an independent check-sources agent for PR #8: every cite, quote and section locator verified against the pinned Wikipedia revisions and the Wikidata statements; no history.army.mil citations are present. Hero image added for issue #30 (part of #13's round): public-domain IWM photograph B 5091 by Jim Mapham (AFPU). Licence, author and description read from the Commons file page (revision 1297530194) in the drafting session on 2026-12-01; licence line there reads 'Crown Copyright ... Public domain' (UK Government photograph taken before 1957). Alt text was written after viewing the 960 px rendering of the file (men lying and crouching on a beach, landing craft side in the foreground); it is the drafter's description, not from the file page. Sword's depth (polygon, sectors, units, casualties) is deferred to follow-up issue #33. Hero image checked 2026-12-01 by an independent check-sources agent for PR #34: caption, credit and licence match the Commons file wikitext rev. 1297530194 (description 'D-DAY 6 JUNE 1944 ... Infantry waiting to move off 'Queen White' Beach, SWORD Area', author line verbatim, {{PD-UKGov}}, 'Licence: Crown Copyright. Access: Unrestricted.'); the 960 px rendering was viewed and the alt text now says 'dark metal panel' instead of naming a landing craft, which is not clearly visible. The rest of the record is unchanged since the PR #8 check, so its status returns to agent-checked. || Depth added for issue #33 (follow-up to #13); status reset to unreviewed. Network as in #13: this session read only en.wikipedia.org, tiles.openfreemap.org and (via the proxy) the Wikipedia API; Ellis, Stacey, Ford, Thompson etc. were NOT read, so every cite is to the English Wikipedia Sword Beach article at revision 1370749243 (the revision already pinned in this record), and each locator names the work the article cites. Page attributions are taken from the article's own {{sfn}}/<ref> text, not from the books. Geometry: polygon derived, not drawn from a cited map. Landward edge: the present-day OSM coastline read from OpenFreeMap vector tiles (planet build 20261122_124456_pt, z14), sampled every 0.005° of longitude from the Saint-Aubin-sur-Mer place node (-0.38861) to the Ouistreham place node (-0.25848), the end points the lead gives ('from Ouistreham to Saint-Aubin-sur-Mer'; § Plans: 'to the mouth of the River Orne'); seaward edge: the same line offset 0.006° (~670 m) north for the foreshore. Hence approximate. The 1944 shoreline and the true limits of the landing area are not reproduced; the polygon is ~8.6 km along the coast. Time: 07:25 is the planned start of the landing (and when the DD tanks set off), not a confirmed touchdown time; no actual first-touchdown time was found in the readable article. Casualties: only one Allied total (683) with a breakdown, so no range or disputed flag on it; the breakdown (8th Bde 367, 185th 232, MG battalion 36 per the article, 9th Bde 'slight') is recorded only for the two brigades quoted. German personnel casualties are 'unknown' in the article; tank losses 40–54 are flagged disputed because the two ends are attributed to different works (Ellis p. 204; the 54 is cited by the article only through its note citing Ford p. 80, which says 20 destroyed and over 30 damaged); the article does not itself call them disputed. Open questions: (1) the infobox says 8 German infantry companies (716th) whereas § Plans says four along Sword and four inland; the note in the infobox cites Badsey/Buckley for only two companies, ~300 men, on the beach itself; this record uses § Plans. (2) The lead says 8 km while § Plans says about 5 miles (8.0 km); consistent. (3) The 4th Special Service Brigade is only described as 'between Juno and Sword' in the order of battle and as landing on the western flank in the narrative; No. 46 Commando is not named in the readable article. Left out for lack of a readable source: Musée du Mur de l'Atlantique and other present-day places at Ouistreham (not mentioned in the article; no `modern` entries added), Oboe, Peter and Roger sector events (the article gives only their limits, nothing else about them), Queen Red/Queen White as separate events."
   },
   "time": {
-    "start": "1944-06-06",
-    "precision": "day",
+    "start": "1944-06-06T07:25",
+    "precision": "minute",
     "cite": [
       {
         "source": "wikipedia",
@@ -22,27 +22,271 @@
         "quote": "The Allied invasion of German-occupied France commenced on 6 June 1944."
       },
       {
-        "source": "wikidata",
-        "locator": "Q1138519 P585"
+        "source": "wikipedia",
+        "locator": "Sword Beach § Plans › Allied; article cites Ford (2004) p. 47 (revision 1370749243)",
+        "quote": "the landing was due to start at 07:25 hours"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+        "quote": "At 07:25, the first units set off for the beach"
       }
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "Polygon",
     "coordinates": [
-      -0.321111111,
-      49.306388888
+      [
+        [
+          -0.38861,
+          49.33101
+        ],
+        [
+          -0.385,
+          49.33023
+        ],
+        [
+          -0.38,
+          49.32893
+        ],
+        [
+          -0.375,
+          49.32732
+        ],
+        [
+          -0.37,
+          49.32612
+        ],
+        [
+          -0.365,
+          49.32463
+        ],
+        [
+          -0.36,
+          49.3226
+        ],
+        [
+          -0.355,
+          49.32073
+        ],
+        [
+          -0.35,
+          49.31872
+        ],
+        [
+          -0.345,
+          49.31685
+        ],
+        [
+          -0.34,
+          49.31343
+        ],
+        [
+          -0.335,
+          49.31187
+        ],
+        [
+          -0.33,
+          49.31015
+        ],
+        [
+          -0.325,
+          49.30807
+        ],
+        [
+          -0.32,
+          49.30577
+        ],
+        [
+          -0.315,
+          49.30336
+        ],
+        [
+          -0.31,
+          49.30138
+        ],
+        [
+          -0.305,
+          49.29964
+        ],
+        [
+          -0.3,
+          49.29825
+        ],
+        [
+          -0.295,
+          49.29677
+        ],
+        [
+          -0.29,
+          49.29558
+        ],
+        [
+          -0.285,
+          49.29434
+        ],
+        [
+          -0.28,
+          49.29332
+        ],
+        [
+          -0.275,
+          49.29271
+        ],
+        [
+          -0.27,
+          49.29204
+        ],
+        [
+          -0.265,
+          49.2918
+        ],
+        [
+          -0.26,
+          49.29199
+        ],
+        [
+          -0.25848,
+          49.29205
+        ],
+        [
+          -0.25848,
+          49.29805
+        ],
+        [
+          -0.26,
+          49.29799
+        ],
+        [
+          -0.265,
+          49.2978
+        ],
+        [
+          -0.27,
+          49.29804
+        ],
+        [
+          -0.275,
+          49.29871
+        ],
+        [
+          -0.28,
+          49.29932
+        ],
+        [
+          -0.285,
+          49.30034
+        ],
+        [
+          -0.29,
+          49.30158
+        ],
+        [
+          -0.295,
+          49.30277
+        ],
+        [
+          -0.3,
+          49.30425
+        ],
+        [
+          -0.305,
+          49.30564
+        ],
+        [
+          -0.31,
+          49.30738
+        ],
+        [
+          -0.315,
+          49.30936
+        ],
+        [
+          -0.32,
+          49.31177
+        ],
+        [
+          -0.325,
+          49.31407
+        ],
+        [
+          -0.33,
+          49.31615
+        ],
+        [
+          -0.335,
+          49.31787
+        ],
+        [
+          -0.34,
+          49.31943
+        ],
+        [
+          -0.345,
+          49.32285
+        ],
+        [
+          -0.35,
+          49.32472
+        ],
+        [
+          -0.355,
+          49.32673
+        ],
+        [
+          -0.36,
+          49.3286
+        ],
+        [
+          -0.365,
+          49.33063
+        ],
+        [
+          -0.37,
+          49.33212
+        ],
+        [
+          -0.375,
+          49.33332
+        ],
+        [
+          -0.38,
+          49.33493
+        ],
+        [
+          -0.385,
+          49.33623
+        ],
+        [
+          -0.38861,
+          49.33701
+        ],
+        [
+          -0.38861,
+          49.33101
+        ]
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1138519 P625"
+        "source": "wikipedia",
+        "locator": "Sword Beach § Plans › Allied; article cites Ford (2004) pp. 36–37, 40–41 (revision 1370749243)",
+        "quote": "Sword stretched about 5 miles (8.0 km) from Saint-Aubin-sur-Mer in the west to the mouth of the River Orne in the east"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sword Beach § lead (revision 1370749243)",
+        "quote": "Stretching 8 kilometres (5.0 mi) from Ouistreham to Saint-Aubin-sur-Mer"
+      },
+      {
+        "source": "osm",
+        "locator": "OpenFreeMap planet build 20261122_124456_pt, z14 vector tiles: ocean polygon edge (OSM coastline) between the Saint-Aubin-sur-Mer place node (tile feature 4012538091) and the Ouistreham place node (tile feature 266982951)"
       }
     ]
   },
   "summary": {
-    "text": "The easternmost of the D-Day landing beaches, from Ouistreham to Saint-Aubin-sur-Mer. It was assaulted by the British 3rd Infantry Division of I Corps, with attached units including the 1st Special Service Brigade and its Free French commandos. The division's main objective was Caen, and it was to relieve the 6th Airborne Division at the bridges over the Orne and the Caen Canal. The advance on Caen was halted by a counter-attack of the 21st Panzer Division.",
+    "text": "The easternmost of the D-Day landing beaches, from Saint-Aubin-sur-Mer to Ouistreham and the mouth of the River Orne, about 8 km (5 miles) long. It was divided into four landing sectors, Oboe, Peter, Queen and Roger, but only the White and Red beaches of Queen sector, in front of Hermanville-sur-Mer, were chosen for the assault because shallow reefs blocked the other sectors. It was assaulted by the British 3rd Infantry Division of I Corps, with attached units including the 27th Armoured Brigade, elements of the 79th Armoured Division, the 1st Special Service Brigade and its Free French commandos, and No. 41 (Royal Marine) Commando of the 4th Special Service Brigade. The bombardment began at about 03:00; the landing was due to start at 07:25, with DD tanks of the 13th/18th Hussars the first units to set off for the beach, followed closely by the 8th Infantry Brigade and engineers in AVREs. By 09:30 seven of the eight exits from the beach had been cleared, and by 13:00 the commandos had reached the bridges over the Orne and the Caen Canal. The division's main objective was Caen, about 15 km away, and the advance was slowed by congestion and resistance behind the beach. The only major German armoured counter-attack of D-Day was launched in the afternoon by the 21st Panzer Division, from about 17:00. The 3rd Infantry Division's losses are given as 683 men; the article records German casualties as unknown, apart from tank losses.",
     "cite": [
       {
         "source": "wikipedia",
@@ -50,7 +294,19 @@
       },
       {
         "source": "wikipedia",
-        "locator": "Sword Beach § Plans § Allied (revision 1370749243)"
+        "locator": "Sword Beach § Plans › Allied (revision 1370749243)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sword Beach § D-Day at Sword › British assault (revision 1370749243)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sword Beach § D-Day at Sword › German counter-attacks (revision 1370749243)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sword Beach § Aftermath › Analysis (revision 1370749243)"
       }
     ]
   },
@@ -87,6 +343,171 @@
           "locator": "Sword Beach § lead (revision 1370749243)"
         }
       ]
+    },
+    {
+      "name": "8th Infantry Brigade",
+      "side": "allied",
+      "role": "Assault brigade of the 3rd Division (1st Suffolk, 2nd East Yorkshire, 1st South Lancashire)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Order of battle › 3rd Division group; article cites Joslen, pp. 584–585 (revision 1370749243)",
+          "quote": "8th Brigade (assault brigade)"
+        }
+      ]
+    },
+    {
+      "name": "9th Infantry Brigade",
+      "side": "allied",
+      "role": "Brigade of the 3rd Division (2nd Lincolnshire, 1st King's Own Scottish Borderers, 2nd Royal Ulster Rifles); its D-Day losses are not available and are recorded as slight",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Order of battle › 3rd Division group; article cites Joslen, pp. 584–585 (revision 1370749243)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Infobox, casualties note; article cites Ford (2004) p. 86 (revision 1370749243)",
+          "quote": "9th Infantry Brigade losses are not available for D-Day but are recorded as slight"
+        }
+      ]
+    },
+    {
+      "name": "185th Infantry Brigade",
+      "side": "allied",
+      "role": "Brigade of the 3rd Division (2nd Royal Warwickshire, 1st Royal Norfolk, 2nd King's Shropshire Light Infantry); lost 232 men on D-Day",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Order of battle › 3rd Division group; article cites Joslen, pp. 584–585 (revision 1370749243)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Infobox, casualties note; article cites Ford (2004) p. 86 (revision 1370749243)",
+          "quote": "185th Infantry Brigade lost 232 men"
+        }
+      ]
+    },
+    {
+      "name": "27th Armoured Brigade",
+      "side": "allied",
+      "role": "Independent armoured brigade attached to the 3rd Division; its 13th/18th Royal Hussars (DD tanks) were the first units to set off for the beach",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › Allied; article cites Ford (2004) pp. 28–29, 42 (revision 1370749243)",
+          "quote": "27th Independent Armoured Brigade"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+          "quote": "amphibious DD tanks of the 13th/18th Hussars"
+        }
+      ]
+    },
+    {
+      "name": "5th Assault Regiment, Royal Engineers",
+      "side": "allied",
+      "role": "AVRE assault engineers (77 and 79 Assault Squadrons) who cleared mines and obstacles under fire",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Order of battle › 3rd Division group; attached units listed from Joslen, pp. 584–585; 5th Assault Regiment cited to Watson & Rinaldi (2018) p. 124 (revision 1370749243)",
+          "quote": "77 & 79 Assault Squadrons"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+          "quote": "The engineers set to work clearing mines and obstacles"
+        }
+      ]
+    },
+    {
+      "name": "79th Armoured Division (elements)",
+      "side": "allied",
+      "role": "Specialised armour ('Hobart's funnies') attached to the assault",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › Allied; article cites Ford (2004) pp. 28–29, 42 (revision 1370749243)",
+          "quote": "elements of the 79th Armoured Division"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+          "quote": "Hobart's funnies"
+        }
+      ]
+    },
+    {
+      "name": "No. 4 Commando, with French commandos of No. 10 (Inter-Allied) Commando",
+      "side": "allied",
+      "role": "Part of the 1st Special Service Brigade; 176 French Marine Commandos under Philippe Kieffer landed with No. 4 Commando",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Order of battle › 3rd Division group; article cites Joslen, pp. 584–585 (revision 1370749243)",
+          "quote": "176 French Marine Commandos"
+        }
+      ]
+    },
+    {
+      "name": "No. 3, No. 6 and No. 45 (Royal Marine) Commandos",
+      "side": "allied",
+      "role": "The other commandos of the 1st Special Service Brigade (Brigadier Lord Lovat), which landed on the eastern extremity of Sword",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Order of battle › 3rd Division group; article cites Joslen, pp. 584–585 (revision 1370749243)",
+          "quote": "1st Special Service Brigade (landed on eastern extremity of Sword)"
+        }
+      ]
+    },
+    {
+      "name": "4th Special Service Brigade (No. 41 (Royal Marine) Commando attached)",
+      "side": "allied",
+      "role": "Landed on the western flank to secure Lion-sur-Mer and meet the Canadians at Juno; pinned down by heavy fire for several hours",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Ford and Gerrard (2002) p. 13 and Thompson (1968) pp. 139–140 (revision 1370749243)",
+          "quote": "commandos of the 4th Special Service Brigade advanced to secure Lion-sur-Mer"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › Allied; article cites Ford (2004) pp. 28–29, 42 (revision 1370749243)",
+          "quote": "No. 41 (Royal Marine) Commando of the 4th Special Service Brigade"
+        }
+      ]
+    },
+    {
+      "name": "6th Airborne Division",
+      "side": "allied",
+      "role": "Held the bridges over the Orne and the Caen Canal, which the 3rd Division was to relieve; the 1st Special Service Brigade linked up with its paratroops by 13:00",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+          "quote": "linking up with paratroops of the 6th Airborne Division"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › Allied; article cites Scarfe (1947) p. 18 (revision 1370749243)",
+          "quote": "relieve the elements of the 6th Airborne Division"
+        }
+      ]
+    },
+    {
+      "name": "German 716th Infantry Division",
+      "side": "axis",
+      "role": "Coastal defence division (Generalleutnant Wilhelm Richter) covering the Calvados coast north of Caen; four infantry companies along Sword, two facing Queen sector",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › German; article cites Ford (2004) pp. 24–25 (revision 1370749243)",
+          "quote": "Four infantry companies were spread along Sword, with two positioned facing Queen sector"
+        }
+      ]
     }
   ],
   "images": [
@@ -103,6 +524,242 @@
           "source": "wikimedia-commons",
           "locator": "File:Infantry waiting to move off 'Queen White' Beach.jpg, file description (revision 1297530194): 'Infantry waiting to move off 'Queen White' Beach, SWORD Area, while under enemy fire, on the morning of 6 June'; IWM photograph B 5091",
           "quote": "Infantry waiting to move off 'Queen White' Beach, SWORD Area, while under enemy fire, on the morning of 6 June."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "Length of Sword",
+      "value": "about 8 km (5 miles)",
+      "low": 8,
+      "high": 8,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § lead (revision 1370749243)",
+          "quote": "Stretching 8 kilometres (5.0 mi) from Ouistreham to Saint-Aubin-sur-Mer"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › Allied; article cites Ford (2004) pp. 36–37, 40–41 (revision 1370749243)",
+          "quote": "Sword stretched about 5 miles (8.0 km)"
+        }
+      ]
+    },
+    {
+      "label": "Landing sectors (west to east)",
+      "value": "Oboe (Saint-Aubin-sur-Mer–Luc-sur-Mer), Peter (Luc-sur-Mer–Lion-sur-Mer), Queen (Lion-sur-Mer–La Brèche d'Hermanville), Roger (La Brèche d'Hermanville–Ouistreham)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › Allied; article cites Ford (2004) pp. 36–37, 40–41 (revision 1370749243)",
+          "quote": "'Oboe' (from Saint-Aubin-sur-Mer to Luc-sur-Mer), 'Peter' (from Luc-sur-Mer to Lion-sur-Mer), 'Queen' (from Lion-sur-Mer to La Brèche d'Hermanville), and finally 'Roger' (from La Brèche d'Hermanville to Ouistreham)"
+        }
+      ]
+    },
+    {
+      "label": "Bombardment began",
+      "value": "about 03:00, 6 June 1944",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+          "quote": "assault on Sword began at about 03:00"
+        }
+      ]
+    },
+    {
+      "label": "Landing due to start (planned)",
+      "value": "07:25",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › Allied; article cites Ford (2004) p. 47 (revision 1370749243)",
+          "quote": "the landing was due to start at 07:25 hours"
+        }
+      ]
+    },
+    {
+      "label": "First units set off for the beach",
+      "value": "07:25 (DD tanks of the 13th/18th Hussars)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+          "quote": "At 07:25, the first units set off for the beach"
+        }
+      ]
+    },
+    {
+      "label": "Beach exits cleared by the engineers",
+      "value": "seven of eight by 09:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) p. 139 (revision 1370749243)",
+          "quote": "By 09:30 the engineers had cleared seven of the eight exits from the beach"
+        }
+      ]
+    },
+    {
+      "label": "Hermanville-sur-Mer secured by the 3rd Infantry Division",
+      "value": "by 10:00",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Ford and Gerrard (2002) p. 13 and Thompson (1968) pp. 139–140 (revision 1370749243)",
+          "quote": "secured Hermanville-sur-Mer by 10:00"
+        }
+      ]
+    },
+    {
+      "label": "1st Special Service Brigade reached the Orne and Caen Canal bridges",
+      "value": "by 13:00",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+          "quote": "By 13:00, the 1st Special Service Brigade had reached the bridges"
+        }
+      ]
+    },
+    {
+      "label": "21st Panzer Division counter-attack launched",
+      "value": "about 17:00 (two thrusts, east and west of the Orne); 192nd Panzergrenadier Regiment reached the coast at Lion-sur-Mer by 20:00",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › German counter-attacks; article cites Von Luck (1989) pp. 178–179; Ford and Gerrard (2002) p. 13; Thompson (1968) p. 151 (revision 1370749243)",
+          "quote": "At about 17:00, two thrusts were launched"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › German counter-attacks; article cites Ford and Gerrard (2002) p. 13 and Thompson (1968) p. 151 (revision 1370749243)",
+          "quote": "were able to reach the coast at Lion-sur-Mer by 20:00"
+        }
+      ]
+    },
+    {
+      "label": "I Corps men landed across Sword (D-Day)",
+      "value": "28,845",
+      "low": 28845,
+      "high": 28845,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Aftermath › Analysis; article cites Ellis (1962) p. 223 (revision 1370749243)",
+          "quote": "28,845 men of I Corps had come ashore across Sword"
+        }
+      ]
+    },
+    {
+      "label": "British losses in the Sword area (D-Day)",
+      "value": "683 men",
+      "low": 683,
+      "high": 683,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Aftermath › Analysis; article cites Ford (2004) pp. 86, 112 (revision 1370749243)",
+          "quote": "British losses in the Sword area amounted to 683 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Infobox, casualties note; article cites Ford (2004) p. 86 (revision 1370749243)",
+          "quote": "3rd Infantry Division recorded the loss of 683 men on D-Day"
+        }
+      ]
+    },
+    {
+      "label": "8th Infantry Brigade casualties (D-Day)",
+      "value": "367",
+      "low": 367,
+      "high": 367,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Infobox, casualties note; article cites Ford (2004) p. 86 (revision 1370749243)",
+          "quote": "8th Infantry Brigade recorded 367 casualties"
+        }
+      ]
+    },
+    {
+      "label": "185th Infantry Brigade losses (D-Day)",
+      "value": "232",
+      "low": 232,
+      "high": 232,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Infobox, casualties note; article cites Ford (2004) p. 86 (revision 1370749243)",
+          "quote": "185th Infantry Brigade lost 232 men"
+        }
+      ]
+    },
+    {
+      "label": "Commando losses on the beaches (D-Day)",
+      "value": "18 killed, 30 wounded",
+      "low": 18,
+      "high": 30,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Infobox, casualties note; article cites Ford (2004) p. 112 (revision 1370749243)",
+          "quote": "The Commandos lost 18 men killed and 30 wounded on the beaches alone"
+        }
+      ]
+    },
+    {
+      "label": "German tanks lost (D-Day)",
+      "value": "40–54 (the article's note gives 20 destroyed and over 30 damaged)",
+      "low": 40,
+      "high": 54,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Infobox, casualties; reference markers omitted from the quote; low end cited to Ellis (1962) p. 204 (revision 1370749243)",
+          "quote": "40–54 tanks lost"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Infobox, casualties note; article cites Ford (2004) p. 80 (revision 1370749243)",
+          "quote": "20 tanks destroyed and \"over 30 damaged\""
+        }
+      ]
+    },
+    {
+      "label": "German strongpoints on and behind Sword",
+      "value": "twenty",
+      "low": 20,
+      "high": 20,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › German; article cites Ford and Gerrard (2002) pp. 24–25 (revision 1370749243)",
+          "quote": "twenty strongpoints"
+        }
+      ]
+    },
+    {
+      "label": "Merville Gun Battery (east of the Orne): guns within range of Sword",
+      "value": "four Czechoslovak 100 mm howitzers (see battle-of-merville-gun-battery)",
+      "low": 4,
+      "high": 4,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › German; article cites Buckingham (2005) p. 145 and Harclerode (2002) p. 319 (revision 1370749243)",
+          "quote": "Czechoslovak 100 mm howitzers"
         }
       ]
     }

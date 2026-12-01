@@ -1,0 +1,205 @@
+{
+  "id": "sword-beach-queen",
+  "name": "Queen sector, Sword Beach",
+  "kind": "landing",
+  "parent": "sword-beach",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #33. Same network limits as sword-beach.json: only English Wikipedia (Sword Beach, revision 1370749243) and OpenFreeMap tiles were readable; Ford, Thompson, Joslen etc. were NOT read and each locator names the work the article cites. Geometry: Point, representative, on the present-day OSM shoreline (OpenFreeMap planet build 20261122_124456_pt, z14) at the longitude of the Hermanville-sur-Mer place node (tile feature 4417747371), because the article says the landing was concentrated on Queen Red and Queen White 'in front of Hermanville-sur-Mer'. No polygon: the article gives the sector's limits only by place names (Lion-sur-Mer to La Brèche d'Hermanville) and a width for White and Red together (1.8 miles, 2.9 km); the OSM 'La Brèche' neighbourhood node (tile feature 56134731231) lies only ~1.4 km east of the Lion-sur-Mer node, which does not match 2.9 km, so I could not confirm that node is the article's 'La Brèche d'Hermanville' and did not use it. Queen White and Queen Red are not split into separate events because the article gives no further detail on each. Time 07:25 is the planned start/when the DD tanks set off, not a touchdown time."
+  },
+  "time": {
+    "start": "1944-06-06T07:25",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Sword Beach § Plans › Allied; article cites Ford (2004) p. 47 (revision 1370749243)",
+        "quote": "the landing was due to start at 07:25 hours"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+        "quote": "At 07:25, the first units set off for the beach"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -0.31435,
+      49.30311
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+        "quote": "The landing was to be concentrated on Queen Red and Queen White in front of Hermanville-sur-Mer"
+      },
+      {
+        "source": "osm",
+        "locator": "OpenFreeMap planet build 20261122_124456_pt, z14 vector tiles: shoreline (ocean polygon edge) at the longitude of the Hermanville-sur-Mer place node (tile feature 4417747371)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The sector of Sword from Lion-sur-Mer to La Brèche d'Hermanville, whose Red and White beaches, about 1.8 miles (2.9 km) wide together and in front of Hermanville-sur-Mer, were chosen for the assault because shallow reefs blocked access to the other sectors. Two German infantry companies were positioned facing Queen sector, and a strongpoint the British codenamed Cod faced directly onto it. The DD tanks of the 13th/18th Hussars were the first units to set off for the beach at 07:25, followed closely by the 8th Infantry Brigade and by Royal Engineers in AVREs and other specialised vehicles; the engineers cleared mines and obstacles under small-arms and artillery fire from Périers Ridge, and resistance on the beach was at first fairly strong, with wrecked vehicles piling up. No. 5 Beach Group was assigned to Queen sector.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Sword Beach § Plans › Allied (revision 1370749243)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sword Beach § Plans › German (revision 1370749243)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sword Beach § D-Day at Sword › British assault (revision 1370749243)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sword Beach § Order of battle › 3rd Division group; article cites Rogers (2012) p. 20 (revision 1370749243)",
+        "quote": "No. 5 Beach Group (Queen sector)"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Sector limits",
+      "value": "Lion-sur-Mer to La Brèche d'Hermanville",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › Allied; article cites Ford (2004) pp. 36–37, 40–41 (revision 1370749243)",
+          "quote": "'Queen' (from Lion-sur-Mer to La Brèche d'Hermanville)"
+        }
+      ]
+    },
+    {
+      "label": "Width of the White and Red beaches chosen for the assault",
+      "value": "1.8 miles (2.9 km)",
+      "low": 2.9,
+      "high": 2.9,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › Allied; article cites Ford (2004) p. 37 (revision 1370749243)",
+          "quote": "The sector chosen for the assault was the 1.8 miles (2.9 km) wide"
+        }
+      ]
+    },
+    {
+      "label": "German infantry companies facing Queen",
+      "value": "two",
+      "low": 2,
+      "high": 2,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › German; article cites Ford (2004) pp. 24–25 (revision 1370749243)",
+          "quote": "Four infantry companies were spread along Sword, with two positioned facing Queen sector"
+        }
+      ]
+    },
+    {
+      "label": "German strongpoint facing Queen (British codename)",
+      "value": "Cod",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › German; article cites Ford (2004) pp. 24–25 (revision 1370749243)",
+          "quote": "codenamed Cod by the British), faced directly on to Queen sector"
+        }
+      ]
+    },
+    {
+      "label": "First units set off for the beach",
+      "value": "07:25 (DD tanks, 13th/18th Hussars)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+          "quote": "At 07:25, the first units set off for the beach"
+        }
+      ]
+    },
+    {
+      "label": "Beach exits cleared",
+      "value": "seven of eight by 09:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) p. 139 (revision 1370749243)",
+          "quote": "By 09:30 the engineers had cleared seven of the eight exits from the beach"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "8th Infantry Brigade",
+      "side": "allied",
+      "role": "Assault brigade, followed the DD tanks ashore",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+          "quote": "followed closely by the 8th Infantry Brigade"
+        }
+      ]
+    },
+    {
+      "name": "13th/18th Royal Hussars (27th Armoured Brigade)",
+      "side": "allied",
+      "role": "Amphibious DD tanks, the first units to set off for the beach",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+          "quote": "amphibious DD tanks of the 13th/18th Hussars"
+        }
+      ]
+    },
+    {
+      "name": "5th Assault Regiment, Royal Engineers (AVREs)",
+      "side": "allied",
+      "role": "Cleared mines and obstacles under fire",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
+          "quote": "The engineers set to work clearing mines and obstacles"
+        }
+      ]
+    },
+    {
+      "name": "No. 5 Beach Group",
+      "side": "allied",
+      "role": "Beach group assigned to Queen sector (with 5th Battalion, King's Regiment (Liverpool))",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Order of battle › 3rd Division group; article cites Rogers (2012) p. 20 (revision 1370749243)",
+          "quote": "No. 5 Beach Group (Queen sector)"
+        }
+      ]
+    },
+    {
+      "name": "German 716th Infantry Division",
+      "side": "axis",
+      "role": "Two companies positioned facing Queen sector",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Plans › German; article cites Ford (2004) pp. 24–25 (revision 1370749243)",
+          "quote": "two positioned facing Queen sector"
+        }
+      ]
+    }
+  ]
+}
