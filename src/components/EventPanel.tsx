@@ -22,9 +22,10 @@ const LOCATION_TEXT: Record<string, string> = {
 interface Props {
   event: WW2Event; sources: Record<string, Source>; byId: Map<string, WW2Event>;
   onSelect: (id: string) => void; onClose: () => void; onOpenMethod: () => void;
+  onCopyLink: () => Promise<boolean>;
 }
 
-export default function EventPanel({ event: e, sources, byId, onSelect, onClose, onOpenMethod }: Props) {
+export default function EventPanel({ event: e, sources, byId, onSelect, onClose, onOpenMethod, onCopyLink }: Props) {
   const hero = e.images?.find((i) => i.hero);
   const gallery = e.images?.filter((i) => i !== hero) ?? [];
   const [open, setOpen] = useState<{ im: EventImage; el: HTMLElement } | null>(null);
@@ -47,6 +48,11 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose,
     li?.scrollIntoView({ block: 'center' });
     li?.focus({ preventScroll: true });
   };
+  const [copied, setCopied] = useState<'ok' | 'fail' | null>(null);
+  const copy = async () => {
+    setCopied((await onCopyLink()) ? 'ok' : 'fail');
+    window.setTimeout(() => setCopied(null), 3000);
+  };
   const marks = (cites: Cite[]) => <CiteMarks cites={cites} index={index} onJump={jump} />;
   const parent = e.parent ? byId.get(e.parent) : undefined;
   const children = [...byId.values()].filter((x) => x.parent === e.id);
@@ -58,6 +64,10 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose,
       {parent && <button className="breadcrumb link" onClick={() => onSelect(parent.id)}>↑ {parent.name}</button>}
       <h2>{e.name}</h2>
       {hero && <Figure im={hero} hero marks={marks} onOpen={(im, el) => setOpen({ im, el })} />}
+      <p className="share">
+        <button className="link" onClick={copy}>Copy link</button>
+        <span role="status" className="muted small" data-testid="copy-status">{copied === 'ok' ? ' Link copied' : copied === 'fail' ? ' Could not copy: copy the address bar instead' : ''}</span>
+      </p>
       <p className="when">{fmtRange(e)}{marks(e.time.cite)}</p>
       <p className={`review review-${e.review.status}`}>{REVIEW_LABEL[e.review.status]}</p>
 

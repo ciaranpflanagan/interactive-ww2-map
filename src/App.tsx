@@ -1,6 +1,7 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Source, WW2Event } from './types';
 import { DAY, span, toDay } from './time';
+import { buildSearch, parseLink, type LinkState } from './deeplink';
 import MapView from './components/MapView';
 import Timeline from './components/Timeline';
 import EventPanel from './components/EventPanel';
@@ -11,15 +12,20 @@ import { useBasemap } from './basemap';
 import BasemapToggle from './components/BasemapToggle';
 import Legend from './components/Legend';
 
+const DEFAULT_DATE = '1944-06-06';
+const fmtIso = (ms: number) => new Date(ms).toISOString().slice(0, 10);
+
 export default function App() {
+  const initial = useRef<LinkState>(parseLink(window.location.search)).current;
+  const view = useRef<{ z: number; lat: number; lon: number } | null>(null);
   const [events, setEvents] = useState<WW2Event[] | null>(null);
   const [sources, setSources] = useState<Record<string, Source>>({});
   const [error, setError] = useState<string | null>(null);
-  const [day, setDay] = useState(toDay('1944-06-06'));
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [day, setDay] = useState(toDay(initial.date ?? DEFAULT_DATE));
+  const [selectedId, setSelectedId] = useState<string | null>(initial.event ?? null);
   const [aboutOpen, setAboutOpen] = useState(false);
   const { pref, setPref, theme } = useTheme();
-  const [basemap, setBasemap] = useBasemap();
+  const [basemap, setBasemap] = useBasemap(initial.basemap);
 
   useEffect(() => {
     Promise.all([fetch('data/events.json').then((r) => r.json()), fetch('data/sources.json').then((r) => r.json())])
@@ -36,6 +42,69 @@ export default function App() {
     return [Math.min(...spans.map((s) => s[0])) - DAY, Math.max(...spans.map((s) => s[1])) + DAY];
   }, [events]);
 
+  const lastEvent = useRef<string | null>(initial.event ?? null);
+  // A deep link may name an event or date the data doesn't have: fall back to defaults rather than showing nothing.
+  useEffect(() => {
+    if (!events) return;
+    if (selectedId && !events.some((e) => e.id === selectedId)) { lastEvent.current = null; setSelectedId(null); } // replace, not push
+    if (initial.date && (day < range[0] || day > range[1])) setDay(toDay(DEFAULT_DATE));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [events]);
+
+  const currentSearch = useCallback(
+    () => buildSearch({ event: selectedId ?? undefined, date: fmtIso(day), basemap, ...(view.current ?? {}) }),
+    [selectedId, day, basemap],
+  );
+  const searchRef = useRef(currentSearch);
+  searchRef.current = currentSearch;
+
+  // Mirror state into the URL. A changed event pushes a history entry (so Back returns to the previous event);
+  // everything else (date, basemap, view) replaces the current one.
+  const writeUrl = useCallback((push: boolean) => {
+    const url = `${window.location.pathname}${searchRef.current()}${window.location.hash}`;
+    if (url === `${window.location.pathname}${window.location.search}${window.location.hash}`) return;
+    try { window.history[push ? 'pushState' : 'replaceState'](null, '', url); } catch { /* sandboxed */ }
+  }, []);
+  const urlReady = events !== null;
+  useEffect(() => {
+    if (!urlReady) return;
+    const changed = lastEvent.current !== selectedId;
+    lastEvent.current = selectedId;
+    writeUrl(changed);
+  }, [urlReady, selectedId, day, basemap, writeUrl]);
+
+  // Debounced so panning doesn't flood the history API.
+  const viewTimer = useRef<number>(0);
+  const onViewChange = useCallback((v: { z: number; lat: number; lon: number }) => {
+    view.current = v;
+    window.clearTimeout(viewTimer.current);
+    viewTimer.current = window.setTimeout(() => writeUrl(false), 300);
+  }, [writeUrl]);
+  useEffect(() => () => window.clearTimeout(viewTimer.current), []);
+
+  // Back/Forward: restore the event named by the URL.
+  useEffect(() => {
+    const onPop = () => {
+      const l = parseLink(window.location.search);
+      lastEvent.current = l.event ?? null;
+      setSelectedId(l.event ?? null);
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
+
+  const copyLink = useCallback(async () => {
+    const url = `${window.location.origin}${window.location.pathname}${searchRef.current()}`;
+    try { await navigator.clipboard.writeText(url); return true; } catch { /* fall through */ }
+    const ta = document.createElement('textarea');
+    ta.value = url; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
+    document.body.appendChild(ta); ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch { /* ignore */ }
+    ta.remove();
+    return ok;
+  }, []);
+
   const selected = events?.find((e) => e.id === selectedId) ?? null;
   const byId = useMemo(() => new Map(events?.map((e) => [e.id, e]) ?? []), [events]);
 
@@ -50,11 +119,11 @@ export default function App() {
       </header>
       {error && <div className="error" role="alert">Could not load data: {error}</div>}
       <main className="stage">
-        <MapView theme={theme} basemap={basemap} events={events ?? []} day={day} selectedId={selectedId} onSelect={setSelectedId} />
+        <MapView initialView={initial} onViewChange={onViewChange} theme={theme} basemap={basemap} events={events ?? []} day={day} selectedId={selectedId} onSelect={setSelectedId} />
         <BasemapToggle basemap={basemap} onChange={setBasemap} />
         <Legend shifted={!!selected} />
         {selected && (
-          <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => setSelectedId(null)} onOpenMethod={() => setAboutOpen(true)} />
+          <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => setSelectedId(null)} onOpenMethod={() => setAboutOpen(true)} onCopyLink={copyLink} />
         )}
       </main>
       <Timeline events={events ?? []} range={range} day={day} onChange={setDay} />

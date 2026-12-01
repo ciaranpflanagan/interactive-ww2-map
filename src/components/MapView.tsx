@@ -6,6 +6,7 @@ import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 
 maplibregl.setWorkerUrl(workerUrl);
 import type { WW2Event } from '../types';
+import type { LinkState } from '../deeplink';
 import { phase } from '../time';
 import type { Theme } from '../theme';
 import { basemapOption, type Basemap } from '../basemap';
@@ -18,7 +19,7 @@ const styleFor = (t: Theme) => (t === 'dark' ? STYLE_DARK : STYLE_LIGHT);
 const token = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 const NORMANDY: [number, number] = [-0.7, 49.2];
 
-interface Props { theme: Theme; basemap: Basemap; events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
+interface Props { initialView?: LinkState; onViewChange?: (v: { z: number; lat: number; lon: number }) => void; theme: Theme; basemap: Basemap; events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
 
 /** Bearing (degrees clockwise from north) of the last segment of a line, with longitude scaled by latitude so it reads right on the map. */
 function endBearing(coords: [number, number][]): number {
@@ -88,12 +89,16 @@ function applyBasemap(m: MLMap, basemap: Basemap) {
   }
 }
 
-export default function MapView({ theme, basemap, events, day, selectedId, onSelect }: Props) {
+export default function MapView({ initialView, onViewChange, theme, basemap, events, day, selectedId, onSelect }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const map = useRef<MLMap | null>(null);
   const [styleVersion, setStyleVersion] = useState(0); // bumps each time the layers are (re)added
   const ready = styleVersion > 0;
   const [zoom, setZoom] = useState(7);
+  const onViewRef = useRef(onViewChange);
+  onViewRef.current = onViewChange;
+  // A deep link that sets the view wins over the fly-to of the event it names (first selection only).
+  const skipFly = useRef(!!initialView?.event && (initialView.lat !== undefined || initialView.z !== undefined));
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
   const basemapRef = useRef(basemap);
@@ -103,12 +108,14 @@ export default function MapView({ theme, basemap, events, day, selectedId, onSel
   const [mapTheme, setMapTheme] = useState<Theme | null>(null); // theme of the style currently loaded
 
   useEffect(() => {
-    const m = new maplibregl.Map({ container: container.current!, style: styleFor(themeRef.current), center: NORMANDY, zoom: 7, attributionControl: { compact: true } });
+    const m = new maplibregl.Map({ container: container.current!, style: styleFor(themeRef.current), center: initialView?.lat !== undefined && initialView.lon !== undefined ? [initialView.lon, initialView.lat] : NORMANDY, zoom: initialView?.z ?? 7, attributionControl: { compact: true } });
     map.current = m;
     (window as unknown as { __map: MLMap }).__map = m; // e2e hook
     m.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     m.addControl(new maplibregl.ScaleControl({}), 'bottom-left');
     m.on('zoomend', () => setZoom(m.getZoom()));
+    const reportView = () => { const c = m.getCenter(); onViewRef.current?.({ z: m.getZoom(), lat: c.lat, lon: c.lng }); };
+    m.on('moveend', reportView);
     // Handlers are registered once: layer-scoped listeners also fire for layers added later, after a style swap.
     for (const layer of ['events-point', 'events-area', 'events-line', 'events-line-approx', 'events-arrow']) {
       m.on('click', layer, (ev: MapLayerMouseEvent) => onSelectRef.current(String(ev.features?.[0]?.properties?.id)));
@@ -199,6 +206,7 @@ export default function MapView({ theme, basemap, events, day, selectedId, onSel
   useEffect(() => {
     const e = events.find((x) => x.id === selectedId);
     if (!e || !map.current) return;
+    if (skipFly.current) { skipFly.current = false; return; }
     const first = (function find(c: unknown): [number, number] | null {
       if (Array.isArray(c) && typeof c[0] === 'number') return c as [number, number];
       return Array.isArray(c) ? find(c[0]) : null;
