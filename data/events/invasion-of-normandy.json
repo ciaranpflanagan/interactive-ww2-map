@@ -9,40 +9,46 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Corrected for issue #55. Start date 6 June 1944 is sourced. The imported end date 1944-07-01 (Wikidata) could not be verified in any fetched source and has been left out, so this record has no end date. The Wikipedia URL 'Invasion_of_Normandy' redirects to 'Operation Overlord' (which gives 6 June to 30 August 1944), so this record may duplicate Overlord/Battle of Normandy; question for the maintainer whether it should be merged, re-scoped to a sourced phase or removed. Geometry: representative point from the Operation Overlord infobox coordinate (check-sources replaced the uncorroborated Wikidata point Q16471 P625, 49.333, -0.567, about 2.5 km away)."
   },
   "time": {
     "start": "1944-06-06",
-    "end": "1944-07-01",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q16471 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Overlord (revision 1387941628) § lead",
+        "quote": "launched on 6 June 1944"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -0.566666666,
-      49.333333333
+      -0.6,
+      49.34
     ],
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q16471 P625"
+        "source": "wikipedia",
+        "locator": "Operation Overlord (revision 1387941628) § infobox (location)",
+        "quote": "49.34; -0.60"
       }
     ]
   },
   "summary": {
-    "text": "1944 invasion and establishment of Western Allied forces in Normandy during WWII.",
+    "text": "The Allied invasion of Normandy, launched on 6 June 1944 with the Normandy landings (Operation Neptune) as the opening phase of Operation Overlord. The Allies did not achieve their first-day objectives but gained a foothold that they expanded over the following weeks, taking Cherbourg on 26 June and Caen on 21 July.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q16471 description"
+        "source": "wikipedia",
+        "locator": "Operation Overlord (revision 1387941628) § lead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Overlord (revision 1387941628) § lead",
+        "quote": "captured the port at Cherbourg on 26 June and the city of Caen on 21 July"
       }
     ]
   }
