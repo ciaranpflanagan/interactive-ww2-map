@@ -1,5 +1,5 @@
 import type { Cite, Source } from '../types';
-import { wikipediaUrl } from '../wikipedia';
+import { commonsFileUrl, wikipediaUrl } from '../wikipedia';
 
 /** Inline superscript markers. The full list renders at the bottom of the panel. */
 export function CiteMarks({ cites, index, onJump }: { cites: Cite[]; index: (c: Cite) => number; onJump?: (n: number) => void }) {
@@ -27,6 +27,7 @@ export function sourceUrl(c: Cite, s?: Source): string | undefined {
   }
   if (c.source === 'osm' && c.locator) return `https://www.openstreetmap.org/${c.locator}`;
   if (c.source === 'wikipedia' && c.locator) return wikipediaUrl(c.locator) ?? s?.url;
+  if (c.source === 'wikimedia-commons' && c.locator) return commonsFileUrl(c.locator) ?? s?.url;
   return s?.url;
 }
 
