@@ -1,0 +1,183 @@
+{
+  "id": "bombing-of-caen",
+  "name": "Allied bombing of Caen",
+  "kind": "air",
+  "parent": "battle-for-caen",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for #56. Official histories (Ellis, Stacey) and the secondary works (Beevor 2014, Gray 2006) could not be read in this session; every cite is to English Wikipedia's Battle for Caen at the pinned revision, which itself cites those works by page (Beevor 2014 pp. 144-147, 266-269, 272, 315 and p. 147; Gray 2006 pp. 158, 166; Hastings 1984 p. 222), and should be upgraded to them. Wikipedia has no separate article on this bombing (Bombing of Caen does not exist). The two civilian death figures (800 in the first 48 hours; 1,150 cumulative to 8 July) are different counting periods in one source, not competing estimates; no source giving a different total was fetched, so they are not marked disputed. The article gives no date for the city's earlier raids beyond 6 June and 7 July, so the time range is bounded by those two. Geometry is the representative point of the Battle for Caen record (centre of Caen); no map of the bombed area was fetched, so no polygon is drawn. No modern memorial is recorded: the Caen memorial museum is described in Battle for Caen § Commemoration, but OSM and Wikidata (the sources for coordinates) were unreachable, so no coordinates could be sourced."
+  },
+  "time": {
+    "start": "1944-06-06",
+    "end": "1944-07-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § Allied bombing of Caen",
+        "quote": "On 6 June, Allied aircraft dropped leaflets"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § Allied bombing of Caen",
+        "quote": "by the bombing during the evening of 7 July"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -0.3625,
+      49.186111111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § infobox (coordinates)",
+        "quote": "49.18611; -0.36250"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Allied air attacks on the city of Caen, then held by German forces, killed many civilians and destroyed much of the city. On 6 June 1944 leaflets urged residents to leave, but only a few hundred did; British heavy bombers attacked the city later that day to slow German reinforcements. The Palais des Ducs, the church of Saint-Étienne and the railway station were destroyed or badly damaged, and about 15,000 people sheltered for more than a month in quarry tunnels south of the city. On the evening of 7 July about 450 heavy bombers prepared the way for Operation Charnwood; aimed at the northern edge of Caen, the bombs also caused heavy damage in the city centre, hit at least two civilian shelters and destroyed the university building. The historian Peter Gray assessed the military value of the bombing as between negligible and counter-productive, because rubble slowed the advance into the city.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § Allied bombing of Caen"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § Allied bombing of Caen",
+        "quote": "A force of 450 heavy bombers prepared the way for Operation Charnwood"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § Allied bombing of Caen",
+        "quote": "between negligible and counter-productive"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Civilian population before the invasion",
+      "value": "60,000",
+      "low": 60000,
+      "high": 60000,
+      "side": "civilian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Caen (revision 1385284150) § Allied bombing of Caen",
+          "quote": "Before the invasion, Caen had a population of 60,000 people"
+        }
+      ]
+    },
+    {
+      "label": "Civilians killed in the first 48 hours of the invasion",
+      "value": "800",
+      "low": 800,
+      "high": 800,
+      "side": "civilian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Caen (revision 1385284150) § Allied bombing of Caen",
+          "quote": "800 civilians were killed in the first 48 hours of the invasion"
+        }
+      ]
+    },
+    {
+      "label": "Civilian deaths since D-Day, to 8 July (including the 7 July raid and the fighting of 8 July)",
+      "value": "1,150",
+      "low": 1150,
+      "high": 1150,
+      "side": "civilian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Caen (revision 1385284150) § Allied bombing of Caen",
+          "quote": "bringing the civilian death toll to 1,150 since D-Day"
+        }
+      ]
+    },
+    {
+      "label": "Killed by the 7 July raid and the fighting in Caen on 8 July",
+      "value": "350",
+      "low": 350,
+      "high": 350,
+      "side": "civilian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Caen (revision 1385284150) § Allied bombing of Caen",
+          "quote": "350 people being killed by the raid and the fighting in Caen on 8 July"
+        }
+      ]
+    },
+    {
+      "label": "Bomber aircraft in the 7 July raid",
+      "value": "457–467 (sources differ)",
+      "low": 457,
+      "high": 467,
+      "disputed": true,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Caen (revision 1385284150) § Operation Charnwood, note on the 7 July bombing (RAF Bomber Command campaign diary)",
+          "quote": "467 aircraft, including Pathfinders"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Caen (revision 1385284150) § Operation Charnwood, note on the 7 July bombing (Saunders, RAF official history vol. III)",
+          "quote": "from 457 bombers"
+        }
+      ]
+    },
+    {
+      "label": "Bomb load dropped on the evening of 7 July",
+      "value": "over 2,000 short tons",
+      "low": 2000,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Caen (revision 1385284150) § Operation Charnwood",
+          "quote": "over 2,000 short tons"
+        }
+      ]
+    },
+    {
+      "label": "Residents who had been made homeless by the Allied bombing",
+      "value": "about 35,000",
+      "low": 35000,
+      "high": 35000,
+      "side": "civilian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Caen (revision 1385284150) § Allied bombing of Caen",
+          "quote": "About 35,000 residents were made homeless"
+        }
+      ]
+    },
+    {
+      "label": "Civilian population by the end of the battle",
+      "value": "17,000 (from 60,000)",
+      "low": 17000,
+      "high": 17000,
+      "side": "civilian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Caen (revision 1385284150) § Allied bombing of Caen",
+          "quote": "the civilian population of Caen had fallen from 60,000 to 17,000"
+        }
+      ]
+    }
+  ]
+}
