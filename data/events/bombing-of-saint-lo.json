@@ -7,8 +7,8 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for #56. Official sources (CMH Green Books, Blumenson) are blocked or unread; all cites are to English Wikipedia at pinned revisions (Saint-Lô 1382017369, Battle of Saint-Lô 1370588039), which cite French web pages and Blumenson, Breakout and Pursuit, that were not read here. The two Wikipedia articles DISAGREE on the date of the main bombardment: Saint-Lô says the night of 6-7 June 1944 (and quotes the 1948 Croix de Guerre citation 'night of 6-7 June'), while Battle of Saint-Lô says the night of 6 July into 7 July. The record uses 6-7 June for the time range because it is the one supported by the quoted citation text, and shows the conflict as a disputed fact; the checker or maintainer should resolve it against an official source. The civilian death toll is disputed in the same way: 'almost eight hundred' (Saint-Lô) against 352 (Battle of Saint-Lô infobox, which may count a different scope or period). The article also says a second series of attacks began on 17 July during the Battle of Saint-Lô; that is not recorded here because the article's wording on who carried them out is unclear. Parent is operation-overlord because no more specific record exists on main (Saint-Lô fighting is not a record yet, and operation-cobra is owned by #48). Geometry is a representative point from the Saint-Lô infobox coordinates; no map of the bombed area was fetched, so no polygon is drawn. No modern memorial is recorded because OSM and Wikidata were unreachable for coordinates; the Saint-Lô article mentions a cemetery plot for civilian victims of the 1944 bombing and the France-United States Memorial Hospital, which a later pass could add with OSM ids."
+    "status": "agent-checked",
+    "notes": "Drafted for #56. Official sources (CMH Green Books, Blumenson) are blocked or unread; all cites are to English Wikipedia at pinned revisions (Saint-Lô 1382017369, Battle of Saint-Lô 1370588039), which cite French web pages and Blumenson, Breakout and Pursuit, that were not read here. The two Wikipedia articles DISAGREE on the date of the main bombardment: Saint-Lô says the night of 6-7 June 1944 (and quotes the 1948 Croix de Guerre citation 'night of 6-7 June'), while Battle of Saint-Lô says the night of 6 July into 7 July. The record uses 6-7 June for the time range because it is the one supported by the quoted citation text, and shows the conflict as a disputed fact; the checker or maintainer should resolve it against an official source. The civilian death toll is disputed in the same way: 'almost eight hundred' (Saint-Lô) against 352 (Battle of Saint-Lô infobox, which may count a different scope or period). The article also says a second series of attacks began on 17 July during the Battle of Saint-Lô; that is not recorded here because the article's wording on who carried them out is unclear. Parent is operation-overlord because no more specific record exists on main (Saint-Lô fighting is not a record yet, and operation-cobra is owned by #48). Geometry is a representative point from the Saint-Lô infobox coordinates; no map of the bombed area was fetched, so no polygon is drawn. No modern memorial is recorded because OSM and Wikidata were unreachable for coordinates; the Saint-Lô article mentions a cemetery plot for civilian victims of the 1944 bombing and the France-United States Memorial Hospital, which a later pass could add with OSM ids. Check-sources (PR #72): the date conflict could not be settled from a primary or official source in this session: Blumenson's Breakout and Pursuit (history.army.mil, HTTP 403), the unicaen.fr page cited for June, the normandie44 page cited for July and the beaucoudray page cited for the 352 figure were all unreachable (DNS blocked or web.archive.org refused). Within the fetched material the weight is on the night of 6-7 June: the Saint-Lô article's narrative, the 1948 Croix de Guerre citation it quotes, and the English Wikipedia article The Capital of the Ruins, which names a booklet of photographs titled 'Saint-Lô, Capitale des Ruines, 5 et 7 Juin 1944'. Only the Battle of Saint-Lô article gives July, so the time range stays on June and the July reading stays recorded as disputed until an official source is read. The 352 figure is the Battle of Saint-Lô infobox civilian casualty count (the battle is dated 7-19 July there), so it may not count the same raid as 'almost eight hundred' killed by the first strike; the label says so."
   },
   "time": {
     "start": "1944-06-06",
@@ -43,7 +43,7 @@
     ]
   },
   "summary": {
-    "text": "Saint-Lô, a road and rail centre and the prefecture of the Manche department, was heavily bombed from the air by American forces in the Normandy campaign. Warning leaflets were reported to have been scattered by wind to neighbouring communities without reaching local residents. The main raid killed several hundred civilians, and further attacks on the power plant and rail facilities followed for about a week. Over two hundred prisoners died at the local prison, among them seventy-six imprisoned French patriots. Most of the town was destroyed, and it became known as the 'Capital of Ruins', a phrase Samuel Beckett used in a 1946 radio report. The town was decorated with the Legion of Honour and the Croix de Guerre on 2 June 1948. The articles disagree on the date of the main raid and on the number of civilian dead; see the facts.",
+    "text": "Saint-Lô, a road and rail centre and the prefecture of the Manche department, was heavily bombed from the air by American forces in the Normandy campaign. Warning leaflets were reported to have been scattered by wind to neighbouring communities without reaching local residents. The main raid killed several hundred civilians, and further attacks on the power plant and rail facilities followed for about a week. Over two hundred prisoners died at the local prison, among them seventy-six imprisoned French patriots. Most of the town was destroyed, and it became known as the 'Capital of Ruins', a phrase Samuel Beckett used in a text dated 10 June 1946 that he wrote for Irish radio. The town was decorated with the Legion of Honour and the Croix de Guerre on 2 June 1948. The articles disagree on the date of the main raid and on the number of civilian dead; see the facts.",
     "cite": [
       {
         "source": "wikipedia",
@@ -58,13 +58,18 @@
         "source": "wikipedia",
         "locator": "Saint-Lô (revision 1382017369) § History § World War II",
         "quote": "capital of the ruins"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Saint-Lô (revision 1382017369) § History § Postwar period",
+        "quote": "of 10 June 1946, which he wrote for"
       }
     ]
   },
   "facts": [
     {
-      "label": "Civilians killed in the main bombardment",
-      "value": "352–almost 800 (sources differ)",
+      "label": "Civilians killed by the bombing (the sources' figures may cover different raids or periods)",
+      "value": "352 to almost 800 (sources differ)",
       "low": 352,
       "high": 800,
       "disputed": true,
@@ -113,7 +118,7 @@
         },
         {
           "source": "wikipedia",
-          "locator": "Saint-Lô (revision 1382017369) § History § World War II § Postwar period",
+          "locator": "Saint-Lô (revision 1382017369) § History § Postwar period",
           "quote": "Almost totally destroyed (97%)"
         },
         {

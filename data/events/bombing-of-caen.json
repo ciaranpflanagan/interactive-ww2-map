@@ -7,7 +7,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for #56. Official histories (Ellis, Stacey) and the secondary works (Beevor 2014, Gray 2006) could not be read in this session; every cite is to English Wikipedia's Battle for Caen at the pinned revision, which itself cites those works by page (Beevor 2014 pp. 144-147, 266-269, 272, 315 and p. 147; Gray 2006 pp. 158, 166; Hastings 1984 p. 222), and should be upgraded to them. Wikipedia has no separate article on this bombing (Bombing of Caen does not exist). The two civilian death figures (800 in the first 48 hours; 1,150 cumulative to 8 July) are different counting periods in one source, not competing estimates; no source giving a different total was fetched, so they are not marked disputed. The article gives no date for the city's earlier raids beyond 6 June and 7 July, so the time range is bounded by those two. Geometry is the representative point of the Battle for Caen record (centre of Caen); no map of the bombed area was fetched, so no polygon is drawn. No modern memorial is recorded: the Caen memorial museum is described in Battle for Caen § Commemoration, but OSM and Wikidata (the sources for coordinates) were unreachable, so no coordinates could be sourced."
   },
   "time": {
