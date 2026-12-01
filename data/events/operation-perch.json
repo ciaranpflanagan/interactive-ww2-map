@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Revised for issue #46. Dates 7–14 June from this article's lead. DISCREPANCY: the Battle for Caen article's section heading gives Perch as 10–14 June; the dates here follow the Perch article itself (the XXX Corps attack began 7 June, I Corps' eastern thrust later). No casualty facts recorded: the article gives unit-level figures only, not totals. Geometry unchanged (Wikidata representative point, which coincides with Villers-Bocage). Official histories were not fetched; cites are to pinned English Wikipedia and should be upgraded. check-sources: summary said the 7th Armoured Division 'took' Villers-Bocage; the article says its vanguard 'entered' the town, so changed to 'reached'. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment."
+    "notes": "Revised for issue #46. Dates 7–14 June from this article's lead. DISCREPANCY: the Battle for Caen article's section heading gives Perch as 10–14 June; the dates here follow the Perch article itself (the XXX Corps attack began 7 June, I Corps' eastern thrust later). No casualty facts recorded: the article gives unit-level figures only, not totals. Official histories were not fetched; cites are to pinned English Wikipedia and should be upgraded. check-sources: summary said the 7th Armoured Division 'took' Villers-Bocage; the article says its vanguard 'entered' the town, so changed to 'reached'. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment. Geometry (issue #71): a straight two-point axis from Tilly-sur-Seulles, where the lead says XXX Corps pushed south and the village changed hands several times, to Villers-Bocage, which the 7th Armoured Division was ordered to seize after disengaging from Tilly (the 12 June orders in the body; the lead says only that part of the division was diverted from Tilly through the gap). Both ends are the Wikipedia coordinates of the towns. The line is NOT the route actually taken (the lead describes a flanking move through a gap in the US sector) and omits I Corps' eastern thrust from the Orne bridgehead; no fetched map shows either. The earlier representative point coincided with Villers-Bocage."
   },
   "time": {
     "start": "1944-06-07",
@@ -30,21 +30,34 @@
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "LineString",
     "coordinates": [
-      -0.66,
-      49.08
+      [
+        -0.6253,
+        49.1761
+      ],
+      [
+        -0.66,
+        49.08
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2643015 P625"
+        "source": "wikipedia",
+        "locator": "Operation Perch (revision 1375348898) § lead"
       },
       {
         "source": "wikipedia",
-        "locator": "Operation Perch (revision 1375348898) § infobox (coordinates)",
-        "quote": "49.08; -0.66"
+        "locator": "Operation Perch (revision 1375348898) § Caumont Gap (12 June orders): 7th Armoured Division to disengage from Tilly-sur-Seulles and seize Villers-Bocage"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Tilly-sur-Seulles (revision 1381919834) § coordinates (49.1761, -0.6253)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Villers-Bocage, Calvados (revision 1381816688) § coordinates (49.08, -0.66)"
       }
     ]
   },

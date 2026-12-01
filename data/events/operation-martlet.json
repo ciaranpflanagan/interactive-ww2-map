@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Revised for issue #46. Dates from the lead (25 June start; 49th Division continued the operation until 1 July). Geometry unchanged: Wikidata representative point near Rauray. Casualty figures in the article are unit-level and partly estimated, so none are recorded as facts. The article also calls the operation 'Dauntless'. Official histories were not fetched; cites are to pinned English Wikipedia and should be upgraded. check-sources: 'held its ground until 1 July' changed to the lead's 'continued the operation until 1 July'; the 50th Division's role 'towards Juvigny-sur-Seulles' was not supported (the lead gives Juvigny, Vendes and Rauray to both divisions jointly), so reworded. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment."
+    "notes": "Revised for issue #46. Dates from the lead (25 June start; 49th Division continued the operation until 1 July). Casualty figures in the article are unit-level and partly estimated, so none are recorded as facts. The article also calls the operation 'Dauntless'. Official histories were not fetched; cites are to pinned English Wikipedia and should be upgraded. check-sources: 'held its ground until 1 July' changed to the lead's 'continued the operation until 1 July'; the 50th Division's role 'towards Juvigny-sur-Seulles' was not supported (the lead gives Juvigny, Vendes and Rauray to both divisions jointly), so reworded. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment. Geometry (issue #71): an outline joining three objectives the lead names, Juvigny-sur-Seulles, Vendes and Noyers (Noyers-Bocage), using the coordinates of their Wikipedia articles. Rauray, also an objective, is NOT a vertex: it has no Wikipedia article (fetch returned Not Found) and the operation's infobox coordinate is not stated to be Rauray, so check-sources removed the drafter's Rauray vertex. The outline is of objectives, not the start line or ground gained; Aunay-sur-Odon, named as a further direction, is not included."
   },
   "time": {
     "start": "1944-06-25",
@@ -35,21 +35,44 @@
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "Polygon",
     "coordinates": [
-      -0.573056,
-      49.1533
+      [
+        [
+          -0.6125,
+          49.1631
+        ],
+        [
+          -0.56694,
+          49.1225
+        ],
+        [
+          -0.5958,
+          49.1483
+        ],
+        [
+          -0.6125,
+          49.1631
+        ]
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3139030 P625"
+        "source": "wikipedia",
+        "locator": "Operation Martlet (revision 1370693685) § lead"
       },
       {
         "source": "wikipedia",
-        "locator": "Operation Martlet (revision 1370693685) § infobox (coordinates)",
-        "quote": "49.15333; -0.57306"
+        "locator": "Juvigny-sur-Seulles (revision 1381837474) § coordinates (49.1631, -0.6125)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Vendes (revision 1381983264) § coordinates (49.1483, -0.5958)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Noyers-Bocage (revision 1382031210) § coordinates (49.1225, -0.56694)"
       }
     ]
   },
