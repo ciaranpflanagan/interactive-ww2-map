@@ -24,6 +24,7 @@ test('basemap toggle switches imagery, keeps selection, works with theme and sur
   await expect(page.getByTestId('event-panel')).toBeVisible(); // selection kept
   await expect(page.locator('.maplibregl-ctrl-attrib')).toContainText('IGN');
   await expect(page.locator('.maplibregl-ctrl-attrib')).toContainText('OpenStreetMap');
+  await expect(page.locator('.maplibregl-ctrl-attrib a[href*="open-licence"]')).toHaveCount(1);
   const state = () => page.evaluate(() => {
     const m = (window as unknown as { __map: import('maplibre-gl').Map }).__map;
     return { source: !!m.getSource('satellite'), layer: !!m.getLayer('satellite'), events: !!m.getLayer('events-point'), center: m.getCenter().lng };
