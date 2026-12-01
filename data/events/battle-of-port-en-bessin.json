@@ -9,17 +9,18 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "CORRECTION: the Wikidata import gave 6–7 June; English Wikipedia Battle of Port-en-Bessin rev. 1370586482 gives 7–8 June (the Commando landed on Gold Beach on 6 June). Article cites Ellis 1962 among others, not read. Point equals the article's infobox coordinate. No shape: no fetched map of the commando's approach."
   },
   "time": {
-    "start": "1944-06-06",
-    "end": "1944-06-07",
+    "start": "1944-06-07",
+    "end": "1944-06-08",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q16208804 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Port-en-Bessin § lead (revision 1370586482)",
+        "quote": "took place from 7–8 June 1944"
       }
     ]
   },
@@ -32,17 +33,23 @@
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q16208804 P625"
+        "source": "wikipedia",
+        "locator": "Battle of Port-en-Bessin § Infobox (coordinates 49°20′42″N 0°45′14″W) (revision 1370586482)"
       }
     ]
   },
   "summary": {
-    "text": "1944 battle.",
+    "text": "A British attack on 7–8 June 1944 by No. 47 (Royal Marine) Commando, 4th Special Service Brigade, on the fortified fishing port of Port-en-Bessin, between Omaha and Gold beaches. The port was captured.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q16208804 description"
+        "source": "wikipedia",
+        "locator": "Battle of Port-en-Bessin § lead (revision 1370586482)",
+        "quote": "the fortified port was captured by No. 47 (Royal Marine) Commando"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Port-en-Bessin § lead (revision 1370586482)",
+        "quote": "between Omaha Beach to the west in the U.S. V Corps sector, and Gold Beach to the east"
       }
     ]
   }

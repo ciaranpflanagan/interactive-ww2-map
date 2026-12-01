@@ -9,16 +9,17 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Date and summary re-sourced to English Wikipedia Battle of Douvres Radar Station rev. 1380529624 (cites Saunders 2012, Ford 2014, not read). Point unchanged: it equals the article's infobox coordinate (49.286, -0.403). The article says the site covered about 20 acres in two parts (Douvres I, and a smaller site to the north across a road) but gives no map or coordinates for the outline, so the point stays 'representative'. A polygon needs a fetched plan or map."
   },
   "time": {
     "start": "1944-06-17",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q20203039 P585"
+        "source": "wikipedia",
+        "locator": "Battle of Douvres Radar Station § lead (revision 1380529624)",
+        "quote": "took place on 17 June 1944"
       }
     ]
   },
@@ -37,11 +38,27 @@
     ]
   },
   "summary": {
-    "text": "1944 battle.",
+    "text": "On 17 June 1944 No. 41 (Royal Marine) Commando, supported by specialist armoured vehicles of the 79th Armoured Division, attacked the German radar station near Douvres-la-Délivrande, which had been bypassed after D-Day and was defended mostly by Luftwaffe ground troops. The site was taken with few Allied casualties.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q20203039 description"
+        "source": "wikipedia",
+        "locator": "Battle of Douvres Radar Station § lead (revision 1380529624)",
+        "quote": "British No. 41 (Royal Marine) Commando attacked a German radar station"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Douvres Radar Station § lead (revision 1380529624)",
+        "quote": "the defences were breached and the site taken with few casualties on the Allied side"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Douvres Radar Station § lead (revision 1380529624)",
+        "quote": "The radar had been destroyed on the first day and Allied troops had bypassed the site"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Douvres Radar Station § lead (revision 1380529624)",
+        "quote": "operated by and mostly defended by Luftwaffe ground forces"
       }
     ]
   }
