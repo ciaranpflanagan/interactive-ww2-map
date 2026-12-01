@@ -32,7 +32,7 @@ test('hero image, credit line, thumbnail width and gallery', async ({ page }, in
   const hero = panel.getByTestId('hero-image');
   await expect(hero.locator('img')).toHaveAttribute('alt', 'Alt for Hero');
   await expect(hero.locator('img')).toHaveJSProperty('complete', true);
-  expect(requested.some((u) => u.includes('/thumb/a/ab/Hero.jpg/640px-Hero.jpg'))).toBe(true);
+  expect(requested.some((u) => u.includes('/thumb/a/ab/Hero.jpg/960px-Hero.jpg'))).toBe(true);
   expect(requested.some((u) => u.endsWith('/commons/a/ab/Hero.jpg'))).toBe(false);
   await expect(hero.locator('figcaption')).toContainText('Caption for Hero');
   await expect(hero.locator('.img-credit')).toHaveText('Jane Photographer · CC BY-SA 4.0 · Source');
