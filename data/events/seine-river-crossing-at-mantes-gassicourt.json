@@ -9,8 +9,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Re-sourced to English Wikipedia Seine River Crossing at Mantes-Gassicourt rev. 1370737636; the article's citations are thin (a 12th Army Group letter, not read), so this record should be checked against the CMH Breakout and Pursuit volume in a later PR. Point equals infobox coordinate (~0.01° from Wikidata). The article's '43 aircraft shot down' infobox figure is not recorded. No crossing line drawn: no fetched source locates the crossing points."
   },
   "time": {
     "start": "1944-08-18",
@@ -18,31 +18,38 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q27628316 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Seine River Crossing at Mantes-Gassicourt § Infobox (revision 1370737636)",
+        "quote": "18–20 August 1944"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      1.686666666,
-      49.008611111
+      1.68667,
+      49.00861
     ],
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q27628316 P625"
+        "source": "wikipedia",
+        "locator": "Seine River Crossing at Mantes-Gassicourt § Infobox (coordinates 49°0′31″N 1°41′12″E) (revision 1370737636)"
       }
     ]
   },
   "summary": {
-    "text": "Seine River Crossing at Mantes-Gassicourt.",
+    "text": "A US Third Army crossing of the Seine at Mantes-Gassicourt on 18–20 August 1944, described as the first Allied bridgehead across the Seine after Operation Overlord. American anti-aircraft artillery shot down almost fifty German planes during the two days.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q27628316 description"
+        "source": "wikipedia",
+        "locator": "Seine River Crossing at Mantes-Gassicourt § lead (revision 1370737636)",
+        "quote": "first allied bridgehead across the Seine River"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Seine River Crossing at Mantes-Gassicourt § lead (revision 1370737636)",
+        "quote": "shot down almost fifty German planes"
       }
     ]
   }

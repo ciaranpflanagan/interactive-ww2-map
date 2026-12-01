@@ -9,18 +9,25 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Dates and summary re-sourced to English Wikipedia Ardenne Abbey massacre rev. 1383103878; the article cites Veterans Affairs Canada and Margolian (1998), not read. Coordinate unchanged: the article's coordinate equals the Wikidata value, so it is not independent; it is a single point at the abbey (Saint-Germain-la-Blanche-Herbe). The infobox gives 7–17 June; the end date 17 June covers the two further soldiers 'believed to have been killed'. Shape not drawn: no fetched source gives the abbey grounds' outline."
   },
   "time": {
     "start": "1944-06-07",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q22947455 P585"
+        "source": "wikipedia",
+        "locator": "Ardenne Abbey massacre § POW killings (revision 1383103878)",
+        "quote": "During the evening of 7 June, 11 Canadian prisoners of war"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ardenne Abbey massacre § POW killings (revision 1383103878)",
+        "quote": "On 17 June, two more Canadian soldiers"
       }
-    ]
+    ],
+    "end": "1944-06-17"
   },
   "geometry": {
     "type": "Point",
@@ -37,11 +44,32 @@
     ]
   },
   "summary": {
-    "text": "Ardenne Abbey massacre.",
+    "text": "During the Battle of Normandy, 20 Canadian prisoners of war were killed at the Ardenne Abbey near Caen by members of the 12th SS Panzer Division Hitlerjugend: 11 on the evening of 7 June 1944, seven on 8 June, and two more on 17 June who are believed to have been killed at or around the abbey. The article notes that the method and the blame remain points of contention.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q22947455 description"
+        "source": "wikipedia",
+        "locator": "Ardenne Abbey massacre § lead (revision 1383103878)",
+        "quote": "20 Canadian soldiers were massacred in a garden at the abbey"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ardenne Abbey massacre § POW killings (revision 1383103878)",
+        "quote": "During the evening of 7 June, 11 Canadian prisoners of war"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ardenne Abbey massacre § POW killings (revision 1383103878)",
+        "quote": "The following day, 8 June, seven more POWs"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ardenne Abbey massacre § POW killings (revision 1383103878)",
+        "quote": "On 17 June, two more Canadian soldiers"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ardenne Abbey massacre § POW killings (revision 1383103878)",
+        "quote": "Both the method by which the murders were carried out and upon whom the blame rests remain points of contention"
       }
     ]
   }
