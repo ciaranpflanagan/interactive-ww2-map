@@ -10,13 +10,22 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Revised for issue #46. Dates: start day from the article's 'D-Day, 6 June' section and the lead's 'June to August 1944'; the END DAY (6 August) is Wikidata-only and not confirmed by the Wikipedia article, which gives only the month: check-sources should confirm or drop it. Official histories (UK Official History, Stacey, CMH) could not be fetched; cites are to English Wikipedia at pinned revisions and should be upgraded. Geometry unchanged: Wikidata representative point near the centre of Caen (Wikipedia gives the same position, 49.1814, -0.3636). The battle's parts (Perch, Epsom, Windsor, Jupiter, Charnwood, Goodwood, Atlantic, Spring) are separate child records; this record does not list casualty totals because the article gives none for the whole battle. Issue #47 (part 2) will add Charnwood, Goodwood, Atlantic, Spring."
   },
   "time": {
     "start": "1944-06-06",
     "end": "1944-08-06",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § lead",
+        "quote": "The Battle for Caen (June to August 1944)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § Battle § D-Day, 6 June"
+      },
       {
         "source": "wikidata",
         "locator": "Q696823 P580 / P582"
@@ -38,12 +47,51 @@
     ]
   },
   "summary": {
-    "text": "1944 part of the Battle of Normandy in WWII.",
+    "text": "A struggle between the British Second Army and the German Panzergruppe West for the city of Caen and the ground around it, an important road and rail junction. The British 3rd Infantry Division was to take Caen on D-Day but was stopped short of it. Operation Perch (June) failed to encircle the city, and Operation Epsom (26–30 June) pushed a salient across the Odon but was contained. Operation Windsor (4–5 July) and Operation Charnwood (8–9 July) took Carpiquet and the part of Caen north of the Orne, and Operation Atlantic (18–20 July) the suburbs south of it. Operation Goodwood (from 18 July) and Operation Spring (25 July) attacked towards the ridge south-east of the city. The fighting was costly to both sides and held German armour on the eastern flank while the US First Army took Cherbourg and then began Operation Cobra. Much of Caen was destroyed, notably by Allied bombing.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q696823 description"
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § lead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § Battle § Operation Epsom (26–30 June)",
+        "quote": "Operation Epsom began on 26 June"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § Battle § Operation Perch (10–14 June)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § Battle § Operation Spring"
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "British Second Army",
+      "side": "allied",
+      "role": "Attacker (with Canadian formations)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Caen (revision 1385284150) § lead",
+          "quote": "between the British Second Army and the German Panzergruppe West"
+        }
+      ]
+    },
+    {
+      "name": "German Panzergruppe West",
+      "side": "axis",
+      "role": "Defence of Caen and the ground to its south",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Caen (revision 1385284150) § lead",
+          "quote": "between the British Second Army and the German Panzergruppe West"
+        }
+      ]
+    }
+  ]
 }

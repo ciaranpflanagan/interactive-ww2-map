@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Revised for issue #46. Dates 15–17 July from the article's section headings for the two component operations (Greenline 15–17, Pomegranate 16–17); the article's lead says only 'mid-July'. Range of British casualties: Copp c. 3,000 and Doherty c. 3,500 as reported in the article's Casualties section; the Analysis section states 3,500. PARENT kept as battle-for-caen: the Battle for Caen article (revision 1385284150, § Battle § Operation Goodwood) describes Goodwood as preceded by the Second Battle of the Odon, attacks by XXX and XII Corps west of Caen, which supports it as part of the Caen fighting; the Odon article itself says only 'part of the Battle of Normandy'. Geometry unchanged: Wikidata representative point. Official histories were not fetched; cites are to pinned English Wikipedia."
   },
   "time": {
     "start": "1944-07-15",
@@ -18,8 +18,17 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7443128 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Second Battle of the Odon (revision 1370736838) § Battle § Operation Greenline, 15–17 July"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Second Battle of the Odon (revision 1370736838) § Battle § Operation Pomegranate, 16–17 July"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Second Battle of the Odon (revision 1370736838) § lead",
+        "quote": "Attacks took place in mid-July 1944"
       }
     ]
   },
@@ -38,12 +47,44 @@
     ]
   },
   "summary": {
-    "text": "1944 battle in the Second World War.",
+    "text": "A set of British Second Army attacks in the Odon valley in mid-July 1944 against Panzergruppe West: Operation Greenline (XII Corps, 15–17 July) and Operation Pomegranate (XXX Corps, 16–17 July). They were meant to draw German attention away from Operation Goodwood and to stop the Germans pulling panzer divisions out to form a reserve against the US First Army's coming offensive. The two operations cost the British Second Army about 3,500 casualties and gained little ground, but kept three German armoured divisions in the line west of Caen.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7443128 description"
+        "source": "wikipedia",
+        "locator": "Second Battle of the Odon (revision 1370736838) § lead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Second Battle of the Odon (revision 1370736838) § Aftermath § Analysis",
+        "quote": "These two operations cost the British Second Army 3,500 casualties"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § Battle § Operation Goodwood",
+        "quote": "Goodwood was preceded further west by the Second Battle of the Odon"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "British Second Army casualties",
+      "value": "About 3,000–3,500",
+      "low": 3000,
+      "high": 3500,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Second Battle of the Odon (revision 1370736838) § Aftermath § Analysis",
+          "quote": "3,500 casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Second Battle of the Odon (revision 1370736838) § Aftermath § Casualties",
+          "quote": "British casualties in the operations were c. 3,000 men"
+        }
+      ]
+    }
+  ]
 }

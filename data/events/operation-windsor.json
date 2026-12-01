@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Revised for issue #46. Dates 4–5 July from the lead. Geometry unchanged: Wikidata representative point at Carpiquet; Wikipedia's Carpiquet coordinate (49.1864, -0.4433) is within about 1 km. German casualties were not recorded (the article gives unit-level partial figures only). Official histories (Stacey) were not fetched; cites are to pinned English Wikipedia."
   },
   "time": {
     "start": "1944-07-04",
@@ -18,8 +18,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3354892 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Windsor (revision 1370700919) § lead",
+        "quote": "Operation Windsor (4–5 July 1944)"
       }
     ]
   },
@@ -38,12 +39,66 @@
     ]
   },
   "summary": {
-    "text": "1944 pperation of World War II.",
+    "text": "A Canadian attack by the 3rd Canadian Infantry Division on Carpiquet and its airfield, held by the 12th SS Panzer Division Hitlerjugend, originally planned for the later stages of Epsom but postponed a week. On 4 July the 8th Canadian Infantry Brigade, with an attached battalion and the 2nd Canadian Armoured Brigade on the flanks, captured the village by mid-afternoon, but German resistance in the south defeated two attacks on the airfield. The Canadians repulsed counter-attacks the next day and held the village; the airfield fell on 9 July after Operation Charnwood began.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3354892 description"
+        "source": "wikipedia",
+        "locator": "Operation Windsor (revision 1370700919) § lead"
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "Canadian 3rd Infantry Division (8th Canadian Infantry Brigade)",
+      "side": "allied",
+      "role": "Assault on Carpiquet and its airfield",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Windsor (revision 1370700919) § lead",
+          "quote": "On 4 July, the 8th Canadian Infantry Brigade"
+        }
+      ]
+    },
+    {
+      "name": "Canadian 2nd Armoured Brigade",
+      "side": "allied",
+      "role": "Flank support",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Windsor (revision 1370700919) § lead",
+          "quote": "supported on the flanks by the 2nd Canadian Armoured Brigade"
+        }
+      ]
+    },
+    {
+      "name": "German 12th SS Panzer Division Hitlerjugend",
+      "side": "axis",
+      "role": "Defence of Carpiquet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Windsor (revision 1370700919) § lead",
+          "quote": "12th SS-Panzer Division Hitler Jugend"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "Canadian casualties",
+      "value": "377, of whom 127 killed (most on 4 July)",
+      "low": 377,
+      "high": 377,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Windsor (revision 1370700919) § Aftermath § Casualties",
+          "quote": "Canadian casualties for the operation totalled 377, of which 127 men were killed"
+        }
+      ]
+    }
+  ]
 }

@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Revised for issue #46. Dates 10–11 July from the lead of the disambiguated article 'Operation Jupiter (1944)' (plain 'Operation Jupiter' is a disambiguation page). Geometry unchanged: Wikidata representative point near Baron-sur-Odon / Hill 112 (Wikipedia gives Baron-sur-Odon at 49.1286, -0.4825). Some of the leading text in the article's 'Battle' section was not read in full by the drafter; summary uses only the lead. German casualties are given in the article per division and for July as a whole, not for this operation alone, so they are left out. Official histories were not fetched; cites are to pinned English Wikipedia."
   },
   "time": {
     "start": "1944-07-10",
@@ -18,8 +18,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2998523 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Jupiter (1944) (revision 1375542618) § lead",
+        "quote": "from 10 to 11 July 1944"
       }
     ]
   },
@@ -38,12 +39,65 @@
     ]
   },
   "summary": {
-    "text": "1944 British offensive during WWII.",
+    "text": "An offensive by VIII Corps of the British Second Army. The 43rd (Wessex) Infantry Division (Maj-Gen Ivor Thomas) was to take Baron-sur-Odon, Fontaine-Étoupefour and Château de Fontaine and the high ground of Hill 112, with an attached brigade of the 15th (Scottish) Division to take Éterville and Maltot and the 4th Armoured Brigade to exploit. The advance went well at first but fighting for Hill 112 lasted all day. On 11 July counter-attacks by the 9th SS Panzer Division, 10th SS Panzer Division and the 102nd SS Heavy Panzer Battalion forced the British off the top of Hill 112 onto its north-facing slope. The article calls it a tactical failure for VIII Corps but a strategic success through attrition of II SS Panzer Corps.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2998523 description"
+        "source": "wikipedia",
+        "locator": "Operation Jupiter (1944) (revision 1375542618) § lead"
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "British VIII Corps (Lt-Gen Richard O'Connor)",
+      "side": "allied",
+      "role": "Overall command",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Jupiter (1944) (revision 1375542618) § Aftermath § Analysis",
+          "quote": "Lieutenant-General Richard O'Connor, the VIII Corps commander"
+        }
+      ]
+    },
+    {
+      "name": "British 43rd (Wessex) Infantry Division (Maj-Gen Ivor Thomas)",
+      "side": "allied",
+      "role": "Main attack on Hill 112 and the Odon villages",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Jupiter (1944) (revision 1375542618) § lead",
+          "quote": "43rd (Wessex) Infantry Division (Major-General Ivor Thomas)"
+        }
+      ]
+    },
+    {
+      "name": "German 9th SS Panzer Division, 10th SS Panzer Division and 102nd SS Heavy Panzer Battalion",
+      "side": "axis",
+      "role": "Counter-attacks of 11 July",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Jupiter (1944) (revision 1375542618) § lead",
+          "quote": "9th SS Panzer Division Hohenstaufen, 10th SS Panzer Division Frundsberg"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "British 43rd (Wessex) Division casualties",
+      "value": "2,000 in the operation (7,000 from 10 to 22 July)",
+      "low": 2000,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Jupiter (1944) (revision 1375542618) § Aftermath § Casualties",
+          "quote": "The 43rd (Wessex) Division suffered 2,000 casualties in the operation and 7,000 casualties from 10 to 22 July"
+        }
+      ]
+    }
+  ]
 }
