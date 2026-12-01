@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import * as maplibregl from 'maplibre-gl';
-import type { GeoJSONSource, Map as MLMap, MapLayerMouseEvent } from 'maplibre-gl';
+import type { ExpressionSpecification, GeoJSONSource, Map as MLMap, MapLayerMouseEvent } from 'maplibre-gl';
 // MapLibre v6 loads its worker as a separate ES module. Vite must emit it as an asset.
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 
@@ -20,6 +20,36 @@ const NORMANDY: [number, number] = [-0.7, 49.2];
 
 interface Props { theme: Theme; basemap: Basemap; events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
 
+/** Bearing (degrees clockwise from north) of the last segment of a line, with longitude scaled by latitude so it reads right on the map. */
+function endBearing(coords: [number, number][]): number {
+  const [a, b] = coords.slice(-2);
+  const dx = (b[0] - a[0]) * Math.cos((b[1] * Math.PI) / 180), dy = b[1] - a[1];
+  return (Math.atan2(dx, dy) * 180) / Math.PI;
+}
+
+/** One arrowhead point per LineString at its end, pointing along the last segment. Same visibility rules as the line itself. */
+function toArrows(features: GeoJSON.Feature[]): GeoJSON.FeatureCollection {
+  return {
+    type: 'FeatureCollection',
+    features: features.flatMap((f) => {
+      if (f.geometry.type !== 'LineString' || f.geometry.coordinates.length < 2) return [];
+      const c = f.geometry.coordinates as [number, number][];
+      return [{ type: 'Feature' as const, geometry: { type: 'Point' as const, coordinates: c[c.length - 1] }, properties: { ...f.properties, bearing: endBearing(c) } }];
+    }),
+  };
+}
+
+/** Up-pointing arrowhead (the layer rotates it), drawn in the active colour with an outline so it reads on any basemap. */
+function arrowImage(fill: string, outline: string): ImageData {
+  const n = 32, c = document.createElement('canvas');
+  c.width = c.height = n;
+  const g = c.getContext('2d')!;
+  g.beginPath(); g.moveTo(16, 3); g.lineTo(28, 28); g.lineTo(16, 22); g.lineTo(4, 28); g.closePath();
+  g.lineJoin = 'round'; g.lineWidth = 3; g.strokeStyle = outline; g.stroke();
+  g.fillStyle = fill; g.fill();
+  return g.getImageData(0, 0, n, n);
+}
+
 function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: string | null): GeoJSON.FeatureCollection {
   return {
     type: 'FeatureCollection',
@@ -32,7 +62,7 @@ function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: s
         type: 'Feature' as const,
         id: e.id,
         geometry: e.geometry as GeoJSON.Geometry,
-        properties: { id: e.id, name: e.name, phase: p, review: e.review.status, selected: e.id === selectedId },
+        properties: { id: e.id, name: e.name, phase: p, review: e.review.status, accuracy: e.geometry.accuracy, selected: e.id === selectedId },
       }];
     }),
   };
@@ -80,7 +110,7 @@ export default function MapView({ theme, basemap, events, day, selectedId, onSel
     m.addControl(new maplibregl.ScaleControl({}), 'bottom-left');
     m.on('zoomend', () => setZoom(m.getZoom()));
     // Handlers are registered once: layer-scoped listeners also fire for layers added later, after a style swap.
-    for (const layer of ['events-point', 'events-area', 'events-line']) {
+    for (const layer of ['events-point', 'events-area', 'events-line', 'events-line-approx', 'events-arrow']) {
       m.on('click', layer, (ev: MapLayerMouseEvent) => onSelectRef.current(String(ev.features?.[0]?.properties?.id)));
       m.on('mouseenter', layer, () => (m.getCanvas().style.cursor = 'pointer'));
       m.on('mouseleave', layer, () => (m.getCanvas().style.cursor = ''));
@@ -89,13 +119,39 @@ export default function MapView({ theme, basemap, events, day, selectedId, onSel
     m.on('style.load', () => {
       const active = token('--map-active'), past = token('--map-past'), stroke = token('--map-stroke'), selStroke = token('--map-selected-stroke');
       m.addSource('events', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+      m.addSource('events-arrows', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+      // A style swap may keep images that were added at runtime; replace it so the arrow takes the new theme's colours.
+      if (m.hasImage('arrow')) m.removeImage('arrow');
+      m.addImage('arrow', arrowImage(active, stroke));
+      const approx: ExpressionSpecification = ['==', ['get', 'accuracy'], 'approximate'];
+      const isArea: ExpressionSpecification = ['match', ['geometry-type'], ['Polygon', 'MultiPolygon'], true, false];
+      const isShape: ExpressionSpecification = ['!=', ['geometry-type'], 'Point'];
+      const active_ = ['==', ['get', 'phase'], 'active'] as ExpressionSpecification;
+      // Areas: lighter fill when approximate; the selected event is stronger.
       m.addLayer({
-        id: 'events-area', type: 'fill', source: 'events', filter: ['==', ['geometry-type'], 'Polygon'],
-        paint: { 'fill-color': active, 'fill-opacity': ['case', ['==', ['get', 'phase'], 'active'], 0.25, 0.08] },
+        id: 'events-area', type: 'fill', source: 'events', filter: isArea,
+        paint: {
+          'fill-color': active,
+          'fill-opacity': ['case', ['get', 'selected'], ['case', approx, 0.22, 0.38], active_, ['case', approx, 0.12, 0.25], ['case', approx, 0.04, 0.08]],
+        },
+      });
+      // MapLibre cannot data-drive line-dasharray, so outlines and axes are two layers split by accuracy.
+      const lineWidth: ExpressionSpecification = ['case', ['get', 'selected'], 4, 2];
+      const lineOpacity: ExpressionSpecification = ['case', ['get', 'selected'], 1, active_, 0.9, 0.3];
+      m.addLayer({
+        id: 'events-line', type: 'line', source: 'events', filter: ['all', isShape, ['!', approx]],
+        layout: { 'line-join': 'round' },
+        paint: { 'line-color': active, 'line-width': lineWidth, 'line-opacity': lineOpacity },
       });
       m.addLayer({
-        id: 'events-line', type: 'line', source: 'events', filter: ['!=', ['geometry-type'], 'Point'],
-        paint: { 'line-color': active, 'line-width': 2, 'line-opacity': ['case', ['==', ['get', 'phase'], 'active'], 0.9, 0.3] },
+        id: 'events-line-approx', type: 'line', source: 'events', filter: ['all', isShape, approx],
+        layout: { 'line-join': 'round' },
+        paint: { 'line-color': active, 'line-width': lineWidth, 'line-opacity': lineOpacity, 'line-dasharray': [2, 2] },
+      });
+      m.addLayer({
+        id: 'events-arrow', type: 'symbol', source: 'events-arrows',
+        layout: { 'icon-image': 'arrow', 'icon-size': ['case', ['get', 'selected'], 0.75, 0.55], 'icon-rotate': ['get', 'bearing'], 'icon-rotation-alignment': 'map', 'icon-allow-overlap': true, 'icon-ignore-placement': true },
+        paint: { 'icon-opacity': ['case', ['get', 'selected'], 1, active_, 0.95, 0.4] },
       });
       m.addLayer({
         id: 'events-point', type: 'circle', source: 'events', filter: ['==', ['geometry-type'], 'Point'],
@@ -134,7 +190,9 @@ export default function MapView({ theme, basemap, events, day, selectedId, onSel
 
   useEffect(() => {
     if (!ready) return;
-    (map.current!.getSource('events') as GeoJSONSource).setData(toFeatures(events, day, zoom, selectedId));
+    const fc = toFeatures(events, day, zoom, selectedId);
+    (map.current!.getSource('events') as GeoJSONSource).setData(fc);
+    (map.current!.getSource('events-arrows') as GeoJSONSource).setData(toArrows(fc.features));
   }, [styleVersion, events, day, zoom, selectedId]);
 
   // Fly to a newly selected event.

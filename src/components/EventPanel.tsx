@@ -13,12 +13,18 @@ const REVIEW_LABEL = {
   approved: 'Reviewed and approved by the maintainer',
 } as const;
 
+const LOCATION_TEXT: Record<string, string> = {
+  precise: 'precise: the solid outline or line is drawn from a cited map or source.',
+  approximate: 'approximate: the dashed outline or line is placed by hand from a described location, not traced from a map.',
+  representative: 'representative: a single point standing in for the whole event or area, not an exact position.',
+};
+
 interface Props {
   event: WW2Event; sources: Record<string, Source>; byId: Map<string, WW2Event>;
-  onSelect: (id: string) => void; onClose: () => void;
+  onSelect: (id: string) => void; onClose: () => void; onOpenMethod: () => void;
 }
 
-export default function EventPanel({ event: e, sources, byId, onSelect, onClose }: Props) {
+export default function EventPanel({ event: e, sources, byId, onSelect, onClose, onOpenMethod }: Props) {
   const hero = e.images?.find((i) => i.hero);
   const gallery = e.images?.filter((i) => i !== hero) ?? [];
   const [open, setOpen] = useState<{ im: EventImage; el: HTMLElement } | null>(null);
@@ -112,8 +118,9 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose 
       )}
 
       <p className="muted small">
-        Location: {e.geometry.accuracy === 'representative' ? 'a single representative point for the whole event' : e.geometry.accuracy}
-        {marks(e.geometry.cite)}
+        Location: {LOCATION_TEXT[e.geometry.accuracy] ?? e.geometry.accuracy}
+        {marks(e.geometry.cite)}{' '}
+        <button className="link" onClick={onOpenMethod}>How locations are drawn</button>
       </p>
 
       <Collapsible id="panel-sources" title="Sources" count={list.length} open={sourcesOpen}
