@@ -1,4 +1,6 @@
 import { BASEMAPS, type Basemap } from './basemap';
+import { SIDES, STATUSES, type Side } from './filters';
+import type { ReviewStatus } from './types';
 
 /** App state that lives in the URL query string. Every field is optional; invalid values are dropped. */
 export interface LinkState {
@@ -8,6 +10,9 @@ export interface LinkState {
   lat?: number;
   lon?: number;
   basemap?: Basemap;
+  kind?: string[];
+  side?: Side[];
+  status?: ReviewStatus[];
 }
 
 const NUM = /^-?\d+(\.\d+)?$/;
@@ -36,6 +41,13 @@ export function parseLink(search: string): LinkState {
   const basemap = q.get('basemap');
   const known = BASEMAPS.find((b) => b.id === basemap);
   if (known) out.basemap = known.id;
+  const list = (key: string) => [...new Set((q.get(key) ?? '').split(',').map((v) => v.trim()).filter(Boolean))];
+  const kind = list('kind').filter((k) => /^[a-z0-9-]{1,40}$/.test(k)).slice(0, 30);
+  const side = list('side').filter((v): v is Side => (SIDES as readonly string[]).includes(v));
+  const status = list('status').filter((v): v is ReviewStatus => (STATUSES as string[]).includes(v));
+  if (kind.length) out.kind = kind;
+  if (side.length) out.side = side;
+  if (status.length) out.status = status;
   return out;
 }
 
@@ -48,6 +60,9 @@ export function buildSearch(s: LinkState): string {
   if (s.z !== undefined) q.set('z', round(s.z, 2));
   if (s.lat !== undefined && s.lon !== undefined) { q.set('lat', round(s.lat, 4)); q.set('lon', round(s.lon, 4)); }
   if (s.basemap) q.set('basemap', s.basemap);
-  const str = q.toString();
+  if (s.kind?.length) q.set('kind', s.kind.join(','));
+  if (s.side?.length) q.set('side', s.side.join(','));
+  if (s.status?.length) q.set('status', s.status.join(','));
+  const str = q.toString().replace(/%2C/g, ','); // keep the lists readable: kind=landing,battle
   return str ? `?${str}` : '';
 }

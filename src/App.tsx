@@ -11,6 +11,9 @@ import { useTheme } from './theme';
 import { useBasemap } from './basemap';
 import BasemapToggle from './components/BasemapToggle';
 import Legend from './components/Legend';
+import Search from './components/Search';
+import FilterPanel from './components/Filters';
+import { hasSide, matches, type Filters } from './filters';
 
 const DEFAULT_DATE = '1944-06-06';
 const fmtIso = (ms: number) => new Date(ms).toISOString().slice(0, 10);
@@ -23,6 +26,7 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
   const [day, setDay] = useState(toDay(initial.date ?? DEFAULT_DATE));
   const [selectedId, setSelectedId] = useState<string | null>(initial.event ?? null);
+  const [filters, setFilters] = useState<Filters>({ kind: initial.kind ?? [], side: initial.side ?? [], status: initial.status ?? [] });
   const [aboutOpen, setAboutOpen] = useState(false);
   const { pref, setPref, theme } = useTheme();
   const [basemap, setBasemap] = useBasemap(initial.basemap);
@@ -84,8 +88,8 @@ export default function App() {
   useEffect(() => stopTween, [stopTween]);
 
   const currentSearch = useCallback(
-    () => buildSearch({ event: selectedId ?? undefined, date: fmtIso(day), basemap, ...(view.current ?? {}) }),
-    [selectedId, day, basemap],
+    () => buildSearch({ event: selectedId ?? undefined, date: fmtIso(day), basemap, ...filters, ...(view.current ?? {}) }),
+    [selectedId, day, basemap, filters],
   );
   const searchRef = useRef(currentSearch);
   searchRef.current = currentSearch;
@@ -103,7 +107,7 @@ export default function App() {
     const changed = lastEvent.current !== selectedId;
     lastEvent.current = selectedId;
     writeUrl(changed);
-  }, [urlReady, selectedId, day, basemap, writeUrl]);
+  }, [urlReady, selectedId, day, basemap, filters, writeUrl]);
 
   // Debounced so panning doesn't flood the history API.
   const viewTimer = useRef<number>(0);
@@ -120,6 +124,7 @@ export default function App() {
       const l = parseLink(window.location.search);
       lastEvent.current = l.event ?? null;
       setSelectedId(l.event ?? null);
+      setFilters({ kind: l.kind ?? [], side: l.side ?? [], status: l.status ?? [] });
     };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
@@ -138,12 +143,21 @@ export default function App() {
   }, []);
 
   const selected = events?.find((e) => e.id === selectedId) ?? null;
+  const filtered = useMemo(() => (events ?? []).filter((e) => matches(e, filters)), [events, filters]);
+  // The selected event stays on the map even if a filter would hide it, so the open panel never points at nothing.
+  const mapEvents = useMemo(() => (selected && !filtered.includes(selected) ? [...filtered, selected] : filtered), [filtered, selected]);
+  const kinds = useMemo(() => [...new Set([...(events ?? []).map((e) => e.kind), ...filters.kind])].sort(), [events, filters.kind]);
+  const noSide = useMemo(() => (events ?? []).filter((e) => !hasSide(e)).length, [events]);
   const byId = useMemo(() => new Map(events?.map((e) => [e.id, e]) ?? []), [events]);
 
   return (
     <div className="app">
       <header className="topbar">
         <h1>Interactive WW2 Map <span className="scope">Normandy, 1944</span></h1>
+        <div className="finder">
+          <Search events={filtered} onSelect={setSelectedId} />
+          <FilterPanel filters={filters} onChange={setFilters} kinds={kinds} shown={filtered.length} total={events?.length ?? 0} noSide={noSide} />
+        </div>
         <div className="topbar-actions">
           <button className="link" onClick={() => setAboutOpen(true)}>Sources &amp; method</button>
           <ThemeSwitch pref={pref} onChange={setPref} />
@@ -151,14 +165,14 @@ export default function App() {
       </header>
       {error && <div className="error" role="alert">Could not load data: {error}</div>}
       <main className="stage">
-        <MapView initialView={initial} onViewChange={onViewChange} theme={theme} basemap={basemap} events={events ?? []} day={day} selectedId={selectedId} onSelect={setSelectedId} />
+        <MapView initialView={initial} onViewChange={onViewChange} theme={theme} basemap={basemap} events={mapEvents} day={day} selectedId={selectedId} onSelect={setSelectedId} />
         <BasemapToggle basemap={basemap} onChange={setBasemap} />
         <Legend shifted={!!selected} />
         {selected && (
           <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => setSelectedId(null)} onOpenMethod={() => setAboutOpen(true)} onCopyLink={copyLink} />
         )}
       </main>
-      <Timeline events={events ?? []} range={range} day={day} onChange={changeDay} />
+      <Timeline events={mapEvents} range={range} day={day} onChange={changeDay} />
       {aboutOpen && <AboutDialog sources={sources} events={events ?? []} onClose={() => setAboutOpen(false)} />}
     </div>
   );
