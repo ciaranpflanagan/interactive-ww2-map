@@ -7,8 +7,8 @@
     "min": 12
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #13. Network (same as the Gold and Utah drafts): this session could reach only en.wikipedia.org, commons.wikimedia.org, www.wikidata.org and tiles.openfreemap.org. Refused: www.ibiblio.org (Ellis, Victory in the West), www.canada.ca (Stacey, The Victory Campaign) and archive.org (no connection, curl exit 000), history.army.mil (HTTP 403). So Stacey, Roy, Zuehlke etc. were NOT read; every cite is to the English Wikipedia Juno Beach article at revision 1386193558, and each locator names the work the article cites so the claims can be upgraded. Geometry: Point, representative, at the shoreline latitude (present-day OSM coastline read from OpenFreeMap tiles; tile feature ids cited as seen, no `osm` field set) at the longitude of the village the article names for this sector. The Mike/Nan boundary is not given by any readable source; the article places Regina Rifles Nan Green at Courseulles although it also says the 7th Brigade, assigned to Mike, was to take Courseulles. Open questions: the article's lead says the first wave was delayed 'until 07:35' whereas § D-Day landings has 07:45 (Mike) and 07:55 (Nan) after a ten-minute delay; this record uses 07:45/07:55 and the first touchdowns the article gives. The article text dates the 8th Brigade's North Shore landing 08:10 and also says AVREs and Sherman tanks were already ashore at Nan Red 'by 08:10'."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #13. Network (same as the Gold and Utah drafts): this session could reach only en.wikipedia.org, commons.wikimedia.org, www.wikidata.org and tiles.openfreemap.org. Refused: www.ibiblio.org (Ellis, Victory in the West), www.canada.ca (Stacey, The Victory Campaign) and archive.org (no connection, curl exit 000), history.army.mil (HTTP 403). So Stacey, Roy, Zuehlke etc. were NOT read; every cite is to the English Wikipedia Juno Beach article at revision 1386193558, and each locator names the work the article cites so the claims can be upgraded. Geometry: Point, representative, at the shoreline latitude (present-day OSM coastline read from OpenFreeMap tiles; tile feature ids cited as seen, no `osm` field set) at the longitude of the village the article names for this sector. The Mike/Nan boundary is not given by any readable source; the article places Regina Rifles Nan Green at Courseulles although it also says the 7th Brigade, assigned to Mike, was to take Courseulles. Open questions: the article's lead says the first wave was delayed 'until 07:35' whereas § D-Day landings has 07:45 (Mike) and 07:55 (Nan) after a ten-minute delay; this record uses 07:45/07:55 and the first touchdowns the article gives. The article text dates the 8th Brigade's North Shore landing 08:10 and also says AVREs and Sherman tanks were already ashore at Nan Red 'by 08:10'. Sources checked 2026-12-01 by an independent check-sources agent for PR #34 against Juno Beach rev. 1386193558 (HTML and wikitext fetched): every quote found verbatim in the section named, page attributions compared with the article's {{sfn}} refs. Fixes: the point was at the Courseulles longitude (-0.45669), but the article puts Courseulles in Nan Green, east of Mike, with the Regina Rifles; it now stands at the longitude of Graye-sur-Mer (-0.4711), through which the Winnipegs moved inland from Mike, on the shoreline from the juno-beach polygon (49.33822). Still representative. Summary: 'in front of Courseulles' replaced by 'west of the Regina Rifles' Nan Green at Courseulles'; Hussars 'not fully deployed' as the article says; locator 'Aftermath › Preliminary bombardment' (Preliminary bombardment is not under Analysis)."
   },
   "time": {
     "start": "1944-06-06T07:49",
@@ -24,24 +24,33 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -0.45669,
-      49.33632
+      -0.4711,
+      49.33822
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Juno Beach § lead and Planning and preparation › Canadian preparations (rev. 1386193558)",
-        "quote": "focusing on Courseulles, Bernières and Saint-Aubin"
+        "locator": "Juno Beach § D-Day landings › Landing: 7th Brigade; article cites Stacey (1966) p. 105 (rev. 1386193558)",
+        "quote": "To the east of Mike Sector, the Regina Rifles came ashore on \"Nan Green\" with the objective of subduing German forces in Courseulles"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § Advance inland › Initial attacks (rev. 1386193558)",
+        "quote": "pushed through Vaux and Graye-sur-Mer"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Graye-sur-Mer, article coordinates (MediaWiki API prop=coordinates, fetched 2026-12-01): longitude -0.4711"
       },
       {
         "source": "osm",
-        "locator": "OpenFreeMap planet build 20261122_124456_pt, z14 vector tiles: shoreline (ocean polygon edge) at the longitude of the Courseulles-sur-Mer place node (tile feature 4012506111)"
+        "locator": "Shoreline latitude interpolated from the landward edge of the juno-beach polygon (OpenFreeMap planet build 20261122_124456_pt, z14, OSM coastline) between -0.470 and -0.475"
       }
     ]
   },
   "summary": {
-    "text": "The western of Juno's two assault sectors, in front of Courseulles, assigned to the 7th Canadian Infantry Brigade with the Royal Winnipeg Rifles, a company of the Canadian Scottish Regiment and a squadron of the 1st Hussars, landing on Mike Red and Mike Green. The landing was put back about ten minutes by heavy seas. The first Winnipegs touched down at 07:49 and the rest of the assault companies within seven minutes; the Winnipegs' B Company was engaged about 700 yards out and took heavy casualties landing in front of a strongpoint of three casemates and twelve machine-gun emplacements, and could not advance without armoured support, while D Company, clear of the strongpoint, cleared the beach with light casualties. The 1st Hussars' A Squadron was not fully landed until about six minutes after the Winnipegs were ashore. The strongpoints facing the Canadian Scottish had been eliminated by naval bombardment before their landing. The Winnipegs' A and C Companies, in reserve, landed at 08:05 and moved towards Banville and Sainte-Croix.",
+    "text": "The western of Juno's two assault sectors, west of the Regina Rifles' Nan Green at Courseulles, assigned to the 7th Canadian Infantry Brigade with the Royal Winnipeg Rifles, a company of the Canadian Scottish Regiment and a squadron of the 1st Hussars, landing on Mike Red and Mike Green. The landing was put back about ten minutes by heavy seas. The first Winnipegs touched down at 07:49 and the rest of the assault companies within seven minutes; the Winnipegs' B Company was engaged about 700 yards out and took heavy casualties landing in front of a strongpoint of three casemates and twelve machine-gun emplacements, and could not advance without armoured support, while D Company, clear of the strongpoint, cleared the beach with light casualties. The 1st Hussars' A Squadron was not fully deployed until about six minutes after the Winnipegs were ashore. The strongpoints facing the Canadian Scottish had been eliminated by naval bombardment before their landing. The Winnipegs' A and C Companies, in reserve, landed at 08:05 and moved towards Banville and Sainte-Croix.",
     "cite": [
       {
         "source": "wikipedia",
@@ -53,7 +62,7 @@
       },
       {
         "source": "wikipedia",
-        "locator": "Juno Beach § Aftermath › Analysis › Preliminary bombardment (rev. 1386193558)"
+        "locator": "Juno Beach § Aftermath › Preliminary bombardment (rev. 1386193558)"
       }
     ]
   },

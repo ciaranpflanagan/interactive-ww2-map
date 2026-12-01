@@ -7,8 +7,8 @@
     "min": 12
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #13. Network (same as the Gold and Utah drafts): this session could reach only en.wikipedia.org, commons.wikimedia.org, www.wikidata.org and tiles.openfreemap.org. Refused: www.ibiblio.org (Ellis, Victory in the West), www.canada.ca (Stacey, The Victory Campaign) and archive.org (no connection, curl exit 000), history.army.mil (HTTP 403). So Stacey, Roy, Zuehlke etc. were NOT read; every cite is to the English Wikipedia Juno Beach article at revision 1386193558, and each locator names the work the article cites so the claims can be upgraded. Geometry: Point, representative, at the shoreline latitude (present-day OSM coastline read from OpenFreeMap tiles; tile feature ids cited as seen, no `osm` field set) at the longitude of the village the article names for this sector. The Mike/Nan boundary is not given by any readable source; the article places Regina Rifles Nan Green at Courseulles although it also says the 7th Brigade, assigned to Mike, was to take Courseulles. Open questions: the article's lead says the first wave was delayed 'until 07:35' whereas § D-Day landings has 07:45 (Mike) and 07:55 (Nan) after a ten-minute delay; this record uses 07:45/07:55 and the first touchdowns the article gives. The article text dates the 8th Brigade's North Shore landing 08:10 and also says AVREs and Sherman tanks were already ashore at Nan Red 'by 08:10'."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #13. Network (same as the Gold and Utah drafts): this session could reach only en.wikipedia.org, commons.wikimedia.org, www.wikidata.org and tiles.openfreemap.org. Refused: www.ibiblio.org (Ellis, Victory in the West), www.canada.ca (Stacey, The Victory Campaign) and archive.org (no connection, curl exit 000), history.army.mil (HTTP 403). So Stacey, Roy, Zuehlke etc. were NOT read; every cite is to the English Wikipedia Juno Beach article at revision 1386193558, and each locator names the work the article cites so the claims can be upgraded. Geometry: Point, representative, at the shoreline latitude (present-day OSM coastline read from OpenFreeMap tiles; tile feature ids cited as seen, no `osm` field set) at the longitude of the village the article names for this sector. The Mike/Nan boundary is not given by any readable source; the article places Regina Rifles Nan Green at Courseulles although it also says the 7th Brigade, assigned to Mike, was to take Courseulles. Open questions: the article's lead says the first wave was delayed 'until 07:35' whereas § D-Day landings has 07:45 (Mike) and 07:55 (Nan) after a ten-minute delay; this record uses 07:45/07:55 and the first touchdowns the article gives. The article text dates the 8th Brigade's North Shore landing 08:10 and also says AVREs and Sherman tanks were already ashore at Nan Red 'by 08:10'. Sources checked 2026-12-01 by an independent check-sources agent for PR #34 against Juno Beach rev. 1386193558 (HTML and wikitext fetched): every quote found verbatim in the section named, page attributions compared with the article's {{sfn}} refs. Fixes: page attributions added or corrected from the article's refs (QOR 08:12: Van der Vat p. 120; Chaudière 08:30: Zuehlke p. 217; 9th Brigade 11:40: Saunders p. 111; No. 48 Commando's objective: Stacey p. 114 and Zuehlke p. 208, not Copp); No. 48 Commando's loss reworded to '120 of its 400 men became casualties', as the article says; geometry given a quote that ties Nan to Bernières. The point (-0.42341) is within 300 m of the en.wikipedia coordinates of Bernières-sur-Mer (-0.4206, 49.3331)."
   },
   "time": {
     "start": "1944-06-06T08:09",
@@ -35,13 +35,18 @@
         "quote": "Nan Sector would be assaulted by the Regina Rifle Regiment of 7th Brigade, as well as the North Shore Regiment and the Queen's Own Rifles of Canada"
       },
       {
+        "source": "wikipedia",
+        "locator": "Juno Beach § Planning and preparation › Canadian preparations (rev. 1386193558)",
+        "quote": "The 8th Brigade was to capture Bernières and the western edge of Saint-Aubin"
+      },
+      {
         "source": "osm",
         "locator": "OpenFreeMap planet build 20261122_124456_pt, z14 vector tiles: shoreline (ocean polygon edge) at the longitude of the Bernières-sur-Mer place node (tile feature 4012531941)"
       }
     ]
   },
   "summary": {
-    "text": "The eastern of Juno's two assault sectors, covering Bernières and Saint-Aubin, with Nan Green at Courseulles, split into Nan Green, Nan White and Nan Red. The Regina Rifles of the 7th Brigade landed on Nan Green to take Courseulles, with A Company reporting touchdown at 08:09 and B Company at 08:15. The 8th Brigade's assault battalions landed about ten minutes late: the Queen's Own Rifles on Nan White at 08:12, in front of the most tenacious defences in the sector at Bernières, and the North Shore Regiment on Nan Red at about 08:10, where the Saint-Aubin strongpoint appeared to have been untouched by the bombardment and was taken with the help of Fort Garry Horse tanks and AVREs of the 80th Assault Squadron RE, 48 German soldiers surrendering. The Chaudière reserve began landing at 08:30, and No. 48 (Royal Marine) Commando, landing after them, lost 120 of 400 men to the unsuppressed strongpoint facing it. Mines and obstacles on Nan Red meant the entire 9th Brigade came ashore on Nan White at Bernières from 11:40, where congestion was heavy.",
+    "text": "The eastern of Juno's two assault sectors, covering Bernières and Saint-Aubin, with Nan Green at Courseulles, split into Nan Green, Nan White and Nan Red. The Regina Rifles of the 7th Brigade landed on Nan Green to take Courseulles, with A Company reporting touchdown at 08:09 and B Company at 08:15. The 8th Brigade's assault battalions landed about ten minutes late: the Queen's Own Rifles on Nan White at 08:12, in front of the most tenacious defences in the sector at Bernières, and the North Shore Regiment on Nan Red at about 08:10, where the Saint-Aubin strongpoint appeared to have been untouched by the bombardment and was taken with the help of Fort Garry Horse tanks and AVREs of the 80th Assault Squadron RE, 48 German soldiers surrendering. The Chaudière reserve began landing at 08:30, and No. 48 (Royal Marine) Commando, landing after them, had 120 of its 400 men become casualties from the uncleared strongpoint facing it. Mines and obstacles on Nan Red meant the entire 9th Brigade came ashore on Nan White at Bernières from 11:40, where congestion was heavy.",
     "cite": [
       {
         "source": "wikipedia",
@@ -86,7 +91,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade (rev. 1386193558)",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Van der Vat (2003) p. 120 (rev. 1386193558)",
           "quote": "landed at 08:12 at Nan White"
         }
       ]
@@ -122,7 +127,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade (rev. 1386193558)",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Zuehlke (2004) p. 217 (rev. 1386193558)",
           "quote": "began deploying to the beaches at 08:30"
         }
       ]
@@ -147,7 +152,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Juno Beach § D-Day landings › Deploying reinforcements; article cites Stacey (1966) p. 110 and Saunders (2004) p. 111 (rev. 1386193558)",
+          "locator": "Juno Beach § D-Day landings › Deploying reinforcements; article cites Saunders (2004) p. 111 (rev. 1386193558)",
           "quote": "When the 9th Brigade's LCIs touched down at 11:40"
         }
       ]
@@ -199,7 +204,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade (rev. 1386193558)",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Van der Vat (2003) p. 120 (rev. 1386193558)",
           "quote": "landed at 08:12 at Nan White"
         }
       ]
@@ -223,7 +228,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade (rev. 1386193558)",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Zuehlke (2004) p. 217 (rev. 1386193558)",
           "quote": "began deploying to the beaches at 08:30"
         }
       ]
@@ -259,7 +264,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Copp (2004) pp. 46–47 (rev. 1386193558)",
+          "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Stacey (1966) p. 114 and Zuehlke (2004) p. 208 (rev. 1386193558)",
           "quote": "occupy Langrune-sur-Mer on the eastern end of Juno"
         }
       ]
@@ -271,7 +276,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Juno Beach § D-Day landings › Deploying reinforcements; article cites Stacey (1966) p. 110 and Saunders (2004) p. 111 (rev. 1386193558)",
+          "locator": "Juno Beach § D-Day landings › Deploying reinforcements; article cites Saunders (2004) p. 111 (rev. 1386193558)",
           "quote": "When the 9th Brigade's LCIs touched down at 11:40"
         }
       ]

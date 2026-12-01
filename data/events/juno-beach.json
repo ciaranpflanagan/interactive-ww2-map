@@ -9,8 +9,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Revised for issue #13 (Juno and Sword in depth, Juno part); status reset to unreviewed. Network (same as the Gold and Utah drafts): this session could reach only en.wikipedia.org, commons.wikimedia.org, www.wikidata.org and tiles.openfreemap.org. Refused: www.ibiblio.org (Ellis, Victory in the West), www.canada.ca (Stacey, The Victory Campaign) and archive.org (no connection, curl exit 000), history.army.mil (HTTP 403). So Stacey, Roy, Zuehlke etc. were NOT read; every cite is to the English Wikipedia Juno Beach article at revision 1386193558, and each locator names the work the article cites so the claims can be upgraded. Geometry: polygon derived, not drawn from a cited map. Landward edge: the present-day OSM coastline read from OpenFreeMap vector tiles (planet build 20261122_124456_pt, z14), sampled every 0.005° of longitude from the La Rivière place node (-0.50782) to the Saint-Aubin-sur-Mer place node (-0.38861), the end points the article gives in § Background › Juno ('between La Rivière to the west and Saint-Aubin to the east'); seaward edge: the same line offset 0.006° (~670 m) north to stand for the foreshore. Hence `approximate`. The article's lead instead starts Juno at Courseulles; the polygon follows the § Juno description because it matches the quoted length (6 mi ≈ 9.7 km vs ~8.7 km here). The 1944 shoreline and the exact limits of the landing area are not reproduced. Casualties: only one figure was found (3rd Canadian Infantry Division: 340 killed, 574 wounded, 47 taken prisoner, from Stacey p. 112 via Wikipedia; 961 is the article's infobox total, which equals the sum), so no range or `disputed` flag is set; other sources (Ellis, Normandy landings article) were not compared. German casualties are unknown per the article. Open questions: (1) the infobox lists a 'Company, 716th Grenadier Regiment' while the body names the 736th Grenadier Regiment; the body (Saunders pp. 42–44) is followed. (2) The infobox and lead name No. 46 and No. 48 (RM) Commandos; only No. 48 appears in the narrative, so No. 46 is not recorded. (3) Juno Beach Centre coordinates are from the OpenFreeMap POI 'Centre Juno Beach' (feature 696982582); openstreetmap.org was unreachable so the OSM element id was not confirmed. A POI 'La Maison des Canadiens' at Bernières may be the 'Canada House' the article mentions, but this was not confirmed so it is not recorded. (4) battle-of-douvres-radar-station.json and operation-perch etc. were not touched. Image: public-domain photograph by Ken Bell from the Commons file page (licence field 'Public domain', Artist 'Ken Bell', date 'Taken on 6 June 1944'); the file page credit line names Archives Nationales du CANADA as the source; the caption relies on the French file description. Alt text was written after viewing the 960 px rendering (a colour photograph)."
+    "status": "agent-checked",
+    "notes": "Revised for issue #13 (Juno and Sword in depth, Juno part); status reset to unreviewed. Network (same as the Gold and Utah drafts): this session could reach only en.wikipedia.org, commons.wikimedia.org, www.wikidata.org and tiles.openfreemap.org. Refused: www.ibiblio.org (Ellis, Victory in the West), www.canada.ca (Stacey, The Victory Campaign) and archive.org (no connection, curl exit 000), history.army.mil (HTTP 403). So Stacey, Roy, Zuehlke etc. were NOT read; every cite is to the English Wikipedia Juno Beach article at revision 1386193558, and each locator names the work the article cites so the claims can be upgraded. Geometry: polygon derived, not drawn from a cited map. Landward edge: the present-day OSM coastline read from OpenFreeMap vector tiles (planet build 20261122_124456_pt, z14), sampled every 0.005° of longitude from the La Rivière place node (-0.50782) to the Saint-Aubin-sur-Mer place node (-0.38861), the end points the article gives in § Background › Juno ('between La Rivière to the west and Saint-Aubin to the east'); seaward edge: the same line offset 0.006° (~670 m) north to stand for the foreshore. Hence `approximate`. The article's lead instead starts Juno at Courseulles; the polygon follows the § Juno description because it matches the quoted length (6 mi ≈ 9.7 km vs ~8.7 km here). The 1944 shoreline and the exact limits of the landing area are not reproduced. Casualties: only one figure was found (3rd Canadian Infantry Division: 340 killed, 574 wounded, 47 taken prisoner, from Stacey p. 112 via Wikipedia; 961 is the article's infobox total, which equals the sum), so no range or `disputed` flag is set; other sources (Ellis, Normandy landings article) were not compared. German casualties are unknown per the article. Open questions: (1) the infobox lists a 'Company, 716th Grenadier Regiment' while the body names the 736th Grenadier Regiment; the body (Saunders pp. 42–44) is followed. (2) The infobox and lead name No. 46 and No. 48 (RM) Commandos; only No. 48 appears in the narrative, so No. 46 is not recorded. (3) Juno Beach Centre coordinates are from the OpenFreeMap POI 'Centre Juno Beach' (feature 696982582); openstreetmap.org was unreachable so the OSM element id was not confirmed. A POI 'La Maison des Canadiens' at Bernières may be the 'Canada House' the article mentions, but this was not confirmed so it is not recorded. (4) battle-of-douvres-radar-station.json and operation-perch etc. were not touched. Image: public-domain photograph by Ken Bell from the Commons file page (licence field 'Public domain', Artist 'Ken Bell', date 'Taken on 6 June 1944'); the file page credit line names Archives Nationales du CANADA as the source; the caption relies on the French file description. Alt text was written after viewing the 960 px rendering (a colour photograph). Sources checked 2026-12-01 by an independent check-sources agent for PR #34 against Juno Beach rev. 1386193558 (HTML and wikitext fetched): every quote found verbatim in the section named, page attributions compared with the article's {{sfn}} refs. Fixes: summary no longer calls La Rivière and Saint-Aubin the ends of Gold and Sword (the article says only that Juno lies between them), no longer says most DD tanks were kept from swimming in (Regina sector tanks landed first), and says 'most coastal defences' were cleared in two hours as the lead does; 9th Brigade 11:40 attributed to Saunders p. 111 (Stacey p. 110 supports the preceding sentence); 21st Panzer given a Juno-specific cite (Ford p. 71) besides the Sword one; destroyer count made 11–12 and disputed because the article's own nationality list sums to 12 (Stacey pp. 97–98, 80); 7,771 kept but the article gives it as six battalions (Saunders p. 40) and as four battalions (Keegan p. 141); image alt says 'large beached vessel' (it is not clearly a landing craft). Image re-checked against the Commons file wikitext rev. 1274052543 (Author Ken Bell, {{PD-Canada}}, Taken on 1944-06-06, French description) and the 960 px rendering viewed. Polygon spot-checked: the en.wikipedia coordinates of Courseulles, Bernières and Saint-Aubin lie 150–300 m inland of its landward edge; OpenFreeMap tile features were not re-read."
   },
   "time": {
     "start": "1944-06-06T07:45",
@@ -260,7 +260,7 @@
     ]
   },
   "summary": {
-    "text": "The landing area between La Rivière (the eastern end of Gold) and Saint-Aubin-sur-Mer (the western end of Sword), taking in Courseulles and Bernières. Under British Second Army, it was assaulted by the 3rd Canadian Infantry Division (Maj Gen Rod Keller) on two sectors, Mike in the west and Nan in the east: the 7th Canadian Infantry Brigade in Mike and western Nan, the 8th in Nan, with the 9th Brigade held as the reserve. Armour was provided by the 2nd Canadian Armoured Brigade and by specialised vehicles of the British 79th Armoured Division, and No. 48 (Royal Marine) Commando was to link with Sword. Rough seas delayed the landing by about ten minutes and kept most DD tanks from swimming in, so the first infantry were ashore before their armour. The assault companies of the Royal Winnipeg Rifles and Queen's Own Rifles took heavy losses in the opening minutes; strongpoints were cleared within about two hours, and the reserves began landing from about 08:30, the 9th Brigade at 11:40. The division pushed farther inland than any other D-Day landing force but did not reach Carpiquet or the Caen–Bayeux railway line, and contact with Sword was not made on D-Day. The 3rd Canadian Infantry Division's casualties are given as 340 killed, 574 wounded and 47 taken prisoner; German casualties on the beach are unknown.",
+    "text": "The landing area between La Rivière and Saint-Aubin-sur-Mer, between the British beaches Gold and Sword, taking in Courseulles and Bernières. Under British Second Army, it was assaulted by the 3rd Canadian Infantry Division (Maj Gen Rod Keller) on two sectors, Mike in the west and Nan in the east: the 7th Canadian Infantry Brigade in Mike and western Nan, the 8th in Nan, with the 9th Brigade held as the reserve. Armour was provided by the 2nd Canadian Armoured Brigade and by specialised vehicles of the British 79th Armoured Division, and No. 48 (Royal Marine) Commando was to link with Sword. Rough seas delayed the landing by about ten minutes and were too rough to launch the DD tanks as planned; in the Royal Winnipeg Rifles' and Queen's Own Rifles' sectors the infantry landed ahead of their armour. The assault companies of the Royal Winnipeg Rifles and Queen's Own Rifles took heavy losses in the opening minutes; most of the coastal defences were cleared within about two hours, and the reserves began landing from about 08:30, the 9th Brigade at 11:40. The division pushed farther inland than any other D-Day landing force but did not reach Carpiquet or the Caen–Bayeux railway line, and contact with Sword was not made on D-Day. The 3rd Canadian Infantry Division's casualties are given as 340 killed, 574 wounded and 47 taken prisoner; German casualties on the beach are unknown.",
     "cite": [
       {
         "source": "wikipedia",
@@ -281,6 +281,10 @@
       {
         "source": "wikipedia",
         "locator": "Juno Beach § Aftermath › Casualties (rev. 1386193558)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Juno Beach § Aftermath › Overall (rev. 1386193558)"
       }
     ]
   },
@@ -340,7 +344,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Juno Beach § D-Day landings › Deploying reinforcements; article cites Stacey (1966) pp. 110–111 (rev. 1386193558)",
+          "locator": "Juno Beach § D-Day landings › Deploying reinforcements; article cites Saunders (2004) p. 111 (rev. 1386193558)",
           "quote": "When the 9th Brigade's LCIs touched down at 11:40"
         }
       ]
@@ -378,6 +382,11 @@
           "source": "wikipedia",
           "locator": "Juno Beach § D-Day landings › Landing: 8th Brigade; article cites Copp (2004) pp. 46–47 (rev. 1386193558)",
           "quote": "No. 48 (Royal Marine) Commando"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § lead (rev. 1386193558)",
+          "quote": "the Royal Marine commandos to establish contact with the British 3rd Infantry Division on Sword"
         }
       ]
     },
@@ -408,12 +417,17 @@
     {
       "name": "German 21st Panzer Division",
       "side": "axis",
-      "role": "Counter-attacks on D-Day",
+      "role": "Counter-attacks on D-Day; drove a temporary wedge between the British and Canadian 3rd Divisions",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Juno Beach § Aftermath › Analysis; article cites Stacey (1966) p. 114 (rev. 1386193558)",
           "quote": "Counter-attacks by the 21st Panzer Division in the afternoon"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Advance inland › Positions at nightfall; article cites Ford (2004) p. 71 (rev. 1386193558)",
+          "quote": "The German 21st Panzer Division had driven a temporary wedge between the British and Canadian 3rd Divisions"
         }
       ]
     }
@@ -443,17 +457,23 @@
     },
     {
       "label": "Destroyers of Force J moved inshore",
-      "value": "06:10",
+      "value": "06:10 (11 destroyers in the article's text; its list by nationality sums to 12)",
       "low": 11,
-      "high": 11,
+      "high": 12,
       "side": "Allied",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Juno Beach § D-Day landings › Early bombardment; article cites Stacey (1966) p. 97 (rev. 1386193558)",
           "quote": "At 06:10, the 11 destroyers of Force J moved shoreward"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § D-Day landings › Early bombardment; article cites Stacey (1966) pp. 97–98, 80 (rev. 1386193558)",
+          "quote": "eight British, two Canadian, one French and one Norwegian"
         }
-      ]
+      ],
+      "disputed": true
     },
     {
       "label": "Landing craft lost or damaged on the run-in",
@@ -475,7 +495,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Juno Beach § D-Day landings › Deploying reinforcements; article cites Stacey (1966) p. 110 and Saunders (2004) p. 111 (rev. 1386193558)",
+          "locator": "Juno Beach § D-Day landings › Deploying reinforcements; article cites Saunders (2004) p. 111 (rev. 1386193558)",
           "quote": "When the 9th Brigade's LCIs touched down at 11:40"
         }
       ]
@@ -568,7 +588,7 @@
     },
     {
       "label": "German 716th Division combat troops before the invasion",
-      "value": "7,771 in six battalions",
+      "value": "7,771 (in six battalions in one passage, four in another)",
       "low": 7771,
       "high": 7771,
       "side": "German",
@@ -577,6 +597,11 @@
           "source": "wikipedia",
           "locator": "Juno Beach § Planning and preparation › German defences; article cites Saunders (2004) p. 40 (rev. 1386193558)",
           "quote": "comprising 7,771 combat troops in six battalions"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Juno Beach § Aftermath › Casualties; article cites Keegan (1982) p. 141 (rev. 1386193558)",
+          "quote": "Of the four German battalions numbering 7,771 men before the invasion"
         }
       ]
     },
@@ -631,7 +656,7 @@
   "images": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Canadian_Soldiers_Juno_Beach_Town.jpg",
-      "alt": "Colour photograph of Canadian infantrymen in full kit walking across wet sand and shallow water towards the town, with a beached landing craft at the left and houses and a church spire in the background.",
+      "alt": "Colour photograph of Canadian infantrymen in full kit walking across wet sand and shallow water towards the town, with a large beached vessel at the left and houses and a church spire in the background.",
       "caption": "Canadian infantry coming ashore on Juno Beach on 6 June 1944, with Bernières-sur-Mer in the background.",
       "credit": "Ken Bell",
       "license": "Public domain",
@@ -640,7 +665,8 @@
       "cite": [
         {
           "source": "wikimedia-commons",
-          "locator": "File:Canadian Soldiers Juno Beach Town.jpg, file description (revision 1274052543): date 'Taken on 6 June 1944'; description (French) gives Canadian infantry landing on Juno Beach with Bernières-sur-Mer in the background"
+          "locator": "File:Canadian Soldiers Juno Beach Town.jpg, file description (revision 1274052543): date 'Taken on 6 June 1944'; description (French) gives Canadian infantry landing on Juno Beach with Bernières-sur-Mer in the background",
+          "quote": "Taken on 6 June 1944"
         }
       ]
     }
