@@ -73,6 +73,8 @@ test('Copy link copies the current URL and says so', async ({ page, context }) =
   await page.goto('/?event=omaha-beach&date=1944-06-08&basemap=satellite');
   await ready(page);
   await mockIgn(page);
+  // The link carries the view only once the map has reported it, i.e. after the event's fly-to ends (slower on CI).
+  await expect.poll(() => params(page).get('z')).not.toBeNull();
   await page.getByRole('button', { name: 'Copy link' }).click();
   await expect(page.getByRole('status').filter({ hasText: 'Link copied' })).toBeVisible();
   const copied = await page.evaluate(() => navigator.clipboard.readText()).catch(() => null);
