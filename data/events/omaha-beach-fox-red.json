@@ -8,7 +8,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Drafted for issue #6. Network: this session could reach en.wikipedia.org, commons.wikimedia.org, upload.wikimedia.org and tiles.openfreemap.org (the Wikimedia hosts rate-limit with HTTP 429; requests were spaced and retried). The official-history text (Harrison, Cross-Channel Attack; Omaha Beachhead) was not read: history.army.mil is blocked (#3), so those sources are NOT cited. Historical claims are cited to English Wikipedia 'Omaha Beach' at revision 1388011462; the sector limits and the company-level landing positions are read from two public-domain US Army maps on Commons (File:Omaha 1944 Initial assault.jpg, printed 'MAP No. V', 'First wave landings (infantry)'; File:Omaha Beach 1944 Second Assault.jpg, 'Later assault landings (infantry)'). The Commons file pages state their source as army.mil/cmh/books/wwii/100-11 (Omaha Beachhead) map05 and map06, but the book text itself was not read. GEOMETRY (all eight sectors and the Omaha polygon): the maps are not georeferenced, so the polygons are hand-georeferenced and 'approximate'. Map V has a 1000-yard scale bar (165.5 px = 914.4 m, about 5.5 m per pixel) and vertical sector-limit lines. Map x (pixels, 1500 px wide scan) of each limit: Dog Green 250, Dog White 418, Dog Red 530, Easy Green 612, Easy Red 747, Fox Green 1058, Fox Red 1247. Control points matched to present-day OSM roads read from OpenFreeMap tiles (planet build 20261122): the D-1 draw (Vierville, map x 248) with the D517 valley road meeting the shore at -0.8803, 49.3712; the D-3 draw (Les Moulins, map x 580) at -0.8635; the E-1 draw (St-Laurent, map x 828) at -0.8471. Between and beyond these, map x was converted to distance along the present-day coastline (piecewise linear; the map scale differs from the ground between D-1 and D-3, about 3.9 m/px on the ground against 5.5 m/px on the bar, so the control points were preferred to the bar), and the sea edge was set by offsetting perpendicular to the coast by the width of the stippled intertidal band measured on Map V at each limit (about 190 to 350 m; Wikipedia gives an average of 300 m between low and high water). East of E-1 the E-3 and F-1 draws were NOT matched to roads (none could be identified with confidence), so Fox Green and Fox Red limits are uncertain by a few hundred metres. The western end of Charlie (map x 162) is the end of its planned landing front as drawn; the eastern end of Fox Red (map x 1470) is the edge of the mapped shore. Neither is a limit stated on the map. The present-day coastline is the OSM mean high-water line and the shingle bank was removed after D-Day, so the 1944 high-water line differs. Open question: Wikipedia's plan paragraph lists ten sectors including Easy White and Fox White; the two official-history maps show eight (Charlie to Fox Red, no Easy White or Fox White), and the issue asks for eight, so eight are recorded. Fox Red: Wikipedia says L/16 landed 'to the left of Fox Green'; Map V draws the landing inside the Fox Red sector, and a photograph caption in the article places the 3rd Battalion's shelter under the chalk cliffs 'in an area of Fox Red'. The time 07:00 is Map V's label '(0700)', agreeing with 'landed 30 minutes late'. Strongpoint WN-60 and the F-1 draw are described in the Fox Green record; the article ties WN-60 to the F-1 draw, and the maps' F-1 label sits at the Fox Green/Fox Red limit.  Source check (check-sources, PR #52, 2026-12-01): every Wikipedia quote was found in revision 1388011462 (and Normandy landings 1386946425) and both Commons maps were viewed (Map V rev 1288083280; later-assault map rev 1020001593). Text fixes are listed in the PR comment. GEOMETRY NOT ACCEPTED: the OSM control points are one draw too far east. The point used as D-1 (-0.8803, 49.3712, at the 'Les Braves' monument) is the Les Moulins (D-3) exit; the point used as D-3 (-0.8635) is Le Ruquet (E-1); the point used as E-1 (-0.8471) is beside WN-62, which Wikipedia ties to the E-3 draw. Map V draws Vierville and Hamel-au-Pretre between D-1 and D-3 and St-Laurent between D-3 and E-1, but OSM puts Vierville-sur-Mer at -0.9041 and Hamel au Pretre at -0.8994, both west of this record's D-1. WN-60 (Wikipedia: defended F-1; OSM -0.8313, 49.3564) falls inside this PR's Easy Red/Fox Green limit, while Map V puts F-1 at the Fox Green/Fox Red limit. With D-1 at the Vierville exit, the map's scale bar (about 5.5 m/px) agrees with the ground distance from D-1 to F-1 (about 5.8 km), so the 3.9 m/px discrepancy noted above is a symptom of the wrong control points. The polygons must be redrawn before this record can be agent-checked."
+    "notes": "Drafted for issue #6. Network: this session could reach en.wikipedia.org, commons.wikimedia.org, upload.wikimedia.org and tiles.openfreemap.org (the Wikimedia hosts rate-limit with HTTP 429; requests were spaced and retried). The official-history text (Harrison, Cross-Channel Attack; Omaha Beachhead) was not read: history.army.mil is blocked (#3), so those sources are NOT cited. Historical claims are cited to English Wikipedia 'Omaha Beach' at revision 1388011462; the sector limits and the company-level landing positions are read from two public-domain US Army maps on Commons (File:Omaha 1944 Initial assault.jpg, printed 'MAP No. V', 'First wave landings (infantry)'; File:Omaha Beach 1944 Second Assault.jpg, 'Later assault landings (infantry)'). The Commons file pages state their source as army.mil/cmh/books/wwii/100-11 (Omaha Beachhead) map05 and map06, but the book text itself was not read. GEOMETRY (all eight sectors and the Omaha polygon; REDRAWN after the source check found the first control points one draw too far east): the maps are not georeferenced, so the polygons are hand-georeferenced and 'approximate'. Map V has a 1000-yard scale bar (165.5 px = 914.4 m, about 5.5 m per pixel) and vertical sector-limit lines. Map x (pixels, 1500 px wide scan) of each limit: Dog Green 250, Dog White 418, Dog Red 530, Easy Green 612, Easy Red 747, Fox Green 1058, Fox Red 1247. Five control points tie map x to the ground at the draws, which Map V labels D-1 (x 248), D-3 (x 580), E-1 (x 828), E-3 (x 1085) and F-1 (x 1300). Ground positions: D-1 Vierville exit, where the Vierville valley road meets the shore, -0.9031, 49.3790 (read from OpenFreeMap vector tiles, planet build 20261122; Wikidata Q140911601, Resistance Nest 72, is at -0.9033, 49.3794 and Q138478990, WN-73, which Wikipedia says defended D-1, at -0.9064, 49.3804); D-3 Les Moulins exit, where the valley road meets the shore, -0.8803, 49.3712 (OpenFreeMap tiles; Wikipedia says WN-66 defended the D-3 draw at Les Moulins; this is also where the Les Braves memorial stands); E-1 Le Ruquet/St-Laurent, Wikidata Q5857828 (WN-65, which an article caption says defended the E-1 draw) at -0.86366, 49.36448, matching the end of the Le Ruquet road in the tiles at -0.8635; E-3, Wikidata Q1588557 (WN-62, which Wikipedia ties to the E-3 draw) at -0.8472, 49.36; F-1, Wikidata Q1878743 (WN-60, which Wikipedia says defended F-1) at -0.83208, 49.35668. Between the control points map x was converted linearly to distance along the present-day OSM coastline (about 5.0 to 5.7 m per pixel on the ground, consistent with the 5.5 m/px of the scale bar, which the first, wrong control points were not). The Vierville and Hamel-au-Pretre places, which Map V draws between D-1 and D-3, lie west of D-3 on the present-day map, as they should. The sea edge is the coast offset perpendicular by the width of the stippled intertidal band measured on Map V at each limit (about 190 to 350 m; Wikipedia gives an average of 300 m between low and high water). Remaining uncertainty: a strongpoint's coordinate is not exactly the draw's mouth, the map x of each draw is read to about 15 px (80 m), and Wikipedia is inconsistent about which of WN-64/WN-65 defended E-1 (the caption and the Wikidata coordinate at the Le Ruquet road are used). The ends are extrapolated: Charlie's west end (map x 162) is the end of its planned landing front as drawn, and Fox Red's east end (map x 1470) is the edge of the mapped shore, about 170 px (900 m) beyond F-1 using the E-3 to F-1 scale; neither is a limit stated on the map. The present-day coastline is the OSM mean high-water line and the shingle bank was removed after D-Day, so the 1944 high-water line differs. Open question: Wikipedia's plan paragraph lists ten sectors including Easy White and Fox White; the two official-history maps show eight (Charlie to Fox Red, no Easy White or Fox White), and the issue asks for eight, so eight are recorded. Fox Red: Wikipedia says L/16 landed 'to the left of Fox Green'; Map V draws the landing inside the Fox Red sector, and a photograph caption in the article places the 3rd Battalion's shelter under the chalk cliffs 'in an area of Fox Red'. The time 07:00 is Map V's label '(0700)', agreeing with 'landed 30 minutes late'. Strongpoint WN-60 and the F-1 draw are described in the Fox Green record; the article ties WN-60 to the F-1 draw, and the maps' F-1 label sits at the Fox Green/Fox Red limit.  Source check (check-sources, PR #52, 2026-12-01): every Wikipedia quote was found in revision 1388011462 (and Normandy landings 1386946425) and both Commons maps were viewed (Map V rev 1288083280; later-assault map rev 1020001593). Text fixes are listed in the PR comment."
   },
   "time": {
     "start": "1944-06-06T07:00",
@@ -31,176 +31,176 @@
     "coordinates": [
       [
         [
-          -0.81818,
-          49.3566
+          -0.83588,
+          49.35923
         ],
         [
-          -0.81811,
-          49.35659
+          -0.83581,
+          49.35921
         ],
         [
-          -0.81727,
-          49.35648
+          -0.83496,
+          49.35905
         ],
         [
-          -0.81642,
-          49.35639
+          -0.83411,
+          49.3589
         ],
         [
-          -0.81557,
-          49.3563
+          -0.83325,
+          49.35875
         ],
         [
-          -0.81472,
-          49.35621
+          -0.83239,
+          49.35863
         ],
         [
-          -0.81388,
-          49.35611
+          -0.83152,
+          49.35852
         ],
         [
-          -0.81304,
-          49.35599
+          -0.83065,
+          49.35842
         ],
         [
-          -0.81223,
-          49.35581
+          -0.82979,
+          49.35828
         ],
         [
-          -0.81141,
-          49.35563
+          -0.82894,
+          49.35813
         ],
         [
-          -0.81063,
-          49.3554
+          -0.82808,
+          49.35799
         ],
         [
-          -0.80977,
-          49.35537
+          -0.82722,
+          49.35784
         ],
         [
-          -0.80891,
-          49.35535
+          -0.82638,
+          49.35767
         ],
         [
-          -0.80806,
-          49.35533
+          -0.82553,
+          49.35751
         ],
         [
-          -0.80721,
-          49.35525
+          -0.82466,
+          49.3574
         ],
         [
-          -0.80637,
-          49.35513
+          -0.82379,
+          49.35729
         ],
         [
-          -0.80551,
-          49.35513
+          -0.82292,
+          49.35718
         ],
         [
-          -0.80465,
-          49.35513
+          -0.82205,
+          49.35708
         ],
         [
-          -0.80379,
-          49.35514
+          -0.82118,
+          49.35698
         ],
         [
-          -0.80294,
-          49.3551
+          -0.82031,
+          49.35687
         ],
         [
-          -0.80251,
-          49.35509
+          -0.81988,
+          49.35681
         ],
         [
-          -0.80223,
-          49.35808
+          -0.819,
+          49.35976
         ],
         [
-          -0.80266,
-          49.35805
+          -0.81942,
+          49.35977
         ],
         [
-          -0.80369,
-          49.35801
+          -0.82038,
+          49.35981
         ],
         [
-          -0.80471,
-          49.35792
+          -0.82133,
+          49.35983
         ],
         [
-          -0.80557,
-          49.35783
+          -0.8222,
+          49.35984
         ],
         [
-          -0.80586,
-          49.35772
+          -0.82303,
+          49.35986
         ],
         [
-          -0.80635,
-          49.35772
+          -0.82393,
+          49.35989
         ],
         [
-          -0.80793,
-          49.35777
+          -0.82474,
+          49.3599
         ],
         [
-          -0.80879,
-          49.35771
+          -0.8253,
+          49.35992
         ],
         [
-          -0.80965,
-          49.35764
+          -0.82627,
+          49.36003
         ],
         [
-          -0.80975,
-          49.35752
+          -0.82724,
+          49.36011
         ],
         [
-          -0.81027,
-          49.3576
+          -0.82813,
+          49.36017
         ],
         [
-          -0.81124,
-          49.35773
+          -0.82902,
+          49.36024
         ],
         [
-          -0.81212,
-          49.35783
+          -0.82998,
+          49.36031
         ],
         [
-          -0.81341,
-          49.35794
+          -0.83107,
+          49.36035
         ],
         [
-          -0.81427,
-          49.35798
+          -0.83182,
+          49.36039
         ],
         [
-          -0.81513,
-          49.35806
+          -0.83262,
+          49.36049
         ],
         [
-          -0.81598,
-          49.35814
+          -0.8334,
+          49.36061
         ],
         [
-          -0.81679,
-          49.35822
+          -0.83426,
+          49.36075
         ],
         [
-          -0.81761,
-          49.35831
+          -0.83503,
+          49.36089
         ],
         [
-          -0.81768,
-          49.35832
+          -0.8351,
+          49.3609
         ],
         [
-          -0.81818,
-          49.3566
+          -0.83588,
+          49.35923
         ]
       ]
     ],
@@ -218,6 +218,47 @@
         "source": "wikipedia",
         "locator": "Omaha Beach § Terrain and defenses (revision 1388011462)",
         "quote": "D-1, D-3, E-1, E-3 and F-1"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-73, which defended draw D-1 at Vierville"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-66 (which defended the D-3 draw at Les Moulins)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Aftermath (revision 1388011462)",
+        "quote": "WN-65, which defended the route up the Ruquet Valley to Saint-Laurent-sur-Mer"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-62 (the E-3 draw)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-60, which defended the draw at F-1"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q1878743 P625 (Widerstandsnest 60, F-1)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q1588557 P625 (Resistance Nest 62, E-3)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q5857828 P625 (Widerstandsnest 65, E-1)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q140911601 P625 (Resistance Nest 72, Vierville, D-1)"
       }
     ]
   },
