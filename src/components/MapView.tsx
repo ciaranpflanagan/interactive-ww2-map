@@ -51,6 +51,18 @@ function arrowImage(fill: string, outline: string): ImageData {
   return g.getImageData(0, 0, n, n);
 }
 
+const CLUSTER_MAX_ZOOM = 8; // above this, every point is drawn individually
+const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/** Splits the visible features: only past, unselected points can cluster. Active and selected events, areas and lines never do. */
+function splitClusterable(fc: GeoJSON.FeatureCollection): { rest: GeoJSON.FeatureCollection; clusterable: GeoJSON.FeatureCollection } {
+  const isClusterable = (f: GeoJSON.Feature) => f.geometry.type === 'Point' && f.properties?.phase === 'past' && !f.properties?.selected;
+  return {
+    clusterable: { type: 'FeatureCollection', features: fc.features.filter(isClusterable) },
+    rest: { type: 'FeatureCollection', features: fc.features.filter((f) => !isClusterable(f)) },
+  };
+}
+
 function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: string | null): GeoJSON.FeatureCollection {
   return {
     type: 'FeatureCollection',
@@ -117,15 +129,26 @@ export default function MapView({ initialView, onViewChange, theme, basemap, eve
     const reportView = () => { const c = m.getCenter(); onViewRef.current?.({ z: m.getZoom(), lat: c.lat, lon: c.lng }); };
     m.on('moveend', reportView);
     // Handlers are registered once: layer-scoped listeners also fire for layers added later, after a style swap.
-    for (const layer of ['events-point', 'events-area', 'events-line', 'events-line-approx', 'events-arrow']) {
+    for (const layer of ['events-point', 'events-past-point', 'events-area', 'events-line', 'events-line-approx', 'events-arrow']) {
       m.on('click', layer, (ev: MapLayerMouseEvent) => onSelectRef.current(String(ev.features?.[0]?.properties?.id)));
       m.on('mouseenter', layer, () => (m.getCanvas().style.cursor = 'pointer'));
       m.on('mouseleave', layer, () => (m.getCanvas().style.cursor = ''));
     }
+    // A cluster zooms in until it breaks apart.
+    m.on('click', 'events-cluster', async (ev: MapLayerMouseEvent) => {
+      const f = ev.features?.[0];
+      if (!f || f.geometry.type !== 'Point') return;
+      const src = m.getSource('events-clustered') as GeoJSONSource;
+      const z = await src.getClusterExpansionZoom(Number(f.properties?.cluster_id));
+      m.easeTo({ center: f.geometry.coordinates as [number, number], zoom: z, duration: reducedMotion() ? 0 : 500 });
+    });
+    m.on('mouseenter', 'events-cluster', () => (m.getCanvas().style.cursor = 'pointer'));
+    m.on('mouseleave', 'events-cluster', () => (m.getCanvas().style.cursor = ''));
     // Runs on first load and again after a theme switch replaces the style.
     m.on('style.load', () => {
       const active = token('--map-active'), past = token('--map-past'), stroke = token('--map-stroke'), selStroke = token('--map-selected-stroke');
       m.addSource('events', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+      m.addSource('events-clustered', { type: 'geojson', data: { type: 'FeatureCollection', features: [] }, cluster: true, clusterRadius: 45, clusterMaxZoom: CLUSTER_MAX_ZOOM });
       m.addSource('events-arrows', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       // A style swap may keep images that were added at runtime; replace it so the arrow takes the new theme's colours.
       if (m.hasImage('arrow')) m.removeImage('arrow');
@@ -170,6 +193,21 @@ export default function MapView({ initialView, onViewChange, theme, basemap, eve
           'circle-stroke-color': ['case', ['get', 'selected'], selStroke, stroke],
         },
       });
+      // Past points live in a clustering source: stacks collapse into a counted bubble at low zoom, singles draw as ordinary past markers.
+      // They sit under events-point so a selected or active marker is never covered by a cluster.
+      m.addLayer({
+        id: 'events-past-point', type: 'circle', source: 'events-clustered', filter: ['!', ['has', 'point_count']],
+        paint: { 'circle-radius': 5, 'circle-color': past, 'circle-opacity': 0.55, 'circle-stroke-width': 2, 'circle-stroke-color': stroke },
+      }, 'events-point');
+      m.addLayer({
+        id: 'events-cluster', type: 'circle', source: 'events-clustered', filter: ['has', 'point_count'],
+        paint: { 'circle-radius': ['step', ['get', 'point_count'], 13, 10, 17, 30, 21], 'circle-color': past, 'circle-opacity': 0.9, 'circle-stroke-width': 2, 'circle-stroke-color': stroke },
+      }, 'events-point');
+      m.addLayer({
+        id: 'events-cluster-count', type: 'symbol', source: 'events-clustered', filter: ['has', 'point_count'],
+        layout: { 'text-field': ['get', 'point_count_abbreviated'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-allow-overlap': true },
+        paint: { 'text-color': token('--map-cluster-text') },
+      }, 'events-point');
       m.addLayer({
         id: 'events-label', type: 'symbol', source: 'events', filter: ['==', ['get', 'phase'], 'active'],
         layout: { 'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.3], 'text-anchor': 'top', 'text-optional': true },
@@ -198,8 +236,10 @@ export default function MapView({ initialView, onViewChange, theme, basemap, eve
   useEffect(() => {
     if (!ready) return;
     const fc = toFeatures(events, day, zoom, selectedId);
-    (map.current!.getSource('events') as GeoJSONSource).setData(fc);
-    (map.current!.getSource('events-arrows') as GeoJSONSource).setData(toArrows(fc.features));
+    const { rest, clusterable } = splitClusterable(fc);
+    (map.current!.getSource('events') as GeoJSONSource).setData(rest);
+    (map.current!.getSource('events-clustered') as GeoJSONSource).setData(clusterable);
+    (map.current!.getSource('events-arrows') as GeoJSONSource).setData(toArrows(rest.features));
   }, [styleVersion, events, day, zoom, selectedId]);
 
   // Fly to a newly selected event.
@@ -211,7 +251,21 @@ export default function MapView({ initialView, onViewChange, theme, basemap, eve
       if (Array.isArray(c) && typeof c[0] === 'number') return c as [number, number];
       return Array.isArray(c) ? find(c[0]) : null;
     })(e.geometry.coordinates);
-    if (first) map.current.easeTo({ center: first, zoom: Math.max(map.current.getZoom(), e.zoom.min), duration: 600 });
+    if (!first) return;
+    // Shift the target into the part of the map the panel leaves uncovered: right of a side panel, above a bottom sheet.
+    // `offset` applies to this move only, so the camera keeps no padding and deep-link views stay exact.
+    const panel = document.querySelector('[data-testid="event-panel"]'), box = container.current!.getBoundingClientRect();
+    let offset: [number, number] = [0, 0];
+    if (panel) {
+      const r = panel.getBoundingClientRect();
+      if (r.width >= box.width - 1) {
+        // Bottom sheet. Its content (hero image) can still be loading, so use its max-height bound rather than its height right now.
+        const max = getComputedStyle(panel).maxHeight;
+        const bound = max.endsWith('%') ? (parseFloat(max) / 100) * box.height : parseFloat(max);
+        offset = [0, -Math.min(Number.isFinite(bound) ? Math.max(bound, r.height) : r.height, box.height) / 2];
+      } else offset = [(r.right - box.left) / 2, 0];
+    }
+    map.current.easeTo({ center: first, zoom: Math.max(map.current.getZoom(), e.zoom.min), offset, duration: reducedMotion() ? 0 : 600 });
   }, [selectedId, events]);
 
   return <div ref={container} className="map" data-testid="map" data-map-theme={mapTheme ?? undefined} data-basemap={basemap} aria-label="Map of events" />;
