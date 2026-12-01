@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Revised for issue #46. Dates 4–5 July from the lead. Geometry unchanged: Wikidata representative point at Carpiquet; Wikipedia's Carpiquet coordinate (49.1864, -0.4433) is within about 1 km. German casualties were not recorded (the article gives unit-level partial figures only). Official histories (Stacey) were not fetched; cites are to pinned English Wikipedia."
+    "status": "agent-checked",
+    "notes": "Revised for issue #46. Dates 4–5 July from the lead. Geometry unchanged: Wikidata representative point at Carpiquet; Wikipedia's Carpiquet coordinate (49.1864, -0.4433) is within about 1 km. German casualties were not recorded (the article gives unit-level partial figures only). Official histories (Stacey) were not fetched; cites are to pinned English Wikipedia. check-sources: the Battle for Caen article (§ Operation Epsom) says Carpiquet village was taken on 5 July, while this article says 4 July; the record follows this article, the more detailed account. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment."
   },
   "time": {
     "start": "1944-07-04",
@@ -35,6 +35,11 @@
       {
         "source": "wikidata",
         "locator": "Q3354892 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Windsor (revision 1370700919) § infobox (coordinates)",
+        "quote": "49.185; -0.445"
       }
     ]
   },

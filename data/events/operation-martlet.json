@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Revised for issue #46. Dates from the lead (25 June start; 49th Division continued the operation until 1 July). Geometry unchanged: Wikidata representative point near Rauray. Casualty figures in the article are unit-level and partly estimated, so none are recorded as facts. The article also calls the operation 'Dauntless'. Official histories were not fetched; cites are to pinned English Wikipedia and should be upgraded."
+    "status": "agent-checked",
+    "notes": "Revised for issue #46. Dates from the lead (25 June start; 49th Division continued the operation until 1 July). Geometry unchanged: Wikidata representative point near Rauray. Casualty figures in the article are unit-level and partly estimated, so none are recorded as facts. The article also calls the operation 'Dauntless'. Official histories were not fetched; cites are to pinned English Wikipedia and should be upgraded. check-sources: 'held its ground until 1 July' changed to the lead's 'continued the operation until 1 July'; the 50th Division's role 'towards Juvigny-sur-Seulles' was not supported (the lead gives Juvigny, Vendes and Rauray to both divisions jointly), so reworded. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment."
   },
   "time": {
     "start": "1944-06-25",
@@ -26,6 +26,11 @@
         "source": "wikipedia",
         "locator": "Operation Martlet (revision 1370693685) § lead",
         "quote": "continued the operation until 1 July"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Martlet (revision 1370693685) § infobox",
+        "quote": "25 June – 1 July 1944"
       }
     ]
   },
@@ -40,11 +45,16 @@
       {
         "source": "wikidata",
         "locator": "Q3139030 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Martlet (revision 1370693685) § infobox (coordinates)",
+        "quote": "49.15333; -0.57306"
       }
     ]
   },
   "summary": {
-    "text": "A preliminary attack by XXX Corps on 25 June 1944 to take Rauray and the high ground around Noyers, protecting the right flank of VIII Corps before Operation Epsom began on 26 June. The 49th (West Riding) Division, with the 50th (Northumbrian) Division on its flank, failed to reach all its objectives on the first day and held its ground until 1 July, when it defeated a counter-attack by Kampfgruppe Weidinger of the 2nd SS Panzer Division and the 9th SS Panzer Division. Historians note that the operation drew German armour away from the Epsom front.",
+    "text": "A preliminary attack by XXX Corps on 25 June 1944 to take Rauray and the high ground around Noyers, protecting the right flank of VIII Corps before Operation Epsom began on 26 June. The 49th (West Riding) Division, with the 50th (Northumbrian) Division on its flank, failed to reach all its objectives on the first day and continued the operation until 1 July, when it defeated a counter-attack by Kampfgruppe Weidinger of the 2nd SS Panzer Division and the 9th SS Panzer Division. Historians note that the operation drew German armour away from the Epsom front.",
     "cite": [
       {
         "source": "wikipedia",
@@ -60,7 +70,7 @@
     {
       "name": "British 49th (West Riding) Infantry Division",
       "side": "allied",
-      "role": "Main attack towards Rauray",
+      "role": "Attack towards Rauray",
       "cite": [
         {
           "source": "wikipedia",
@@ -72,7 +82,7 @@
     {
       "name": "British 50th (Northumbrian) Infantry Division",
       "side": "allied",
-      "role": "Attack towards Juvigny-sur-Seulles",
+      "role": "Attack alongside the 49th Division",
       "cite": [
         {
           "source": "wikipedia",

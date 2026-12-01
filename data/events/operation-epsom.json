@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Revised for issue #46. Dates 26–30 June from the lead. Geometry REPLACED: the Wikidata point [-0.3, 49.2833] lies north of Caen in the Channel and does not mark the operation. The new line is an APPROXIMATE axis of advance from Cheux (where the 15th Division fought on 26–27 June per the battle honours: 'Cheux on 26–27 June') to Baron-sur-Odon, the village below Hill 112 that Jupiter's article names as an objective; it is not drawn from a cited map. Endpoint coordinates come from the Wikipedia coordinate fields for Cheux and Baron-sur-Odon, fetched 2026-12-01 (revisions 1381843732 and 1381794353 were the current revisions when fetched). Casualty figures differ between authors (the article itself cites Clark, Buckley and others, and Napier's 2015 tank-loss figures); only the VIII Corps and German >3,000 figures are recorded and the article's own caveat about excluded formations is retained; not marked disputed because the article presents them as complementary, but a checker may judge otherwise. Official histories were not fetched; cites are to pinned English Wikipedia."
+    "status": "agent-checked",
+    "notes": "Revised for issue #46. Dates 26–30 June from the lead. Geometry REPLACED: the Wikidata point [-0.3, 49.2833] lies north of Caen in the Channel and does not mark the operation. The new line is an APPROXIMATE axis of advance from Cheux (where the 15th Division fought on 26–27 June per the battle honours: 'Cheux from 26–27 June') to Baron-sur-Odon, beside the Tourmauville crossing of the Odon; it is not drawn from a cited map. Endpoint coordinates come from the Wikipedia coordinate fields for Cheux and Baron-sur-Odon, fetched 2026-12-01 (revisions 1381843732 and 1381794353 were the current revisions when fetched). Casualty figures differ between authors (the article itself cites Clark, Buckley and others, and Napier's 2015 tank-loss figures); only the VIII Corps and German >3,000 figures are recorded and the article's own caveat about excluded formations is retained; not marked disputed because the article presents them as complementary, but a checker may judge otherwise. Official histories were not fetched; cites are to pinned English Wikipedia. check-sources: the Jupiter-article cite for the line was replaced by the Epsom article's own Plan (Cheux) and 27 June (Tourmauville/Baron-sur-Odon) passages. Casualty figures checked: the Battle for Caen article (§ Operation Epsom) gives the same VIII Corps figures and 'over 3,000' Germans, so not disputed. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment."
   },
   "time": {
     "start": "1944-06-26",
@@ -21,6 +21,11 @@
         "source": "wikipedia",
         "locator": "Operation Epsom (revision 1375558892) § lead",
         "quote": "between 26 and 30 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Epsom (revision 1375558892) § infobox",
+        "quote": "26–30 June 1944"
       }
     ]
   },
@@ -48,8 +53,13 @@
       },
       {
         "source": "wikipedia",
-        "locator": "Operation Jupiter (1944) (revision 1375542618) § lead",
-        "quote": "capture the villages of Baron-sur-Odon"
+        "locator": "Operation Epsom (revision 1375558892) § Plan",
+        "quote": "take the villages of Sainte Manvieu and Cheux"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Epsom (revision 1375558892) § Battle § 27 June",
+        "quote": "capturing the Odon crossing at Tourmauville, north-west of the village of Baron-sur-Odon"
       }
     ]
   },
@@ -62,7 +72,7 @@
       },
       {
         "source": "wikipedia",
-        "locator": "Operation Epsom (revision 1375558892) § Aftermath",
+        "locator": "Operation Epsom (revision 1375558892) § Aftermath § Analysis",
         "quote": "advanced nearly 6 mi (9.7 km)"
       }
     ]

@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Revised for issue #46. Dates 7–14 June from this article's lead. DISCREPANCY: the Battle for Caen article's section heading gives Perch as 10–14 June; the dates here follow the Perch article itself (the XXX Corps attack began 7 June, I Corps' eastern thrust later). No casualty facts recorded: the article gives unit-level figures only, not totals. Geometry unchanged (Wikidata representative point, which coincides with Villers-Bocage). Official histories were not fetched; cites are to pinned English Wikipedia and should be upgraded."
+    "status": "agent-checked",
+    "notes": "Revised for issue #46. Dates 7–14 June from this article's lead. DISCREPANCY: the Battle for Caen article's section heading gives Perch as 10–14 June; the dates here follow the Perch article itself (the XXX Corps attack began 7 June, I Corps' eastern thrust later). No casualty facts recorded: the article gives unit-level figures only, not totals. Geometry unchanged (Wikidata representative point, which coincides with Villers-Bocage). Official histories were not fetched; cites are to pinned English Wikipedia and should be upgraded. check-sources: summary said the 7th Armoured Division 'took' Villers-Bocage; the article says its vanguard 'entered' the town, so changed to 'reached'. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment."
   },
   "time": {
     "start": "1944-06-07",
@@ -21,6 +21,11 @@
         "source": "wikipedia",
         "locator": "Operation Perch (revision 1375348898) § lead",
         "quote": "from 7 to 14 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Perch (revision 1375348898) § infobox",
+        "quote": "7–14 June 1944"
       }
     ]
   },
@@ -35,11 +40,16 @@
       {
         "source": "wikidata",
         "locator": "Q2643015 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Perch (revision 1375348898) § infobox (coordinates)",
+        "quote": "49.08; -0.66"
       }
     ]
   },
   "summary": {
-    "text": "A British offensive to encircle Caen in a pincer, begun after the D-Day landings. XXX Corps pushed south in the west and was held at Tilly-sur-Seulles by the Panzer-Lehr Division, while I Corps attacked from the Orne bridgehead and was delayed by counter-attacks of the 21st Panzer Division; the eastern thrust was suspended on 13 June. Part of the 7th Armoured Division exploited a gap further west and took Villers-Bocage, but was ordered to withdraw towards Caumont on 14 June. The operation did not take Caen. Historians disagree on whether British command failures or German defence were mainly responsible.",
+    "text": "A British offensive to encircle Caen in a pincer, begun after the D-Day landings. XXX Corps pushed south in the west and was held at Tilly-sur-Seulles by the Panzer-Lehr Division, while I Corps attacked from the Orne bridgehead and was delayed by counter-attacks of the 21st Panzer Division; the eastern thrust was suspended on 13 June. Part of the 7th Armoured Division exploited a gap further west and reached Villers-Bocage, but was ordered to withdraw towards Caumont on 14 June. The operation did not take Caen. Historians disagree on whether British command failures or German defence were mainly responsible.",
     "cite": [
       {
         "source": "wikipedia",
@@ -47,8 +57,17 @@
       },
       {
         "source": "wikipedia",
+        "locator": "Operation Perch (revision 1375348898) § Battle § Battle of Villers-Bocage",
+        "quote": "entered the west end of Villers-Bocage"
+      },
+      {
+        "source": "wikipedia",
         "locator": "Operation Perch (revision 1375348898) § lead",
         "quote": "The battle is controversial"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Perch (revision 1375348898) § Aftermath § Analysis"
       }
     ]
   },
