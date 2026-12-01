@@ -9,6 +9,7 @@ import ThemeSwitch from './components/ThemeSwitch';
 import { useTheme } from './theme';
 import { useBasemap } from './basemap';
 import BasemapToggle from './components/BasemapToggle';
+import Legend from './components/Legend';
 
 export default function App() {
   const [events, setEvents] = useState<WW2Event[] | null>(null);
@@ -51,8 +52,9 @@ export default function App() {
       <main className="stage">
         <MapView theme={theme} basemap={basemap} events={events ?? []} day={day} selectedId={selectedId} onSelect={setSelectedId} />
         <BasemapToggle basemap={basemap} onChange={setBasemap} />
+        <Legend shifted={!!selected} />
         {selected && (
-          <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => setSelectedId(null)} />
+          <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => setSelectedId(null)} onOpenMethod={() => setAboutOpen(true)} />
         )}
       </main>
       <Timeline events={events ?? []} range={range} day={day} onChange={setDay} />

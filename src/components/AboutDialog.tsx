@@ -34,6 +34,12 @@ export default function AboutDialog({ sources, events, onClose }: { sources: Rec
           ))}
         </ul>
       </Collapsible>
+      <h3>How locations are drawn</h3>
+      <p className="small">
+        <strong>Precise</strong> shapes (solid lines) are drawn from a cited map or source. <strong>Approximate</strong> shapes
+        (dashed lines, lighter fill) are placed by hand from a described location. A <strong>representative</strong> point
+        stands in for a whole event or area. Arrowheads mark the direction of an axis of advance. Each record cites its location.
+      </p>
       <h3>Map</h3>
       <p className="small">Basemap by OpenFreeMap. Map data © OpenMapTiles, © OpenStreetMap contributors. The basemap shows present-day geography.</p>
     </dialog>

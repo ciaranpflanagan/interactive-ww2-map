@@ -210,3 +210,19 @@ button.link:hover { background: var(--accent-soft); color: var(--accent-strong);
   .scope { display: none; }
   .timeline { gap: var(--space-3); }
 }
+
+/* Map legend (bottom left, above the scale control). Opaque surface so it reads over imagery in both themes. */
+.legend { position: absolute; left: 10px; bottom: 40px; z-index: 1; max-width: min(20rem, calc(100% - 20px)); background: var(--surface); color: var(--fg);
+  border-radius: var(--radius-md); box-shadow: 0 0 0 2px rgba(0, 0, 0, .1); font-size: var(--text-xs); }
+.legend-toggle { display: flex; align-items: center; gap: var(--space-2); width: 100%; padding: var(--space-2) var(--space-3); border: 0; background: none; color: var(--fg);
+  font: inherit; font-weight: 650; cursor: pointer; border-radius: var(--radius-md); }
+.legend-toggle:hover { background: var(--surface-2); }
+.legend-list { list-style: none; margin: 0; padding: 0 var(--space-3) var(--space-3); display: grid; gap: var(--space-2); }
+.legend-list li { display: flex; align-items: center; gap: var(--space-2); line-height: 1.3; }
+.lg-swatch { flex: none; }
+.lg-fill { fill: var(--map-active); fill-opacity: .38; } .lg-fill-light { fill-opacity: .15; }
+.lg-stroke { stroke: var(--map-active); stroke-width: 2; }
+.lg-arrow { fill: var(--map-active); stroke: var(--map-stroke); stroke-width: 1; stroke-linejoin: round; }
+.lg-point { fill: var(--map-active); stroke: var(--map-stroke); stroke-width: 2; }
+@media (min-width: 641px) { .legend-shifted { left: calc(min(390px, 100% - 1.5rem) + var(--space-3) + 10px); } }
+@media (max-width: 640px) { .legend-shifted { display: none; } }
