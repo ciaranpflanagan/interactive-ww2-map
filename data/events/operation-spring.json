@@ -2,21 +2,26 @@
   "id": "operation-spring",
   "name": "Operation Spring",
   "kind": "operation",
-  "parent": "operation-overlord",
+  "parent": "battle-for-caen",
   "wikidata": "Q2706523",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Spring",
   "zoom": {
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (official histories unreachable; upgrade later). Dates 25–27 July from the lead and infobox; the narrative covers fighting on 25–26 July. Parent changed from operation-overlord to battle-for-caen, supported by the Battle for Caen article's own 'Operation Spring' section. Geometry unchanged: Wikidata representative point (Verrières Ridge area, about 5 mi south of Caen per the infobox); no cited map for a shape. Casualty figures left out: the infobox figure (450 killed, 1,100 wounded) has no citation there and the body gives only unit-level losses. check-sources (PR #58): the Background sentence naming Dietrich is about Goodwood, so the Spring infobox (commander2) is now cited for him, and the I SS Panzer Corps participant cites the German preparations section."
   },
   "time": {
     "start": "1944-07-25",
     "end": "1944-07-27",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Spring (revision 1384366057) § lead",
+        "quote": "Operation Spring (July 25–27, 1944)"
+      },
       {
         "source": "wikidata",
         "locator": "Q2706523 P580 / P582"
@@ -34,16 +39,106 @@
       {
         "source": "wikidata",
         "locator": "Q2706523 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Spring (revision 1384366057) § infobox (location)",
+        "quote": "Verrières Ridge"
       }
     ]
   },
   "summary": {
-    "text": "1944 military operation.",
+    "text": "Offensive by Lieutenant-General Guy Simonds's II Canadian Corps, begun on 25 July 1944 simultaneously with the American Operation Cobra, to capture Verrières Ridge and the villages on its south slope, about 5 miles south of Caen. The Canadian infantry captured Tilly-la-Campagne and Verrières village early on 25 July but later phases failed; the Black Watch lost all but 15 of its attacking soldiers, the bloodiest day for Canadian forces since Dieppe. German counter-attacks, mainly by the 9th and 12th SS Panzer divisions, retook ground over the following days. The Canadian official historian described it as helping to buy a 48-hour delay in German redeployment westward.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2706523 description"
+        "source": "wikipedia",
+        "locator": "Operation Spring (revision 1384366057) § lead",
+        "quote": "intended to capture Verrières Ridge and the villages on the south slope of the ridge"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Spring (revision 1384366057) § Battle § Phase III",
+        "quote": "the Black Watch lost all but 15 of its attacking soldiers"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Spring (revision 1384366057) § Aftermath § Analysis",
+        "quote": "This vital delay of forty-eight hours"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Caen (revision 1385284150) § Battle § Operation Spring",
+        "quote": "On 25 July, II Canadian Corps conducted Operation Spring on Verrières (Bourguébus) Ridge"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Commander (II Canadian Corps)",
+      "value": "Guy Simonds",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Spring (revision 1384366057) § infobox (commander1)",
+          "quote": "Guy Simonds"
+        }
+      ]
+    },
+    {
+      "label": "Commander (German I SS Panzer Corps)",
+      "value": "Sepp Dietrich",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Spring (revision 1384366057) § infobox (commander2)",
+          "quote": "Josef Dietrich"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Spring (revision 1384366057) § Background",
+          "quote": "I SS Panzer Corps (General Sepp Dietrich)"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "2nd Canadian Infantry Division",
+      "side": "allied",
+      "role": "Attacked west of the Caen–Falaise road",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Spring (revision 1384366057) § Prelude § Plan",
+          "quote": "the 2nd Canadian Division would attack on the west side of the Caen–Falaise road"
+        }
+      ]
+    },
+    {
+      "name": "3rd Canadian Infantry Division",
+      "side": "allied",
+      "role": "Attacked east of the Caen–Falaise road (Tilly-la-Campagne)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Spring (revision 1384366057) § Prelude § Plan",
+          "quote": "The 3rd Canadian Division, on the east side of the road, was to capture Tilly-la-Campagne"
+        }
+      ]
+    },
+    {
+      "name": "German I SS Panzer Corps",
+      "side": "axis",
+      "role": "Defence of Verrières Ridge",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Spring (revision 1384366057) § Prelude § German preparations",
+          "quote": "The divisions were supported by the artillery of the I SS Panzer Corps"
+        }
+      ]
+    }
+  ]
 }
