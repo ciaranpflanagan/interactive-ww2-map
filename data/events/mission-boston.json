@@ -1,0 +1,225 @@
+{
+  "id": "mission-boston",
+  "name": "Mission Boston (82nd Airborne parachute drop)",
+  "kind": "airborne",
+  "parent": "american-airborne-landings-in-normandy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mission_Boston",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #15. English Wikipedia only (Mission Boston rev. 1381301049; American airborne landings in Normandy rev. 1381407932); official histories unreadable (see parent record). Geometry: the Sainte-Mère-Église commune coordinate stands in for the 82nd's area, which lay on both sides of the Merderet. Drop zones: the two Wikipedia articles disagree on the layout (Mission Boston: T and N west of the Merderet from north to south, O east of it and northwest of Sainte-Mère-Église; parent article: T and O west of Sainte-Mère-Église from west to east, N southwest). Only DZ O, where both say west or northwest of the town, has its own record; N and T are left out. Aircraft: lead says 'nearly 370', body and parent say 369; 369 used. The disputed account of whether Company A, 505th held the La Fière bridge is not recorded here (not needed for the drop). The Mission Boston article carries a 'citation needed' tag on its sentence about the night drop being the primary limiting factor; that sentence is not used. Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes."
+  },
+  "time": {
+    "start": "1944-06-06T01:51",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § Parachute assault › Missed drop zones (revision 1381301049)",
+        "quote": "The 82nd Airborne Division's drop, mission \"Boston\", began at 01:51."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § Air movement table (revision 1381301049)"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -1.3181,
+      49.4089
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § Overview (revision 1381301049)",
+        "quote": "to capture the town of Sainte Mère Église, a crucial communications crossroad behind Utah Beach"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Mère-Église § infobox, coordinates (49.4089, -1.3181) (revision 1382019853)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The night parachute drop of the US 82nd Airborne Division on the central Cotentin, the second American parachute mission, an hour after the 101st's. 6,420 paratroopers jumped from 369 C-47s into an area on either side of the Merderet river. The veteran 505th Parachute Infantry Regiment dropped accurately and took Sainte-Mère-Église; the inexperienced 507th and 508th, sent to block the approaches west of the Merderet, were widely scattered and most of their men missed their zones. The division's objectives west of the Merderet and the Douve bridges were not achieved on D-Day.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § lead (revision 1381301049)",
+        "quote": "6,420 paratroopers jumped from nearly 370 Douglas C-47 Skytrain troop carrier aircraft"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "American airborne landings in Normandy § Combat jumps › Second wave: Mission Boston (revision 1381407932)",
+        "quote": "totaling 6,420 paratroopers carried by 369 C-47s"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § lead (revision 1381301049)",
+        "quote": "The veteran 505th PIR jumped accurately and captured its objective, the town of Sainte-Mère-Église"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § lead (revision 1381301049)",
+        "quote": "most of their paratroops missed their drop zones entirely"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § Along the Merderet (revision 1381301049)",
+        "quote": "None of the 82nd Airborne Division's objectives of clearing areas west of the Merderet and destroying bridges over the Douve were achieved on D-Day."
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "US 82nd Airborne Division (Maj. Gen. Matthew Ridgway; Brig. Gen. James M. Gavin led the parachute force)",
+      "side": "allied",
+      "role": "Parachute assault",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Overview (revision 1381301049)",
+          "quote": "Force A (parachute): the three parachute infantry regiments and support detachments, commanded by assistant division commander Brigadier General James M. Gavin"
+        }
+      ]
+    },
+    {
+      "name": "US 505th Parachute Infantry Regiment",
+      "side": "allied",
+      "role": "Dropped on DZ O; captured Sainte-Mère-Église",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Missed drop zones (revision 1381301049)",
+          "quote": "assigned to jump on Drop Zone O"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Sainte Mère Eglise (revision 1381301049)",
+          "quote": "The 3rd Battalion captured Sainte Mère Eglise by 04:30"
+        }
+      ]
+    },
+    {
+      "name": "US 507th and 508th Parachute Infantry Regiments (attached)",
+      "side": "allied",
+      "role": "Dropped on DZ T (507th) and DZ N (508th) to block approaches west of the Merderet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § lead (revision 1381301049)",
+          "quote": "given the mission of blocking approaches west of the Merderet River"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Air movement table (revision 1381301049)"
+        }
+      ]
+    },
+    {
+      "name": "German 1058th, 1057th Grenadier Regiments and 100th Replacement Tank Battalion",
+      "side": "axis",
+      "role": "Counterattacked at Sainte-Mère-Église/Neuville-au-Plain and La Fière on 6 June",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Sainte Mère Eglise (revision 1381301049)",
+          "quote": "delayed two companies of the 1058th Grenadier Regiment at Neuville-au-Plain for eight hours"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Along the Merderet (revision 1381301049)",
+          "quote": "the 1057th Grenadier Regiment and the 100th Replacement Tank Battalion"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "Paratroopers dropped",
+      "value": "6,420",
+      "low": 6420,
+      "high": 6420,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § lead (revision 1381301049)",
+          "quote": "6,420 paratroopers jumped"
+        }
+      ]
+    },
+    {
+      "label": "C-47 aircraft",
+      "value": "369",
+      "low": 369,
+      "high": 369,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "American airborne landings in Normandy § Combat jumps › Second wave: Mission Boston (revision 1381407932)",
+          "quote": "totaling 6,420 paratroopers carried by 369 C-47s"
+        }
+      ]
+    },
+    {
+      "label": "505th PIR drop accuracy",
+      "value": "half on or within a mile of its zone, 75% within two miles",
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Missed drop zones (revision 1381301049)",
+          "quote": "half the regiment dropping on or within a mile of its DZ"
+        }
+      ]
+    },
+    {
+      "label": "Casualties, D-Day (82nd Airborne Division)",
+      "value": "1,259 (156 killed, 347 wounded, 756 missing)",
+      "low": 1259,
+      "high": 1259,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "American airborne landings in Normandy § Aircraft losses and casualties (revision 1381407932)",
+          "quote": "For the 82nd, the total was 156 killed, 347 wounded, and 756 missing."
+        }
+      ]
+    },
+    {
+      "label": "Casualties through 30 June (VII Corps report)",
+      "value": "4,480 (457 killed, 1,440 wounded, 2,583 missing)",
+      "low": 4480,
+      "high": 4480,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "American airborne landings in Normandy § Aircraft losses and casualties (revision 1381407932)",
+          "quote": "4,480 for the 82nd (457 killed, 1440 wounded, and 2583 missing)"
+        }
+      ]
+    },
+    {
+      "label": "Drowning deaths among 507th PIR in the Merderet marsh",
+      "value": "\"a few\" to \"scores\"",
+      "side": "US",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Missed drop zones (revision 1381301049)",
+          "quote": "Estimates of drowning casualties vary from \"a few\" to \"scores\""
+        }
+      ]
+    }
+  ]
+}

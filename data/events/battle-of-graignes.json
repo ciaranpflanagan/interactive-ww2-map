@@ -2,21 +2,26 @@
   "id": "battle-of-graignes",
   "name": "Battle of Graignes",
   "kind": "battle",
-  "parent": "normandy-landings",
+  "parent": "mission-boston",
   "wikidata": "Q4871133",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Graignes",
   "zoom": {
-    "min": 7
+    "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Revised for issue #15. Was an unverified Wikidata import (the brief called the date a '1944-01-01' placeholder; on main it already read 10–12 June, cited only to Wikidata; it is now cited to Wikipedia). Source: English Wikipedia Battle of Graignes rev. 1388715592 only; the article's sources (Ruppenthal, Harrison and others) were not read. Parent changed from normandy-landings to mission-boston: the defenders were mis-dropped men of the 3rd Battalion, 507th PIR (attached to the 82nd). The article's own placing of the drop (to 'drop zone T') matches the Boston air movement table (3rd Bn 507th on DZ T). Geometry unchanged and still the Wikidata/infobox point (49.25, -1.2), a rounded value 'representative' of the village; not checked against a map. Civilian deaths: the article's lead and body say 44 villagers shot, its infobox says 26 civilians murdered; recorded as a disputed range.  Left out: German losses (the article says unknown). Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-06-10",
     "end": "1944-06-12",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Graignes § lead (revision 1388715592)",
+        "quote": "fought between June 10–12, 1944 in Graignes"
+      },
       {
         "source": "wikidata",
         "locator": "Q4871133 P580 / P582"
@@ -34,16 +39,72 @@
       {
         "source": "wikidata",
         "locator": "Q4871133 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Graignes § infobox, coordinates (49.25, -1.2) (revision 1388715592)"
       }
     ]
   },
   "summary": {
-    "text": "Battle near this commune that started on June 6, 1944.",
+    "text": "Paratroopers of the 3rd Battalion, 507th Parachute Infantry Regiment, scattered by the night drop of 5–6 June into the marshes south of Carentan, gathered at the village of Graignes and, with help from its inhabitants, held it for two days against the 17th SS Panzergrenadier Division. The stand delayed the German counterattack towards Carentan. After the Germans retook the village on 11 June they shot American prisoners and a number of villagers and set fire to the village.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4871133 description"
+        "source": "wikipedia",
+        "locator": "Battle of Graignes § Landings and village assistance (revision 1388715592)",
+        "quote": "were scattered throughout the marshes south of Carentan"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Graignes § lead (revision 1388715592)",
+        "quote": "held the town for two days against the 17th SS Panzergrenadier Division"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Graignes § lead (revision 1388715592)",
+        "quote": "This action delayed the 17th SS Panzergrenadier's counterattack on Carentan"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Graignes § lead (revision 1388715592)",
+        "quote": "the German troops massacred 44 civilians and a number of prisoners of war"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "American paratroopers in the village by D+1",
+      "value": "182 (12 officers, 170 enlisted)",
+      "low": 182,
+      "high": 182,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Graignes § Landings and village assistance (revision 1388715592)",
+          "quote": "the group had grown in size to 182 (12 officers and 170 enlisted men)"
+        }
+      ]
+    },
+    {
+      "label": "Villagers killed by German troops",
+      "value": "26–44",
+      "low": 26,
+      "high": 44,
+      "side": "civilian",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Graignes § lead (revision 1388715592)",
+          "quote": "massacred 44 civilians"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Graignes § infobox, casualties (revision 1388715592)",
+          "quote": "26 civilians murdered"
+        }
+      ]
+    }
+  ]
 }

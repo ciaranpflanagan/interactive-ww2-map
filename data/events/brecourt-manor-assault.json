@@ -2,20 +2,25 @@
   "id": "brecourt-manor-assault",
   "name": "Brécourt Manor Assault",
   "kind": "battle",
-  "parent": "normandy-landings",
+  "parent": "mission-albany",
   "wikidata": "Q28703",
   "wikipedia": "https://en.wikipedia.org/wiki/Br%C3%A9court_Manor_assault",
   "zoom": {
-    "min": 7
+    "min": 11
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Revised for issue #15. Was an unverified Wikidata import. Now cited to English Wikipedia (Brécourt Manor assault rev. 1387069507; Mission Albany rev. 1372483415); the official history is reported by Wikipedia to be 'quiet' about the action, and no primary account was read. Parent changed from normandy-landings to mission-albany (the article says it was part of the American airborne landings, by 101st Airborne elements). Zoom raised from 7 to 11 (a company-sized action). Geometry: the Wikidata point (49.38806, -1.22611) was about 220 m south of the article's infobox coordinate (49°23'24.2\"N 1°13'34.0\"W = 49.39006, -1.22611); the source checker moved the point to the infobox value and cited it; representative. Open: Wikipedia distance 'three miles southwest of Utah Beach' and 'north of Sainte-Marie-du-Mont' are not reconciled with the point. Casualty figures in the infobox (4 killed, 2 wounded; 20 German killed) are not recorded because they are not in the article text. Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-06-06",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Brécourt Manor assault § lead (revision 1387069507)",
+        "quote": "The Brécourt Manor Assault (6 June 1944)"
+      },
       {
         "source": "wikidata",
         "locator": "Q28703 P585"
@@ -25,24 +30,90 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -1.22611111,
-      49.38805556
+      -1.22611,
+      49.39006
     ],
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q28703 P625"
+        "source": "wikipedia",
+        "locator": "Brécourt Manor assault § infobox, location (49°23'24.2\"N 1°13'34.0\"W) (revision 1387069507)"
       }
     ]
   },
   "summary": {
-    "text": "1944 U.S. parachute assault of the Normandy Invasion.",
+    "text": "A small-unit action on the morning of D-Day, in which a team of twelve men from E Company, 2nd Battalion, 506th Parachute Infantry Regiment, 101st Airborne Division, and other companies, led by 1st Lt Richard Winters, attacked a German battery of four 105 mm howitzers at Brécourt Manor, north of Sainte-Marie-du-Mont. The guns were firing on causeway exit 2 behind Utah Beach. The team, reinforced by men of D Company, disabled all four guns and then withdrew under machine-gun fire.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q28703 description"
+        "source": "wikipedia",
+        "locator": "Brécourt Manor assault § Objective (revision 1387069507)",
+        "quote": "was firing onto causeway exit #2 leading off Utah Beach"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Brécourt Manor assault § Objective (revision 1387069507)",
+        "quote": "north of the village of Sainte-Marie-du-Mont"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Brécourt Manor assault § Objective (revision 1387069507)",
+        "quote": "consisting of four 105 mm howitzers"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Brécourt Manor assault § Objective (revision 1387069507)",
+        "quote": "he collected a team of twelve men from his own and other companies"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Brécourt Manor assault § Battle (revision 1387069507)",
+        "quote": "Reinforcements from Company D, led by 2nd Lt. Ronald C. Speirs, arrived to complete the assault on the fourth and last gun."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Brécourt Manor assault § Battle (revision 1387069507)",
+        "quote": "After the four guns were disabled, Winters' team came under heavy machine-gun fire from Brécourt Manor and withdrew."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § D-Day assault › Other actions (revision 1372483415)",
+        "quote": "destroyed four guns at Brécourt Manor"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Brécourt Manor assault § Objective (revision 1387069507)",
+        "quote": "Company E, 2nd Battalion, 506th Parachute Infantry Regiment of the 101st Airborne Division"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Winters's team on the first attack",
+      "value": "12",
+      "low": 12,
+      "high": 12,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Brécourt Manor assault § Objective (revision 1387069507)",
+          "quote": "he collected a team of twelve men from his own and other companies"
+        }
+      ]
+    },
+    {
+      "label": "Howitzers at the battery",
+      "value": "4",
+      "low": 4,
+      "high": 4,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Brécourt Manor assault § Objective (revision 1387069507)",
+          "quote": "consisting of four 105 mm howitzers"
+        }
+      ]
+    }
+  ]
 }

@@ -6,16 +6,21 @@
   "wikidata": "Q4870503",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bloody_Gulch",
   "zoom": {
-    "min": 7
+    "min": 9
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Revised for issue #15 (date and summary only). Source: English Wikipedia Battle of Bloody Gulch rev. 1370107965, plus Mission Albany rev. 1372483415 for the context. Official histories not read. The article's infobox gives no coordinates; the existing Wikidata point (49.29444, -1.28056) is kept as representative and the article's description (Manoir de Donville, 'Hill 30', about one mile southwest of Carentan) is consistent with the order of magnitude but has not been checked against a map. Casualty and strength figures in the infobox come from a YouTube video cited by the article and are not recorded. The article's statement that Hill 30 is also the village of la Billonnerie appears in the Battle of Carentan article, not this one. Source check (PR #44): every Wikipedia quote and the Wikidata date and coordinate were verified against the pinned revisions; status left unreviewed because the geometry rests on Wikidata alone (the article gives no coordinate), and the point is about 2.5 km west-southwest of the Carentan coordinate, further than the article's 'about 1 mile southwest'."
   },
   "time": {
     "start": "1944-06-13",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Bloody Gulch § lead (revision 1370107965)",
+        "quote": "on June 13, 1944"
+      },
       {
         "source": "wikidata",
         "locator": "Q4870503 P585"
@@ -37,11 +42,32 @@
     ]
   },
   "summary": {
-    "text": "1944 battle on the Western Front of World War II.",
+    "text": "A German counterattack on 13 June 1944 against the 101st Airborne Division's positions around the Manoir de Donville (Hill 30), about a mile southwest of Carentan. The remnants of the 6th Parachute Regiment, reinforced by assault guns and panzergrenadiers of the 17th SS Panzergrenadier Division, attacked northeast at dawn as the 506th and 501st Parachute Infantry Regiments were advancing southwest. The 506th took the brunt of the attack until sixty tanks of Combat Command A, 2nd Armored Division, with 29th Infantry Division infantry, counterattacked in the afternoon and forced the Germans back.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4870503 description"
+        "source": "wikipedia",
+        "locator": "Battle of Bloody Gulch § lead (revision 1370107965)",
+        "quote": "southwest of Carentan in Normandy, France, on June 13, 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Bloody Gulch § Battle (revision 1370107965)",
+        "quote": "counterattacked northeast towards Carentan at dawn on June 13"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Bloody Gulch § Battle (revision 1370107965)",
+        "quote": "The 506th took the brunt of the attack"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Bloody Gulch § Battle (revision 1370107965)",
+        "quote": "At 4:30 p.m., sixty tanks from Combat Command A of the 2nd Armored Division"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § Carentan (revision 1372483415)",
+        "quote": "They were counterattacked on June 13 by the 17th SS Panzergrenadier Division and nearly overrun"
       }
     ]
   }
