@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted from the English Wikipedia article at the pinned revision; the UK Official History (Ellis) is not reachable here, so cites are tertiary. Geometry: hand-placed two-point line from Caumont-l'Éventé toward Vire (the stated start point and objective); Mont Pinçon, the second objective, lies off this line. Town coordinates are Wikipedia's. Dates agree with the previous Wikidata values. Replaces the Wikidata point."
   },
   "time": {
     "start": "1944-07-30",
@@ -18,32 +18,126 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714293 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Bluecoat (revision 1388340759) § lead",
+        "quote": "from 30 July until 7 August 1944"
       }
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "LineString",
     "coordinates": [
-      -0.89222222,
-      48.84277778
+      [
+        -0.8039,
+        49.0911
+      ],
+      [
+        -0.889,
+        48.838
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714293 P625"
+        "source": "wikipedia",
+        "locator": "Operation Bluecoat (revision 1388340759) § Plan",
+        "quote": "attacking south from Caumont"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bluecoat (revision 1388340759) § lead",
+        "quote": "to secure the road junction of Vire and the high ground of Mont Pinçon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Caumont-l'Éventé (revision 1381813701) § coordinates (49.0911, -0.8039)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Vire Normandie (revision 1381926681) § coordinates (48.838, -0.889)"
       }
     ]
   },
   "summary": {
-    "text": "Military operation (part of Operation Overlord; Normandy, France; 1944).",
+    "text": "A British offensive by VIII Corps and XXX Corps of Second Army under Lieutenant-General Miles Dempsey, launched southwards from the Caumont area on 30 July 1944 at short notice to exploit the American breakout of Operation Cobra. Its objectives were the road junction at Vire and the high ground of Mont Pinçon. It advanced through difficult bocage country; on 6 August Vire fell to a US night attack and the 43rd (Wessex) Division captured Mont Pinçon. The operation kept German armour fixed on the British front while the Americans broke out.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714293 description"
+        "source": "wikipedia",
+        "locator": "Operation Bluecoat (revision 1388340759) § lead",
+        "quote": "VIII Corps and XXX Corps of the British Second Army"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bluecoat (revision 1388340759) § lead",
+        "quote": "to exploit the success of Operation Cobra"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bluecoat (revision 1388340759) § Battle",
+        "quote": "Vire fell to an American night attack"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bluecoat (revision 1388340759) § Battle",
+        "quote": "captured Mont Pinçon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bluecoat (revision 1388340759) § Analysis",
+        "quote": "kept German armoured units fixed on the British eastern flank"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "VIII Corps casualties (during Bluecoat and later operations in Normandy)",
+      "value": "5,114",
+      "low": 5114,
+      "high": 5114,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bluecoat (revision 1388340759) § Casualties",
+          "quote": "VIII Corps suffered 5,114 casualties"
+        }
+      ]
+    },
+    {
+      "label": "Commander (British Second Army)",
+      "value": "Lieutenant-General Miles Dempsey",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bluecoat (revision 1388340759) § lead",
+          "quote": "Second Army (Lieutenant-General Miles Dempsey)"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "VIII Corps (UK)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bluecoat (revision 1388340759) § lead",
+          "quote": "VIII Corps and XXX Corps"
+        }
+      ]
+    },
+    {
+      "name": "XXX Corps (UK)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bluecoat (revision 1388340759) § lead",
+          "quote": "VIII Corps and XXX Corps"
+        }
+      ]
+    }
+  ]
 }

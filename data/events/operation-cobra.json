@@ -1,0 +1,193 @@
+{
+  "id": "operation-cobra",
+  "name": "Operation Cobra",
+  "kind": "operation",
+  "parent": "operation-overlord",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Cobra",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted from the English Wikipedia article at the pinned revision; the official histories (CMH Green Book 'Breakout and Pursuit') are blocked in this environment, so every cite is tertiary. Geometry: hand-placed line joining Marigny, Coutances and Avranches, the places the article names as objectives and captures along the breakout; town coordinates are Wikipedia's. It is an axis, not a surveyed front. Civilian casualties are not recorded in the cited article and are left out. Parent chosen as operation-overlord (sibling of battle-of-cherbourg and operation-bluecoat); no existing record covers the American breakout."
+  },
+  "time": {
+    "start": "1944-07-25",
+    "end": "1944-07-31",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Cobra (revision 1388708780) § infobox (date)",
+        "quote": "25–31 July 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Cobra (revision 1388708780) § lead",
+        "quote": "Operation Cobra commenced on 25 July 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -1.2389,
+        49.0997
+      ],
+      [
+        -1.44,
+        49.05
+      ],
+      [
+        -1.3556,
+        48.685
+      ]
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Cobra (revision 1388708780) § Planning",
+        "quote": "was to take Marigny"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Cobra (revision 1388708780) § Breakout and advance 28–30 July",
+        "quote": "captured Coutances"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Cobra (revision 1388708780) § lead",
+        "quote": "liberated Avranches"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Marigny, Manche (revision 1382029328) § coordinates (49.0997, -1.2389)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Coutances (revision 1381843169) § coordinates (49.05, -1.44)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Avranches (revision 1381789581) § coordinates (48.685, -1.3556)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "A First US Army offensive under Lieutenant General Omar Bradley, launched seven weeks after D-Day to break out of the bocage country west of Saint-Lô. It opened on 25 July 1944 with a concentrated air bombardment on the Saint-Lô–Périers road, followed by a VII Corps ground assault. Progress was slow on the first day, but by 27–28 July German resistance had largely collapsed and VII and VIII Corps advanced rapidly, capturing Coutances and reaching Avranches by 31 July. It opened the way into Brittany and turned the campaign from positional fighting into a war of movement.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Cobra (revision 1388708780) § lead",
+        "quote": "launched by the First United States Army under Lieutenant General Omar Bradley"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Cobra (revision 1388708780) § lead",
+        "quote": "Progress was slow on the first day"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Cobra (revision 1388708780) § Breakout and advance 28–30 July",
+        "quote": "captured Coutances"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Cobra (revision 1388708780) § Aftermath",
+        "quote": "swept through Avranches and over the bridge at Pontaubault into Brittany"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "US casualties",
+      "value": "18,450 (5,020+ killed)",
+      "low": 18450,
+      "high": 18450,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Cobra (revision 1388708780) § infobox (casualties1), citing Napier 2015",
+          "quote": "18,450 casualties (5,020+ killed)"
+        }
+      ]
+    },
+    {
+      "label": "US killed and wounded by bombing on 25 July",
+      "value": "111 killed, 490 wounded",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Cobra (revision 1388708780) § Main attack and breakthrough 25–27 July",
+          "quote": "inaccurate bombing by the Eighth Air Force killed 111 men and wounded 490"
+        }
+      ]
+    },
+    {
+      "label": "Commander (US First Army)",
+      "value": "Lieutenant General Omar Bradley",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Cobra (revision 1388708780) § lead",
+          "quote": "under Lieutenant General Omar Bradley"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First United States Army",
+      "side": "allied",
+      "role": "Overall command of the offensive",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Cobra (revision 1388708780) § lead",
+          "quote": "launched by the First United States Army"
+        }
+      ]
+    },
+    {
+      "name": "VII Corps (US)",
+      "side": "allied",
+      "role": "Main effort, initial breakthrough attack",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Cobra (revision 1388708780) § Planning",
+          "quote": "The main effort would be under the control of VII Corps."
+        }
+      ]
+    },
+    {
+      "name": "VIII Corps (US)",
+      "side": "allied",
+      "role": "Entered the battle on 26 July; its 4th Armored Division captured Coutances",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Cobra (revision 1388708780) § Main attack and breakthrough 25–27 July",
+          "quote": "VIII Corps (Major General Troy H. Middleton) entered the battle"
+        }
+      ]
+    },
+    {
+      "name": "German Seventh Army",
+      "side": "axis",
+      "role": "Defending formation, including Panzer Lehr Division and II Parachute Corps",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Cobra (revision 1388708780) § infobox (units2)",
+          "quote": "Seventh Army"
+        }
+      ]
+    }
+  ]
+}
