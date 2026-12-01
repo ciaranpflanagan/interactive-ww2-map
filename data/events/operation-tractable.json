@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted from the English Wikipedia articles at pinned revisions; the Canadian official history (Stacey) is blocked in this environment, so every cite is tertiary. Dates confirmed against the infobox (14–21 August), which matches the imported dates. The imported coordinate (48.8928, -0.1919) was Falaise's town, a point near the target, not the axis. Geometry: hand-placed line joining Falaise, Trun and Chambois, the three towns the article names as the operation's objectives in that order; vertices are Wikipedia town coordinates. It does not show the start line north of Falaise (no coordinates in the fetched sources) and is an axis, not a surveyed front. Casualty and German loss figures are left out: the infobox figures (5,500 Canadian; 2,000 German killed) overlap with figures the pocket article attributes to different scopes (all of 8–21 August for Canada; the Hill 262 fighting for the Germans), so the scope could not be fixed from the fetched sources."
   },
   "time": {
     "start": "1944-08-14",
@@ -18,32 +18,180 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q683912 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Tractable (revision 1370700422) § infobox (date)",
+        "quote": "14–21 August 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tractable (revision 1370700422) § Battle",
+        "quote": "Operation Tractable began at 12:00 on 14 August"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tractable (revision 1370700422) § lead",
+        "quote": "On 21 August, elements of the First Canadian Army relieved the Polish survivors and sealed the Falaise Pocket"
       }
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "LineString",
     "coordinates": [
-      -0.19194444,
-      48.89277778
+      [
+        -0.1975,
+        48.89722222
+      ],
+      [
+        0.0338,
+        48.8438
+      ],
+      [
+        0.1061,
+        48.8058
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q683912 P625"
+        "source": "wikipedia",
+        "locator": "Operation Tractable (revision 1370700422) § lead",
+        "quote": "capture the tactically important French town of Falaise and then the smaller towns of Trun and Chambois"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise, Calvados (revision 1381849609) § coordinates (48.89722222, -0.1975)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Trun, Orne (revision 1381921619) § coordinates (48.8438, 0.0338)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Chambois, Orne (revision 1381825028) § coordinates (48.8058, 0.1061)"
       }
     ]
   },
   "summary": {
-    "text": "Battle of World War II.",
+    "text": "The last Canadian and Polish attack of the Normandy campaign, made by the First Canadian Army with the 1st Polish Armoured Division and a British tank brigade. Its aim was to take Falaise and then Trun and Chambois and so cut off German Army Group B. It began on 14 August as a daylight attack under an artillery smokescreen after a heavy-bomber raid, some of which fell short on Allied troops. The first day's gains were slower than planned. Canadian infantry entered Falaise on 16 August; Polish and Canadian forces then drove for Chambois and Trun, and the Falaise Gap was partly closed by 19 August. Fighting continued at Hill 262 (Mont Ormel) until Canadian units relieved the Poles on 21 August and sealed the pocket.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q683912 description"
+        "source": "wikipedia",
+        "locator": "Operation Tractable (revision 1370700422) § lead",
+        "quote": "the final attack conducted by Canadian and Polish troops"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tractable (revision 1370700422) § Background",
+        "quote": "to cut off virtually all of Army Group B"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tractable (revision 1370700422) § Prelude, Tactics",
+        "quote": "Tractable was to be a daylight attack"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tractable (revision 1370700422) § Battle, Initial drive for Falaise",
+        "quote": "causing 400 Polish and Canadian casualties"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tractable (revision 1370700422) § Battle, Initial drive for Falaise",
+        "quote": "the first day's progress was slower than expected"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tractable (revision 1370700422) § Battle, Initial drive for Falaise",
+        "quote": "On 16 August, the Canadian 2nd Infantry Division broke into Falaise"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tractable (revision 1370700422) § lead",
+        "quote": "enabled the Falaise Gap to be partially closed by 19 August 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tractable (revision 1370700422) § lead",
+        "quote": "sealed the Falaise Pocket"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Allied casualties from bombing that fell short on 14 August",
+      "value": "About 400 Polish and Canadian casualties",
+      "low": 400,
+      "high": 400,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tractable (revision 1370700422) § Battle, Initial drive for Falaise",
+          "quote": "causing 400 Polish and Canadian casualties"
+        }
+      ]
+    },
+    {
+      "label": "Commander (First Canadian Army)",
+      "value": "General Harry Crerar",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tractable (revision 1370700422) § Background",
+          "quote": "General Harry Crerar, commanding the new First Canadian Army"
+        }
+      ]
+    },
+    {
+      "label": "Commander (II Canadian Corps)",
+      "value": "Lieutenant-General Guy Simonds",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tractable (revision 1370700422) § Background",
+          "quote": "Lieutenant-General Guy Simonds (II Canadian Corps)"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Canadian Army",
+      "side": "allied",
+      "role": "Conducted the operation",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tractable (revision 1370700422) § lead",
+          "quote": "undertaken by the First Canadian Army"
+        }
+      ]
+    },
+    {
+      "name": "1st Polish Armoured Division",
+      "side": "allied",
+      "role": "Drove for Chambois and held Hill 262",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tractable (revision 1370700422) § lead",
+          "quote": "1st Polish Armoured Division"
+        }
+      ]
+    },
+    {
+      "name": "12th SS Panzer Division Hitlerjugend",
+      "side": "axis",
+      "role": "Main defence of the road to Falaise",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tractable (revision 1370700422) § Prelude, Tactics",
+          "quote": "The main defence of the road to Falaise was the 12th SS Panzer Division"
+        }
+      ]
+    }
+  ]
 }
