@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Date and summary re-sourced to English Wikipedia Battle of Douvres Radar Station rev. 1380529624 (cites Saunders 2012, Ford 2014, not read). Point unchanged: it equals the article's infobox coordinate (49.286, -0.403). The article says the site covered about 20 acres in two parts (Douvres I, and a smaller site to the north across a road) but gives no map or coordinates for the outline, so the point stays 'representative'. A polygon needs a fetched plan or map."
   },
   "time": {

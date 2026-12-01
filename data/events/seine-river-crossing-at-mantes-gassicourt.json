@@ -9,7 +9,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Re-sourced to English Wikipedia Seine River Crossing at Mantes-Gassicourt rev. 1370737636; the article's citations are thin (a 12th Army Group letter, not read), so this record should be checked against the CMH Breakout and Pursuit volume in a later PR. Point equals infobox coordinate (~0.01° from Wikidata). The article's '43 aircraft shot down' infobox figure is not recorded. No crossing line drawn: no fetched source locates the crossing points."
   },
   "time": {

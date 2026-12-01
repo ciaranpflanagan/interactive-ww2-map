@@ -8,8 +8,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Dates now cited to the English Wikipedia Operation Overlord infobox rev. 1387941628 (replacing Wikidata-only). Point moved to the article's infobox coordinate; it is a single point representing the whole campaign. Summary limited to the infobox dates; the article lead and its Western Front context were not otherwise used. No area drawn: a campaign outline needs a fetched map such as the CMH Cross-Channel Attack maps."
+    "status": "agent-checked",
+    "notes": "Dates now cited to the English Wikipedia Operation Overlord infobox rev. 1387941628 (replacing Wikidata-only). Point moved to the article's infobox coordinate; it is a single point representing the whole campaign. Summary limited to the lead's first sentences and the infobox dates (wording corrected by check-sources: the article says 'Western Europe', not 'northern France'). No area drawn: a campaign outline needs a fetched map such as the CMH Cross-Channel Attack maps."
   },
   "time": {
     "start": "1944-06-06",
@@ -38,8 +38,18 @@
     ]
   },
   "summary": {
-    "text": "The Allied operation in northern France that began with the Normandy landings on 6 June 1944 and ended on 30 August 1944.",
+    "text": "The Allied operation that launched the invasion of German-occupied Western Europe, beginning with the Normandy landings on 6 June 1944 and ending on 30 August 1944.",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Overlord § lead (revision 1387941628)",
+        "quote": "the Allied operation that launched the successful invasion of German-occupied Western Europe"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Overlord § lead (revision 1387941628)",
+        "quote": "The operation was launched on 6 June 1944"
+      },
       {
         "source": "wikipedia",
         "locator": "Operation Overlord § Infobox (revision 1387941628)",

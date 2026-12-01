@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "CORRECTION: the Wikidata import gave 6–7 June; English Wikipedia Battle of Port-en-Bessin rev. 1370586482 gives 7–8 June (the Commando landed on Gold Beach on 6 June). Article cites Ellis 1962 among others, not read. Point equals the article's infobox coordinate. No shape: no fetched map of the commando's approach."
   },
   "time": {

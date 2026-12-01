@@ -9,7 +9,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Re-sourced to English Wikipedia Raid on La Caine rev. 1370705855 (itself drawn from Shores & Thomas 2004, pp. 147–149, not read). Point moved ~0.2 km to the article's infobox coordinate. Strike area was the château and grounds; no source fetched gives their outline, so no shape. Casualty figure is the article's statement (18 officers) and was not checked against Shores & Thomas."
   },
   "time": {

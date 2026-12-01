@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Re-sourced to English Wikipedia Battle of La Haye-du-Puits rev. 1382987216. Dates disagree within the article: infobox says 3–14 July, lead text says 'Between 5 and 14 July'. Kept 3–14 July (matches Wikidata); the start date needs an official history (Blumenson, Breakout and Pursuit, not read). The infobox has no coordinate; the point is Wikidata's and sits at the town, not the battle area. Shape not drawn: the article describes hills (131, 121, Montgardon ridge) without coordinates; a polygon needs the CMH map."
+    "status": "agent-checked",
+    "notes": "Re-sourced to English Wikipedia Battle of La Haye-du-Puits rev. 1382987216. Dates disagree within the article: infobox says 3–14 July, lead text says 'Between 5 and 14 July'. Kept 3–14 July: the article body (§ 79th Infantry Division) also has the attack beginning on 3 July, so the lead's '5 July' looks like an inconsistency in the lead; confirming it needs an official history (Blumenson, Breakout and Pursuit, not read). The infobox has no coordinate; the point is Wikidata's and sits at the town, not the battle area. Shape not drawn: the article describes hills (131, 121, Montgardon ridge) without coordinates; a polygon needs the CMH map."
   },
   "time": {
     "start": "1944-07-03",
@@ -21,6 +21,11 @@
         "source": "wikipedia",
         "locator": "Battle of La Haye-du-Puits § Infobox (revision 1382987216)",
         "quote": "3–14 July 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of La Haye-du-Puits § 79th Infantry Division (revision 1382987216)",
+        "quote": "The division commenced its attack when the artillery bombardment lifted at 05:30 on 3 July"
       },
       {
         "source": "wikidata",

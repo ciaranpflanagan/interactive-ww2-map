@@ -9,7 +9,7 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Dates and summary re-sourced to English Wikipedia Ardenne Abbey massacre rev. 1383103878; the article cites Veterans Affairs Canada and Margolian (1998), not read. Coordinate unchanged: the article's coordinate equals the Wikidata value, so it is not independent; it is a single point at the abbey (Saint-Germain-la-Blanche-Herbe). The infobox gives 7–17 June; the end date 17 June covers the two further soldiers 'believed to have been killed'. Shape not drawn: no fetched source gives the abbey grounds' outline."
   },
   "time": {
@@ -54,7 +54,17 @@
       {
         "source": "wikipedia",
         "locator": "Ardenne Abbey massacre § POW killings (revision 1383103878)",
+        "quote": "During the evening of 7 June, 11 Canadian prisoners of war"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ardenne Abbey massacre § POW killings (revision 1383103878)",
         "quote": "The following day, 8 June, seven more POWs"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ardenne Abbey massacre § POW killings (revision 1383103878)",
+        "quote": "On 17 June, two more Canadian soldiers"
       },
       {
         "source": "wikipedia",

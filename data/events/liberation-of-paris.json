@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Dates and summary re-sourced to English Wikipedia Liberation of Paris rev. 1375254748. Summary limited to what the lead states. Point equals the infobox coordinate (Place de l'Étoile area) and stands in for the whole city; no shape drawn, as no fetched source gives the extent of the fighting. Casualty figures in the article were not recorded."
   },
   "time": {
