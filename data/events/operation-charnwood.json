@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (official histories unreachable: Stacey, Ellis and CMH could not be fetched; upgrade cites later). Dates 8–9 July from the article lead; the Battle for Caen article's section heading says 8–11 July, a difference not resolved here. Parent battle-for-caen: the article lead says Charnwood took place 'during the Battle for Caen'. Geometry unchanged (Wikidata representative point, northern Caen); no cited map of the assault front was found, so no line/area drawn. check-sources (PR #58): 12th SS and 16th Luftwaffe Field Division roles corrected to what the article says (the arc of villages north of Caen was held by 12th SS units, not the Luftwaffe division); summary now gives all three attack directions."
+    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (official histories unreachable: Stacey, Ellis and CMH could not be fetched; upgrade cites later). Dates 8–9 July from the article lead; the Battle for Caen article's section heading says 8–11 July, a difference not resolved here. Parent battle-for-caen: the article lead says Charnwood took place 'during the Battle for Caen'. Geometry unchanged (Wikidata representative point, northern Caen); no cited map of the assault front was found, so no line/area drawn. check-sources (PR #58): 12th SS and 16th Luftwaffe Field Division roles corrected to what the article says (the arc of villages north of Caen was held by 12th SS units, not the Luftwaffe division); summary now gives all three attack directions. Geometry (issue #82): a four-vertex outline joining places the article names: Carpiquet (airfield captured early 9 July), Authie (captured 8 July), Hérouville (reached by the 3rd Infantry Division on 8 July; the article does not say it was taken) and Caen (northern half held by 18:00 on 9 July). Vertices are Wikipedia's coordinates for each place (Caen's is its centre point, 49.18138889, -0.36361111, rounded). It is an outline of named places, not the start line, the front or a boundary: Buron, Gruchy, Saint-Contest, Lébisey and Galmanche, also named, have no fetched coordinate and are omitted. No map was read. The earlier representative point was Wikidata's. check-sources (PR #87): all four place coordinates match their pinned revisions (Caen's DMS 49°10′53″N 0°21′49″W). The Carpiquet vertex is the village's coordinate standing in for the airfield: the article (§ Background) says the village fell on 5 July in Operation Windsor and that the airfield is adjacent to it; the airfield itself fell early on 9 July (§ Battle § 9 July)."
   },
   "time": {
     "start": "1944-07-08",
@@ -29,21 +29,54 @@
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "Polygon",
     "coordinates": [
-      -0.3694,
-      49.1831
+      [
+        -0.4433,
+        49.1864
+      ],
+      [
+        -0.4306,
+        49.2067
+      ],
+      [
+        -0.3253,
+        49.2044
+      ],
+      [
+        -0.3636,
+        49.1814
+      ],
+      [
+        -0.4433,
+        49.1864
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q579936 P625"
+        "source": "wikipedia",
+        "locator": "Operation Charnwood (revision 1384212105) § Battle § 8 July"
       },
       {
         "source": "wikipedia",
-        "locator": "Operation Charnwood (revision 1384212105) § infobox (location)",
-        "quote": "Northern"
+        "locator": "Operation Charnwood (revision 1384212105) § Battle § 9 July"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Carpiquet (revision 1381812755) § coordinates (49.1864, -0.4433)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Authie, Calvados (revision 1381754592) § coordinates (49.2067, -0.4306)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Hérouville-Saint-Clair (revision 1381855941) § coordinates (49.2044, -0.3253)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Caen (revision 1381810823) § coordinates (49.1814, -0.3636)"
       }
     ]
   },

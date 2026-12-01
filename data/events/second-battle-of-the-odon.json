@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Revised for issue #46. Dates 15–17 July from the article's section headings for the two component operations (Greenline 15–17, Pomegranate 16–17); the article's lead says only 'mid-July'. Range of British casualties: Copp c. 3,000 and Doherty c. 3,500 as reported in the article's Casualties section; the Analysis section states 3,500. PARENT kept as battle-for-caen: the Battle for Caen article (revision 1385284150, § Battle § Operation Goodwood) describes Goodwood as preceded by the Second Battle of the Odon, attacks by XXX and XII Corps west of Caen, which supports it as part of the Caen fighting; the Odon article itself says only 'part of the Battle of Normandy'. Geometry unchanged: Wikidata representative point. Official histories were not fetched; cites are to pinned English Wikipedia. check-sources: the summary gave 3,500 alone; changed to the disputed range 3,000–3,500 to match the fact (Copp c. 3,000, Doherty c. 3,500). check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment."
+    "notes": "Revised for issue #46. Dates 15–17 July from the article's section headings for the two component operations (Greenline 15–17, Pomegranate 16–17); the article's lead says only 'mid-July'. Range of British casualties: Copp c. 3,000 and Doherty c. 3,500 as reported in the article's Casualties section; the Analysis section states 3,500. PARENT kept as battle-for-caen: the Battle for Caen article (revision 1385284150, § Battle § Operation Goodwood) describes Goodwood as preceded by the Second Battle of the Odon, attacks by XXX and XII Corps west of Caen, which supports it as part of the Caen fighting; the Odon article itself says only 'part of the Battle of Normandy'. Geometry unchanged: Wikidata representative point. Official histories were not fetched; cites are to pinned English Wikipedia. check-sources: the summary gave 3,500 alone; changed to the disputed range 3,000–3,500 to match the fact (Copp c. 3,000, Doherty c. 3,500). check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment. Geometry (issue #82): a chain through four places the Prelude section names as objectives, from west to east-south-east: Vendes and Noyers-Bocage (Operation Pomegranate, XXX Corps) and Évrecy and Maizet (the Greenline corridor 'via Bougy, Évrecy and Maizet'). Vertices are Wikipedia's coordinates for each place. The line joins objectives of two separate operations; it is NOT a front or route. Hill 112 and Bougy are omitted: no coordinate was fetched for either. No map was read. The earlier representative point is Wikidata's coordinate, which equals Maizet's. check-sources (PR #87): geometry text cite moved from § Prelude § British offensive preparations to § Prelude § Plan, where Vendes, Noyers-Bocage and the corridor 'via Bougy, Évrecy and Maizet' are named (the preparations subsection does not name Vendes or Maizet). All four place coordinates match their pinned revisions."
   },
   "time": {
     "start": "1944-07-15",
@@ -38,21 +38,46 @@
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "LineString",
     "coordinates": [
-      -0.471111111,
-      49.079722222
+      [
+        -0.5958,
+        49.1483
+      ],
+      [
+        -0.5669,
+        49.1225
+      ],
+      [
+        -0.5019,
+        49.1006
+      ],
+      [
+        -0.4711,
+        49.0797
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7443128 P625"
+        "source": "wikipedia",
+        "locator": "Second Battle of the Odon (revision 1370736838) § Prelude § Plan"
       },
       {
         "source": "wikipedia",
-        "locator": "Second Battle of the Odon (revision 1370736838) § infobox (coordinates)",
-        "quote": "49.07972; -0.47111"
+        "locator": "Vendes (revision 1381983264) § coordinates (49.1483, -0.5958)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Noyers-Bocage (revision 1382031210) § coordinates (49.1225, -0.5669)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Évrecy (revision 1381849461) § coordinates (49.1006, -0.5019)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Maizet (revision 1381867507) § coordinates (49.0797, -0.4711)"
       }
     ]
   },
