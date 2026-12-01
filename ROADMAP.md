@@ -10,19 +10,20 @@ The maintainer edits this file to steer the factory.
 - [x] CI, data gate, automerge, Azure Static Web Apps via Bicep, agent roles
 
 ## M2 D-Day beaches in depth
-- [ ] Fix the five beach records: real summaries, `parent` → a new "D-Day landings (Neptune assault phase)" event, `kind: landing`
-- [ ] Omaha Beach in depth: polygon for the beach, sector events (Charlie, Dog Green/White/Red, Easy Green/Red, Fox Green/Red) at zoom ≥ 12, landing times, assaulting units, casualty ranges, modern places (Normandy American Cemetery, Overlord Museum, Les Braves memorial, surviving WN strongpoints)
-- [ ] Pointe du Hoc (2nd and 5th Ranger Battalions)
-- [ ] Utah Beach in depth (same depth as Omaha)
-- [ ] Gold, Juno and Sword: beach polygons, sectors, assaulting divisions, casualties (Canadian and UK official histories)
-- [ ] Airborne: Operation Tonga (Pegasus Bridge, Merville Battery), US 82nd and 101st drop zones, Sainte-Mère-Église
-- [ ] Verify or replace the US Army CMH source URLs (the site blocks automated fetching)
+- [x] Fix the five beach records: real summaries, `parent` → a new "D-Day landings (Neptune assault phase)" event, `kind: landing`
+- [ ] Omaha Beach in depth (in progress: #6): polygon for the beach, sector events (Charlie, Dog Green/White/Red, Easy Green/Red, Fox Green/Red) at zoom ≥ 12, landing times, assaulting units, casualty ranges, modern places (Normandy American Cemetery, Overlord Museum, Les Braves memorial, surviving WN strongpoints)
+- [x] Pointe du Hoc (2nd and 5th Ranger Battalions)
+- [x] Utah Beach in depth (same depth as Omaha)
+- [x] Gold, Juno and Sword: beach polygons, sectors, assaulting divisions, casualties (Canadian and UK official histories)
+- [x] Airborne: Operation Tonga (Pegasus Bridge, Merville Battery), US 82nd and 101st drop zones, Sainte-Mère-Église
+- [x] Verify or replace the US Army CMH source URLs (the site blocks automated fetching): closed in #3: links dead, other sources used
 
 ## M3 Campaign accuracy
 - [ ] Fix known Wikidata import errors: Operation Totalize placed at Caen centre; Normandy landings end date 29 Aug; Battle of Graignes date; Operation Atlantic date
 - [ ] Battle for Cherbourg, Carentan, Caen operations (Epsom, Charnwood, Goodwood, Totalize, Tractable), Operation Cobra (missing from Wikidata import), Falaise Pocket: curated with official histories
 - [ ] Representative points → approximate areas or axes of advance where sources allow
 - [ ] Civilian toll in Normandy (e.g. bombing of Caen, Saint-Lô), with equal care
+- Issues for the items above: #45 Battle of Cherbourg in depth; #46 Battle for Caen part 1 (Perch, Martlet, Epsom, Windsor, Jupiter); #47 Battle for Caen part 2 (Charnwood, Goodwood, Atlantic, Spring); #48 Operation Cobra and Operation Bluecoat; #49 Falaise Pocket (Totalize, Tractable, Corridor of Death)
 
 ## M4 Experience
 - [ ] Deep links: `?event=omaha-beach&date=1944-06-06&z=12` (shareable URLs)
