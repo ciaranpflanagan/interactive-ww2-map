@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Revised for issue #46. Dates 10–11 July from the lead of the disambiguated article 'Operation Jupiter (1944)' (plain 'Operation Jupiter' is a disambiguation page). Geometry unchanged: Wikidata representative point near Baron-sur-Odon / Hill 112 (Wikipedia gives Baron-sur-Odon at 49.1286, -0.4825). Some of the leading text in the article's 'Battle' section was not read in full by the drafter; summary uses only the lead. German casualties are given in the article per division and for July as a whole, not for this operation alone, so they are left out. Official histories were not fetched; cites are to pinned English Wikipedia. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment."
+    "notes": "Revised for issue #46. Dates 10–11 July from the lead of the disambiguated article 'Operation Jupiter (1944)' (plain 'Operation Jupiter' is a disambiguation page). Some of the leading text in the article's 'Battle' section was not read in full by the drafter; summary uses only the lead. German casualties are given in the article per division and for July as a whole, not for this operation alone, so they are left out. Official histories were not fetched; cites are to pinned English Wikipedia. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment. Geometry (issue #71): an outline joining four objectives the lead names, using Wikipedia's coordinates for Baron-sur-Odon, Fontaine-Étoupefour, Éterville and Maltot. It is an outline of objectives, not a front line: no fetched map shows the start line or the ground held. Hill 112 is NOT a vertex: no fetched source gives its coordinate ('Hill 112' on Wikipedia redirects to this article, whose infobox coordinate is not stated to be the hill), so check-sources removed the drafter's Hill 112 vertex. The Château de Fontaine and the villages west of the Orne reached by 4th Armoured Brigade are not included either."
   },
   "time": {
     "start": "1944-07-10",
@@ -25,21 +25,52 @@
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "Polygon",
     "coordinates": [
-      -0.46,
-      49.12361111
+      [
+        [
+          -0.4825,
+          49.1286
+        ],
+        [
+          -0.4528,
+          49.1469
+        ],
+        [
+          -0.4242,
+          49.1447
+        ],
+        [
+          -0.4217,
+          49.13
+        ],
+        [
+          -0.4825,
+          49.1286
+        ]
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2998523 P625"
+        "source": "wikipedia",
+        "locator": "Operation Jupiter (1944) (revision 1375542618) § lead"
       },
       {
         "source": "wikipedia",
-        "locator": "Operation Jupiter (1944) (revision 1375542618) § infobox (coordinates)",
-        "quote": "49.12361; -0.46000"
+        "locator": "Baron-sur-Odon (revision 1381794353) § coordinates (49.1286, -0.4825)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Fontaine-Étoupefour (revision 1381831489) § coordinates (49.1469, -0.4528)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Éterville (revision 1381830303) § coordinates (49.1447, -0.4242)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Maltot (revision 1381935163) § coordinates (49.13, -0.4217)"
       }
     ]
   },
