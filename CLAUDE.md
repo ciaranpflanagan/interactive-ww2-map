@@ -15,9 +15,10 @@ Roles live in `.claude/skills/`: `foreman` plans and dispatches work. The worker
 3. **Disagreement is data.** When reputable sources disagree (casualties almost always do), record a range,
    cite both ends and set `"disputed": true`. Do not pick a favourite.
 4. **Quotes for numbers.** Every numeric fact needs a `quote`: a short excerpt from the source containing the number.
-5. **Agents never approve data.** Only the maintainer applies the `data:approved` label. An agent must never add,
-   remove or ask a tool to apply that label, and must never set `review.status` to `"approved"` unless the
-   maintainer explicitly asked for it in the issue or PR.
+5. **Only the independent checker verifies data.** A data PR merges itself once a `check-sources` agent that did not
+   write it has verified every citation and marked that exact commit with a `Sources-Verified:` trailer. No other agent
+   may add that trailer, and an agent must never set `review.status` to `"approved"` unless the maintainer explicitly
+   asked for it in the issue or PR.
 6. **No copied prose.** Paraphrase. Short quotes in `cite.quote` only. Wikipedia text is CC BY-SA and copyrighted books are copyrighted.
 7. **Neutral, factual tone.** No glorification, no editorialising. Atrocities and civilian losses are recorded with the same care as battles.
 
@@ -47,8 +48,8 @@ HTTP 429 wait and retry a few times instead of switching to memory.
   `approximate` for hand placement from a described location, and `representative` for a single point standing in for an area.
 - Coordinates are GeoJSON `[longitude, latitude]`. Normandy longitudes are around -1.5 to 0.5 and latitudes around 48.5 to 49.7.
 - `review.status`: `unreviewed` (imported or drafted) → `agent-checked` (an independent `check-sources` agent
-  verified every cite) → `approved` (the maintainer personally verified it). Every data change merged to `main` has
-  also passed the maintainer's `data:approved` gate. That gate is permission to publish at the stated status.
+  verified every cite) → `approved` (the maintainer personally verified it). Data reaches `main` only through the
+  data-gate (source-verified head commit), and the app shows each record's status to readers.
 - `npm run data:import-wikidata` seeds coarse records and never overwrites existing files.
 - **Images** (`images` on an event, optional). Wikimedia Commons only (`src` on `upload.wikimedia.org`, `filePage` on `commons.wikimedia.org`).
   Allowed licences: Public domain, CC0, CC BY 4.0, CC BY-SA 4.0, CC BY 3.0, CC BY-SA 3.0, CC BY-SA 2.0. Never use fair-use or
@@ -73,10 +74,12 @@ HTTP 429 wait and retry a few times instead of switching to memory.
 - Labels: `agent:ready`, `agent:in-progress`, `needs-human`, `review:passed`, `data`, `feature`, `bug`, `correction`, `infra`, `epic`.
 - `needs-human` is the maintainer's to-do list. Add it to anything only they can move forward (a decision, a data PR
   verified by check-sources, a PR touching protected paths). Don't add it to anything that agents can still progress.
-- Data PRs flow: `research-event` opens it → it starts `check-sources` → the checker adds `needs-human` → maintainer
-  applies `data:approved` and merges.
-- Merging: code PRs merge automatically once CI is green and `review:passed` is set (`.github/workflows/automerge.yml`).
-  PRs touching `data/`, `schema/`, `.github/`, `infra/`, `.claude/`, `CLAUDE.md` or `package-lock.json` always wait for the maintainer.
+- Data PRs flow: `research-event` opens it → it starts `check-sources` → the checker fixes or removes what the sources
+  don't support and, if everything left is supported, ends with a `Sources-Verified:` commit → the data-gate passes →
+  automerge merges. A judgement call it can't make → `needs-human` with one specific question.
+- Merging (`.github/workflows/automerge.yml`): once CI is green, code changes need `review:passed` and data changes need
+  the data-gate. PRs touching `schema/`, `.github/`, `infra/`, `.claude/`, `CLAUDE.md` or `package-lock.json`, or labelled
+  `needs-human`, always wait for the maintainer.
 - Azure resources are created only from `infra/**/*.bicep`. Never use the portal, and never create resources from CLI commands.
 - **Models per role.** Whoever starts a worker session sets its model (the session tool's `model` field):
 
