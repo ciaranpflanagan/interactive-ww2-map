@@ -98,7 +98,7 @@ export default function MapView({ initialView, onViewChange, theme, basemap, eve
   const onViewRef = useRef(onViewChange);
   onViewRef.current = onViewChange;
   // A deep link that sets the view wins over the fly-to of the event it names (first selection only).
-  const skipFly = useRef(initialView?.lat !== undefined || initialView?.z !== undefined);
+  const skipFly = useRef(!!initialView?.event && (initialView.lat !== undefined || initialView.z !== undefined));
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
   const basemapRef = useRef(basemap);
