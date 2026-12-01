@@ -230,5 +230,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Preinvasion_bombing_of_Pointe_du_Hoc.jpg",
+      "alt": "Black-and-white aerial photograph of six twin-engined bombers flying in formation over small fields, with a plume of bomb smoke rising at a cliff-edged headland on the coast.",
+      "caption": "A-20 Havoc bombers of the 416th Bomb Group, 9th Air Force, striking the German gun positions at Pointe du Hoc in a pre-invasion raid, 25 April 1944.",
+      "credit": "U.S. Army Air Forces",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Preinvasion_bombing_of_Pointe_du_Hoc.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Preinvasion bombing of Pointe du Hoc.jpg (description)",
+          "quote": "strike the German gun positions at Pointe du Hoc, France, 25 April 1944"
+        }
+      ]
+    }
   ]
 }
