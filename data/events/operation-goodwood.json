@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (official histories unreachable; upgrade later). Dates 18–20 July from the lead and infobox. Parent battle-for-caen: lead says Goodwood was 'part of the larger battle for Caen'. Geometry is a two-point approximate line from Cagny to Bourguébus, joining two places the plan/narrative names on the advance towards Bourguébus Ridge; coordinates are Wikipedia article coordinates for those villages (Cagny, Calvados 49.1461,-0.2569; Bourguébus 49.1222,-0.2964). It does not show the start in the Orne bridgehead or the flank attacks, and is not drawn from a cited map. Not included: German casualty figures (the infobox figure is sourced to a book not read here); casualty claims are disputed ranges."
   },
   "time": {
     "start": "1944-07-18",
@@ -18,32 +18,227 @@
     "precision": "day",
     "cite": [
       {
+        "source": "wikipedia",
+        "locator": "Operation Goodwood (revision 1386663376) § lead",
+        "quote": "took place between 18 and 20 July 1944"
+      },
+      {
         "source": "wikidata",
         "locator": "Q2427503 P580 / P582"
       }
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "LineString",
     "coordinates": [
-      -0.2675,
-      49.1817
+      [
+        -0.2569,
+        49.1461
+      ],
+      [
+        -0.2964,
+        49.1222
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2427503 P625"
+        "source": "wikipedia",
+        "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
+        "quote": "to capture Cagny and Vimont"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Goodwood (revision 1386663376) § Battle § 18 July",
+        "quote": "By 11:15, the British had reached the ridge and the villages of Bras and Bourguébus"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Cagny, Calvados (revision 1381810908) § coordinates"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Bourguébus (revision 1381804805) § coordinates"
       }
     ]
   },
   "summary": {
-    "text": "1944 World War II Allied military operation.",
+    "text": "British offensive of 18–20 July 1944 by Second Army's VIII Corps with three armoured divisions (11th Armoured, Guards Armoured, 7th Armoured), attacking south from the Orne bridgehead towards Bourguébus Ridge. After a morning raid by 1,056 heavy bombers, the armoured divisions broke through the outer German defences and advanced about 7 miles but were stopped short of the ridge. Montgomery's orders of 15 July had reduced the aim from a deep break-out to a limited attack to wear down German armour. I Corps attacked on the eastern flank and the II Canadian Corps simultaneously launched Operation Atlantic on the west.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2427503 description"
+        "source": "wikipedia",
+        "locator": "Operation Goodwood (revision 1386663376) § lead",
+        "quote": "the armoured divisions had broken through the outer German defences and advanced 7 mi"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
+        "quote": "from a \"deep break-out\" to a \"limited attack\""
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Goodwood (revision 1386663376) § Battle § 18 July",
+        "quote": "1,056 Halifax and Lancaster heavy bombers"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "British casualties (I and VIII Corps)",
+      "value": "3,474–4,011",
+      "low": 3474,
+      "high": 4011,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Aftermath § Casualties",
+          "quote": "quoted the 21st Army Group war diary of casualties in I and VIII Corps of 3,474 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Aftermath § Casualties",
+          "quote": "Second Army had lost 4,011 men"
+        }
+      ]
+    },
+    {
+      "label": "British tanks lost",
+      "value": "218–500",
+      "low": 218,
+      "high": 500,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Aftermath § Casualties",
+          "quote": "with the loss ranging from 218 to 500"
+        }
+      ]
+    },
+    {
+      "label": "Commander (British Second Army)",
+      "value": "Miles Dempsey",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
+          "quote": "ordering Dempsey to change the plan"
+        }
+      ]
+    },
+    {
+      "label": "Commander (German Panzer Group West)",
+      "value": "Heinrich Eberbach",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Battle § 18 July",
+          "quote": "General Eberbach ordered a counter-attack"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "British VIII Corps",
+      "side": "allied",
+      "role": "Main attack from the Orne bridgehead",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
+          "quote": "VIII Corps, with three armoured divisions, would attack southwards out of the Orne bridgehead"
+        }
+      ]
+    },
+    {
+      "name": "11th Armoured Division",
+      "side": "allied",
+      "role": "Led the advance towards Bourguébus Ridge",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
+          "quote": "The 11th Armoured Division was to lead the advance"
+        }
+      ]
+    },
+    {
+      "name": "Guards Armoured Division",
+      "side": "allied",
+      "role": "Followed the 11th; to capture Cagny and Vimont",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
+          "quote": "The Guards Armoured Division, advancing behind the 11th Armoured Division, was to capture Cagny and Vimont"
+        }
+      ]
+    },
+    {
+      "name": "7th Armoured Division",
+      "side": "allied",
+      "role": "Started last; to move south beyond the Garcelles-Secqueville ridge",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
+          "quote": "Starting last, the 7th Armoured Division was to move south beyond the Garcelles-Secqueville ridge"
+        }
+      ]
+    },
+    {
+      "name": "British 3rd Infantry Division",
+      "side": "allied",
+      "role": "Secured the eastern flank",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
+          "quote": "to secure the eastern flank"
+        }
+      ]
+    },
+    {
+      "name": "16th Luftwaffe Field Division",
+      "side": "axis",
+      "role": "First-line defence",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
+          "quote": "resistance from the 16th Luftwaffe Field Division"
+        }
+      ]
+    },
+    {
+      "name": "21st Panzer Division",
+      "side": "axis",
+      "role": "Battle groups near Route nationale 13",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
+          "quote": "Battle groups of the 21st Panzer Division"
+        }
+      ]
+    },
+    {
+      "name": "1st SS Panzer Division Leibstandarte SS Adolf Hitler",
+      "side": "axis",
+      "role": "Counter-attacked across Bourguébus Ridge",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Battle § 18 July",
+          "quote": "The 1st SS Panzer Division was to attack across the ridge"
+        }
+      ]
+    }
+  ]
 }

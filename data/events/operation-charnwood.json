@@ -10,13 +10,18 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (official histories unreachable: Stacey, Ellis and CMH could not be fetched; upgrade cites later). Dates 8–9 July from the article lead; the Battle for Caen article's section heading says 8–11 July, a difference not resolved here. Parent battle-for-caen: the article lead says Charnwood took place 'during the Battle for Caen'. Geometry unchanged (Wikidata representative point, northern Caen); no cited map of the assault front was found, so no line/area drawn."
   },
   "time": {
     "start": "1944-07-08",
     "end": "1944-07-09",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Charnwood (revision 1384212105) § lead",
+        "quote": "Operation Charnwood was an Anglo-Canadian offensive that took place from 8 to 9 July 1944"
+      },
       {
         "source": "wikidata",
         "locator": "Q579936 P580 / P582"
@@ -34,16 +39,159 @@
       {
         "source": "wikidata",
         "locator": "Q579936 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Charnwood (revision 1384212105) § infobox (location)",
+        "quote": "Northern"
       }
     ]
   },
   "summary": {
-    "text": "1944 Second World War Anglo-Canadian offensive.",
+    "text": "Anglo-Canadian offensive of 8–9 July 1944 to clear Caen of its defenders up to the Orne. It followed a heavy-bomber raid on the city on the night of 7 July. On 8 July three infantry divisions of British I Corps, supported by three armoured brigades, attacked from the north and north-west against the 12th SS Panzer Division and the 16th Luftwaffe Field Division. On 9 July Carpiquet airfield was taken and by 18:00 the northern half of Caen was under Allied control; the remaining bridges were blocked or defended and I Corps ended the operation. The raid destroyed much of the Old City.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q579936 description"
+        "source": "wikipedia",
+        "locator": "Operation Charnwood (revision 1384212105) § lead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Charnwood (revision 1384212105) § Battle § 9 July",
+        "quote": "by 18:00 the northern half of Caen was firmly under Allied control"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Charnwood (revision 1384212105) § Prelude § Allies",
+        "quote": "Crocker's 115,000-strong I Corps was assigned the task"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Allied casualties",
+      "value": "3,817",
+      "low": 3817,
+      "high": 3817,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Charnwood (revision 1384212105) § infobox (casualties)",
+          "quote": "3,817 casualties"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "Over 2,000",
+      "low": 2000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Charnwood (revision 1384212105) § infobox (casualties)",
+          "quote": "Over 2,000 casualties"
+        }
+      ]
+    },
+    {
+      "label": "French civilians killed in the 7 July bombing",
+      "value": "300–400",
+      "low": 300,
+      "high": 400,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Charnwood (revision 1384212105) § Aftermath § Bombing",
+          "quote": "It was later found that 300–400 civilians were killed in the raid."
+        }
+      ]
+    },
+    {
+      "label": "Commander (British Second Army)",
+      "value": "Miles Dempsey",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Charnwood (revision 1384212105) § Prelude § Air attack, 7 July",
+          "quote": "General Miles Dempsey, in command of the British Second Army"
+        }
+      ]
+    },
+    {
+      "label": "Commander (British I Corps)",
+      "value": "John Crocker",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Charnwood (revision 1384212105) § Prelude § Allies",
+          "quote": "Crocker's 115,000-strong I Corps"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "British 3rd Infantry Division",
+      "side": "allied",
+      "role": "Attacked from the north-east",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Charnwood (revision 1384212105) § Prelude § Allies",
+          "quote": "The 3rd Infantry Division would attack on a one brigade front from the north-east"
+        }
+      ]
+    },
+    {
+      "name": "British 59th (Staffordshire) Infantry Division",
+      "side": "allied",
+      "role": "Attacked from the north",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Charnwood (revision 1384212105) § Prelude § Allies",
+          "quote": "the 59th (Staffordshire) Infantry Division would attack on a two brigade front from the north"
+        }
+      ]
+    },
+    {
+      "name": "3rd Canadian Infantry Division",
+      "side": "allied",
+      "role": "Attacked from the north-west",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Charnwood (revision 1384212105) § Prelude § Allies",
+          "quote": "the 3rd Canadian Infantry Division would attack on a one brigade front from the northwest"
+        }
+      ]
+    },
+    {
+      "name": "12th SS Panzer Division Hitlerjugend (Kurt Meyer)",
+      "side": "axis",
+      "role": "Defence of Caen's northern approaches",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Charnwood (revision 1384212105) § Prelude § Germans",
+          "quote": "The 12th SS Panzer Division, commanded by Kurt Meyer"
+        }
+      ]
+    },
+    {
+      "name": "16th Luftwaffe Field Division",
+      "side": "axis",
+      "role": "Held villages north of Caen",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Charnwood (revision 1384212105) § Prelude § Germans",
+          "quote": "Caen's defence fell to two divisions"
+        }
+      ]
+    }
+  ]
 }
