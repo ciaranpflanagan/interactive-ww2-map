@@ -1,0 +1,220 @@
+{
+  "id": "battle-of-sainte-mere-eglise",
+  "name": "Capture of Sainte-Mère-Église",
+  "kind": "battle",
+  "parent": "mission-boston",
+  "zoom": {
+    "min": 11
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #15. English Wikipedia only (Mission Boston rev. 1381301049; Sainte-Mère-Église rev. 1382019853; American airborne landings in Normandy rev. 1381407932); the official histories could not be read. Wikipedia has no standalone article for the battle, so no wikipedia/wikidata field is set (Q28464386 is the commune). Conflicts left open: (1) time of capture: Mission Boston and the parent article say 'by 04:30'; the Sainte-Mère-Église article says a force under Lt Col Edward C. Krause took the town 'at 5 a.m.'; both are cited and the fact is flagged disputed. (2) Units: the commune article says 'mixed units' of the 82nd and 101st took the town, while Mission Boston and the parent article credit the 3rd Battalion, 505th PIR; the 505th is used. (3) Landing time: commune article says the early landings were 'at about 1:40 a.m.', Mission Boston says the drop began at 01:51; neither is used as a start time, the event time is day precision. (4) The commune article says Sainte-Mère-Église was 'held by the lightly armed troops until reinforced by tanks from nearby Utah Beach in the afternoon of 7 June'; used for the end date. (5) Left out: the John Steele story's details beyond what the commune article states, the dummy paratrooper on the church (a present-day feature; the church has no coordinate read this session), the memorial and other museums. Geometry: the Wikipedia commune coordinate (centre of the town)."
+  },
+  "time": {
+    "start": "1944-06-06",
+    "end": "1944-06-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Mère-Église § History › D-Day battle (revision 1382019853)",
+        "quote": "In the early morning of 6 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Mère-Église § History › D-Day battle (revision 1382019853)",
+        "quote": "The lightly armed troops held the town until reinforced by tanks from nearby Utah Beach in the afternoon of 7 June."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -1.3181,
+      49.4089
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Mère-Église § infobox, coordinates (49.4089, -1.3181) (revision 1382019853)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The town of Sainte-Mère-Église stood on the main road across the central Cotentin that the Germans would have used to counterattack the Utah and Omaha landings. Paratroopers of the 82nd Airborne Division's 505th Parachute Infantry Regiment, dropped nearby in the early hours of 6 June, took the town in the early morning against little opposition from German artillerymen and set up roadblocks. A platoon of the 2nd Battalion held the northern approach at Neuville-au-Plain for eight hours while the rest of the 505th fought off an infantry and armour attack from the south at mid-morning. Some paratroopers came down in the town itself, among them John Steele, whose parachute caught on the church. Tanks from Utah Beach reached the town on 7 June.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Mère-Église § History › D-Day battle (revision 1382019853)",
+        "quote": "The town played a significant part in the World War II Normandy landings because of its position in the middle of route N13"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § Parachute assault › Sainte Mère Eglise (revision 1381301049)",
+        "quote": "The 3rd Battalion captured Sainte Mère Eglise by 04:30 after small firefights."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "American airborne landings in Normandy § Combat jumps › Second wave: Mission Boston (revision 1381407932)",
+        "quote": "against \"negligible opposition\" from German artillerymen"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § Parachute assault › Sainte Mère Eglise (revision 1381301049)",
+        "quote": "The platoon delayed two companies of the 1058th Grenadier Regiment at Neuville-au-Plain for eight hours"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § Parachute assault › Sainte Mère Eglise (revision 1381301049)",
+        "quote": "under heavy attack from the south by infantry and armor at mid-morning"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Mère-Église § History › D-Day battle (revision 1382019853)",
+        "quote": "whose parachute got caught on the tower roof and spire of the town church"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "US 505th Parachute Infantry Regiment (82nd Airborne Division)",
+      "side": "allied",
+      "role": "3rd Battalion took the town; 2nd Battalion blocked the north and reinforced",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Sainte Mère Eglise (revision 1381301049)",
+          "quote": "Timely assembly enabled the 505th PIR to accomplish two of its missions on schedule."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Sainte Mère Eglise (revision 1381301049)",
+          "quote": "The 3rd Battalion captured Sainte Mère Eglise by 04:30"
+        }
+      ]
+    },
+    {
+      "name": "Lt Col Edward C. Krause (505th PIR)",
+      "side": "allied",
+      "role": "Led the force that took the town, per the commune article",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sainte-Mère-Église § History › D-Day battle (revision 1382019853)",
+          "quote": "a force led by Lieutenant Colonel Edward C. Krause of the 505th PIR took the town with little resistance"
+        }
+      ]
+    },
+    {
+      "name": "US 70th Tank Battalion (from Utah Beach)",
+      "side": "allied",
+      "role": "Tanks reached the town in the afternoon of 7 June",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sainte-Mère-Église § History › D-Day battle (revision 1382019853)",
+          "quote": "reinforced by tanks from nearby Utah Beach in the afternoon of 7 June"
+        }
+      ]
+    },
+    {
+      "name": "German garrison (artillerymen) and 1058th Grenadier Regiment",
+      "side": "axis",
+      "role": "Defended the town; counterattacked from the south and at Neuville-au-Plain",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "American airborne landings in Normandy § Combat jumps › Second wave: Mission Boston (revision 1381407932)",
+          "quote": "negligible opposition\" from German artillerymen"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Sainte Mère Eglise (revision 1381301049)",
+          "quote": "two companies of the 1058th Grenadier Regiment"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "Time the town was taken",
+      "value": "by 04:30 (Mission Boston) or at 5 a.m. (commune article)",
+      "side": "US",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Sainte Mère Eglise (revision 1381301049)",
+          "quote": "The 3rd Battalion captured Sainte Mère Eglise by 04:30"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sainte-Mère-Église § History › D-Day battle (revision 1382019853)",
+          "quote": "At 5 a.m., a force led by Lieutenant Colonel Edward C. Krause of the 505th PIR took the town"
+        }
+      ]
+    },
+    {
+      "label": "Germans captured and killed in the 3rd Battalion's attack",
+      "value": "30 captured, 11 killed",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sainte-Mère-Église § History › D-Day battle (revision 1382019853)",
+          "quote": "capturing 30 Germans and killing 11"
+        }
+      ]
+    },
+    {
+      "label": "Time held at Neuville-au-Plain by one platoon",
+      "value": "8 hours",
+      "low": 8,
+      "high": 8,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Sainte Mère Eglise (revision 1381301049)",
+          "quote": "for eight hours"
+        }
+      ]
+    },
+    {
+      "label": "Time paratrooper John Steele hung from the church",
+      "value": "2 hours",
+      "low": 2,
+      "high": 2,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Sainte-Mère-Église § History › D-Day battle (revision 1382019853)",
+          "quote": "He hung there for two hours"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Airborne Museum (Musée Airborne)",
+      "kind": "museum",
+      "coordinates": [
+        -1.315,
+        49.40833333
+      ],
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q3329035 P625"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sainte-Mère-Église § Sights (revision 1382019853)",
+          "quote": "many small museums (such as the Airborne Museum)"
+        }
+      ]
+    }
+  ]
+}

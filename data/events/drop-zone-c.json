@@ -1,0 +1,114 @@
+{
+  "id": "drop-zone-c",
+  "name": "Drop Zone C (101st Airborne, 506th PIR)",
+  "kind": "airborne",
+  "parent": "mission-albany",
+  "zoom": {
+    "min": 11
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #15. English Wikipedia only (Mission Albany rev. 1372483415). Geometry: a single point placed by hand 1.6 km (one mile) due west of the Sainte-Marie-du-Mont commune coordinate (49.3792, -1.225), from the sentence 'one mile west of Sainte Marie-du-Mont'; not taken from a map, so it stands for the area and its true position and extent are unknown. Times from Mission Albany's air movement table (pathfinders 00:25 and 00:27; 1st Bn 506th 01:14; 2nd Bn 506th and 3rd Bn 501st with division headquarters 01:20). The article says 2/3 of the 1st Battalion's sticks landed on or within a mile of the zone and that the 2nd Battalion came down mostly too far west; the 3rd Battalion 501st was 'partly scattered'. Drop zones A and D are left out: only relative placement is readable."
+  },
+  "time": {
+    "start": "1944-06-06T01:14",
+    "end": "1944-06-06T01:20",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § Air movement table - mission Albany (revision 1372483415)"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -1.247,
+      49.3792
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § D-Day assault › Drop Zone C (revision 1372483415)",
+        "quote": "west of Sainte Marie-du-Mont"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Marie-du-Mont, Manche § infobox coordinates (49.3792, -1.225), (revision 1381911908)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The drop zone of the 506th Parachute Infantry Regiment, about a mile west of Sainte-Marie-du-Mont. The second wave of the 101st Airborne's drop was dispersed by cloud and then met intense anti-aircraft fire; three of its 81 C-47s were lost before or during the jump. The 1st Battalion of the 506th still dropped accurately, and the 101st's commander, Maj. Gen. Maxwell Taylor, landed on the zone from the lead aircraft of the 435th Troop Carrier Group.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § D-Day assault › Drop Zone C (revision 1372483415)",
+        "quote": "west of Sainte Marie-du-Mont"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § D-Day assault › Drop Zone C (revision 1372483415)",
+        "quote": "Three of the 81 C-47s were lost before or during the jump."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § D-Day assault › Drop Zone C (revision 1372483415)",
+        "quote": "was dropped accurately on DZ C"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § D-Day assault › Drop Zone C (revision 1372483415)",
+        "quote": "jumping from the lead aircraft of the 435th, landed on the DZ"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "US 506th Parachute Infantry Regiment (101st Airborne Division)",
+      "side": "allied",
+      "role": "Dropped here in three serials; Col. Robert Sink landed on or within a mile of the zone",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § D-Day assault › Drop Zone C (revision 1372483415)",
+          "quote": "assigned to drop the 506th PIR on Drop Zone C"
+        }
+      ]
+    },
+    {
+      "name": "3rd Battalion, 501st PIR and 101st Airborne Division headquarters (Maj. Gen. Maxwell D. Taylor)",
+      "side": "allied",
+      "role": "Also assigned to DZ C",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § Air movement table - mission Albany (revision 1372483415)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § D-Day assault › Drop Zone C (revision 1372483415)",
+          "quote": "was also assigned to jump onto DZ C"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "C-47s lost before or during the jump (of 81)",
+      "value": "3",
+      "low": 3,
+      "high": 3,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § D-Day assault › Drop Zone C (revision 1372483415)",
+          "quote": "Three of the 81 C-47s were lost before or during the jump."
+        }
+      ]
+    }
+  ]
+}

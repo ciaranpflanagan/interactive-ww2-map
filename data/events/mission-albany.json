@@ -1,0 +1,212 @@
+{
+  "id": "mission-albany",
+  "name": "Mission Albany (101st Airborne parachute drop)",
+  "kind": "airborne",
+  "parent": "american-airborne-landings-in-normandy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mission_Albany",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #15. English Wikipedia only (Mission Albany rev. 1372483415; American airborne landings in Normandy rev. 1381407932); official histories unreadable (see parent record). Times are British Double Summer Time, as the article states. Geometry: Sainte-Marie-du-Mont (Wikipedia infobox coordinate for the commune) stands in for the 101st's area; the article places the drop zones east and south of Sainte-Mère-Église and, in the parent article, northeast of Carentan. Aircraft count: the article's lead says 443 C-47s and its Mission description says 432; the article's own air movement table sums to 432 for the ten main serials and 443 once the 11 pathfinder aircraft are added, which would reconcile the two, but the article does not say so, so the figure is recorded as a disputed range. The Albany casualty breakdown (338 wounded) disagrees with the parent article (557 wounded); see the parent record. Drop zones A and D are not given their own records: the only readable locator is relative (A northernmost, D southernmost, both east and south of Sainte-Mère-Église), which is not enough to place a point honestly. Time: first jump 00:48, last serial over the zone 01:40 per the article's air movement table and text."
+  },
+  "time": {
+    "start": "1944-06-06T00:48",
+    "end": "1944-06-06T01:40",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § D-Day assault › Drop Zone A (revision 1372483415)",
+        "quote": "jumped between 00:48 and 01:40 British Double Summer Time on June 6"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § Air movement table - mission Albany (revision 1372483415)"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -1.225,
+      49.3792
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § Mission description (revision 1372483415)",
+        "quote": "The drop zones of the 101st Airborne Division were east and south of Sainte-Mère-Église and lettered A, C and D from north to south."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Marie-du-Mont, Manche § infobox coordinates (49.3792, -1.225), (revision 1381911908)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The night parachute drop of the US 101st Airborne Division on the Cotentin Peninsula behind Utah Beach, the first of the two American parachute missions. 6,928 paratroopers of the 501st, 502nd and 506th Parachute Infantry Regiments jumped from C-47 transports in ten serials. Their tasks were to take the four causeway exits behind the beach, destroy a coastal battery at Saint-Martin-de-Varreville, and secure the Douve valley and the crossings at Carentan. Bad weather and flak scattered the drop over about twice the planned area; the division took most of its objectives on D-Day but needed four days to consolidate.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § lead (revision 1372483415)",
+        "quote": "6,928 paratroopers jumped from 443 C-47 Skytrain troop-carrier planes into the southeast corner of France's Cotentin Peninsula"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § Overview (revision 1372483415)",
+        "quote": "secure the four causeway exits behind Utah Beach"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § lead (revision 1372483415)",
+        "quote": "scattered by bad weather and German ground fire over an area twice as large"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § lead (revision 1372483415)",
+        "quote": "The division took most of its objectives on D-Day, but required four days to consolidate its scattered units"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "US 101st Airborne Division (Maj. Gen. Maxwell D. Taylor)",
+      "side": "allied",
+      "role": "Parachute assault",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § infobox, units and commander (revision 1372483415)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § lead (revision 1372483415)",
+          "quote": "a parachute combat assault at night by the U.S. 101st Airborne Division"
+        }
+      ]
+    },
+    {
+      "name": "US 501st, 502nd and 506th Parachute Infantry Regiments",
+      "side": "allied",
+      "role": "Dropped on zones D (501st), A (502nd) and C (506th)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § Air movement table - mission Albany (revision 1372483415)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § Mission description (revision 1372483415)",
+          "quote": "Each mission consisted of three regiment-sized air landings."
+        }
+      ]
+    },
+    {
+      "name": "US 1st Pathfinder Provisional Group",
+      "side": "allied",
+      "role": "Marked zones A, C and D from about 00:20",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § Mission description (revision 1372483415)",
+          "quote": "three teams of pathfinders jumped into each drop zones set up navigation aids"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § Air movement table - mission Albany (revision 1372483415)"
+        }
+      ]
+    },
+    {
+      "name": "German 919th Grenadier Regiment, 3rd Battalion 1058th Grenadier Regiment, and 6th Parachute Regiment",
+      "side": "axis",
+      "role": "Defenders behind Utah Beach, near Saint-Côme-du-Mont, and sent to Carentan during D-Day",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § Overview (revision 1372483415)",
+          "quote": "the 919th Grenadier Regiment (709th Infantry Division) behind Utah Beach"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "Paratroopers dropped",
+      "value": "6,928",
+      "low": 6928,
+      "high": 6928,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § lead (revision 1372483415)",
+          "quote": "6,928 paratroopers jumped from 443 C-47 Skytrain troop-carrier planes"
+        }
+      ]
+    },
+    {
+      "label": "C-47 aircraft",
+      "value": "432–443",
+      "low": 432,
+      "high": 443,
+      "disputed": true,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § lead (revision 1372483415)",
+          "quote": "jumped from 443 C-47 Skytrain troop-carrier planes"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § Mission description (revision 1372483415)",
+          "quote": "the mission involved a total of 432 aircraft in ten serials"
+        }
+      ]
+    },
+    {
+      "label": "Planned drop area versus actual",
+      "value": "about 15 sq mi planned, scattered over twice as large an area",
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § lead (revision 1372483415)",
+          "quote": "The troops were meant to land in an area of roughly"
+        }
+      ]
+    },
+    {
+      "label": "Casualties, D-Day (101st Airborne Division)",
+      "value": "1,240",
+      "low": 1240,
+      "high": 1240,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § Casualties (revision 1372483415)",
+          "quote": "D-Day casualties for the 101st Airborne Division were calculated in August 1944 as 1,240"
+        }
+      ]
+    },
+    {
+      "label": "Casualties through 30 June (VII Corps report)",
+      "value": "4,670 (546 killed, 2,217 wounded, 1,907 missing)",
+      "low": 4670,
+      "high": 4670,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § Casualties (revision 1372483415)",
+          "quote": "Casualties through June 30 were reported by VII Corps as 4,670: 546 killed, 2217 wounded, and 1,907 missing."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "drop-zone-o",
+  "name": "Drop Zone O (82nd Airborne, 505th PIR)",
+  "kind": "airborne",
+  "parent": "mission-boston",
+  "zoom": {
+    "min": 11
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #15. English Wikipedia only (Mission Boston rev. 1381301049; American airborne landings in Normandy rev. 1381407932). Geometry: a single point placed by hand about 1.3 km northwest of the Sainte-Mère-Église commune coordinate (49.4089, -1.3181), from the sentence 'just northwest of Sainte Mère Église'; the parent article says only that O lay west of the town. It is not taken from a map, so it stands for the area and its true position and extent are unknown; the actual drop was scattered (see facts). Times are from Mission Boston's air movement table: pathfinders 01:21, 2nd Bn 505th 01:51, 3rd Bn 01:57, 1st Bn 02:03."
+  },
+  "time": {
+    "start": "1944-06-06T01:51",
+    "end": "1944-06-06T02:03",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § Air movement table (revision 1381301049)"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -1.3315,
+      49.4165
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § Mission description (revision 1381301049)",
+        "quote": "Drop Zone O was east of it, just northwest of Sainte Mère Église."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Mère-Église § infobox, coordinates (49.4089, -1.3181) (revision 1382019853)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The drop zone of the 505th Parachute Infantry Regiment, east of the Merderet and just northwest of Sainte-Mère-Église. Pathfinders switched on their Eureka beacons and marker lights as the first serial approached, and the 505th made the most accurate drop of the night: about half the regiment landed on or within a mile of the zone and three-quarters within two miles.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § Mission description (revision 1381301049)",
+        "quote": "Drop Zone O was east of it, just northwest of Sainte Mère Église."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § Parachute assault › Missed drop zones (revision 1381301049)",
+        "quote": "Pathfinders on DZ O turned on their Eureka beacons as the first 82nd Airborne Division serial crossed the initial point"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Boston § Parachute assault › Missed drop zones (revision 1381301049)",
+        "quote": "half the regiment dropping on or within a mile of its DZ, and 75% within two miles"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "US 505th Parachute Infantry Regiment (82nd Airborne Division)",
+      "side": "allied",
+      "role": "Dropped here in three serials",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Missed drop zones (revision 1381301049)",
+          "quote": "The 505th PIR, assigned to jump on Drop Zone O"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "Share of the 505th landing on or within a mile of the zone",
+      "value": "about half (75% within two miles)",
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Missed drop zones (revision 1381301049)",
+          "quote": "half the regiment dropping on or within a mile of its DZ, and 75% within two miles"
+        }
+      ]
+    }
+  ]
+}

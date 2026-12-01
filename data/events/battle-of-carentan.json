@@ -10,13 +10,23 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Revised for issue #15 (dates and summary only). Source: English Wikipedia Battle of Carentan rev. 1386096400 and Mission Albany rev. 1372483415; the official histories they cite (Harrison, Cross-Channel Attack ch. 9; Ruppenthal, Utah Beach to Cherbourg) were not read. The end date 14 June is the article's; its text says the town was entered on the morning of 12 June and the 13 June counterattack is the Battle of Bloody Gulch. Geometry unchanged: the Wikidata point (49.30500, -1.24944), about 400 m from the article's infobox coordinate for the town (49°18'18\"N 1°14'58\"W); representative of the town. Casualty and strength figures in the infobox are not recorded: they are unsourced in the article."
   },
   "time": {
     "start": "1944-06-10",
     "end": "1944-06-14",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Carentan § lead (revision 1386096400)",
+        "quote": "The battle took place from 10 to 14 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § Carentan (revision 1372483415)",
+        "quote": "Carentan was captured the morning of June 12."
+      },
       {
         "source": "wikidata",
         "locator": "Q576774 P580 / P582"
@@ -38,11 +48,27 @@
     ]
   },
   "summary": {
-    "text": "1944 battle in France during World War II.",
+    "text": "A battle between airborne troops of the US 101st Airborne Division and German parachute and infantry units for the town of Carentan, on the approaches to and within the town, 10–14 June 1944. Its aim was to join the Utah and Omaha beachheads and set up a continuous defensive line. The 101st attacked from the east and across the causeway from the north from the early hours of 10 June, the German 6th Parachute Regiment withdrew on the night of 11–12 June, and the town was taken on the morning of 12 June. The Germans counterattacked on 13 June (see the Battle of Bloody Gulch).",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q576774 description"
+        "source": "wikipedia",
+        "locator": "Battle of Carentan § lead (revision 1386096400)",
+        "quote": "The objective of the attacking American forces was consolidation of the U.S. beachheads (Utah Beach and Omaha Beach)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § Carentan (revision 1372483415)",
+        "quote": "The attack jumped off shortly after 01:00 of June 10"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § Carentan (revision 1372483415)",
+        "quote": "FJR6 withdrew on the night of June 11–12"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § Carentan (revision 1372483415)",
+        "quote": "Carentan was captured the morning of June 12."
       }
     ]
   }

@@ -1,0 +1,228 @@
+{
+  "id": "american-airborne-landings-in-normandy",
+  "name": "American airborne landings in Normandy",
+  "kind": "airborne",
+  "parent": "d-day-landings",
+  "wikipedia": "https://en.wikipedia.org/wiki/American_airborne_landings_in_Normandy",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #15. Sources: English Wikipedia at pinned revisions only (American airborne landings in Normandy, Mission Albany, Mission Boston, Sainte-Mère-Église, Battle of Graignes, Battle of Carentan, Battle of Bloody Gulch, Brécourt Manor assault), fetched through the MediaWiki API in this session. The official histories the articles rely on (Harrison, Cross-Channel Attack; Ruppenthal, Utah Beach to Cherbourg; Warren, USAF Historical Study 97) could not be read: history.army.mil answers HTTP 403, and no copy of them was fetched, so every figure is verified only as far as Wikipedia, and locators name the work Wikipedia cites so the claims can be upgraded. Wikipedia has no wikidata id read for this article, so no wikidata field is set. Geometry is a single representative point at Sainte-Mère-Église (Wikipedia infobox coordinate), the town at the centre of the 82nd Airborne objectives; the operation covered the whole southern Cotentin behind Utah, so no area is drawn. Open questions: (1) the article gives D-Day casualties as 1,240 (101st) and 1,259 (82nd) and the Mission Albany article breaks the 1,240 down as 182 killed, 338 wounded, 501 missing, which does not add up (the parent article has 557 wounded, which does; 182+557+501 = 1,240); the 557 is used. (2) Casualties 'through June 30' (4,670 and 4,480) count men still missing on that date, so they are a different measure from the D-Day totals and are recorded as separate facts, not as a range. (3) Parent article infobox gives different campaign totals; not used."
+  },
+  "time": {
+    "start": "1944-06-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "American airborne landings in Normandy § lead (revision 1381407932)",
+        "quote": "about 13,100 American paratroopers from the 82nd and 101st Airborne Divisions"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "American airborne landings in Normandy § infobox, date (revision 1381407932)"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -1.3181,
+      49.4089
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Mère-Église § infobox, coordinates (49.4089, -1.3181) (revision 1382019853)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The airborne part of the American assault on the night of 5–6 June 1944. About 13,100 paratroopers of the 82nd and 101st Airborne Divisions, followed by about 3,900 glider infantrymen, were dropped behind Utah Beach in two parachute missions (Albany for the 101st, Boston for the 82nd) and six glider missions. Their tasks were to block the approaches to the Utah landings, capture the causeway exits off the beach and secure crossings over the Douve at Carentan. Bad weather, ground fog and German anti-aircraft fire scattered many units far from their drop zones, and the divisions needed about three days to secure their objectives.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "American airborne landings in Normandy § lead (revision 1381407932)",
+        "quote": "about 13,100 American paratroopers from the 82nd and 101st Airborne Divisions"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "American airborne landings in Normandy § lead (revision 1381407932)",
+        "quote": "then 3,937 glider infantrymen, were dropped in Normandy via two parachute and six glider missions"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "American airborne landings in Normandy § lead (revision 1381407932)",
+        "quote": "to block approaches toward the amphibious landings at Utah Beach, to capture causeway exits off the beaches"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "American airborne landings in Normandy § Combat jumps › Mission profile (revision 1381407932)",
+        "quote": "Albany"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "American airborne landings in Normandy § lead (revision 1381407932)",
+        "quote": "The assaulting force took three days to block the approaches to Utah, mostly because many troops landed off-target during their drops."
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "US 101st Airborne Division (Maj. Gen. Maxwell D. Taylor)",
+      "side": "allied",
+      "role": "Parachute Mission Albany, drop zones A, C and D",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § lead (revision 1372483415)",
+          "quote": "a parachute combat assault at night by the U.S. 101st Airborne Division on June 6, 1944"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § infobox, commander (revision 1372483415)"
+        }
+      ]
+    },
+    {
+      "name": "US 82nd Airborne Division (Maj. Gen. Matthew Ridgway)",
+      "side": "allied",
+      "role": "Parachute Mission Boston, drop zones N, O and T",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § lead (revision 1381301049)",
+          "quote": "Major General Matthew Ridgway's U.S. 82nd Airborne Division on June 6, 1944"
+        }
+      ]
+    },
+    {
+      "name": "US VII Corps",
+      "side": "allied",
+      "role": "Parent corps of the airborne divisions; objective Cherbourg",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "American airborne landings in Normandy § lead (revision 1381407932)",
+          "quote": "The divisions were part of the U.S. VII Corps"
+        }
+      ]
+    },
+    {
+      "name": "German 91st Air Landing Division, 709th Static Infantry Division and 6th Parachute Regiment",
+      "side": "axis",
+      "role": "Defenders opposing the 101st; Generalleutnant Wilhelm Falley (91st) was killed on D-Day",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § Overview (revision 1372483415)",
+          "quote": "German forces opposing the operation included the 3rd Battalion, 1058th Grenadier Regiment"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Boston § Parachute assault › Missed drop zones (revision 1381301049)",
+          "quote": "killed Generalleutnant Wilhelm Falley, division commander of the German 91st Air Landing Division"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "Paratroopers dropped (both divisions, incl. pathfinders)",
+      "value": "about 13,100",
+      "low": 13100,
+      "high": 13100,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "American airborne landings in Normandy § lead (revision 1381407932)",
+          "quote": "about 13,100 American paratroopers"
+        }
+      ]
+    },
+    {
+      "label": "Glider infantry landed",
+      "value": "3,937",
+      "low": 3937,
+      "high": 3937,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "American airborne landings in Normandy § lead (revision 1381407932)",
+          "quote": "then 3,937 glider infantrymen"
+        }
+      ]
+    },
+    {
+      "label": "Casualties, 101st Airborne Division (D-Day, assessed August 1944)",
+      "value": "1,240",
+      "low": 1240,
+      "high": 1240,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "American airborne landings in Normandy § Aircraft losses and casualties (revision 1381407932)",
+          "quote": "1,240 for the 101st Airborne Division and 1,259 for the 82nd Airborne"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mission Albany § Casualties (revision 1372483415)",
+          "quote": "D-Day casualties for the 101st Airborne Division were calculated in August 1944 as 1,240"
+        }
+      ]
+    },
+    {
+      "label": "Casualties, 82nd Airborne Division (D-Day, assessed August 1944)",
+      "value": "1,259 (156 killed, 347 wounded, 756 missing)",
+      "low": 1259,
+      "high": 1259,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "American airborne landings in Normandy § Aircraft losses and casualties (revision 1381407932)",
+          "quote": "1,259 for the 82nd Airborne"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "American airborne landings in Normandy § Aircraft losses and casualties (revision 1381407932)",
+          "quote": "For the 82nd, the total was 156 killed, 347 wounded, and 756 missing."
+        }
+      ]
+    },
+    {
+      "label": "Casualties through 30 June, 101st Airborne Division (VII Corps report)",
+      "value": "4,670 (546 killed, 2,217 wounded, 1,907 missing)",
+      "low": 4670,
+      "high": 4670,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "American airborne landings in Normandy § Aircraft losses and casualties (revision 1381407932)",
+          "quote": "4,670 for the 101st (546 killed, 2217 wounded, and 1,907 missing)"
+        }
+      ]
+    },
+    {
+      "label": "Casualties through 30 June, 82nd Airborne Division (VII Corps report)",
+      "value": "4,480 (457 killed, 1,440 wounded, 2,583 missing)",
+      "low": 4480,
+      "high": 4480,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "American airborne landings in Normandy § Aircraft losses and casualties (revision 1381407932)",
+          "quote": "4,480 for the 82nd (457 killed, 1440 wounded, and 2583 missing)"
+        }
+      ]
+    }
+  ]
+}
