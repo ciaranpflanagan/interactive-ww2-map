@@ -8,7 +8,7 @@ const idle = (page: Page) => page.evaluate(() => new Promise<void>((res) => {
   done();
 }));
 
-// Fixture: a stack of 12 past points close together, plus one active point nearby. Position- and count-dependent tests use this, not real events.
+// Fixture (selecting an event moves the timeline to its dates, so fx-past-5 gets its own): a stack of 12 past points close together, plus one active point nearby. Position- and count-dependent tests use this, not real events.
 const DATE = '1944-06-10';
 const CENTRE: [number, number] = [-1.0, 49.2];
 async function fixture(page: Page) {
@@ -20,7 +20,7 @@ async function fixture(page: Page) {
       time: { ...tpl.time, start, end }, zoom: { min: 4 },
       geometry: { ...tpl.geometry, type: 'Point', coordinates: [CENTRE[0] + (i % 4) * 0.01, CENTRE[1] + Math.floor(i / 4) * 0.01] },
     });
-    const past = Array.from({ length: 12 }, (_, i) => make(`fx-past-${i}`, i, '1944-06-01', '1944-06-02'));
+    const past = Array.from({ length: 12 }, (_, i) => make(`fx-past-${i}`, i, ...(i === 5 ? ['1944-06-01', '1944-06-02'] : ['1944-05-20', '1944-05-21'])));
     await route.fulfill({ json: [...past, make('fx-active', 13, DATE, DATE)] });
   });
 }
@@ -42,14 +42,14 @@ test('overlapping past points cluster at low zoom, show their count, and a click
 
 test('active and selected events are never clustered, even while the rest of the stack is', async ({ page }) => {
   await open(page);
+  const count = async () => (await rendered(page, 'events-cluster')).reduce((n, c) => n + Number(c!.point_count), 0) + (await rendered(page, 'events-past-point')).length;
+  expect((await rendered(page, 'events-point')).map((p) => p!.id)).toContain('fx-active'); // active: drawn individually
+  expect(await count()).toBe(12);
   await page.evaluate(() => (window as unknown as W).__selectEvent('fx-past-5'));
   await expect(page.getByTestId('event-panel')).toBeVisible();
   await idle(page);
-  const points = (await rendered(page, 'events-point')).map((p) => p!.id);
-  expect(points).toContain('fx-active');
-  expect(points).toContain('fx-past-5');
-  const clustered = (await rendered(page, 'events-cluster')).reduce((n, c) => n + Number(c!.point_count), 0) + (await rendered(page, 'events-past-point')).length;
-  expect(clustered).toBe(11); // 12 past points minus the selected one
+  expect((await rendered(page, 'events-point')).map((p) => p!.id)).toContain('fx-past-5'); // selected: drawn individually
+  expect(await count()).toBe(11); // the rest of the stack is still clustered
 });
 
 test('the selected feature is not covered by the panel or sheet', async ({ page }, info) => {
