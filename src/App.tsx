@@ -7,6 +7,8 @@ import EventPanel from './components/EventPanel';
 import AboutDialog from './components/AboutDialog';
 import ThemeSwitch from './components/ThemeSwitch';
 import { useTheme } from './theme';
+import { useBasemap } from './basemap';
+import BasemapToggle from './components/BasemapToggle';
 
 export default function App() {
   const [events, setEvents] = useState<WW2Event[] | null>(null);
@@ -16,6 +18,7 @@ export default function App() {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [aboutOpen, setAboutOpen] = useState(false);
   const { pref, setPref, theme } = useTheme();
+  const [basemap, setBasemap] = useBasemap();
 
   useEffect(() => {
     Promise.all([fetch('data/events.json').then((r) => r.json()), fetch('data/sources.json').then((r) => r.json())])
@@ -46,7 +49,8 @@ export default function App() {
       </header>
       {error && <div className="error" role="alert">Could not load data: {error}</div>}
       <main className="stage">
-        <MapView theme={theme} events={events ?? []} day={day} selectedId={selectedId} onSelect={setSelectedId} />
+        <MapView theme={theme} basemap={basemap} events={events ?? []} day={day} selectedId={selectedId} onSelect={setSelectedId} />
+        <BasemapToggle basemap={basemap} onChange={setBasemap} />
         {selected && (
           <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => setSelectedId(null)} />
         )}

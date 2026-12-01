@@ -8,6 +8,7 @@ maplibregl.setWorkerUrl(workerUrl);
 import type { WW2Event } from '../types';
 import { phase } from '../time';
 import type { Theme } from '../theme';
+import { basemapOption, type Basemap } from '../basemap';
 
 // OpenFreeMap: free, no API key. Attribution is provided by the style itself.
 // Positron (light) and dark are muted basemaps, so the event markers carry the colour; liberty competed with them.
@@ -17,7 +18,7 @@ const styleFor = (t: Theme) => (t === 'dark' ? STYLE_DARK : STYLE_LIGHT);
 const token = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 const NORMANDY: [number, number] = [-0.7, 49.2];
 
-interface Props { theme: Theme; events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
+interface Props { theme: Theme; basemap: Basemap; events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
 
 function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: string | null): GeoJSON.FeatureCollection {
   return {
@@ -37,7 +38,27 @@ function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: s
   };
 }
 
-export default function MapView({ theme, events, day, selectedId, onSelect }: Props) {
+/** Show the chosen imagery (or none). The layer sits under the first symbol layer so the style's place names stay on top,
+ *  and the event layers (added afterwards) sit above everything. Where imagery has no coverage, the base style shows through. */
+function applyBasemap(m: MLMap, basemap: Basemap) {
+  const { imagery } = basemapOption(basemap);
+  const applied = m.getStyle().layers.find((l) => l.id === 'imagery')?.metadata as { basemap?: Basemap } | undefined;
+  if (applied && applied.basemap !== basemap) { m.removeLayer('imagery'); m.removeSource('imagery'); }
+  if (imagery && applied?.basemap !== basemap) {
+    m.addSource('imagery', { type: 'raster', tiles: [imagery.tiles], tileSize: 256, minzoom: imagery.minzoom, maxzoom: imagery.maxzoom, attribution: imagery.attribution });
+    const firstSymbol = m.getStyle().layers.find((l) => l.type === 'symbol')?.id;
+    m.addLayer({ id: 'imagery', type: 'raster', source: 'imagery', metadata: { basemap } }, firstSymbol);
+  }
+  // Event labels need a stronger halo on imagery.
+  if (m.getLayer('events-label')) {
+    const onImagery = !!imagery;
+    m.setPaintProperty('events-label', 'text-color', onImagery ? '#ffffff' : token('--map-label'));
+    m.setPaintProperty('events-label', 'text-halo-color', onImagery ? '#000000' : token('--map-halo'));
+    m.setPaintProperty('events-label', 'text-halo-width', onImagery ? 2.5 : 1.5);
+  }
+}
+
+export default function MapView({ theme, basemap, events, day, selectedId, onSelect }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const map = useRef<MLMap | null>(null);
   const [styleVersion, setStyleVersion] = useState(0); // bumps each time the layers are (re)added
@@ -45,6 +66,8 @@ export default function MapView({ theme, events, day, selectedId, onSelect }: Pr
   const [zoom, setZoom] = useState(7);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
+  const basemapRef = useRef(basemap);
+  basemapRef.current = basemap;
   const themeRef = useRef(theme);
   themeRef.current = theme;
   const [mapTheme, setMapTheme] = useState<Theme | null>(null); // theme of the style currently loaded
@@ -52,6 +75,7 @@ export default function MapView({ theme, events, day, selectedId, onSelect }: Pr
   useEffect(() => {
     const m = new maplibregl.Map({ container: container.current!, style: styleFor(themeRef.current), center: NORMANDY, zoom: 7, attributionControl: { compact: true } });
     map.current = m;
+    (window as unknown as { __map: MLMap }).__map = m; // e2e hook
     m.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     m.addControl(new maplibregl.ScaleControl({}), 'bottom-left');
     m.on('zoomend', () => setZoom(m.getZoom()));
@@ -88,6 +112,7 @@ export default function MapView({ theme, events, day, selectedId, onSelect }: Pr
         layout: { 'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.3], 'text-anchor': 'top', 'text-optional': true },
         paint: { 'text-color': token('--map-label'), 'text-halo-color': token('--map-halo'), 'text-halo-width': 1.5 },
       });
+      applyBasemap(m, basemapRef.current);
       setMapTheme(themeRef.current);
       setStyleVersion((v) => v + 1);
       (window as unknown as { __mapReady: boolean }).__mapReady = true; // e2e hook
@@ -101,6 +126,11 @@ export default function MapView({ theme, events, day, selectedId, onSelect }: Pr
     (window as unknown as { __mapReady: boolean }).__mapReady = false;
     map.current!.setStyle(styleFor(theme));
   }, [theme, mapTheme]);
+
+  // Toggling the basemap adds/removes one layer; no style swap, so view and selection are untouched.
+  useEffect(() => {
+    if (ready) applyBasemap(map.current!, basemap);
+  }, [basemap, ready]);
 
   useEffect(() => {
     if (!ready) return;
@@ -118,5 +148,5 @@ export default function MapView({ theme, events, day, selectedId, onSelect }: Pr
     if (first) map.current.easeTo({ center: first, zoom: Math.max(map.current.getZoom(), e.zoom.min), duration: 600 });
   }, [selectedId, events]);
 
-  return <div ref={container} className="map" data-testid="map" data-map-theme={mapTheme ?? undefined} aria-label="Map of events" />;
+  return <div ref={container} className="map" data-testid="map" data-map-theme={mapTheme ?? undefined} data-basemap={basemap} aria-label="Map of events" />;
 }
