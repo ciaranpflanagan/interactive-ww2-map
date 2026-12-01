@@ -7,8 +7,8 @@
     "min": 12
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #33. Same network limits as sword-beach.json: only English Wikipedia (Sword Beach, revision 1370749243) and OpenFreeMap tiles were readable; Ford, Thompson, Joslen etc. were NOT read and each locator names the work the article cites. Geometry: Point, representative, on the present-day OSM shoreline (OpenFreeMap planet build 20261122_124456_pt, z14) at the longitude of the Hermanville-sur-Mer place node (tile feature 4417747371), because the article says the landing was concentrated on Queen Red and Queen White 'in front of Hermanville-sur-Mer'. No polygon: the article gives the sector's limits only by place names (Lion-sur-Mer to La Brèche d'Hermanville) and a width for White and Red together (1.8 miles, 2.9 km); the OSM 'La Brèche' neighbourhood node (tile feature 56134731231) lies only ~1.4 km east of the Lion-sur-Mer node, which does not match 2.9 km, so I could not confirm that node is the article's 'La Brèche d'Hermanville' and did not use it. Queen White and Queen Red are not split into separate events because the article gives no further detail on each. Time 07:25 is the planned start/when the DD tanks set off, not a touchdown time."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #33. Same network limits as sword-beach.json: only English Wikipedia (Sword Beach, revision 1370749243) and OpenFreeMap tiles were readable; Ford, Thompson, Joslen etc. were NOT read and each locator names the work the article cites. Geometry: Point, representative, on the present-day OSM shoreline (OpenFreeMap planet build 20261122_124456_pt, z14) at the longitude of the Hermanville-sur-Mer place node (tile feature 4417747371), because the article says the landing was concentrated on Queen Red and Queen White 'in front of Hermanville-sur-Mer'. No polygon: the article gives the sector's limits only by place names (Lion-sur-Mer to La Brèche d'Hermanville) and a width for White and Red together (1.8 miles, 2.9 km); the OSM 'La Brèche' neighbourhood node (tile feature 56134731231) lies only ~1.4 km east of the Lion-sur-Mer node, which does not match 2.9 km, so I could not confirm that node is the article's 'La Brèche d'Hermanville' and did not use it. Queen White and Queen Red are not split into separate events because the article gives no further detail on each. Time 07:25 is the planned start/when the DD tanks set off, not a touchdown time. || Sources checked 2026-12-01 by an independent check-sources agent for PR #40 against Sword Beach revision 1370749243 (rendered page and raw wikitext fetched by oldid): every quote found in the revision (the '40–54 tanks lost' quote with reference markers removed, as its locator says); page attributions matched to the article's reference list. Geometry re-derived from OpenFreeMap planet build 20261122_124456_pt z14 tiles: the cited place nodes have the stated ids and longitudes, and every landward vertex is within 8 m of the ocean polygon edge; seaward edge is +0.006° as stated. Fixes: '(27th Armoured Brigade)' removed from the 13th/18th Hussars name (not in the article) and an order-of-battle cite added for the unit; the 5th Assault Regiment role no longer says it cleared mines (the article says only 'the engineers'), it now says Royal Engineers in AVREs landed close behind the DD tanks and 8th Brigade, cited to the narrative and to the order of battle (77 & 79 Assault Squadrons, AVREs); Cod locator now says the sentence has no reference of its own and names the next ones (Ford pp. 24–25, Notes on Operations of 21 Army Group p. 3). Caveat for the maintainer: the representative point (-0.31435, 49.30311) is on the shore due north of the Hermanville-sur-Mer village node, which is also the longitude of the Lion-sur-Mer node (-0.31547), i.e. at the western limit the article gives for Queen; it is 'in front of Hermanville' as stated, but not necessarily mid-sector."
   },
   "time": {
     "start": "1944-06-06T07:25",
@@ -112,7 +112,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Sword Beach § Plans › German; article cites Ford (2004) pp. 24–25 (revision 1370749243)",
+          "locator": "Sword Beach § Plans › German; the next reference markers, at the end of the following sentence, are Ford (2004) pp. 24–25 and Notes on Operations of 21 Army Group p. 3 (revision 1370749243)",
           "quote": "codenamed Cod by the British), faced directly on to Queen sector"
         }
       ]
@@ -154,26 +154,36 @@
       ]
     },
     {
-      "name": "13th/18th Royal Hussars (27th Armoured Brigade)",
+      "name": "13th/18th Royal Hussars",
       "side": "allied",
-      "role": "Amphibious DD tanks, the first units to set off for the beach",
+      "role": "Amphibious DD tanks attached to the 3rd Division, the first units to set off for the beach",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
           "quote": "amphibious DD tanks of the 13th/18th Hussars"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Order of battle › Attached units and formations; article cites Joslen, pp. 584–585 (revision 1370749243)",
+          "quote": "13th/18th Royal Hussars (DD tanks)"
         }
       ]
     },
     {
       "name": "5th Assault Regiment, Royal Engineers (AVREs)",
       "side": "allied",
-      "role": "Cleared mines and obstacles under fire",
+      "role": "Royal Engineers in AVREs, landed close behind the DD tanks and the 8th Infantry Brigade",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Sword Beach § D-Day at Sword › British assault; article cites Thompson (1968) pp. 133–139 and Ford and Gerrard (2002) p. 13 (revision 1370749243)",
-          "quote": "The engineers set to work clearing mines and obstacles"
+          "quote": "by Royal Engineers in AVREs"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sword Beach § Order of battle › Attached units and formations; 5th Assault Regiment cited to Watson & Rinaldi (2018) p. 124 (revision 1370749243)",
+          "quote": "77 & 79 Assault Squadrons, RE (AVREs)"
         }
       ]
     },
