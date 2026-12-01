@@ -10,13 +10,18 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Re-sourced to English Wikipedia Battle of La Haye-du-Puits rev. 1382987216. Dates disagree within the article: infobox says 3–14 July, lead text says 'Between 5 and 14 July'. Kept 3–14 July (matches Wikidata); the start date needs an official history (Blumenson, Breakout and Pursuit, not read). The infobox has no coordinate; the point is Wikidata's and sits at the town, not the battle area. Shape not drawn: the article describes hills (131, 121, Montgardon ridge) without coordinates; a polygon needs the CMH map."
   },
   "time": {
     "start": "1944-07-03",
     "end": "1944-07-14",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of La Haye-du-Puits § Infobox (revision 1382987216)",
+        "quote": "3–14 July 1944"
+      },
       {
         "source": "wikidata",
         "locator": "Q124818173 P580 / P582"
@@ -38,11 +43,17 @@
     ]
   },
   "summary": {
-    "text": "Battle during Operation Overlord.",
+    "text": "A US VIII Corps advance south between early and mid-July 1944, through forest, swamp and bocage, to capture the high ground around La Haye-du-Puits against the German LXXXIV Corps. The article describes it as costly to both sides and as wearing down German forces ahead of Operation Cobra.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q124818173 description"
+        "source": "wikipedia",
+        "locator": "Battle of La Haye-du-Puits § lead (revision 1382987216)",
+        "quote": "pushed southward through forest, swamps and bocage to capture the high ground around La Haye-du-Puits"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of La Haye-du-Puits § lead (revision 1382987216)",
+        "quote": "it paved the way for Operation Cobra on 25 July"
       }
     ]
   }

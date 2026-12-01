@@ -10,38 +10,50 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Re-sourced to English Wikipedia Raid on La Caine rev. 1370705855 (itself drawn from Shores & Thomas 2004, pp. 147–149, not read). Point moved ~0.2 km to the article's infobox coordinate. Strike area was the château and grounds; no source fetched gives their outline, so no shape. Casualty figure is the article's statement (18 officers) and was not checked against Shores & Thomas."
   },
   "time": {
     "start": "1944-06-10",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q717777 P585"
+        "source": "wikipedia",
+        "locator": "Raid on La Caine § lead (revision 1370705855)",
+        "quote": "On 10 June 1944"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -0.521009,
-      49.0346
+      -0.51889,
+      49.03528
     ],
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q717777 P625"
+        "source": "wikipedia",
+        "locator": "Raid on La Caine § Infobox (coordinates 49°02′07″N 0°31′08″W) (revision 1370705855)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Raid on La Caine § lead (revision 1370705855)",
+        "quote": "to the south-west of the city of Caen"
       }
     ]
   },
   "summary": {
-    "text": "1944 air attack on Panzergruppe West's HQ during battle of Normandy.",
+    "text": "On 10 June 1944 Royal Air Force aircraft (Hawker Typhoon fighter-bombers and B-25 Mitchell medium bombers of the Second Tactical Air Force) attacked the Panzergruppe West headquarters in the château at La Caine, south-west of Caen. Eighteen staff officers were killed and its commander, Leo Geyr von Schweppenburg, was wounded.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q717777 description"
+        "source": "wikipedia",
+        "locator": "Raid on La Caine § lead (revision 1370705855)",
+        "quote": "Eighteen staff officers were killed in the attack"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Raid on La Caine § lead (revision 1370705855)",
+        "quote": "aircraft of the Royal Air Force attacked the headquarters of"
       }
     ]
   }

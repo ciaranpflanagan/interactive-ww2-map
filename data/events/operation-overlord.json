@@ -9,7 +9,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Dates now cited to the English Wikipedia Operation Overlord infobox rev. 1387941628 (replacing Wikidata-only). Point moved to the article's infobox coordinate; it is a single point representing the whole campaign. Summary limited to the infobox dates; the article lead and its Western Front context were not otherwise used. No area drawn: a campaign outline needs a fetched map such as the CMH Cross-Channel Attack maps."
   },
   "time": {
     "start": "1944-06-06",
@@ -17,31 +17,33 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q8641370 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Overlord § Infobox (revision 1387941628)",
+        "quote": "6 June – 30 August 1944"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -0.566667,
-      49.333333
+      -0.6,
+      49.34
     ],
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q8641370 P625"
+        "source": "wikipedia",
+        "locator": "Operation Overlord § Infobox (coordinates 49.34°N 0.60°W) (revision 1387941628)"
       }
     ]
   },
   "summary": {
-    "text": "1944 Allied liberation of German-occupied France during World War II.",
+    "text": "The Allied operation in northern France that began with the Normandy landings on 6 June 1944 and ended on 30 August 1944.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q8641370 description"
+        "source": "wikipedia",
+        "locator": "Operation Overlord § Infobox (revision 1387941628)",
+        "quote": "6 June – 30 August 1944"
       }
     ]
   }

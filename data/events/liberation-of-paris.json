@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Dates and summary re-sourced to English Wikipedia Liberation of Paris rev. 1375254748. Summary limited to what the lead states. Point equals the infobox coordinate (Place de l'Étoile area) and stands in for the whole city; no shape drawn, as no fetched source gives the extent of the fighting. Casualty figures in the article were not recorded."
   },
   "time": {
     "start": "1944-08-19",
@@ -18,8 +18,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q696835 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Liberation of Paris § lead (revision 1375254748)",
+        "quote": "from 19 August 1944 until the German garrison surrendered the French capital on 25 August 1944"
       }
     ]
   },
@@ -38,11 +39,12 @@
     ]
   },
   "summary": {
-    "text": "1944 military action that took place during World War II.",
+    "text": "A battle in Paris that began on 19 August 1944 and ended when the German garrison surrendered the French capital on 25 August 1944.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q696835 description"
+        "source": "wikipedia",
+        "locator": "Liberation of Paris § lead (revision 1375254748)",
+        "quote": "from 19 August 1944 until the German garrison surrendered the French capital on 25 August 1944"
       }
     ]
   }
