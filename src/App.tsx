@@ -51,6 +51,38 @@ export default function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [events]);
 
+  // Selecting an event whose dates miss the current day moves the timeline to its start date (animated unless the
+  // user prefers reduced motion). Events already selected by a deep link or on load never move the date.
+  const tween = useRef<number>(0);
+  const dayRef = useRef(day);
+  dayRef.current = day;
+  const stopTween = useCallback(() => { window.cancelAnimationFrame(tween.current); tween.current = 0; }, []);
+  const changeDay = useCallback((d: number) => { stopTween(); setDay(d); }, [stopTween]);
+  const handledEvent = useRef<string | null>(initial.event ?? null);
+  useEffect(() => {
+    if (!events || selectedId === handledEvent.current) return;
+    handledEvent.current = selectedId;
+    const ev = events.find((e) => e.id === selectedId);
+    if (!ev) return;
+    const [s, en] = span(ev);
+    const from = dayRef.current;
+    if (from >= s && from <= en) return;
+    stopTween();
+    const to = Math.min(Math.max(s, range[0]), range[1]);
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setDay(to); return; }
+    const t0 = performance.now();
+    const dur = 500;
+    const step = (now: number) => {
+      const k = Math.min(1, (now - t0) / dur);
+      const eased = 1 - (1 - k) * (1 - k);
+      setDay(from + Math.round(((to - from) / DAY) * eased) * DAY);
+      tween.current = k < 1 ? window.requestAnimationFrame(step) : 0;
+    };
+    tween.current = window.requestAnimationFrame(step);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [events, selectedId]);
+  useEffect(() => stopTween, [stopTween]);
+
   const currentSearch = useCallback(
     () => buildSearch({ event: selectedId ?? undefined, date: fmtIso(day), basemap, ...(view.current ?? {}) }),
     [selectedId, day, basemap],
@@ -126,7 +158,7 @@ export default function App() {
           <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => setSelectedId(null)} onOpenMethod={() => setAboutOpen(true)} onCopyLink={copyLink} />
         )}
       </main>
-      <Timeline events={events ?? []} range={range} day={day} onChange={setDay} />
+      <Timeline events={events ?? []} range={range} day={day} onChange={changeDay} />
       {aboutOpen && <AboutDialog sources={sources} events={events ?? []} onClose={() => setAboutOpen(false)} />}
     </div>
   );
