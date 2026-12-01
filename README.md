@@ -22,9 +22,10 @@ main ──▶ Azure Static Web Apps (PR previews + production), all infrastruct
 ```
 
 - **The rules agents follow:** [`CLAUDE.md`](CLAUDE.md). **The roles:** [`.claude/skills/`](.claude/skills). **Direction:** [`ROADMAP.md`](ROADMAP.md).
-- **Historical data never merges without the maintainer.** The `data-gate` check requires the owner's
-  `data:approved` label, and any new push removes it.
-- **Code PRs merge on their own** once CI is green and an independent agent review has passed. Changes to data, schema, CI, infrastructure and the agent rules always wait for the maintainer.
+- **Historical data merges only after an independent source check.** A separate `check-sources` agent re-fetches every
+  cited source, removes anything unsupported, and marks the exact commit it verified; the `data-gate` check refuses
+  anything else, and the app shows each record's review status to readers.
+- **Code PRs merge on their own** once CI is green and an independent agent review has passed. Changes to the schema, CI, infrastructure and the agent rules always wait for the maintainer.
 
 ## Develop
 

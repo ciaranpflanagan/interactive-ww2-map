@@ -1,8 +1,8 @@
 agent:ready|0e8a16|Well-specified; the foreman may assign it to a worker agent
 agent:in-progress|fbca04|A worker agent session is working on this
-needs-human|d93f0b|Blocked on a decision or review only the maintainer can make
+needs-human|d93f0b|A decision only the maintainer can make (blocks automerge)
 review:passed|1d76db|Agent code review passed (enables automerge for unprotected paths)
-data:approved|0e8a16|Maintainer approved the historical data in this PR (owner only)
+data:approved|cccccc|Retired: data PRs now merge once source-verified (see CLAUDE.md)
 data|c5def5|Historical data: events, sources
 feature|a2eeef|App feature or UX work
 bug|d73a4a|Something is broken
