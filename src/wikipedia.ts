@@ -39,3 +39,14 @@ export function wikipediaUrl(locator: string): string | undefined {
     : `https://en.wikipedia.org/wiki/${title}`;
   return p.section ? `${base}#${underscore(p.section)}` : base;
 }
+
+/**
+ * Commons cite locators look like `File:Name with spaces.jpg, file description (revision 123): notes`.
+ * Returns the file page, pinned to the revision when one is given. Other locators yield undefined.
+ */
+export function commonsFileUrl(locator: string): string | undefined {
+  const m = locator.match(/^File:(.+?\.[A-Za-z0-9]{2,5})(?=[,;:(\s]|$)/);
+  if (!m) return undefined;
+  const revision = locator.match(REVISION)?.[1];
+  return `https://commons.wikimedia.org/wiki/File:${underscore(m[1])}${revision ? `?oldid=${revision}` : ''}`;
+}
