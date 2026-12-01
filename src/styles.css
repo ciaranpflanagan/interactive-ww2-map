@@ -40,7 +40,7 @@
 
   /* Map layers. Read by MapView.tsx. */
   --map-active: #3f55b5; --map-past: #8b93a5; --map-stroke: #ffffff; --map-selected-stroke: #1b2230;
-  --map-label: #1b2230; --map-halo: #ffffff;
+  --map-label: #1b2230; --map-halo: #ffffff; --map-cluster-text: #1b2230;
 
   font-family: var(--font-sans); font-size: 16px; line-height: var(--leading);
   color: var(--fg); background: var(--bg);
@@ -64,7 +64,7 @@
     --warn: #f1c978;
     --side-allied: #7ea6ec; --side-axis: #9aa4b6;
     --map-active: #8fa2f5; --map-past: #6c7488; --map-stroke: #14171d; --map-selected-stroke: #ffffff;
-    --map-label: #e8ecf3; --map-halo: #14171d;
+    --map-label: #e8ecf3; --map-halo: #14171d; --map-cluster-text: #ffffff;
   }
 }
 :root[data-theme='dark'] {
@@ -82,7 +82,7 @@
   --warn: #f1c978;
   --side-allied: #7ea6ec; --side-axis: #9aa4b6;
   --map-active: #8fa2f5; --map-past: #6c7488; --map-stroke: #14171d; --map-selected-stroke: #ffffff;
-  --map-label: #e8ecf3; --map-halo: #14171d;
+  --map-label: #e8ecf3; --map-halo: #14171d; --map-cluster-text: #ffffff;
 }
 
 * { box-sizing: border-box; }
