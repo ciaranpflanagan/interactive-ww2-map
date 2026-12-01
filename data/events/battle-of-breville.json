@@ -6,43 +6,232 @@
   "wikidata": "Q4870580",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Br%C3%A9ville",
   "zoom": {
-    "min": 7
+    "min": 8
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Status reset to unreviewed: the Wikidata-only record was rewritten for issue #14. Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. CORRECTION: the Wikidata import placed this battle at longitude +0.22616 (east of the Greenwich meridian, inland near Lisieux road country); the Battle of Bréville article's own {{Coord}} (49°14′25.0″N 0°13′33.8″W) gives -0.22606, i.e. the sign of the longitude was wrong in the import and the point was about 45 km from Bréville-les-Monts. Parent left as operation-overlord (the article's infobox says 'part of Operation Overlord'). Dates: the article is inconsistent about when the battle began: infobox 7–13 June, lead 8–13 June, and its section headings start at '7/8 June'. This record is dated 12–13 June, the night attack that took the village (lead: 'night of 12/13 June'), and the summary mentions the earlier fighting. Previous attack by the 5th Black Watch on 11 June is described but not recorded as a separate event. Casualties: the infobox gives 162 British dead for the final attack (note: 'Numbers for the final attack 12 June') but the Aftermath gives only 31 (12th Parachute Battalion) and 36 (a Devonshire company) killed, which sum to 67; the two are combined as a 67–162 range flagged disputed, which is a reading by me, not by either source. The infobox's 'over 400 confirmed dead' for Germany is not used because the body gives a different kind of number (564 defenders before, 146 after). German formation: the infobox names the 346th Infantry Division, while the body names the 3rd Bn, 858th Grenadier Regiment; both are given. Wikidata's old description ('1944 battle of the invasion of Normandy in WWII') was replaced."
   },
   "time": {
-    "start": "1944-06-13",
+    "start": "1944-06-12",
+    "end": "1944-06-13",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4870580 P585"
+        "source": "wikipedia",
+        "locator": "Battle of Bréville § lead (revision 1378086505)",
+        "quote": "The British attack occurred over the night of 12/13 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Bréville § infobox date (revision 1378086505)",
+        "quote": "date        = 7–13 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Bréville § lead (revision 1378086505)",
+        "quote": "between 8 and 13 June 1944"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      0.22616389,
-      49.24029722
+      -0.226056,
+      49.240278
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4870580 P625"
+        "source": "wikipedia",
+        "locator": "Battle of Bréville § page coordinates ({{Coord}} template) (revision 1378086505)",
+        "quote": "{{Coord|49|14|25.0|N|0|13|33.8|W"
       }
     ]
   },
   "summary": {
-    "text": "1944 battle of the invasion of Normandy in WWII.",
+    "text": "Fight for the village of Bréville-les-Monts, on the ridge between the Orne and the Dives, which German units used to observe the positions of the 6th Airborne Division. After earlier attempts, including a failed attack by the 5th Black Watch on 11 June, the division committed its last reserves on the night of 12/13 June: the 12th Parachute Battalion, a company of the 12th Devonshires and the 22nd Independent Parachute Company, supported by tanks and artillery. The village was taken at heavy cost; every officer and sergeant-major in the assault was killed or wounded. The article states that the Germans did not again seriously try to break through the division's lines.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4870580 description"
+        "source": "wikipedia",
+        "locator": "Battle of Bréville § lead (revision 1378086505)",
+        "quote": "they could observe the positions of the 6th Airborne Division"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Bréville § lead (revision 1378086505)",
+        "quote": "committed his only reserves, the 12th (Yorkshire) Parachute Battalion, a company from the 12th Battalion, Devonshire Regiment and the 22nd Independent Parachute Company"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Bréville § lead (revision 1378086505)",
+        "quote": "every officer or sergeant major who took part in the attack was killed or wounded"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Bréville § lead (revision 1378086505)",
+        "quote": "the Germans never seriously attempted to break through the airborne division's lines again"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "5th Black Watch casualties, attack of 11 June (repulsed)",
+      "value": "about 200",
+      "low": 200,
+      "high": 200,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § Battle › 11 June (revision 1378086505)",
+          "quote": "the battalion suffered 200 casualties and the attack was repulsed"
+        }
+      ]
+    },
+    {
+      "label": "12th Parachute Battalion, final attack",
+      "value": "31 killed and about 105 wounded",
+      "low": 31,
+      "high": 31,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § Aftermath (revision 1378086505)",
+          "quote": "The final attack had cost the 12th Parachute Battalion 31 killed and around 105 wounded"
+        }
+      ]
+    },
+    {
+      "label": "12th Devonshire company, final attack",
+      "value": "36 killed",
+      "low": 36,
+      "high": 36,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § Aftermath (revision 1378086505)",
+          "quote": "The 12th Devonshire company had another thirty-six killed."
+        }
+      ]
+    },
+    {
+      "label": "British dead, final attack (total uncertain)",
+      "value": "67–162 (67 = the two unit figures above; 162 = infobox)",
+      "low": 67,
+      "high": 162,
+      "disputed": true,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § infobox casualties1 (revision 1378086505)",
+          "quote": "casualties1 = 162 Dead ^"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § infobox notes (revision 1378086505)",
+          "quote": "^ Numbers for the final attack 12 June"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § Aftermath (revision 1378086505)",
+          "quote": "31 killed and around 105 wounded"
+        }
+      ]
+    },
+    {
+      "label": "German defenders (3rd Bn, 858th Grenadier Regiment)",
+      "value": "564 before the assault, 146 left when the village was taken",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § Aftermath (revision 1378086505)",
+          "quote": "had numbered 564 men before the British assault, by the time the village had been captured there were only 146 of them left"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "12th (Yorkshire) Parachute Battalion",
+      "side": "allied",
+      "role": "Main assault, night of 12/13 June",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § lead (revision 1378086505)",
+          "quote": "the 12th (Yorkshire) Parachute Battalion"
+        }
+      ]
+    },
+    {
+      "name": "Company, 12th Bn Devonshire Regiment",
+      "side": "allied",
+      "role": "Attached to the assault",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § lead (revision 1378086505)",
+          "quote": "a company from the 12th Battalion, Devonshire Regiment"
+        }
+      ]
+    },
+    {
+      "name": "22nd Independent Parachute Company",
+      "side": "allied",
+      "role": "Arrived in the village after the capture (51 men)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § Battle › Night Attack (revision 1378086505)",
+          "quote": "fifty-one men from the 22nd Independent Parachute Company"
+        }
+      ]
+    },
+    {
+      "name": "13th/18th Royal Hussars (one squadron)",
+      "side": "allied",
+      "role": "Tank support",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § lead (revision 1378086505)",
+          "quote": "a tank squadron from the 13th/18th Royal Hussars"
+        }
+      ]
+    },
+    {
+      "name": "5th Bn Black Watch",
+      "side": "allied",
+      "role": "Attack of 11 June",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § Battle › 11 June (revision 1378086505)",
+          "quote": "The Black Watch would attack Bréville from the south-west"
+        }
+      ]
+    },
+    {
+      "name": "346th Infantry Division (3rd Bn, 858th Grenadier Regiment)",
+      "side": "axis",
+      "role": "Defenders of Bréville-les-Monts",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § lead (revision 1378086505)",
+          "quote": "units of the 346th Infantry Division occupied Bréville-les-Monts"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bréville § Aftermath (revision 1378086505)",
+          "quote": "The German defenders from the 3rd Battalion 858th Grenadier Regiment"
+        }
+      ]
+    }
+  ]
 }

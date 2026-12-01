@@ -1,0 +1,275 @@
+{
+  "id": "operation-tonga",
+  "name": "Operation Tonga",
+  "kind": "airborne",
+  "parent": "d-day-landings",
+  "wikidata": "Q1756029",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Tonga",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. New record (no Tonga record existed on main). Parent d-day-landings: the Tonga article's lead places the operation within Overlord and the Normandy landings, and the d-day-landings record's own cite describes 'the landing operations and associated airborne operations on 6 June 1944'. Time: start is the take-off of the six coup-de-main tow aircraft (22:56 on 5 June, BST/double summer time not stated in the article); end 7 June is the infobox end date, the relief of the bridges being completed around 01:00 on 7 June. Wikidata Q1756029 gives 5 June to 7 June and no coordinate. Geometry: Wikidata has no coordinate, so this is a representative point I derived, not one taken from a map: the midpoint of the Pegasus Bridge coordinate (Wikidata Q594779 P625: 49.24239, -0.27419) and the Merville Gun Battery coordinate (Wikipedia infobox: 49°16′12″N 0°11′47″W), i.e. in the area between the Orne and the Dives where the division fought. No drop-zone or landing-zone events were added: the readable articles name DZ N, DZ K, DZ V, LZ N and LZ W but locate them only loosely ('north of Ranville', 'between the battery and Varaville', 'east of Saint-Aubin-d'Arquenay'). Left out: German casualties (the article's figures of 400 dead and 400 captured carry a 'citation needed' tag) and German strength (the infobox's 'approx 16,000' cites a dead link). Unresolved: the article gives the coup-de-main gliders' landing pattern one way (§ Capture of the Caen canal and Orne river bridges: three near the canal, two near the Orne, one landing about seven miles away) and the bridges article another (glider no. 4 reported missing, no. 5 landing 770 yd short); neither version is used in this record. The Mallard article's statement that D-Day cost the division 821 dead, 2,709 wounded and 927 missing contradicts the Tonga article (same figures for 6 June to 26 August); the Tonga article's reading is used."
+  },
+  "time": {
+    "start": "1944-06-05T22:56",
+    "end": "1944-06-07",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tonga § Battle › Fly-in (revision 1387295520)",
+        "quote": "Operation Tonga began at 22:56 on the night of 5 June"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tonga § infobox date (revision 1387295520)",
+        "quote": "5–7 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tonga § Battle › 5th Parachute Brigade; article cites Otway (1990) p. 178 (revision 1387295520)",
+        "quote": "a process that was completed around 01:00 7 June"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q1756029 P580, P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -0.2353,
+      49.2562
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Capture of the Caen Canal and Orne River bridges § Background › British forces; article cites Ambrose (2003) p. 41 (revision 1380136817)",
+        "quote": "on the left flank of the invasion beaches between the River Orne and the River Dives"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q594779 P625 (Pegasus Bridge)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Merville Gun Battery § infobox coordinates (source:frwiki) (revision 1370449619)",
+        "quote": "coordinates = {{coord|49|16|12|N|0|11|47|W|source:frwiki|display=inline,title}}"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Night-time airborne operation by the British 6th Airborne Division (Maj.-Gen. Richard Gale) on the eastern flank of the Normandy landings, 5–7 June 1944. The division was to seize and hold the Caen Canal and River Orne bridges at Bénouville and Ranville, destroy the Merville coastal battery that threatened Sword Beach, and demolish bridges over the River Dives to hinder German reinforcement. Cloud and navigation errors scattered many paratroopers and some gliders, yet the article records that every task given to the division was achieved within its time limits.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tonga § lead (revision 1387295520)",
+        "quote": "between 5 June and 7 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tonga § Prelude › British preparation; article cites Harclerode (2005) p. 307 (revision 1387295520)",
+        "quote": "The division was allotted three specific tasks"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tonga § lead (revision 1387295520)",
+        "quote": "The division's other objectives were also achieved despite the problems encountered."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tonga § Aftermath › Analysis; article cites Otway (1990) p. 182 (revision 1387295520)",
+        "quote": "Operation Tonga was a success, with all of the tasks allotted to 6th Airborne Division being achieved"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Division strength deployed",
+      "value": "8,500",
+      "low": 8500,
+      "high": 8500,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Aftermath › Casualties; article cites Air Ministry (2013) p. 89 (revision 1387295520)",
+          "quote": "out of the 8,500 men deployed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § infobox strength1 (revision 1387295520)",
+          "quote": "strength1=8,500 men"
+        }
+      ]
+    },
+    {
+      "label": "6th Airborne Division casualties, 5–7 June",
+      "value": "800 (dead and wounded)",
+      "low": 800,
+      "high": 800,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Aftermath › Casualties; article cites Air Ministry (2013) p. 89 (revision 1387295520)",
+          "quote": "a total of 800 casualties between 5 June and 7 June"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § infobox casualties1 (revision 1387295520)",
+          "quote": "800 dead and wounded"
+        }
+      ]
+    },
+    {
+      "label": "6th Airborne Division casualties, 6 June–26 August 1944 (whole Normandy campaign, not Tonga alone)",
+      "value": "4,457 (821 killed, 2,709 wounded, 927 missing)",
+      "low": 4457,
+      "high": 4457,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Aftermath › Subsequent role; article cites Otway (1990) p. 191 and Harclerode (2005) p. 363 (revision 1387295520)",
+          "quote": "casualties amounted to 4,457 men of which 821 were killed, 2,709 wounded, and 927 were reported missing"
+        }
+      ]
+    },
+    {
+      "label": "Main parachute lift, first group",
+      "value": "239 Dakota and Stirling transports and 17 Horsa gliders, due on the drop zones at 00:50 on 6 June",
+      "low": 239,
+      "high": 239,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › Fly-in; article cites Buckingham (2005) p. 120 (revision 1387295520)",
+          "quote": "239 Douglas Dakota and Short Stirling transports as well as seventeen Horsa gliders"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › Fly-in; article cites Buckingham (2005) p. 120 (revision 1387295520)",
+          "quote": "These forces were due to land in their respective drop-zones at 00:50."
+        }
+      ]
+    },
+    {
+      "label": "Gliders landing more than two miles from their landing zone",
+      "value": "10 of 85 gliders assigned to the division",
+      "low": 10,
+      "high": 10,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Aftermath › Analysis; article cites Otway (1990) p. 182 (revision 1387295520)",
+          "quote": "ten of the eighty-five gliders assigned to the division landing more than"
+        }
+      ]
+    },
+    {
+      "label": "Whole division on the ground",
+      "value": "By 00:00 on 7 June, except the 12th Devonshires, who were due by sea on 7 June",
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › Landing of the 6th Airlanding Brigade (revision 1387295520)",
+          "quote": "By 00:00 7 June, the entire 6th Airborne Division had been fully deployed"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "6th Airborne Division (Maj.-Gen. Richard Gale)",
+      "side": "allied",
+      "role": "Whole operation",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § lead (revision 1387295520)",
+          "quote": "commanded by Major-General Richard Nelson Gale"
+        }
+      ]
+    },
+    {
+      "name": "3rd Parachute Brigade (Brig. James Hill)",
+      "side": "allied",
+      "role": "Merville battery, Dives bridges and the ridge to the east; includes 8th and 9th Parachute Battalions and 1st Canadian Parachute Battalion",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › 3rd Parachute Brigade; article cites Otway (1990) p. 180 (revision 1387295520)",
+          "quote": "The 3rd Parachute Brigade (Brigadier James Hill)"
+        }
+      ]
+    },
+    {
+      "name": "5th Parachute Brigade (Brig. Nigel Poett)",
+      "side": "allied",
+      "role": "Defence of the captured bridges and the area around Ranville; 7th, 12th and 13th Parachute Battalions",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › 5th Parachute Brigade; article cites Harclerode (2005) p. 314 (revision 1387295520)",
+          "quote": "Brigadier Nigel Poett's 5th Parachute Brigade"
+        }
+      ]
+    },
+    {
+      "name": "6th Airlanding Brigade",
+      "side": "allied",
+      "role": "Glider-borne reinforcement (see Operation Mallard); its 2nd Oxfordshire and Buckinghamshire Light Infantry supplied the coup-de-main force",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › Fly-in (revision 1387295520)",
+          "quote": "part of the 6th Airlanding Brigade, but attached to the 5th Parachute Brigade for the initial invasion"
+        }
+      ]
+    },
+    {
+      "name": "22nd Independent Parachute Company",
+      "side": "allied",
+      "role": "Pathfinders marking the drop zones",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › Fly-in; article cites Buckingham (2005) p. 119 (revision 1387295520)",
+          "quote": "pathfinders of the 22nd Independent Parachute Company"
+        }
+      ]
+    },
+    {
+      "name": "716th Infantry Division (static, coastal)",
+      "side": "axis",
+      "role": "Defenders in the area",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Prelude › German preparation; article cites Harclerode (2005) p. 305 (revision 1387295520)",
+          "quote": "711th and 716th Infantry Divisions"
+        }
+      ]
+    },
+    {
+      "name": "21st Panzer Division",
+      "side": "axis",
+      "role": "Counter-attacks towards the bridges",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Prelude › German preparation (revision 1387295520)",
+          "quote": "Based near Caen, in support of the static divisions, was the 21st Panzer Division"
+        }
+      ]
+    }
+  ]
+}

@@ -1,21 +1,31 @@
 {
   "id": "operation-mallard",
   "name": "Operation Mallard",
-  "kind": "operation",
-  "parent": "normandy-landings",
+  "kind": "airborne",
+  "parent": "d-day-landings",
   "wikidata": "Q7097261",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Mallard",
   "zoom": {
-    "min": 5
+    "min": 7
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Status reset to unreviewed: the Wikidata-only record was rewritten for issue #14. Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. Re-parented from normandy-landings to d-day-landings (sibling of Operation Tonga): the Mallard article calls it 'the third airborne operation involving units of the division on D-Day' and does not make it part of Tonga, whereas the Tonga article does describe the same glider lifts in its fly-in. Maintainer may prefer Tonga as parent. Time: start 21:00 is when the glider force arrived over Normandy ('arrived in Normandy at 21:00'); no landing end time is given. Geometry: kept the Wikidata point (Q7097261 P625: 49.24211, -0.26792, between the two bridges). The Mallard article's own infobox coordinate (49°02′N 0°15′W) lies about 24 km south of the landing zones it describes (north of Ranville and east of Saint-Aubin-d'Arquenay) and was NOT used. LZ N and LZ W were not made separate events because they are located only by those descriptions. Figures: the article says 256 gliders took off and, in its lead, that 246 arrived safely; 226 Horsa plus 30 Hamilcar equals 256. The article's 'D-Day cost the division 821 dead, 2,709 wounded and 927 missing' is NOT used: the Tonga article attributes those figures to 6 June–26 August. Note the article says 'No. 38 Group RAF and No. 48 Group' for the tug aircraft; I could not check the second group number and did not use it."
   },
   "time": {
-    "start": "1944-06-06",
-    "precision": "day",
+    "start": "1944-06-06T21:00",
+    "precision": "minute",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Mallard § Mallard (revision 1375089232)",
+        "quote": "arrived in Normandy at 21:00"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Mallard § infobox date (revision 1375089232)",
+        "quote": "date        = 6 June 1944"
+      },
       {
         "source": "wikidata",
         "locator": "Q7097261 P585"
@@ -33,16 +43,150 @@
       {
         "source": "wikidata",
         "locator": "Q7097261 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Mallard § Mallard (revision 1375089232)",
+        "quote": "Landing Zone 'W' (LZW) to the east of Saint-Aubin-d'Arquenay and Landing Zone 'N' (LZN) to the north of Ranville"
       }
     ]
   },
   "summary": {
-    "text": "1944 British airborne operation.",
+    "text": "Evening glider lift on 6 June 1944 that brought the 6th Airlanding Brigade and divisional troops to reinforce the 6th Airborne Division east of the Orne. Gliders landed in daylight on two landing zones, one east of Saint-Aubin-d'Arquenay and one north of Ranville, and brought the first light tanks (Tetrarchs) to be delivered into battle by air. Most of the 256 gliders arrived safely. The article says the arrival also led the commander of the 21st Panzer Division to pull back his forces from the coast, ending the only German armoured counter-attack of the day.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7097261 description"
+        "source": "wikipedia",
+        "locator": "Operation Mallard § lead (revision 1375089232)",
+        "quote": "to reinforce the 6th Airborne Division on the left flank of the British invasion beaches"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Mallard § lead (revision 1375089232)",
+        "quote": "The landings included the first Tetrarch tanks to be delivered into combat by air."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Mallard § Mallard (revision 1375089232)",
+        "quote": "The gliders' arrival had inadvertently stopped the only German armoured attack on D-Day."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Gliders that took off",
+      "value": "256 (226 Horsa and 30 Hamilcar)",
+      "low": 256,
+      "high": 256,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mallard § Mallard (revision 1375089232)",
+          "quote": "256 Operation Mallard gliders carrying the remaining men and equipment of the 6th Airborne Division took off"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mallard § Background › Gliders (revision 1375089232)",
+          "quote": "The airlift included 226 Airspeed Horsa gliders"
+        }
+      ]
+    },
+    {
+      "label": "Gliders arriving safely at their landing zones",
+      "value": "246 of 256",
+      "low": 246,
+      "high": 246,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mallard § lead (revision 1375089232)",
+          "quote": "246 of the 256 gliders"
+        }
+      ]
+    },
+    {
+      "label": "Tetrarch tanks carried",
+      "value": "20 Hamilcar gliders carried Tetrarch light tanks of the 6th Airborne Armoured Reconnaissance Regiment",
+      "low": 20,
+      "high": 20,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mallard § Background › Gliders (revision 1375089232)",
+          "quote": "Twenty of these would carry Tetrarch light tanks"
+        }
+      ]
+    },
+    {
+      "label": "Fighter escort",
+      "value": "15 squadrons",
+      "low": 15,
+      "high": 15,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mallard § Mallard (revision 1375089232)",
+          "quote": "Fifteen squadrons of fighter aircraft were deployed by the RAF to escort the gliders"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "6th Airlanding Brigade (Brig. Hugh Kindersley)",
+      "side": "allied",
+      "role": "Reinforcement; its battalions then advanced south of the bridgehead",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mallard § infobox commander1 (revision 1375089232)",
+          "quote": "Hugh Kindersley"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mallard § lead (revision 1375089232)",
+          "quote": "glider infantry of the 6th Airlanding Brigade"
+        }
+      ]
+    },
+    {
+      "name": "2nd Bn Oxfordshire and Buckinghamshire Light Infantry and 'A' Company, 12th Bn Devonshire Regiment",
+      "side": "allied",
+      "role": "Landed on LZ W",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mallard § Mallard (revision 1375089232)",
+          "quote": "The remaining troops of the 2nd OBLI and 'A' Company, 12th Battalion, Devonshire Regiment landed at LZW"
+        }
+      ]
+    },
+    {
+      "name": "1st Bn Royal Ulster Rifles; 6th Airborne Armoured Reconnaissance Regiment",
+      "side": "allied",
+      "role": "Landed on LZ N with the brigade headquarters",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mallard § Mallard (revision 1375089232)",
+          "quote": "The 6th Airlanding Brigade headquarters, 1st Battalion, Royal Ulster Rifles and the 6th Airborne Armoured Reconnaissance Regiment landed at LZN"
+        }
+      ]
+    },
+    {
+      "name": "21st Panzer Division (Genmaj. Edgar Feuchtinger)",
+      "side": "axis",
+      "role": "Armoured counter-attack on D-Day, halted as the gliders arrived",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mallard § Mallard (revision 1375089232)",
+          "quote": "ordered those elements of the division that had reached the beaches to withdraw to the north of Caen"
+        }
+      ]
+    }
+  ]
 }
