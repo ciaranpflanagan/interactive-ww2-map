@@ -60,8 +60,9 @@ function read(): Basemap {
   } catch { return 'map'; }
 }
 
-export function useBasemap(): [Basemap, (b: Basemap) => void] {
-  const [basemap, setState] = useState<Basemap>(read);
+/** `override` (from a deep link) wins for this visit only: it is never written to the stored preference. */
+export function useBasemap(override?: Basemap): [Basemap, (b: Basemap) => void] {
+  const [basemap, setState] = useState<Basemap>(() => override ?? read());
   const set = useCallback((b: Basemap) => {
     setState(b);
     try { localStorage.setItem(BASEMAP_KEY, b); } catch { /* private mode */ }
