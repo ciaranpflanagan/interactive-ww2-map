@@ -9,7 +9,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted from the English Wikipedia article at the pinned revision; the UK Official History (Ellis) is not reachable here, so cites are tertiary. Geometry: hand-placed two-point line from Caumont-l'Éventé toward Vire (the stated start point and objective); Mont Pinçon, the second objective, lies off this line. Town coordinates are Wikipedia's. Dates agree with the previous Wikidata values. Replaces the Wikidata point."
   },
   "time": {

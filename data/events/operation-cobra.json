@@ -8,7 +8,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted from the English Wikipedia article at the pinned revision; the official histories (CMH Green Book 'Breakout and Pursuit') are blocked in this environment, so every cite is tertiary. Geometry: hand-placed line joining Marigny, Coutances and Avranches, the places the article names as objectives and captures along the breakout; town coordinates are Wikipedia's. It is an axis, not a surveyed front. Civilian casualties are not recorded in the cited article and are left out. Parent chosen as operation-overlord (sibling of battle-of-cherbourg and operation-bluecoat); no existing record covers the American breakout."
   },
   "time": {
@@ -76,7 +76,7 @@
     ]
   },
   "summary": {
-    "text": "A First US Army offensive under Lieutenant General Omar Bradley, launched seven weeks after D-Day to break out of the bocage country west of Saint-Lô. It opened on 25 July 1944 with a concentrated air bombardment on the Saint-Lô–Périers road, followed by a VII Corps ground assault. Progress was slow on the first day, but by 27–28 July German resistance had largely collapsed and VII and VIII Corps advanced rapidly, capturing Coutances and reaching Avranches by 31 July. It opened the way into Brittany and turned the campaign from positional fighting into a war of movement.",
+    "text": "A First US Army offensive under Lieutenant General Omar Bradley, launched seven weeks after D-Day to break out of the bocage country west of Saint-Lô. It opened on 25 July 1944 with a concentrated air bombardment on the Saint-Lô–Périers road, followed by a VII Corps ground assault. Progress was slow on the first day, but by 28 July German resistance had largely collapsed and VII and VIII Corps advanced rapidly, capturing Coutances and reaching Avranches by 31 July. It opened the way into Brittany.",
     "cite": [
       {
         "source": "wikipedia",
@@ -110,7 +110,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Operation Cobra (revision 1388708780) § infobox (casualties1), citing Napier 2015",
+          "locator": "Operation Cobra (revision 1388708780) § infobox (casualties1), citing dday-overlord.com (Operation Cobra, page 2)",
           "quote": "18,450 casualties (5,020+ killed)"
         }
       ]
