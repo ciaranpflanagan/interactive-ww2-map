@@ -10,40 +10,206 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted from the English Wikipedia article at the pinned revision; the Canadian and UK official histories are blocked in this environment, so every cite is tertiary. Placement corrected: Wikidata and the article infobox both give a Caen city-centre coordinate, which is not where the operation was fought. Geometry: hand-placed line along the Caen–Falaise road axis through Saint-Aignan-de-Cramesnil (first-day objective) and Cintheaux (limit of the first-day advance) to Falaise, below which lay the final objective (high ground north of Falaise, in practice Hill 195). Vertices are Wikipedia town coordinates. The start line (Verrières Ridge area) and Hill 195 have no coordinates in the fetched sources, so the line starts at Saint-Aignan-de-Cramesnil and ends at the town of Falaise, beyond the real furthest advance (reached 7 mi / 11 km north of Falaise per the article). Dates: infobox and lead say 8–10 August; the imported end date of 13 August is not supported (the pocket article says the offensive was ended on 11 August when Simonds relieved the armoured divisions). Casualty figures are the infobox's partial figures with footnoted scope differences, so they are recorded as lower bounds."
   },
   "time": {
     "start": "1944-08-08",
-    "end": "1944-08-13",
+    "end": "1944-08-10",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714280 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § infobox (date)",
+        "quote": "8–10 August 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § lead",
+        "quote": "from 8 to 10 August 1944"
       }
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "LineString",
     "coordinates": [
-      -0.3625,
-      49.186111111
+      [
+        -0.2786,
+        49.0817
+      ],
+      [
+        -0.2908,
+        49.0561
+      ],
+      [
+        -0.1975,
+        48.89722222
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714280 P625"
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § Canadian plan",
+        "quote": "the axis of the Caen–Falaise road"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § Canadian plan",
+        "quote": "capture the main German anti-tank defences around Cramesnil and Saint-Aignan de Cramesnil"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § First Canadian Army attack",
+        "quote": "Cintheaux, 2 mi (3.2 km) south of their furthest penetration"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § lead",
+        "quote": "capture the high ground north of the city of Falaise"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Saint-Aignan-de-Cramesnil (revision 1382032639) § coordinates (49.0817, -0.2786)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Cintheaux (revision 1381824371) § coordinates (49.0561, -0.2908)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise, Calvados (revision 1381849609) § coordinates (48.89722222, -0.1975)"
       }
     ]
   },
   "summary": {
-    "text": "1944 military operation.",
+    "text": "The first major operation of the First Canadian Army, aimed at breaking through the German defences south of Caen and driving down the Caen–Falaise road to the high ground north of Falaise. II Canadian Corps attacked at night on 7/8 August after a heavy-bomber bombardment, with infantry carried in armoured vehicles converted from self-propelled guns, advancing in columns on either side of the Caen–Falaise road. The first phase broke through and took Verrières Ridge and the villages of Cramesnil and Saint-Aignan-de-Cramesnil. The second phase, using two newly arrived armoured divisions (4th Canadian and 1st Polish), was slowed by German counter-attacks and hesitant leadership. Hill 195 was taken on the night of 10 August, and the offensive ended with the line still short of Falaise, which Operation Tractable later attacked.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714280 description"
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § lead",
+        "quote": "the inaugural operation of the First Canadian Army"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § lead",
+        "quote": "the high ground north of the city of Falaise"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § Canadian plan",
+        "quote": "Kangaroo"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § First Canadian Army attack",
+        "quote": "by noon on 8 August, the Allied forces had captured Verrières Ridge"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § Panzergruppe West",
+        "quote": "Neither division (both on their debut) pressed their attacks as hard as Simonds demanded"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § Panzergruppe West",
+        "quote": "another force captured Hill 195 in a model night attack on 10 August"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § lead",
+        "quote": "halted 7 mi (11 km) north of Falaise"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Allied casualties (lower bound)",
+      "value": "At least 1,256",
+      "low": 1256,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Totalize (revision 1381572206) § infobox (casualties1)",
+          "quote": "At least 1,256"
+        }
+      ]
+    },
+    {
+      "label": "German casualties (estimate)",
+      "value": "About 3,000, including 1,270 prisoners",
+      "low": 3000,
+      "high": 3000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Totalize (revision 1381572206) § infobox (casualties2), citing Copp 2004 p. 211",
+          "quote": "3,000 casualties"
+        }
+      ]
+    },
+    {
+      "label": "Commander (First Canadian Army)",
+      "value": "Lieutenant General Harry Crerar",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Totalize (revision 1381572206) § First Canadian Army (Background)",
+          "quote": "The First Canadian Army (Lieutenant General Harry Crerar)"
+        }
+      ]
+    },
+    {
+      "label": "Commander (II Canadian Corps)",
+      "value": "Lieutenant General Guy Simonds",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Totalize (revision 1381572206) § Background",
+          "quote": "II Canadian Corps (Lieutenant General Guy Simonds)"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Canadian Army",
+      "side": "allied",
+      "role": "Parent formation of the offensive",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Totalize (revision 1381572206) § lead",
+          "quote": "launched by Allied troops in the First Canadian Army"
+        }
+      ]
+    },
+    {
+      "name": "II Canadian Corps",
+      "side": "allied",
+      "role": "Carried out the attack",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Totalize (revision 1381572206) § lead",
+          "quote": "II Canadian Corps launched the attack"
+        }
+      ]
+    },
+    {
+      "name": "12th SS Panzer Division Hitlerjugend",
+      "side": "axis",
+      "role": "Counter-attacked the Allied advance",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Totalize (revision 1381572206) § Panzergruppe West",
+          "quote": "he ordered these two battlegroups to counter-attack the leading Allied troops"
+        }
+      ]
+    }
+  ]
 }

@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted from the English Wikipedia article at the pinned revision; official histories (Stacey, CMH) are blocked in this environment, so every cite is tertiary. Dates: 12–21 August per the infobox (matches the import). Geometry: hand-placed polygon whose corners are Falaise, Mont-Ormel (Hill 262), Chambois and Argentan, i.e. the places the article names as the limits of the encirclement; vertices are Wikipedia town coordinates. It is a hull of named places, not a mapped boundary: the article's own map (a Commons SVG) was not georeferenced, and the article describes the trapped force on 18 August as a rough rectangle about 6 mi deep by 7 mi wide, which the polygon is only roughly consistent with. German casualties: sources disagree, so ranges are given with disputed=true. Civilian deaths: the article only says civilian corpses lay in the pocket and gives no number, so none is recorded. The infobox Polish figure (5,150) conflicts with the body figure (1,441 casualties); the body figure is used, and the conflict is noted here. Sub-operations Totalize and Tractable have their own records."
   },
   "time": {
     "start": "1944-08-12",
@@ -18,32 +18,283 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q602744 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § infobox (date)",
+        "quote": "12–21 August 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § lead",
+        "quote": "By the evening of 21 August, the pocket had been sealed"
       }
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "Polygon",
     "coordinates": [
-      -0.191944444,
-      48.892777777
+      [
+        [
+          -0.1975,
+          48.89722222
+        ],
+        [
+          0.1567,
+          48.8406
+        ],
+        [
+          0.1061,
+          48.8058
+        ],
+        [
+          -0.02,
+          48.75
+        ],
+        [
+          -0.1975,
+          48.89722222
+        ]
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q602744 P625"
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § lead",
+        "quote": "formed a pocket around Falaise, Calvados"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § lead",
+        "quote": "converge on the Falaise–Chambois area"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § lead",
+        "quote": "a commanding position at the pocket mouth"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § Allied plan",
+        "quote": "a shorter envelopment at Argentan"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise, Calvados (revision 1381849609) § coordinates (48.89722222, -0.1975)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mont-Ormel (revision 1381939051) § coordinates (48.8406, 0.1567)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Chambois, Orne (revision 1381825028) § coordinates (48.8058, 0.1061)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Argentan (revision 1386038085) § coordinates (48.75, -0.02)"
       }
     ]
   },
   "summary": {
-    "text": "1944 engagement of the Battle of Normandy in the Second World War.",
+    "text": "The decisive engagement of the Battle of Normandy, in which the German 7th Army and Fifth Panzer Army of Army Group B were encircled around Falaise. After Operation Cobra broke out in the west, Hitler ordered a counter-attack (Operation Lüttich) at Mortain on 7 August, which the Allies, forewarned, defeated. On 8 August Montgomery ordered the Allies to converge on the Falaise–Chambois area: the First US Army formed the southern arm, the British the base and the Canadians the northern arm. Canadian operations Totalize (8–10 August) and Tractable (from 14 August) pushed south toward Falaise, which the 2nd Canadian Infantry Division entered on 16 August. US forces halted near Argentan on 13 August, leaving a gap. On 17 August the Germans began to withdraw; the Allies linked up at Chambois on 19 August, but German counter-attacks, notably around Hill 262 (Mont Ormel) held by the 1st Polish Armoured Division, kept a corridor open until the pocket was sealed on the evening of 21 August. Allied aircraft and artillery struck the columns throughout. The ground was littered with the bodies of soldiers and civilians afterwards.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q602744 description"
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § lead",
+        "quote": "decisive engagement of the Battle of Normandy"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § Operation Lüttich",
+        "quote": "Operation Lüttich commenced on 7 August around Mortain"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § lead",
+        "quote": "the Canadians the northern arm of the encirclement"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § Operation Tractable",
+        "quote": "by 17 August had secured the town"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § Operation Tractable",
+        "quote": "which left an exit for the German forces in the Falaise pocket"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § Encirclement",
+        "quote": "linked up with the US 90th and French 2nd Armoured divisions"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § lead",
+        "quote": "The Germans began to withdraw on 17 August"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § Sealing pocket and German breakout attempts",
+        "quote": "open a corridor"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § Final closure of the Falaise pocket",
+        "quote": "the Falaise pocket had been sealed"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § Impact on the area",
+        "quote": "Corpses of soldiers and civilians littered the area"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German troops caught in the pocket (estimates)",
+      "value": "80,000–100,000 (majority of historians)",
+      "low": 80000,
+      "high": 100000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § Casualties",
+          "quote": "from 80,000 to 100,000 troops were caught in the encirclement"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § lead",
+          "quote": "an estimated 50,000 Germans trapped inside"
+        }
+      ]
+    },
+    {
+      "label": "German killed in the pocket (estimates)",
+      "value": "10,000–15,000",
+      "low": 10000,
+      "high": 15000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § Casualties",
+          "quote": "10,000–15,000 were killed"
+        }
+      ]
+    },
+    {
+      "label": "German taken prisoner (estimates)",
+      "value": "40,000–50,000",
+      "low": 40000,
+      "high": 50000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § Casualties",
+          "quote": "40,000–50,000 were taken prisoner"
+        }
+      ]
+    },
+    {
+      "label": "German troops who escaped (estimates)",
+      "value": "20,000–50,000",
+      "low": 20000,
+      "high": 50000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § Casualties",
+          "quote": "20,000–50,000 escaped"
+        }
+      ]
+    },
+    {
+      "label": "Canadian casualties (8–21 August)",
+      "value": "About 5,500, including 1,470 killed and 177 captured",
+      "low": 5500,
+      "high": 5500,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § Casualties",
+          "quote": "nearly 5,500 casualties, including 1,470 killed and 177 captured"
+        }
+      ]
+    },
+    {
+      "label": "1st Polish Armoured Division casualties",
+      "value": "1,441, including 466 killed",
+      "low": 1441,
+      "high": 1441,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § Casualties",
+          "quote": "1,441 casualties including 466 killed"
+        }
+      ]
+    },
+    {
+      "label": "Polish casualties at Mont Ormel (Hill 262)",
+      "value": "351 killed and wounded",
+      "low": 351,
+      "high": 351,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § Struggle for Hill 262",
+          "quote": "351 killed and wounded"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Canadian Army (with 1st Polish Armoured Division)",
+      "side": "allied",
+      "role": "Northern arm of the encirclement",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § lead",
+          "quote": "the Canadians the northern arm of the encirclement"
+        }
+      ]
+    },
+    {
+      "name": "First US Army",
+      "side": "allied",
+      "role": "Southern arm of the encirclement",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § lead",
+          "quote": "the First US Army forming the southern arm"
+        }
+      ]
+    },
+    {
+      "name": "German Army Group B (7th Army and Fifth Panzer Army)",
+      "side": "axis",
+      "role": "Encircled force",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § lead",
+          "quote": "German Army Group B, consisting of the 7th Army and the Fifth Panzer Army"
+        }
+      ]
+    }
+  ]
 }
