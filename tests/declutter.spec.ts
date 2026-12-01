@@ -20,7 +20,7 @@ async function fixture(page: Page) {
       time: { ...tpl.time, start, end }, zoom: { min: 4 },
       geometry: { ...tpl.geometry, type: 'Point', coordinates: [CENTRE[0] + (i % 4) * 0.01, CENTRE[1] + Math.floor(i / 4) * 0.01] },
     });
-    const past = Array.from({ length: 12 }, (_, i) => make(`fx-past-${i}`, i, ...(i === 5 ? ['1944-06-01', '1944-06-02'] : ['1944-05-20', '1944-05-21'])));
+    const past = Array.from({ length: 12 }, (_, i) => make(`fx-past-${i}`, i, i === 5 ? '1944-06-01' : '1944-05-20', i === 5 ? '1944-06-02' : '1944-05-21'));
     await route.fulfill({ json: [...past, make('fx-active', 13, DATE, DATE)] });
   });
 }
