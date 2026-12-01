@@ -10,16 +10,22 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Corrected for issue #55 from English Wikipedia at a pinned revision (official histories unreachable in this environment; upgrade cites later). Wikidata gave an end date of 1944-08-29; the article defines the landings as the operations of 6 June 1944, so the end is 6 June. The Wikidata end date appears to describe the wider campaign, not the landings, and is not used. Geometry unchanged: single representative point from Wikidata (it matches the article's infobox coordinate); no cited map of the landing area was used, so no shape is drawn."
   },
   "time": {
     "start": "1944-06-06",
-    "end": "1944-08-29",
+    "end": "1944-06-06",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q16470 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Normandy landings (revision 1386946425) § lead",
+        "quote": "landing operations and associated airborne operations on 6 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Normandy landings (revision 1386946425) § infobox (date)",
+        "quote": "6 June 1944"
       }
     ]
   },
@@ -38,11 +44,16 @@
     ]
   },
   "summary": {
-    "text": "1944 landing operations of the Allied invasion of Normandy.",
+    "text": "The Allied amphibious and airborne landings of 6 June 1944 (D-Day, codenamed Operation Neptune), the opening of Operation Overlord. Airborne forces landed on both flanks, followed by seaborne assaults on five beaches: Utah and Omaha by US forces, Gold and Sword by British forces and Juno by Canadian forces. Beachheads were established on all five beaches on the first day, but Carentan, Saint-Lô, Bayeux and Caen were still in German hands, and the five beachheads were not linked until 12 June.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q16470 description"
+        "source": "wikipedia",
+        "locator": "Normandy landings (revision 1386946425) § lead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Normandy landings (revision 1386946425) § Aftermath",
+        "quote": "The five beachheads were not connected until 12 June"
       }
     ]
   }
