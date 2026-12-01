@@ -9,8 +9,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Status reset to unreviewed: the Wikidata-only record was rewritten for issue #14. Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. Re-parented from normandy-landings to operation-tonga. Time: the article gives 6–7 June in its infobox and 'beginning 6 June' in the lead; no clock time for the assault is given in the article (the plan had the battalion clear of the battery by 05:00; the three gliders were due at 04:30 per the Tonga article), so precision is day. The battery stayed in German hands until 17 August per the article but the battle is dated 6–7 June. Geometry: the Wikipedia infobox coordinate (49°16′12″N 0°11′47″W, which the article marks as taken from French Wikipedia) is the same point Wikidata held for the battle; Wikidata's separate item for the battery site (Q466078) is 49.26944, -0.19778, about 130 m to the south-west. The battery is described as roughly 700 by 500 yd (Merville) or about 400 m across (Tonga), so the point is approximate. Strength: the article gives 600 for the battalion and, in a note, 635 'paratroopers and sappers' from other sources, hence a range flagged disputed. The 22 killed and 22 captured Germans come from the infobox and the body; the body's 130-strong garrison is 50 engineers and 80 artillerymen, so about 86 of them are unaccounted for in the article, which says the rest escaped by hiding in bunkers. Casualties of 75 are an arithmetic reading: the Merville article says 75 of the 150 who set out were left; the Tonga article says 50 dead and 25 wounded (also 75). The article gives no casualty numbers for the 7 June commando assault, so none are recorded. Present-day place: the Merville article only lists a 'Merville Gun Battery Museum' as an external (web-archive) link and shows a 2010 photograph of a casemate; the coordinate is Wikidata's for the battery site (Q466078, 'bunker in Merville'), not for the museum building, and the museum's present opening or whereabouts was not verified."
+    "status": "agent-checked",
+    "notes": "Status reset to unreviewed: the Wikidata-only record was rewritten for issue #14. Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. Re-parented from normandy-landings to operation-tonga. Time: the article gives 6–7 June in its infobox and 'beginning 6 June' in the lead; no clock time for the assault is given in the article (the plan had the battalion clear of the battery by 05:00; the three gliders were due at 04:30 per the Tonga article), so precision is day. The battery stayed in German hands until 17 August per the article but the battle is dated 6–7 June. Geometry: the Wikipedia infobox coordinate (49°16′12″N 0°11′47″W, which the article marks as taken from French Wikipedia) is the same point Wikidata held for the battle; Wikidata's separate item for the battery site (Q466078) is 49.26944, -0.19778, about 130 m to the south-west. The battery is described as roughly 700 by 500 yd (Merville) or about 400 m across (Tonga), so the point is approximate. Strength: the article gives 600 for the battalion and, in a note, 635 'paratroopers and sappers' from other sources, hence a range flagged disputed. The 22 killed and 22 captured Germans come from the infobox and the body; the body's 130-strong garrison is 50 engineers and 80 artillerymen, so about 86 of them are unaccounted for in the article, which says the rest escaped by hiding in bunkers. Casualties of 75 are an arithmetic reading: the Merville article says 75 of the 150 who set out were left; the Tonga article says 50 dead and 25 wounded (also 75). The article gives no casualty numbers for the 7 June commando assault, so none are recorded. Present-day place: the Merville article only lists a 'Merville Gun Battery Museum' as an external (web-archive) link and shows a 2010 photograph of a casemate; the coordinate is Wikidata's for the battery site (Q466078, 'bunker in Merville'), not for the museum building, and the museum's present opening or whereabouts was not verified. Checked by check-sources (PR #43). Page attributions corrected to the article's footnotes: 150 men by 02:50 is Ferguson p. 18 (not Harclerode p. 318); the 130-man garrison is Zaloga and Johnson p. 35 (not Gregory p. 108); the 600 complement is Kershaw p. 135 only; 22 killed is Harclerode p. 319. Section locators fixed for the Commandos sentence (lead) and the Tonga 50 dead / 25 wounded (§ Battle of Merville Gun Battery). Quotes with raw {{convert}} wikitext replaced by the rendered text; a quote added for the 8,400 m range and one for 'near Franceville-Plage'."
   },
   "time": {
     "start": "1944-06-06",
@@ -61,6 +61,11 @@
     "cite": [
       {
         "source": "wikipedia",
+        "locator": "Operation Tonga § Prelude › British preparation; article cites Harclerode (2005) p. 307 (revision 1387295520)",
+        "quote": "located at Franceville Plage"
+      },
+      {
+        "source": "wikipedia",
         "locator": "Battle of Merville Gun Battery § lead (revision 1370449619)",
         "quote": "only 150 with neither arrived at the battalion assembly point"
       },
@@ -71,7 +76,7 @@
       },
       {
         "source": "wikipedia",
-        "locator": "Battle of Merville Gun Battery § Assault 7 June 1944 (revision 1370449619)",
+        "locator": "Battle of Merville Gun Battery § lead (revision 1370449619)",
         "quote": "Another assault by British Commandos failed to disable the guns"
       },
       {
@@ -92,7 +97,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Merville Gun Battery § Background › British forces; article cites Kershaw p. 135 and Ferguson p. 18 (revision 1370449619)",
+          "locator": "Battle of Merville Gun Battery § Background › British forces; article cites Kershaw p. 135 (revision 1370449619)",
           "quote": "The battalion's normal complement of 600 men"
         },
         {
@@ -111,7 +116,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Merville Gun Battery § Assault 6 June 1944; article cites Harclerode (2005) p. 318 (revision 1370449619)",
+          "locator": "Battle of Merville Gun Battery § Assault 6 June 1944; article cites Ferguson p. 18 (revision 1370449619)",
           "quote": "By 02:50, only 150 men had arrived at the battalion's assembly point"
         }
       ]
@@ -130,7 +135,7 @@
         },
         {
           "source": "wikipedia",
-          "locator": "Operation Tonga § Battle › 9th Parachute Battalion; article cites Harclerode (2005) p. 320 (revision 1387295520)",
+          "locator": "Operation Tonga § Battle › Battle of Merville Gun Battery; article cites Harclerode (2005) p. 320 (revision 1387295520)",
           "quote": "with fifty dead and twenty-five wounded; a casualty rate of exactly fifty per cent"
         }
       ]
@@ -144,7 +149,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Merville Gun Battery § Background › Battery; article cites Gregory p. 108 (revision 1370449619)",
+          "locator": "Battle of Merville Gun Battery § Background › Battery; article cites Zaloga and Johnson p. 35 (revision 1370449619)",
           "quote": "commanded 50 engineers and 80 artillerymen from the 1st Battery, Artillery Regiment 1716"
         }
       ]
@@ -158,7 +163,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Merville Gun Battery § Assault 6 June 1944 (revision 1370449619)",
+          "locator": "Battle of Merville Gun Battery § Assault 6 June 1944; article cites Harclerode p. 319 (revision 1370449619)",
           "quote": "22 Germans were killed and a similar number made prisoners of war"
         }
       ]
@@ -177,8 +182,13 @@
         },
         {
           "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § lead (revision 1370449619)",
+          "quote": "which only had an effective range of some 8,400 m"
+        },
+        {
+          "source": "wikipedia",
           "locator": "Battle of Merville Gun Battery § Background (revision 1370449619)",
-          "quote": "guns must be around {{convert|150|mm|in}} in calibre"
+          "quote": "guns must be around 150 millimetres (5.9 in) in calibre"
         }
       ]
     },
@@ -192,7 +202,7 @@
         {
           "source": "wikipedia",
           "locator": "Battle of Merville Gun Battery § Background › Battery; article cites Zaloga and Johnson p. 29 (revision 1370449619)",
-          "quote": "composed of four {{convert|6|ft|m|adj=mid|-thick}} steel-reinforced concrete gun casemates"
+          "quote": "composed of four 6-foot-thick (1.8 m) steel-reinforced concrete gun casemates"
         }
       ]
     }
@@ -253,7 +263,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Merville Gun Battery § Background › Battery; article cites Gregory p. 108 (revision 1370449619)",
+          "locator": "Battle of Merville Gun Battery § Background › Battery; article cites Zaloga and Johnson p. 35 (revision 1370449619)",
           "quote": "Oberleutnant Raimund Steiner, who commanded 50 engineers and 80 artillerymen"
         }
       ]

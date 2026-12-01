@@ -9,8 +9,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Status reset to unreviewed: the Wikidata-only record was rewritten for issue #14. Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. CORRECTION: the Wikidata import placed this battle at longitude +0.22616 (east of the Greenwich meridian, inland near Lisieux road country); the Battle of Bréville article's own {{Coord}} (49°14′25.0″N 0°13′33.8″W) gives -0.22606, i.e. the sign of the longitude was wrong in the import and the point was about 45 km from Bréville-les-Monts. Parent left as operation-overlord (the article's infobox says 'part of Operation Overlord'). Dates: the article is inconsistent about when the battle began: infobox 7–13 June, lead 8–13 June, and its section headings start at '7/8 June'. This record is dated 12–13 June, the night attack that took the village (lead: 'night of 12/13 June'), and the summary mentions the earlier fighting. Previous attack by the 5th Black Watch on 11 June is described but not recorded as a separate event. Casualties: the infobox gives 162 British dead for the final attack (note: 'Numbers for the final attack 12 June') but the Aftermath gives only 31 (12th Parachute Battalion) and 36 (a Devonshire company) killed, which sum to 67; the two are combined as a 67–162 range flagged disputed, which is a reading by me, not by either source. The infobox's 'over 400 confirmed dead' for Germany is not used because the body gives a different kind of number (564 defenders before, 146 after). German formation: the infobox names the 346th Infantry Division, while the body names the 3rd Bn, 858th Grenadier Regiment; both are given. Wikidata's old description ('1944 battle of the invasion of Normandy in WWII') was replaced."
+    "status": "agent-checked",
+    "notes": "Status reset to unreviewed: the Wikidata-only record was rewritten for issue #14. Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. CORRECTION: the Wikidata import placed this battle at longitude +0.22616 (east of the Greenwich meridian, inland near Lisieux road country); the Battle of Bréville article's own {{Coord}} (49°14′25.0″N 0°13′33.8″W) gives -0.22606, i.e. the sign of the longitude was wrong in the import and the point was about 45 km from Bréville-les-Monts. Parent left as operation-overlord (the article's infobox says 'part of Operation Overlord'). Dates: the article is inconsistent about when the battle began: infobox 7–13 June, lead 8–13 June, and its section headings start at '7/8 June'. This record is dated 12–13 June, the night attack that took the village (lead: 'night of 12/13 June'), and the summary mentions the earlier fighting. Previous attack by the 5th Black Watch on 11 June is described but not recorded as a separate event. Casualties: the infobox gives 162 British dead for the final attack (note: 'Numbers for the final attack 12 June') but the Aftermath gives only 31 (12th Parachute Battalion) and 36 (a Devonshire company) killed, which sum to 67; the two are combined as a 67–162 range flagged disputed, which is a reading by me, not by either source. The infobox's 'over 400 confirmed dead' for Germany is not used because the body gives a different kind of number (564 defenders before, 146 after). German formation: the infobox names the 346th Infantry Division, while the body names the 3rd Bn, 858th Grenadier Regiment; both are given. Wikidata's old description ('1944 battle of the invasion of Normandy in WWII') was replaced. Checked by check-sources (PR #43). The 67–162 'disputed' range was removed: 67 is the drafter's sum of two unit figures (12th Parachute Battalion and one Devonshire company), not a total any source gives, so it cannot stand as one end of a disagreement. The infobox's 162 dead for the final attack is kept as a single figure, labelled as having no source in the article. This supersedes the drafter's note on that range above. The Bréville coordinate sign correction was confirmed: Wikidata Q4870580 has +0.22616, the article's {{Coord}} gives 0°13′33.8″W. Open question for the maintainer: the record is dated 12–13 June (the final attack) but is named for the whole battle, which the article dates 7 or 8 to 13 June, and it includes the 11 June Black Watch attack as a fact."
   },
   "time": {
     "start": "1944-06-12",
@@ -118,11 +118,10 @@
       ]
     },
     {
-      "label": "British dead, final attack (total uncertain)",
-      "value": "67–162 (67 = the two unit figures above; 162 = infobox)",
-      "low": 67,
+      "label": "British dead, final attack (infobox; the article gives no source for it)",
+      "value": "162",
+      "low": 162,
       "high": 162,
-      "disputed": true,
       "side": "British",
       "cite": [
         {
@@ -134,11 +133,6 @@
           "source": "wikipedia",
           "locator": "Battle of Bréville § infobox notes (revision 1378086505)",
           "quote": "^ Numbers for the final attack 12 June"
-        },
-        {
-          "source": "wikipedia",
-          "locator": "Battle of Bréville § Aftermath (revision 1378086505)",
-          "quote": "31 killed and around 105 wounded"
         }
       ]
     },

@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Status reset to unreviewed: the Wikidata-only record was rewritten for issue #14. Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. Re-parented from normandy-landings to d-day-landings (sibling of Operation Tonga): the Mallard article calls it 'the third airborne operation involving units of the division on D-Day' and does not make it part of Tonga, whereas the Tonga article does describe the same glider lifts in its fly-in. Maintainer may prefer Tonga as parent. Time: start 21:00 is when the glider force arrived over Normandy ('arrived in Normandy at 21:00'); no landing end time is given. Geometry: kept the Wikidata point (Q7097261 P625: 49.24211, -0.26792, between the two bridges). The Mallard article's own infobox coordinate (49°02′N 0°15′W) lies about 24 km south of the landing zones it describes (north of Ranville and east of Saint-Aubin-d'Arquenay) and was NOT used. LZ N and LZ W were not made separate events because they are located only by those descriptions. Figures: the article says 256 gliders took off and, in its lead, that 246 arrived safely; 226 Horsa plus 30 Hamilcar equals 256. The article's 'D-Day cost the division 821 dead, 2,709 wounded and 927 missing' is NOT used: the Tonga article attributes those figures to 6 June–26 August. Note the article says 'No. 38 Group RAF and No. 48 Group' for the tug aircraft; I could not check the second group number and did not use it."
+    "status": "agent-checked",
+    "notes": "Status reset to unreviewed: the Wikidata-only record was rewritten for issue #14. Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. Re-parented from normandy-landings to d-day-landings (sibling of Operation Tonga): the Mallard article calls it 'the third airborne operation involving units of the division on D-Day' and does not make it part of Tonga, whereas the Tonga article does describe the same glider lifts in its fly-in. Maintainer may prefer Tonga as parent. Time: start 21:00 is when the glider force arrived over Normandy ('arrived in Normandy at 21:00'); no landing end time is given. Geometry: kept the Wikidata point (Q7097261 P625: 49.24211, -0.26792, between the two bridges). The Mallard article's own infobox coordinate (49°02′N 0°15′W) lies about 24 km south of the landing zones it describes (north of Ranville and east of Saint-Aubin-d'Arquenay) and was NOT used. LZ N and LZ W were not made separate events because they are located only by those descriptions. Figures: the article says 256 gliders took off and, in its lead, that 246 arrived safely; 226 Horsa plus 30 Hamilcar equals 256. The article's 'D-Day cost the division 821 dead, 2,709 wounded and 927 missing' is NOT used: the Tonga article attributes those figures to 6 June–26 August. Note the article says 'No. 38 Group RAF and No. 48 Group' for the tug aircraft; I could not check the second group number and did not use it. Checked by check-sources (PR #43). The Tonga article (Buckingham p. 120; Harclerode pp. 326–327) says Mallard 'consisted of 220 Horsa and Hamilcar gliders', against the Mallard article's 256 (226 Horsa + 30 Hamilcar), so the glider count is now a disputed 220–256 range citing both. The summary's 'first light tanks to be delivered by air' was narrowed to what the article says (the first Tetrarchs delivered into combat by air). The infobox coordinate (49°02′N 0°15′W) was confirmed to be about 23 km south of the landing zones; the Wikidata point is used."
   },
   "time": {
     "start": "1944-06-06T21:00",
@@ -52,7 +52,7 @@
     ]
   },
   "summary": {
-    "text": "Evening glider lift on 6 June 1944 that brought the 6th Airlanding Brigade and divisional troops to reinforce the 6th Airborne Division east of the Orne. Gliders landed in daylight on two landing zones, one east of Saint-Aubin-d'Arquenay and one north of Ranville, and brought the first light tanks (Tetrarchs) to be delivered into battle by air. Most of the 256 gliders arrived safely. The article says the arrival also led the commander of the 21st Panzer Division to pull back his forces from the coast, ending the only German armoured counter-attack of the day.",
+    "text": "Evening glider lift on 6 June 1944 that brought the 6th Airlanding Brigade and divisional troops to reinforce the 6th Airborne Division east of the Orne. Gliders landed in daylight on two landing zones, one east of Saint-Aubin-d'Arquenay and one north of Ranville, and brought in Tetrarch light tanks, the first Tetrarchs delivered into combat by air. Most of the gliders arrived safely. The article says the arrival also led the commander of the 21st Panzer Division to pull back his forces from the coast, ending the only German armoured counter-attack of the day.",
     "cite": [
       {
         "source": "wikipedia",
@@ -73,9 +73,9 @@
   },
   "facts": [
     {
-      "label": "Gliders that took off",
-      "value": "256 (226 Horsa and 30 Hamilcar)",
-      "low": 256,
+      "label": "Gliders in the lift",
+      "value": "220–256 (Mallard article: 256, i.e. 226 Horsa and 30 Hamilcar; Tonga article: 220 Horsa and Hamilcar)",
+      "low": 220,
       "high": 256,
       "side": "British",
       "cite": [
@@ -88,8 +88,19 @@
           "source": "wikipedia",
           "locator": "Operation Mallard § Background › Gliders (revision 1375089232)",
           "quote": "The airlift included 226 Airspeed Horsa gliders"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mallard § Background › Gliders; article cites Flint pp. 106–107 (revision 1375089232)",
+          "quote": "thirty General Aircraft Hamilcar gliders"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › Divisional HQ, Operation Mallard, and days end; article cites Buckingham (2005) p. 120 and Harclerode (2005) pp. 326–327 (revision 1387295520)",
+          "quote": "consisted of 220 Horsa and Hamilcar gliders"
         }
-      ]
+      ],
+      "disputed": true
     },
     {
       "label": "Gliders arriving safely at their landing zones",

@@ -9,8 +9,8 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. New record (no Tonga record existed on main). Parent d-day-landings: the Tonga article's lead places the operation within Overlord and the Normandy landings, and the d-day-landings record's own cite describes 'the landing operations and associated airborne operations on 6 June 1944'. Time: start is the take-off of the six coup-de-main tow aircraft (22:56 on 5 June, BST/double summer time not stated in the article); end 7 June is the infobox end date, the relief of the bridges being completed around 01:00 on 7 June. Wikidata Q1756029 gives 5 June to 7 June and no coordinate. Geometry: Wikidata has no coordinate, so this is a representative point I derived, not one taken from a map: the midpoint of the Pegasus Bridge coordinate (Wikidata Q594779 P625: 49.24239, -0.27419) and the Merville Gun Battery coordinate (Wikipedia infobox: 49°16′12″N 0°11′47″W), i.e. in the area between the Orne and the Dives where the division fought. No drop-zone or landing-zone events were added: the readable articles name DZ N, DZ K, DZ V, LZ N and LZ W but locate them only loosely ('north of Ranville', 'between the battery and Varaville', 'east of Saint-Aubin-d'Arquenay'). Left out: German casualties (the article's figures of 400 dead and 400 captured carry a 'citation needed' tag) and German strength (the infobox's 'approx 16,000' cites a dead link). Unresolved: the article gives the coup-de-main gliders' landing pattern one way (§ Capture of the Caen canal and Orne river bridges: three near the canal, two near the Orne, one landing about seven miles away) and the bridges article another (glider no. 4 reported missing, no. 5 landing 770 yd short); neither version is used in this record. The Mallard article's statement that D-Day cost the division 821 dead, 2,709 wounded and 927 missing contradicts the Tonga article (same figures for 6 June to 26 August); the Tonga article's reading is used."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. New record (no Tonga record existed on main). Parent d-day-landings: the Tonga article's lead places the operation within Overlord and the Normandy landings, and the d-day-landings record's own cite describes 'the landing operations and associated airborne operations on 6 June 1944'. Time: start is the take-off of the six coup-de-main tow aircraft (22:56 on 5 June, BST/double summer time not stated in the article); end 7 June is the infobox end date, the relief of the bridges being completed around 01:00 on 7 June. Wikidata Q1756029 gives 5 June to 7 June and no coordinate. Geometry: Wikidata has no coordinate, so this is a representative point I derived, not one taken from a map: the midpoint of the Pegasus Bridge coordinate (Wikidata Q594779 P625: 49.24239, -0.27419) and the Merville Gun Battery coordinate (Wikipedia infobox: 49°16′12″N 0°11′47″W), i.e. in the area between the Orne and the Dives where the division fought. No drop-zone or landing-zone events were added: the readable articles name DZ N, DZ K, DZ V, LZ N and LZ W but locate them only loosely ('north of Ranville', 'between the battery and Varaville', 'east of Saint-Aubin-d'Arquenay'). Left out: German casualties (the article's figures of 400 dead and 400 captured carry a 'citation needed' tag) and German strength (the infobox's 'approx 16,000' cites a dead link). Unresolved: the article gives the coup-de-main gliders' landing pattern one way (§ Capture of the Caen canal and Orne river bridges: three near the canal, two near the Orne, one landing about seven miles away) and the bridges article another (glider no. 4 reported missing, no. 5 landing 770 yd short); neither version is used in this record. The Mallard article's statement that D-Day cost the division 821 dead, 2,709 wounded and 927 missing contradicts the Tonga article (same figures for 6 June to 26 August); the Tonga article's reading is used. Checked by check-sources (PR #43) against the pinned revisions and Wikidata in a separate session: every quote is in its revision and every page attribution matches the article's footnote. Fixes: section locator for the 'By 00:00 7 June' fact (§ Divisional HQ, Operation Mallard, and days end); 3rd and 5th Parachute Brigade roles reworded to what the article says, with cites added for each battalion's task; '716th (static, coastal)' reduced to 'static' (the article does not say coastal); a cite added for the 21st Panzer counter-attack towards the bridges. The derived point (midpoint of Pegasus Bridge and the Merville battery) was recomputed and lies on land between Amfreville and Sallenelles, east of the Orne."
   },
   "time": {
     "start": "1944-06-05T22:56",
@@ -180,7 +180,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Operation Tonga § Battle › Landing of the 6th Airlanding Brigade (revision 1387295520)",
+          "locator": "Operation Tonga § Battle › Divisional HQ, Operation Mallard, and days end (revision 1387295520)",
           "quote": "By 00:00 7 June, the entire 6th Airborne Division had been fully deployed"
         }
       ]
@@ -202,12 +202,27 @@
     {
       "name": "3rd Parachute Brigade (Brig. James Hill)",
       "side": "allied",
-      "role": "Merville battery, Dives bridges and the ridge to the east; includes 8th and 9th Parachute Battalions and 1st Canadian Parachute Battalion",
+      "role": "Merville battery and the River Dives bridges; its battalions included the 8th and 9th Parachute Battalions and the 1st Canadian Parachute Battalion",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Operation Tonga § Battle › 3rd Parachute Brigade; article cites Otway (1990) p. 180 (revision 1387295520)",
           "quote": "The 3rd Parachute Brigade (Brigadier James Hill)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › 3rd Parachute Brigade; article cites Otway (1990) p. 181 (revision 1387295520)",
+          "quote": "The 8th Parachute Battalion, tasked with destroying two bridges near Bures and a third by Troarn"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › 3rd Parachute Brigade; article cites Otway (1990) p. 181 (revision 1387295520)",
+          "quote": "The 1st Canadian Parachute Battalion's primary task was the demolition of two bridges"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › Battle of Merville Gun Battery (revision 1387295520)",
+          "quote": "The 3rd Parachute Brigade's 9th Parachute Battalion was assigned a number of objectives: the destruction of the Merville artillery battery"
         }
       ]
     },
@@ -220,6 +235,21 @@
           "source": "wikipedia",
           "locator": "Operation Tonga § Battle › 5th Parachute Brigade; article cites Harclerode (2005) p. 314 (revision 1387295520)",
           "quote": "Brigadier Nigel Poett's 5th Parachute Brigade"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › 5th Parachute Brigade; article cites Otway (1990) p. 178 and Harclerode (2005) pp. 314–316 (revision 1387295520)",
+          "quote": "the 7th Battalion managed to rendezvous with 2nd Oxfordshire and Buckinghamshire Light Infantry, and establish a defence against German counter-attacks"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › 5th Parachute Brigade; article cites Otway (1990) p. 179 and Buckingham (2005) p. 127 (revision 1387295520)",
+          "quote": "Both of the battalions had been tasked with securing the area around DZ N and the two bridges captured by the coup-de-main force"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › 5th Parachute Brigade; article cites Buckingham (2005) p. 127 (revision 1387295520)",
+          "quote": "The 13th Parachute Battalion was to capture the town of Ranville"
         }
       ]
     },
@@ -248,14 +278,14 @@
       ]
     },
     {
-      "name": "716th Infantry Division (static, coastal)",
+      "name": "716th Infantry Division (static)",
       "side": "axis",
       "role": "Defenders in the area",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Operation Tonga § Prelude › German preparation; article cites Harclerode (2005) p. 305 (revision 1387295520)",
-          "quote": "711th and 716th Infantry Divisions"
+          "quote": "this consisted of the 711th and 716th Infantry Divisions; both of which were static formations"
         }
       ]
     },
@@ -268,6 +298,11 @@
           "source": "wikipedia",
           "locator": "Operation Tonga § Prelude › German preparation (revision 1387295520)",
           "quote": "Based near Caen, in support of the static divisions, was the 21st Panzer Division"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › 5th Parachute Brigade; article cites Ambrose (2003) pp. 155–159, 162, 168 (revision 1387295520)",
+          "quote": "the 2nd Battalion, 192nd Panzergrenadier Regiment counterattacked in the Bénouville area in an attempt to get through to the bridges"
         }
       ]
     }
