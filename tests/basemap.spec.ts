@@ -81,7 +81,7 @@ test('keyboard use, persistence, theme switch, selection and clickable markers',
 
   await picker(page).selectOption('aerial-1950');
   // Theme switch while on a historical layer stays on it, and the layer is re-added after the style swap.
-  await page.getByRole('button', { name: 'Dark', exact: true }).click();
+  await page.getByRole('group', { name: 'Colour theme' }).getByRole('button', { name: 'Dark', exact: true }).click();
   await expect(map).toHaveAttribute('data-map-theme', 'dark');
   await ready(page);
   await expect(picker(page)).toHaveValue('aerial-1950');
