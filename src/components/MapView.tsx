@@ -8,8 +8,7 @@ maplibregl.setWorkerUrl(workerUrl);
 import type { WW2Event } from '../types';
 import { phase } from '../time';
 import type { Theme } from '../theme';
-import type { Basemap } from '../basemap';
-import { IGN_ATTRIBUTION, IGN_TILES } from '../basemap';
+import { basemapOption, type Basemap } from '../basemap';
 
 // OpenFreeMap: free, no API key. Attribution is provided by the style itself.
 // Positron (light) and dark are muted basemaps, so the event markers carry the colour; liberty competed with them.
@@ -39,24 +38,23 @@ function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: s
   };
 }
 
-/** Add or remove the IGN orthophoto layer. It sits under the first symbol layer so the style's place names stay on top,
- *  and the event layers (added afterwards) sit above everything. */
+/** Show the chosen imagery (or none). The layer sits under the first symbol layer so the style's place names stay on top,
+ *  and the event layers (added afterwards) sit above everything. Where imagery has no coverage, the base style shows through. */
 function applyBasemap(m: MLMap, basemap: Basemap) {
-  const has = !!m.getLayer('satellite');
-  if (basemap === 'satellite' && !has) {
-    m.addSource('satellite', { type: 'raster', tiles: [IGN_TILES], tileSize: 256, maxzoom: 19, attribution: IGN_ATTRIBUTION });
+  const { imagery } = basemapOption(basemap);
+  const applied = m.getStyle().layers.find((l) => l.id === 'imagery')?.metadata as { basemap?: Basemap } | undefined;
+  if (applied && applied.basemap !== basemap) { m.removeLayer('imagery'); m.removeSource('imagery'); }
+  if (imagery && applied?.basemap !== basemap) {
+    m.addSource('imagery', { type: 'raster', tiles: [imagery.tiles], tileSize: 256, minzoom: imagery.minzoom, maxzoom: imagery.maxzoom, attribution: imagery.attribution });
     const firstSymbol = m.getStyle().layers.find((l) => l.type === 'symbol')?.id;
-    m.addLayer({ id: 'satellite', type: 'raster', source: 'satellite' }, firstSymbol);
-  } else if (basemap !== 'satellite' && has) {
-    m.removeLayer('satellite');
-    m.removeSource('satellite');
+    m.addLayer({ id: 'imagery', type: 'raster', source: 'imagery', metadata: { basemap } }, firstSymbol);
   }
   // Event labels need a stronger halo on imagery.
   if (m.getLayer('events-label')) {
-    const sat = basemap === 'satellite';
-    m.setPaintProperty('events-label', 'text-color', sat ? '#ffffff' : token('--map-label'));
-    m.setPaintProperty('events-label', 'text-halo-color', sat ? '#000000' : token('--map-halo'));
-    m.setPaintProperty('events-label', 'text-halo-width', sat ? 2.5 : 1.5);
+    const onImagery = !!imagery;
+    m.setPaintProperty('events-label', 'text-color', onImagery ? '#ffffff' : token('--map-label'));
+    m.setPaintProperty('events-label', 'text-halo-color', onImagery ? '#000000' : token('--map-halo'));
+    m.setPaintProperty('events-label', 'text-halo-width', onImagery ? 2.5 : 1.5);
   }
 }
 

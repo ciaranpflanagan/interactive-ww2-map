@@ -103,12 +103,12 @@ input[type='range']:focus-visible { box-shadow: none; outline: 2px solid var(--a
   font-size: 1rem; line-height: 1; cursor: pointer; transition: background var(--ease), color var(--ease); }
 .theme-switch button:hover { color: var(--fg); }
 .theme-switch button[aria-pressed='true'] { background: var(--accent); color: var(--on-accent); }
-.basemap-toggle { position: absolute; top: 10px; right: 49px; z-index: 2; display: inline-flex; padding: 2px; gap: 2px; background: var(--surface); border-radius: var(--radius-pill);
-  box-shadow: 0 0 0 2px rgba(0, 0, 0, .1); }
-.basemap-toggle button { height: 2rem; padding: 0 var(--space-3); border: 0; border-radius: var(--radius-pill); background: none; color: var(--muted);
-  font: inherit; font-size: var(--text-sm); font-weight: 550; cursor: pointer; transition: background var(--ease), color var(--ease); }
-.basemap-toggle button:hover { color: var(--fg); }
-.basemap-toggle button[aria-pressed='true'] { background: var(--accent); color: var(--on-accent); }
+.basemap-toggle { position: absolute; top: 10px; right: 49px; z-index: 2; max-width: calc(100% - 70px); display: flex; flex-direction: column; align-items: flex-end; gap: var(--space-1); }
+.basemap-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } /* visually hidden; the select is named by it */
+.basemap-toggle select { max-width: 100%; height: 2rem; padding: 0 var(--space-3); border: 0; border-radius: var(--radius-pill); background: var(--surface); color: var(--fg);
+  font: inherit; font-size: var(--text-sm); font-weight: 550; cursor: pointer; box-shadow: 0 0 0 2px rgba(0, 0, 0, .1); }
+.basemap-note { margin: 0; padding: var(--space-1) var(--space-3); max-width: 17rem; border-radius: var(--radius-sm); background: var(--surface); color: var(--muted);
+  font-size: var(--text-xs); line-height: 1.35; box-shadow: 0 0 0 2px rgba(0, 0, 0, .1); }
 .scope { font-weight: 450; color: var(--muted); margin-left: var(--space-2); }
 
 button.link { background: none; border: 0; padding: var(--space-1) var(--space-2); margin: 0 calc(var(--space-2) * -1); color: var(--accent); cursor: pointer;
