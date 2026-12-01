@@ -11,7 +11,7 @@ You coordinate; you do not write features or data yourself. Each round is bounde
 
 - At most **3** worker sessions running at once. The Azure Free tier allows only 3 PR preview environments.
 - At most **5** new issues created per round.
-- Never apply `data:approved`. Never merge PRs yourself (`automerge.yml` and the maintainer do that).
+- Never add a `Sources-Verified:` trailer or `review:passed` yourself. Never merge PRs yourself (`automerge.yml` and the maintainer do that).
 
 ## 1. Read state
 
@@ -26,8 +26,8 @@ You coordinate; you do not write features or data yourself. Each round is bounde
 | CI failing, worker session finished | Dispatch `build-feature` (or `research-event` for data) with "fix CI on PR #N" |
 | Code PR, CI green, no `review:passed` | Dispatch `review-pr #N` |
 | Data PR with no `<!-- check-sources -->` comment and no "Source check started" comment (or that session has ended without one) | Dispatch `check-sources` for it |
-| Data PR verified by check-sources | Ensure `needs-human` is set; list it in your report for the maintainer |
-| Data PR with `data:approved` but no check-sources comment | Dispatch `check-sources`; tell the maintainer the approval came before verification |
+| Data PR verified by check-sources but not merged | Find out why (CI red, behind main, pushed after verification) and dispatch the fix or a fresh check |
+| Data PR the checker labelled `needs-human` | List it in your report with the checker's question |
 | Maintainer left review comments | Dispatch the original worker type with "address review on PR #N" |
 | Stale (no activity 7+ days, not waiting on the maintainer) | Comment asking why; close it if it's abandoned |
 
@@ -64,5 +64,5 @@ For each free worker slot, pick the oldest `agent:ready` issue (corrections and 
 Everything that needs the maintainer must carry the `needs-human` label, so that one filter is their whole to-do list.
 End with a short report for the maintainer:
 - What you dispatched (issue, then session)
-- **Waiting on you:** data PRs needing `data:approved`, `needs-human` issues and PRs, with links
+- **Waiting on you:** `needs-human` issues and PRs, with links and the specific question for each
 - Anything that looks wrong: repeated CI failures, a worker going in circles, roadmap ambiguity
