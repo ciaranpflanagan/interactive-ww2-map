@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Summary, parent and participants revised for issue #2 (previously a Wikidata description). Official histories (Harrison, Cross-Channel Attack; Ellis, Victory in the West vol. I; Stacey, The Victory Campaign) could not be fetched from the drafting session: the network proxy refused www.ibiblio.org, www.canada.ca and history.army.mil. Cites are therefore to English Wikipedia at a pinned revision, used only for uncontroversial facts (assaulting formation, location, objectives); they should be upgraded to the official histories once those can be read. Geometry unchanged: Wikidata representative point. Sources checked 2026-11-27 by an independent check-sources agent for PR #8: every cite, quote and section locator verified against the pinned Wikipedia revisions and the Wikidata statements; no history.army.mil citations are present."
+    "notes": "Summary, parent and participants revised for issue #2 (previously a Wikidata description). Official histories (Harrison, Cross-Channel Attack; Ellis, Victory in the West vol. I; Stacey, The Victory Campaign) could not be fetched from the drafting session: the network proxy refused www.ibiblio.org, www.canada.ca and history.army.mil. Cites are therefore to English Wikipedia at a pinned revision, used only for uncontroversial facts (assaulting formation, location, objectives); they should be upgraded to the official histories once those can be read. Geometry unchanged: Wikidata representative point. Sources checked 2026-11-27 by an independent check-sources agent for PR #8: every cite, quote and section locator verified against the pinned Wikipedia revisions and the Wikidata statements; no history.army.mil citations are present. Image check (PR #37, 2026-12-01, check-sources): caption, cite quote, credit, licence, date, src and filePage verified against the Commons API extmetadata and imageinfo for the file; the image itself was viewed to check the alt text."
   },
   "time": {
     "start": "1944-06-06",
@@ -91,6 +91,24 @@
         {
           "source": "wikipedia",
           "locator": "Omaha Beach § lead (revision 1388011462)"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+      "alt": "View over the lowered ramp of a landing craft of soldiers wading through surf towards a beach under a dark, cloudy sky.",
+      "caption": "Troops of Company A, 16th Infantry, 1st Infantry Division wade ashore from a landing craft onto the Fox Green sector of Omaha Beach on the morning of 6 June 1944.",
+      "credit": "Chief Photographer's Mate (CPHoM) Robert F. Sargent",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Into the Jaws of Death 23-0455M edit.jpg, file description (revision 1302080855)",
+          "quote": "wading onto the Fox Green section of Omaha Beach (Calvados, Basse-Normandie, France) on the morning of June 6, 1944"
         }
       ]
     }
