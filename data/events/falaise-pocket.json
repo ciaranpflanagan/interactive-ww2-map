@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted from the English Wikipedia article at the pinned revision; official histories (Stacey, CMH) are blocked in this environment, so every cite is tertiary. Dates: 12–21 August per the infobox (matches the import). Geometry: hand-placed polygon whose corners are Falaise, Mont-Ormel (Hill 262), Chambois and Argentan, i.e. the places the article names as the limits of the encirclement; vertices are Wikipedia town coordinates. It is a hull of named places, not a mapped boundary: the article's own map (a Commons SVG) was not georeferenced, and the article describes the trapped force on 18 August as a rough rectangle about 6 mi deep by 7 mi wide, which the polygon is only roughly consistent with. German casualties: sources disagree, so ranges are given with disputed=true. Civilian deaths: the article only says civilian corpses lay in the pocket and gives no number, so none is recorded. The infobox Polish figure (5,150) conflicts with the body figure (1,441 casualties); the body figure is used, and the conflict is noted here. Sub-operations Totalize and Tractable have their own records."
+    "status": "agent-checked",
+    "notes": "Drafted from the English Wikipedia article at the pinned revision; official histories (Stacey, CMH) are blocked in this environment, so every cite is tertiary. Dates: 12–21 August per the infobox (matches the import). Geometry: hand-placed polygon whose corners are Falaise, Mont-Ormel (Hill 262), Chambois and Argentan, i.e. the places the article names as the limits of the encirclement; vertices are Wikipedia town coordinates. It is a hull of named places, not a mapped boundary: the article's own map (a Commons SVG) was not georeferenced, and the article describes the trapped force on 18 August as a rough rectangle about 6 mi deep by 7 mi wide, which the polygon is only roughly consistent with. The article gives no western limit for the pocket, so the polygon covers the area between the northern and southern jaws and the mouth, not the full area encircled on 12 August. German casualties: sources disagree, so ranges are given with disputed=true. Civilian deaths: the article only says civilian corpses lay in the pocket and gives no number, so none is recorded. Allied casualties: the article's infobox and body disagree (Canadian 5,679 per the infobox footnote citing Stacey vs nearly 5,500 in the body; 1st Polish Armoured Division 2,300 in the infobox vs 1,441 in the body), so both are recorded as disputed ranges. The infobox's Polish total of 5,150 is for all Polish forces and is not used. Sub-operations Totalize and Tractable have their own records."
   },
   "time": {
     "start": "1944-08-12",
@@ -96,7 +96,7 @@
     ]
   },
   "summary": {
-    "text": "The decisive engagement of the Battle of Normandy, in which the German 7th Army and Fifth Panzer Army of Army Group B were encircled around Falaise. After Operation Cobra broke out in the west, Hitler ordered a counter-attack (Operation Lüttich) at Mortain on 7 August, which the Allies, forewarned, defeated. On 8 August Montgomery ordered the Allies to converge on the Falaise–Chambois area: the First US Army formed the southern arm, the British the base and the Canadians the northern arm. Canadian operations Totalize (8–10 August) and Tractable (from 14 August) pushed south toward Falaise, which the 2nd Canadian Infantry Division entered on 16 August. US forces halted near Argentan on 13 August, leaving a gap. On 17 August the Germans began to withdraw; the Allies linked up at Chambois on 19 August, but German counter-attacks, notably around Hill 262 (Mont Ormel) held by the 1st Polish Armoured Division, kept a corridor open until the pocket was sealed on the evening of 21 August. Allied aircraft and artillery struck the columns throughout. The ground was littered with the bodies of soldiers and civilians afterwards.",
+    "text": "The decisive engagement of the Battle of Normandy, in which the German 7th Army and Fifth Panzer Army of Army Group B were encircled around Falaise. After Operation Cobra broke out in the west, Hitler ordered a counter-attack (Operation Lüttich) at Mortain on 7 August, which the Allies, forewarned, defeated. On 8 August Montgomery ordered the Allies to converge on the Falaise–Chambois area: the First US Army formed the southern arm, the British the base and the Canadians the northern arm. Canadian operations Totalize (8–10 August) and Tractable (from 14 August) pushed south toward Falaise, which the 2nd Canadian Infantry Division entered on 16 August. US forces halted near Argentan on 13 August, leaving a gap. On 17 August the Germans began to withdraw; the Allies linked up at Chambois on 19 August, but German counter-attacks, notably around Hill 262 (Mont Ormel) held by the 1st Polish Armoured Division, kept a corridor open until the pocket was sealed on the evening of 21 August. Many German troops were hit by air and artillery attacks as they fled through the gap. The ground was littered with the bodies of soldiers and civilians afterwards.",
     "cite": [
       {
         "source": "wikipedia",
@@ -110,18 +110,28 @@
       },
       {
         "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § Operation Lüttich",
+        "quote": "The Allies were forewarned by Ultra signals intercepts"
+      },
+      {
+        "source": "wikipedia",
         "locator": "Falaise pocket (revision 1384929911) § lead",
         "quote": "the Canadians the northern arm of the encirclement"
       },
       {
         "source": "wikipedia",
         "locator": "Falaise pocket (revision 1384929911) § Operation Tractable",
-        "quote": "by 17 August had secured the town"
+        "quote": "The next day, the 2nd Canadian Infantry Division entered Falaise"
       },
       {
         "source": "wikipedia",
         "locator": "Falaise pocket (revision 1384929911) § Operation Tractable",
         "quote": "which left an exit for the German forces in the Falaise pocket"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § Operation Tractable",
+        "quote": "On 15 August, the 2nd and 3rd Canadian Infantry Divisions"
       },
       {
         "source": "wikipedia",
@@ -145,6 +155,11 @@
       },
       {
         "source": "wikipedia",
+        "locator": "Falaise pocket (revision 1384929911) § Sealing pocket and German breakout attempts",
+        "quote": "many German troops were devastated by air and artillery attacks while attempting to flee"
+      },
+      {
+        "source": "wikipedia",
         "locator": "Falaise pocket (revision 1384929911) § Impact on the area",
         "quote": "Corpses of soldiers and civilians littered the area"
       }
@@ -163,11 +178,6 @@
           "source": "wikipedia",
           "locator": "Falaise pocket (revision 1384929911) § Casualties",
           "quote": "from 80,000 to 100,000 troops were caught in the encirclement"
-        },
-        {
-          "source": "wikipedia",
-          "locator": "Falaise pocket (revision 1384929911) § lead",
-          "quote": "an estimated 50,000 Germans trapped inside"
         }
       ]
     },
@@ -218,31 +228,48 @@
     },
     {
       "label": "Canadian casualties (8–21 August)",
-      "value": "About 5,500, including 1,470 killed and 177 captured",
+      "value": "About 5,500 to 5,679, including 1,470–1,479 killed and 177 captured",
       "low": 5500,
-      "high": 5500,
+      "high": 5679,
       "side": "allied",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Falaise pocket (revision 1384929911) § Casualties",
           "quote": "nearly 5,500 casualties, including 1,470 killed and 177 captured"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § infobox (casualties, note nb 1), citing Stacey p. 271",
+          "quote": "From 8 until 21 August: 1,479 killed or died of wounds, 4,023 wounded or injured, and 177 captured"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § infobox (casualties)",
+          "quote": "5,679 casualties"
         }
-      ]
+      ],
+      "disputed": true
     },
     {
       "label": "1st Polish Armoured Division casualties",
-      "value": "1,441, including 466 killed",
+      "value": "1,441 (including 466 killed) to an estimated 2,300",
       "low": 1441,
-      "high": 1441,
+      "high": 2300,
       "side": "allied",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Falaise pocket (revision 1384929911) § Casualties",
           "quote": "1,441 casualties including 466 killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Falaise pocket (revision 1384929911) § infobox (casualties)",
+          "quote": "of which 2,300 for the 1st Armoured Division"
         }
-      ]
+      ],
+      "disputed": true
     },
     {
       "label": "Polish casualties at Mont Ormel (Hill 262)",

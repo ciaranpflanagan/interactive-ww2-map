@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted from the English Wikipedia article at the pinned revision; the Canadian and UK official histories are blocked in this environment, so every cite is tertiary. Placement corrected: Wikidata and the article infobox both give a Caen city-centre coordinate, which is not where the operation was fought. Geometry: hand-placed line along the Caen–Falaise road axis through Saint-Aignan-de-Cramesnil (first-day objective) and Cintheaux (limit of the first-day advance) to Falaise, below which lay the final objective (high ground north of Falaise, in practice Hill 195). Vertices are Wikipedia town coordinates. The start line (Verrières Ridge area) and Hill 195 have no coordinates in the fetched sources, so the line starts at Saint-Aignan-de-Cramesnil and ends at the town of Falaise, beyond the real furthest advance (reached 7 mi / 11 km north of Falaise per the article). Dates: infobox and lead say 8–10 August; the imported end date of 13 August is not supported (the pocket article says the offensive was ended on 11 August when Simonds relieved the armoured divisions). Casualty figures are the infobox's partial figures with footnoted scope differences, so they are recorded as lower bounds."
+    "status": "agent-checked",
+    "notes": "Drafted from the English Wikipedia article at the pinned revision; the Canadian and UK official histories are blocked in this environment, so every cite is tertiary. Placement corrected: Wikidata and the article infobox both give a Caen city-centre coordinate, which is not where the operation was fought. Geometry: hand-placed line along the Caen–Falaise road axis through Saint-Aignan-de-Cramesnil (first-day objective) and Cintheaux (the next objective, 2 mi south of the first phase's furthest penetration) to Falaise, below which lay the final objective (high ground north of Falaise, in practice Hill 195). Vertices are Wikipedia town coordinates. The start line (Verrières Ridge area) and Hill 195 have no coordinates in the fetched sources, so the line starts at Saint-Aignan-de-Cramesnil and ends at the town of Falaise, beyond the real furthest advance (reached 7 mi / 11 km north of Falaise per the article). Dates: infobox and lead say 8–10 August; the imported end date of 13 August is not supported (the pocket article says the offensive was ended on 11 August when Simonds relieved the armoured divisions). Casualty figures are the infobox's partial figures with footnoted scope differences, so they are recorded as lower bounds."
   },
   "time": {
     "start": "1944-08-08",
@@ -82,7 +82,7 @@
     ]
   },
   "summary": {
-    "text": "The first major operation of the First Canadian Army, aimed at breaking through the German defences south of Caen and driving down the Caen–Falaise road to the high ground north of Falaise. II Canadian Corps attacked at night on 7/8 August after a heavy-bomber bombardment, with infantry carried in armoured vehicles converted from self-propelled guns, advancing in columns on either side of the Caen–Falaise road. The first phase broke through and took Verrières Ridge and the villages of Cramesnil and Saint-Aignan-de-Cramesnil. The second phase, using two newly arrived armoured divisions (4th Canadian and 1st Polish), was slowed by German counter-attacks and hesitant leadership. Hill 195 was taken on the night of 10 August, and the offensive ended with the line still short of Falaise, which Operation Tractable later attacked.",
+    "text": "The first major operation of the First Canadian Army, aimed at breaking through the German defences south of Caen and driving down the Caen–Falaise road to the high ground north of Falaise. II Canadian Corps attacked at night on 7/8 August after a heavy-bomber bombardment, with infantry carried in armoured vehicles converted from self-propelled guns, advancing in columns on either side of the Caen–Falaise road. The first phase broke through and took Verrières Ridge and the villages of Cramesnil and Saint-Aignan-de-Cramesnil. The second phase, using two armoured divisions in their first action (4th Canadian and 1st Polish), was halted by German armoured counter-attacks and the hesitancy of the inexperienced divisions. Hill 195 was taken on the night of 10 August, and the offensive ended with the line still short of Falaise, which Operation Tractable later attacked.",
     "cite": [
       {
         "source": "wikipedia",
@@ -97,12 +97,27 @@
       {
         "source": "wikipedia",
         "locator": "Operation Totalize (revision 1381572206) § Canadian plan",
-        "quote": "Kangaroo"
+        "quote": "Simonds had the Priests converted into \"Kangaroo\" armoured personnel carriers"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § First Canadian Army attack",
+        "quote": "At 23:00, Bomber Command commenced the bombardment of German positions"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § First Canadian Army attack",
+        "quote": "the attacking forces formed up in six columns"
       },
       {
         "source": "wikipedia",
         "locator": "Operation Totalize (revision 1381572206) § First Canadian Army attack",
         "quote": "by noon on 8 August, the Allied forces had captured Verrières Ridge"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § lead",
+        "quote": "some hesitancy by these two comparatively inexperienced divisions and German armoured counter-attacks halted this offensive"
       },
       {
         "source": "wikipedia",
@@ -118,6 +133,11 @@
         "source": "wikipedia",
         "locator": "Operation Totalize (revision 1381572206) § lead",
         "quote": "halted 7 mi (11 km) north of Falaise"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Totalize (revision 1381572206) § Aftermath",
+        "quote": "Simonds and Crerar mounted a follow-up offensive, Operation Tractable"
       }
     ]
   },
@@ -146,6 +166,11 @@
           "source": "wikipedia",
           "locator": "Operation Totalize (revision 1381572206) § infobox (casualties2), citing Copp 2004 p. 211",
           "quote": "3,000 casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Totalize (revision 1381572206) § Notes (note c), citing Copp 2004 p. 211",
+          "quote": "German losses are estimated but did include 1,270 prisoners"
         }
       ]
     },
@@ -156,7 +181,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Operation Totalize (revision 1381572206) § First Canadian Army (Background)",
+          "locator": "Operation Totalize (revision 1381572206) § Background",
           "quote": "The First Canadian Army (Lieutenant General Harry Crerar)"
         }
       ]
@@ -204,6 +229,11 @@
       "side": "axis",
       "role": "Counter-attacked the Allied advance",
       "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Totalize (revision 1381572206) § Panzergruppe West",
+          "quote": "Kurt Meyer, commander of the 12th SS Panzer Division"
+        },
         {
           "source": "wikipedia",
           "locator": "Operation Totalize (revision 1381572206) § Panzergruppe West",

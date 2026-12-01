@@ -8,7 +8,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "The name is a nickname, not a formal operation, and the fetched sources use it inconsistently, so the summary says only that. (1) The Écouché article says the final destruction of the German army was later called the Falaise Pocket, the Argentan–Falaise Pocket or Couloir de la Mort (Corridor of Death) 'as the local French named it'. (2) The Al Murray's Road to Berlin article says the Germans nicknamed the funnel at Chambois 'the corridor of death'. These are tertiary and disagree on who coined it and on the extent (whole pocket vs the funnel at Chambois); the 'Corridor of Death' title of a 2007 book on Operation Goodwood (seen in a bibliography of the Hawker Typhoon article) shows the phrase is also used for other battles. Neither source gives a date, so the time range is the pocket article's escape phase (withdrawal ordered 17 August to sealing on 21 August), not the nickname's own dating; Wikidata's 19–20 August is unverified and dropped. The French Wikipedia page (Wikidata's only sitelink) is blocked in this environment and was not read. Parent changed from invasion-of-normandy to falaise-pocket. Geometry is the Chambois town coordinate as a representative point (Wikidata's coordinate, 48.8117, 0.0907, lies between Trun and Chambois but has no other source). A better source for the name's usage is wanted before this record is expanded."
   },
   "time": {
@@ -48,12 +48,17 @@
     ]
   },
   "summary": {
-    "text": "A nickname, Couloir de la Mort in French, applied in some accounts to the final stage of the German retreat from the Falaise Pocket. Sources differ on its extent and origin: one says the Falaise Pocket as a whole was later called by this name by local French people, while another says the Germans used it for the funnel at Chambois through which they tried to escape under air and artillery attack. It is not the name of a distinct operation.",
+    "text": "A nickname, Couloir de la Mort in French, applied in some accounts to the final stage of the German retreat from the Falaise Pocket. Sources differ on its extent and origin: one says the Falaise Pocket as a whole was later called by this name by local French people, while another says the Germans used it for the funnel at Chambois through which they tried to escape under bombardment and air attack.",
     "cite": [
       {
         "source": "wikipedia",
         "locator": "Écouché in World War II (revision 1377654043) § lead",
         "quote": "Couloir de la Mort (Corridor of Death) as the local French named it"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Al Murray's Road to Berlin (revision 1378799083) § The Push for Paris",
+        "quote": "the German attempts to escape under bombardment and Hawker Typhoon air attack"
       },
       {
         "source": "wikipedia",
