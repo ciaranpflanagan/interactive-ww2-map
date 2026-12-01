@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Revised for issue #46. Dates from the lead (25 June start; 49th Division continued the operation until 1 July). Geometry unchanged: Wikidata representative point near Rauray. Casualty figures in the article are unit-level and partly estimated, so none are recorded as facts. The article also calls the operation 'Dauntless'. Official histories were not fetched; cites are to pinned English Wikipedia and should be upgraded. check-sources: 'held its ground until 1 July' changed to the lead's 'continued the operation until 1 July'; the 50th Division's role 'towards Juvigny-sur-Seulles' was not supported (the lead gives Juvigny, Vendes and Rauray to both divisions jointly), so reworded. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment."
   },
   "time": {
     "start": "1944-06-25",
@@ -18,8 +18,19 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3139030 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Martlet (revision 1370693685) § lead",
+        "quote": "a preliminary operation undertaken on 25 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Martlet (revision 1370693685) § lead",
+        "quote": "continued the operation until 1 July"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Martlet (revision 1370693685) § infobox",
+        "quote": "25 June – 1 July 1944"
       }
     ]
   },
@@ -34,16 +45,75 @@
       {
         "source": "wikidata",
         "locator": "Q3139030 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Martlet (revision 1370693685) § infobox (coordinates)",
+        "quote": "49.15333; -0.57306"
       }
     ]
   },
   "summary": {
-    "text": "1944 part of a series of British attacks to capture the French town of Caen and its environs from German forces during the Battle of Normandy of World War II.",
+    "text": "A preliminary attack by XXX Corps on 25 June 1944 to take Rauray and the high ground around Noyers, protecting the right flank of VIII Corps before Operation Epsom began on 26 June. The 49th (West Riding) Division, with the 50th (Northumbrian) Division on its flank, failed to reach all its objectives on the first day and continued the operation until 1 July, when it defeated a counter-attack by Kampfgruppe Weidinger of the 2nd SS Panzer Division and the 9th SS Panzer Division. Historians note that the operation drew German armour away from the Epsom front.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3139030 description"
+        "source": "wikipedia",
+        "locator": "Operation Martlet (revision 1370693685) § lead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Martlet (revision 1370693685) § Aftermath § Analysis"
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "British 49th (West Riding) Infantry Division",
+      "side": "allied",
+      "role": "Attack towards Rauray",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Martlet (revision 1370693685) § lead",
+          "quote": "The 50th (Northumbrian) Infantry Division and the 49th (West Riding) Infantry Division"
+        }
+      ]
+    },
+    {
+      "name": "British 50th (Northumbrian) Infantry Division",
+      "side": "allied",
+      "role": "Attack alongside the 49th Division",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Martlet (revision 1370693685) § lead",
+          "quote": "The 50th (Northumbrian) Infantry Division and the 49th (West Riding) Infantry Division"
+        }
+      ]
+    },
+    {
+      "name": "German Panzer Lehr Division and 12th SS Panzer Division Hitlerjugend",
+      "side": "axis",
+      "role": "Held the attacked front",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Martlet (revision 1370693685) § lead",
+          "quote": "right flank of the Panzer Lehr Division and the left flank of the 12th SS Panzer Division Hitlerjugend"
+        }
+      ]
+    },
+    {
+      "name": "German Kampfgruppe Weidinger (2nd SS Panzer Division) and 9th SS Panzer Division",
+      "side": "axis",
+      "role": "Counter-attack of 1 July",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Martlet (revision 1370693685) § lead",
+          "quote": "Kampfgruppe Weidinger of 2nd SS-Panzer Division Das Reich"
+        }
+      ]
+    }
+  ]
 }

@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Revised for issue #46. Dates 26–30 June from the lead. Geometry REPLACED: the Wikidata point [-0.3, 49.2833] lies north of Caen in the Channel and does not mark the operation. The new line is an APPROXIMATE axis of advance from Cheux (where the 15th Division fought on 26–27 June per the battle honours: 'Cheux from 26–27 June') to Baron-sur-Odon, beside the Tourmauville crossing of the Odon; it is not drawn from a cited map. Endpoint coordinates come from the Wikipedia coordinate fields for Cheux and Baron-sur-Odon, fetched 2026-12-01 (revisions 1381843732 and 1381794353 were the current revisions when fetched). Casualty figures differ between authors (the article itself cites Clark, Buckley and others, and Napier's 2015 tank-loss figures); only the VIII Corps and German >3,000 figures are recorded and the article's own caveat about excluded formations is retained; not marked disputed because the article presents them as complementary, but a checker may judge otherwise. Official histories were not fetched; cites are to pinned English Wikipedia. check-sources: the Jupiter-article cite for the line was replaced by the Epsom article's own Plan (Cheux) and 27 June (Tourmauville/Baron-sur-Odon) passages. Casualty figures checked: the Battle for Caen article (§ Operation Epsom) gives the same VIII Corps figures and 'over 3,000' Germans, so not disputed. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment."
   },
   "time": {
     "start": "1944-06-26",
@@ -18,32 +18,140 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2348027 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Epsom (revision 1375558892) § lead",
+        "quote": "between 26 and 30 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Epsom (revision 1375558892) § infobox",
+        "quote": "26–30 June 1944"
       }
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "LineString",
     "coordinates": [
-      -0.3,
-      49.2833
+      [
+        -0.5247,
+        49.1669
+      ],
+      [
+        -0.4825,
+        49.1286
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2348027 P625"
+        "source": "wikipedia",
+        "locator": "Cheux (revision 1381843732) § coordinates (MediaWiki API prop=coordinates, fetched 2026-12-01): 49.1669, -0.5247"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Baron-sur-Odon (revision 1381794353) § coordinates (MediaWiki API prop=coordinates, fetched 2026-12-01): 49.1286, -0.4825"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Epsom (revision 1375558892) § Plan",
+        "quote": "take the villages of Sainte Manvieu and Cheux"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Epsom (revision 1375558892) § Battle § 27 June",
+        "quote": "capturing the Odon crossing at Tourmauville, north-west of the village of Baron-sur-Odon"
       }
     ]
   },
   "summary": {
-    "text": "Allies military operation in France in 1944.",
+    "text": "The first Battle of the Odon: a British offensive by VIII Corps (Lt-Gen Richard O'Connor) to outflank Caen from the west and cross the Odon, preceded by Operation Martlet on the right flank. The 15th (Scottish) Infantry Division with the 31st Tank Brigade advanced behind a creeping barrage on 26 June, and a foothold was won across the Odon in costly fighting over the next two days, with the 43rd (Wessex) Division brought up. German counter-attacks, including by the two arriving SS panzer divisions, led to the withdrawal of some British forces from across the river by 30 June. VIII Corps advanced nearly 6 miles but the offensive was contained, at the cost of committing German armour intended for a counter-offensive.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2348027 description"
+        "source": "wikipedia",
+        "locator": "Operation Epsom (revision 1375558892) § lead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Epsom (revision 1375558892) § Aftermath § Analysis",
+        "quote": "advanced nearly 6 mi (9.7 km)"
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "British VIII Corps (Lt-Gen Richard O'Connor)",
+      "side": "allied",
+      "role": "Main attack",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Epsom (revision 1375558892) § Background",
+          "quote": "Lieutenant-General Richard O'Connor"
+        }
+      ]
+    },
+    {
+      "name": "British 15th (Scottish) Infantry Division and 31st Tank Brigade",
+      "side": "allied",
+      "role": "Opening assault of 26 June",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Epsom (revision 1375558892) § lead",
+          "quote": "Accompanied by the 31st Tank Brigade"
+        }
+      ]
+    },
+    {
+      "name": "British 43rd (Wessex) Infantry Division",
+      "side": "allied",
+      "role": "Moved up to expand the Odon bridgehead",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Epsom (revision 1375558892) § lead",
+          "quote": "moving up the 43rd (Wessex) Infantry Division"
+        }
+      ]
+    },
+    {
+      "name": "German I SS Panzer Corps and II SS Panzer Corps",
+      "side": "axis",
+      "role": "Defence and counter-attacks",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Caen (revision 1385284150) § Battle § Operation Epsom (26–30 June)",
+          "quote": "I SS Panzer Corps and II SS Panzer Corps"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "British VIII Corps casualties, 26–30 June",
+      "value": "470 killed, 2,187 wounded, 706 missing (VIII Corps; formations of Martlet and supporting attacks excluded)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Epsom (revision 1375558892) § Aftermath § Casualties",
+          "quote": "VIII Corps suffered 470 fatal casualties, 2,187 wounded and 706 missing"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "More than 3,000",
+      "low": 3000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Epsom (revision 1375558892) § Aftermath § Casualties",
+          "quote": "The Germans suffered more than 3,000 casualties during Epsom"
+        }
+      ]
+    }
+  ]
 }

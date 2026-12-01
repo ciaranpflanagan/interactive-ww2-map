@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Revised for issue #46. Dates 7–14 June from this article's lead. DISCREPANCY: the Battle for Caen article's section heading gives Perch as 10–14 June; the dates here follow the Perch article itself (the XXX Corps attack began 7 June, I Corps' eastern thrust later). No casualty facts recorded: the article gives unit-level figures only, not totals. Geometry unchanged (Wikidata representative point, which coincides with Villers-Bocage). Official histories were not fetched; cites are to pinned English Wikipedia and should be upgraded. check-sources: summary said the 7th Armoured Division 'took' Villers-Bocage; the article says its vanguard 'entered' the town, so changed to 'reached'. check-sources (2026-12-01): every cite re-read against the pinned revisions; see the PR verification comment."
   },
   "time": {
     "start": "1944-06-07",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2643015 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Perch (revision 1375348898) § lead",
+        "quote": "from 7 to 14 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Perch (revision 1375348898) § infobox",
+        "quote": "7–14 June 1944"
       }
     ]
   },
@@ -34,16 +40,97 @@
       {
         "source": "wikidata",
         "locator": "Q2643015 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Perch (revision 1375348898) § infobox (coordinates)",
+        "quote": "49.08; -0.66"
       }
     ]
   },
   "summary": {
-    "text": "1944 British offensive of the Second World War.",
+    "text": "A British offensive to encircle Caen in a pincer, begun after the D-Day landings. XXX Corps pushed south in the west and was held at Tilly-sur-Seulles by the Panzer-Lehr Division, while I Corps attacked from the Orne bridgehead and was delayed by counter-attacks of the 21st Panzer Division; the eastern thrust was suspended on 13 June. Part of the 7th Armoured Division exploited a gap further west and reached Villers-Bocage, but was ordered to withdraw towards Caumont on 14 June. The operation did not take Caen. Historians disagree on whether British command failures or German defence were mainly responsible.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2643015 description"
+        "source": "wikipedia",
+        "locator": "Operation Perch (revision 1375348898) § lead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Perch (revision 1375348898) § Battle § Battle of Villers-Bocage",
+        "quote": "entered the west end of Villers-Bocage"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Perch (revision 1375348898) § lead",
+        "quote": "The battle is controversial"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Perch (revision 1375348898) § Aftermath § Analysis"
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "British I Corps (Lt-Gen John Crocker)",
+      "side": "allied",
+      "role": "Eastern thrust from the Orne bridgehead",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Perch (revision 1375348898) § Background § Operation Overlord",
+          "quote": "Lieutenant-General John Crocker"
+        }
+      ]
+    },
+    {
+      "name": "British XXX Corps",
+      "side": "allied",
+      "role": "Western thrust towards Tilly-sur-Seulles and Villers-Bocage",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Perch (revision 1375348898) § lead",
+          "quote": "XXX Corps in the west pushed south to Tilly-sur-Seulles"
+        }
+      ]
+    },
+    {
+      "name": "British 7th Armoured Division",
+      "side": "allied",
+      "role": "Advance on Villers-Bocage",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Perch (revision 1375348898) § lead",
+          "quote": "Part of the 7th Armoured Division was diverted"
+        }
+      ]
+    },
+    {
+      "name": "German Panzer-Lehr Division",
+      "side": "axis",
+      "role": "Defence of Tilly-sur-Seulles",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Perch (revision 1375348898) § lead",
+          "quote": "occupied by the Panzer-Lehr Division"
+        }
+      ]
+    },
+    {
+      "name": "German 21st Panzer Division",
+      "side": "axis",
+      "role": "Counter-attacks against I Corps east of Caen",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Perch (revision 1375348898) § lead",
+          "quote": "constant counter-attacks of the 21st Panzer Division"
+        }
+      ]
+    }
+  ]
 }

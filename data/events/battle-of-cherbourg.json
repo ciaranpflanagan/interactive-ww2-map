@@ -9,17 +9,23 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Revised for issue #45; source-checked for PR #51 against English Wikipedia 'Battle of Cherbourg' revision 1370436989 (fetched; every quote matched verbatim) and Wikidata Q516202 P625 (fetched). All cites are to that tertiary source because the official histories (Harrison, Cross-Channel Attack; Ruppenthal, Utah Beach to Cherbourg) could not be fetched (history.army.mil, historyofwar.org, warfarehistorynetwork.com and history.uscg.mil returned HTTP 403 from the proxy); they should be used to upgrade these cites. DATES: the imported 6 June start is the landings date, so it is replaced by 22 June (general assault launched). The article is inconsistent on the end: its infobox gives 22–27 June 1944 for Cherbourg (and 6 June–1 July for the Cotentin Peninsula), while its body says the harbour fortifications and arsenal surrendered on 29 June and cut-off troops held out until 1 July. The end is set to 29 June from the body; the infobox's 27 June is not used and the discrepancy is unresolved pending an official source. FIGURES: the infobox does not state the period its casualty figures cover; the US total cites a Warfare History Network article that could not be fetched. The 21,000 garrison figure carries a 'citation needed' tag in the article, and the infobox gives a different German strength of 40,000 without saying what it counts; neither is resolved. GEOMETRY: no map of the investment of the port was read, so the Wikidata point (49.6389 N, 1.625 W) is kept as a representative point for the city; the article's infobox coordinate (49°38′20″N 1°36′58″W) is about 650 m east of it. No modern places added: none could be sourced."
   },
   "time": {
-    "start": "1944-06-06",
-    "end": "1944-06-30",
+    "start": "1944-06-22",
+    "end": "1944-06-29",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q516202 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "Collins launched a general assault on 22 June."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "The harbor fortifications and the arsenal surrendered on 29 June"
       }
     ]
   },
@@ -38,12 +44,291 @@
     ]
   },
   "summary": {
-    "text": "1944 part of the Battle of Normandy during World War II.",
+    "text": "The fight to capture the fortified port of Cherbourg, at the end of the Cotentin peninsula, by mainly American forces after the landings of 6 June. The Allies wanted a deep-water port to bring reinforcements directly from the United States. US VII Corps under J. Lawton Collins advanced across the peninsula, and on 18 June the 9th Infantry Division reached the west coast and cut the Cherbourg garrison off from reinforcement. Within a day the 4th, 9th and 79th Infantry Divisions were driving north on a broad front. The garrison, under Lieutenant General Karl-Wilhelm von Schlieben, rejected a surrender demand and began demolitions to deny the port. Collins launched a general assault on 22 June. Allied ships bombarded fortifications on 25 June, and on 26 June the 79th Division took Fort du Roule, ending organised defence; von Schlieben was captured. The harbour fortifications and arsenal surrendered on 29 June, and some cut-off German troops held out until 1 July. The Germans had so wrecked the port that it was not in limited use until mid-August.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q516202 description"
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § lead (revision 1370436989)",
+        "quote": "isolated and captured the fortified port"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § lead (revision 1370436989)",
+        "quote": "mainly American"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Allied plans (revision 1370436989)",
+        "quote": "secure a deep-water port to allow reinforcements to be brought directly from the United States"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Allied plans (revision 1370436989)",
+        "quote": "Cherbourg, at the end of the Cotentin Peninsula, was the largest port accessible from the landings"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Move across the Cotentin Peninsula (revision 1370436989)",
+        "quote": "This success allowed VII Corps to advance westwards to cut off the Cotentin Peninsula"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Move across the Cotentin Peninsula (revision 1370436989)",
+        "quote": "Major General J. Lawton Collins, the Corps Commander"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "On 18 June the US 9th Infantry Division reached the west coast of the peninsula"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "isolating the Cherbourg garrison from any potential reinforcements"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "Within 24 hours, the 4th Infantry, 9th and 79th Infantry Divisions were driving north on a broad front"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "Lieutenant General Karl-Wilhelm von Schlieben"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "von Schlieben rejected a summons to surrender and began carrying out demolitions"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "Collins launched a general assault on 22 June."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "Allied naval ships bombarded fortifications near the city on 25 June"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "On 26 June, the British elite force No. 30 Commando"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "On the same day the 79th Division captured Fort du Roule"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "This finished any organised defense. Von Schlieben was captured."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "The harbor fortifications and the arsenal surrendered on 29 June"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+        "quote": "Some German troops cut off outside the defenses held out until 1 July."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Aftermath (revision 1370436989)",
+        "quote": "The Germans had so thoroughly wrecked and mined the port of Cherbourg"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Cherbourg § Aftermath (revision 1370436989)",
+        "quote": "The port was not brought into limited use until the middle of August"
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "US VII Corps (Maj. Gen. J. Lawton Collins)",
+      "side": "allied",
+      "role": "Advance across the Cotentin and assault on Cherbourg",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Move across the Cotentin Peninsula (revision 1370436989)",
+          "quote": "Major General J. Lawton Collins, the Corps Commander"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "Collins launched a general assault on 22 June."
+        }
+      ]
+    },
+    {
+      "name": "US 9th Infantry Division",
+      "side": "allied",
+      "role": "Reached the west coast on 18 June, isolating the garrison",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "On 18 June the US 9th Infantry Division reached the west coast of the peninsula"
+        }
+      ]
+    },
+    {
+      "name": "US 4th Infantry Division",
+      "side": "allied",
+      "role": "Drove north towards Cherbourg",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "Within 24 hours, the 4th Infantry, 9th and 79th Infantry Divisions were driving north on a broad front"
+        }
+      ]
+    },
+    {
+      "name": "US 79th Infantry Division",
+      "side": "allied",
+      "role": "Drove north; captured Fort du Roule on 26 June",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "Within 24 hours, the 4th Infantry, 9th and 79th Infantry Divisions were driving north on a broad front"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "On 26 June, the British elite force No. 30 Commando"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "On the same day the 79th Division captured Fort du Roule"
+        }
+      ]
+    },
+    {
+      "name": "No. 30 Commando (30 Assault Unit)",
+      "side": "allied",
+      "role": "Assaulted Octeville and the Villa Meurice naval intelligence HQ, 26 June",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "On 26 June, the British elite force No. 30 Commando"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "launched an assault on Octeville"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "Kriegsmarine naval intelligence HQ at Villa Meurice"
+        }
+      ]
+    },
+    {
+      "name": "Cherbourg garrison (Lt. Gen. Karl-Wilhelm von Schlieben, incl. remnants of 709th Static Infantry Division)",
+      "side": "axis",
+      "role": "Defence of the fortified port",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "The garrison commander, Lieutenant General Karl-Wilhelm von Schlieben"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "remnants of von Schlieben's own division, the 709th"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "German garrison at Cherbourg (many hastily drafted naval or labour personnel)",
+      "value": "21,000",
+      "low": 21000,
+      "high": 21000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "Lieutenant General Karl-Wilhelm von Schlieben, had 21,000 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § Assault on Cherbourg (revision 1370436989)",
+          "quote": "many of these were hastily drafted naval personnel or from labour units"
+        }
+      ]
+    },
+    {
+      "label": "US casualties (article infobox; the infobox does not say what period the figures cover, and dates the fighting 6 June–1 July on the Cotentin Peninsula; killed, missing, wounded; total)",
+      "value": "22,000 total (2,800 killed, 5,700 missing, 13,500 wounded)",
+      "low": 22000,
+      "high": 22000,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § infobox (revision 1370436989)",
+          "quote": "2,800 killed in action"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § infobox (revision 1370436989)",
+          "quote": "5,700 missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § infobox (revision 1370436989)",
+          "quote": "13,500 wounded"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § infobox (revision 1370436989)",
+          "quote": "22,000"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § infobox (revision 1370436989)",
+          "quote": "6 June – 1 July 1944 (Cotentin Peninsula)"
+        }
+      ]
+    },
+    {
+      "label": "German losses (article infobox; period not stated; killed and captured)",
+      "value": "7,000 killed, 30,000 captured (total 37,000–38,000+)",
+      "low": 37000,
+      "high": 38000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § infobox (revision 1370436989)",
+          "quote": "7,000 killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § infobox (revision 1370436989)",
+          "quote": "30,000 captured"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Cherbourg § infobox (revision 1370436989)",
+          "quote": "37,000–38,000+"
+        }
+      ]
+    }
+  ]
 }
