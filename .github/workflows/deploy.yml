@@ -60,3 +60,15 @@ jobs:
         with:
           azure_static_web_apps_api_token: ${{ steps.token.outputs.value }}
           action: close
+
+      # Automerge merges with GITHUB_TOKEN, whose events don't trigger workflows, so the `close` job above
+      # never runs for automerged PRs. Production deploys (which automerge dispatches after every merge)
+      # therefore delete previews whose PR is no longer open. Non-fatal by design.
+      - name: Prune preview environments of PRs that are not open
+        if: ${{ !cancelled() && github.event_name != 'pull_request' }}
+        continue-on-error: true
+        env:
+          RESOURCE_GROUP: ${{ vars.AZURE_RESOURCE_GROUP }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: bash .github/scripts/prune-previews.sh
