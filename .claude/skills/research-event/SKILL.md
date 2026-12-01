@@ -27,8 +27,8 @@ Accuracy outranks completeness. A short record that is right beats a rich one wi
    was wrong in the PR body (e.g. "Wikidata placed Totalize at Caen centre; CMH map X shows ...").
 5. Branch hygiene: work on a branch created from a freshly fetched `origin/main` (fetch first; your starting checkout can be stale); rebase if main moved while you worked. `npm run data:validate && npm run check` must pass.
 6. Open the PR: label `data`, body `Closes #n`, plus a table of claim → source → locator for every number and date.
-   List anything you could not source and left out. Do not add `data:approved`, `review:passed` or `needs-human`
-   (the checker adds `needs-human` once the PR is verified).
+   List anything you could not source and left out. Never add `review:passed`, `needs-human` or a `Sources-Verified:`
+   trailer: only the independent checker verifies data.
 7. **Hand off to an independent checker.** Start a new cloud session for the source check:
    - Environment: the one named `ww2-map` (look it up with the list-environments tool).
    - Repository: this repo, at your PR branch.

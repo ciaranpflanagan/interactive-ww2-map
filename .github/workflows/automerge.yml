@@ -1,14 +1,16 @@
 name: automerge
 
-# Merges app-code PRs without a human once CI is green and an agent review has passed
-# (label `review:passed`). PRs touching protected paths always wait for the owner.
+# Merges PRs without a human once CI is green and they are verified by agents:
+#  - code changes need `review:passed` from an independent review-pr agent;
+#  - data changes need the data-gate (the head commit is source-verified by check-sources).
+# PRs touching protected paths, or labelled `needs-human`, always wait for the owner.
 # Never checks out PR code: it only reads PR metadata through the API.
 on:
   workflow_run:
-    workflows: [ci]
+    workflows: [ci, data-gate]
     types: [completed]
   pull_request_target:
-    types: [labeled, ready_for_review]
+    types: [labeled, unlabeled, ready_for_review]
 
 permissions:
   contents: write
