@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Corrected for issue #55 from English Wikipedia at a pinned revision (official histories unreachable in this environment; upgrade cites later). Wikidata gave an end date of 1944-08-29; the article defines the landings as the operations of 6 June 1944, so the end is 6 June. The Wikidata end date appears to describe the wider campaign, not the landings, and is not used. Geometry unchanged: single representative point from Wikidata (it matches the article's infobox coordinate); no cited map of the landing area was used, so no shape is drawn."
   },
   "time": {
@@ -40,6 +40,11 @@
       {
         "source": "wikidata",
         "locator": "Q16470 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Normandy landings (revision 1386946425) § infobox (location)",
+        "quote": "49.34; -0.60"
       }
     ]
   },
@@ -49,6 +54,14 @@
       {
         "source": "wikipedia",
         "locator": "Normandy landings (revision 1386946425) § lead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Normandy landings (revision 1386946425) § Background › Operations"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Normandy landings (revision 1386946425) § Airborne operations"
       },
       {
         "source": "wikipedia",
