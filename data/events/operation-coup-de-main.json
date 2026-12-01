@@ -1,24 +1,36 @@
 {
   "id": "operation-coup-de-main",
-  "name": "Operation Coup de Main",
-  "kind": "operation",
-  "parent": "normandy-landings",
+  "name": "Operation Coup de Main (Caen Canal and Orne bridges)",
+  "kind": "airborne",
+  "parent": "operation-tonga",
   "wikidata": "Q3817010",
   "wikipedia": "https://en.wikipedia.org/wiki/Capture_of_the_Caen_Canal_and_Orne_River_bridges",
   "zoom": {
-    "min": 5
+    "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Status reset to unreviewed: the Wikidata-only record was rewritten for issue #14. Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. Re-parented from normandy-landings to operation-tonga; kind changed from operation to airborne. Name now says what the operation was; the article says the popular name 'Operation Deadstick' is wrong and 'Operation Coup de Main' is the name in official documents. Time: start 00:16 is the landing of the first glider at the canal bridge (§ Flight and landings; article cites Ford and Zaloga (2009) p. 214); the article's own times differ by a few minutes between accounts (its note says Ambrose gives 00:19 for the pathfinders, Ford and Zaloga 00:15, the MoD 00:20) so only the first glider's landing time is used. End 01:00 on 7 June is the completion of the handover of the bridges to the 3rd Infantry Division (Tonga article, § 5th Parachute Brigade). Geometry: kept the Wikidata point (Q3817010 P625: 49.24222, -0.27444, about 70 m from the Wikidata point for Pegasus Bridge, Q594779) as a representative point; the action involved two bridges about 700 m apart (Pegasus Bridge and Horsa Bridge), so a single point is representative only. Force strength: the article's text says 181 men but its infobox says 180, so the fact is a 180–181 range flagged disputed (a one-man discrepancy within one article, not between independent sources). Casualties: the article's own figures for 'D' Company (2 killed, 14 wounded) carry a 'citation needed' tag and are NOT used. The infobox's 20 killed and 50 wounded for the whole action, and the body's 18 dead and 36 wounded for the 7th Parachute Battalion, have no page source in the article; the infobox figures are recorded as such for the checker to judge. German losses: only 14 tanks and one gunboat are given; personnel losses 'unknown'. Present-day places: coordinates from Wikidata (OSM was unreachable from this session, so no osm ids). The Mémorial Pegasus is described as in Benouville by the bridges article and as 'museum in Ranville' by Wikidata; the coordinate is Wikidata's. The article does not say whether the present Horsa Bridge is the 1944 structure. Hero image: public-domain IWM photograph B 5288 (Sgt Christie, No 5 Army Film & Photographic Unit), 9 June 1944. Licence ('Public domain'), artist and description read from the Commons API extmetadata in this session; the file-page revision (1304812850) read via the API; the file page itself was not scraped. The 960 px rendering was viewed and the alt text written from it; the caption date and place come from the file description, the 'renamed Pegasus Bridge' wording from the cited article. Checked by check-sources (PR #43). Fixes: the summary said all six gliders landed beside the bridges, but both articles say five did and the sixth (no. 4) came down by the Dives at Varaville, so it now says five of six, with cites; 'taken within minutes' now cites the Tonga article's 'within fifteen minutes' (Harclerode p. 313). The 181-man figure was removed because its sentence carries a 'citation needed' tag (the same sentence as the 'D' Company casualties the drafter already excluded), so the strength is the infobox's 180, which is not range-flagged any more. The infobox's 180 and its 20 killed / 50 wounded have no source in the article. The 'Bridges' geometry cite is to Fowler p. 10, not Ambrose. A cite was added for the 1st Commando Brigade as part of the planned relief. This supersedes the drafter's note on the 180–181 range above."
   },
   "time": {
-    "start": "1944-06-06",
-    "precision": "day",
+    "start": "1944-06-06T00:16",
+    "end": "1944-06-07T01:00",
+    "precision": "minute",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3817010 P585"
+        "source": "wikipedia",
+        "locator": "Capture of the Caen Canal and Orne River bridges § The operation › Flight and landings; article cites Ford and Zaloga (2009) p. 214 (revision 1380136817)",
+        "quote": "the number one glider crashed into the barbed wire surrounding the canal bridge defences at 00:16"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Capture of the Caen Canal and Orne River bridges § infobox date (revision 1380136817)",
+        "quote": "date        = 6 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tonga § Battle › 5th Parachute Brigade; article cites Otway (1990) p. 178 (revision 1387295520)",
+        "quote": "a process that was completed around 01:00 7 June"
       }
     ]
   },
@@ -33,16 +45,340 @@
       {
         "source": "wikidata",
         "locator": "Q3817010 P625"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q594779 P625 (Pegasus Bridge, 49.2423913, -0.2741927)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Capture of the Caen Canal and Orne River bridges § Background › Bridges; article cites Fowler (2010) p. 10 (revision 1380136817)",
+        "quote": "The Ranville bridge spans the River Orne and the Bénouville bridge crosses the Caen Canal to the west."
       }
     ]
   },
   "summary": {
-    "text": "1944 airborne forces operation by the British Army during the Normandy landings.",
+    "text": "Glider-borne coup de main by a reinforced company of the 2nd Battalion, Oxfordshire and Buckinghamshire Light Infantry (Maj. John Howard), early on 6 June 1944. Five of its six Horsa gliders landed beside the Caen Canal bridge at Bénouville and the River Orne bridge at Ranville; the sixth came down by the River Dives, several miles away. Both bridges were taken within about fifteen minutes and found not to be rigged for demolition. The paratroops of the 7th Parachute Battalion reinforced the position and the bridges were held against German tank, infantry and gunboat counter-attacks until the 3rd Infantry Division relieved the airborne troops that evening and night. The canal bridge was afterwards renamed Pegasus Bridge and the Orne bridge Horsa Bridge.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3817010 description"
+        "source": "wikipedia",
+        "locator": "Capture of the Caen Canal and Orne River bridges § lead (revision 1380136817)",
+        "quote": "Responsibility for the operation was assigned to the members of 'D' Company, 2nd (Airborne) Battalion, Oxfordshire and Buckinghamshire Light Infantry"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Capture of the Caen Canal and Orne River bridges § lead (revision 1380136817)",
+        "quote": "After a brief exchange of fire, both bridges were captured and defended successfully against German tank, gunboat and infantry counter-attacks, until relief arrived."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tonga § Battle › Capture of the Caen canal and Orne river bridges; article cites Buckingham (2005) pp. 120–121 and Harclerode (2005) pp. 312–313 (revision 1387295520)",
+        "quote": "three landing near the Caen canal bridge and two near the Orne River bridge"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Capture of the Caen Canal and Orne River bridges § The operation › Afternoon fighting and link up with Sword Beach; article cites Fowler (2010) pp. 44, 58 (revision 1380136817)",
+        "quote": "The platoon had landed beside the River Dives"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tonga § Battle › Capture of the Caen canal and Orne river bridges; article cites Harclerode (2005) p. 313 (revision 1387295520)",
+        "quote": "Both bridges had been secured within fifteen minutes"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tonga § Battle › Capture of the Caen canal and Orne river bridges; article cites Buckingham (2005) p. 122 (revision 1387295520)",
+        "quote": "It was also discovered that the bridges had not been rigged with explosives as believed."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Tonga § Battle › 5th Parachute Brigade; article cites Otway (1990) p. 178 (revision 1387295520)",
+        "quote": "until 19:00, when the leading elements of the British 3rd Infantry Division arrived and began to relieve the airborne troops"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Capture of the Caen Canal and Orne River bridges § Legacy; article cites Guard (2007) p. 227 (revision 1380136817)",
+        "quote": "The Caen Canal bridge was renamed Pegasus Bridge after the emblem of the British airborne forces"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Capture of the Caen Canal and Orne River bridges § Legacy (revision 1380136817)",
+        "quote": "while the River Orne bridge became Horsa Bridge"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Assault force (infobox; the article gives no source for it)",
+      "value": "180 men",
+      "low": 180,
+      "high": 180,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § infobox strength1 (no source given in the article) (revision 1380136817)",
+          "quote": "strength1   = 180 <br> 6 aircraft"
+        }
+      ]
+    },
+    {
+      "label": "Gliders",
+      "value": "6 Horsa gliders from RAF Tarrant Rushton, take-off 22:56 on 5 June",
+      "low": 6,
+      "high": 6,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § The operation › Flight and landings; article cites Ford (2002) p. 32 (revision 1380136817)",
+          "quote": "At 22:56 on 5 June, 1944, the six gliders towed by Halifax bombers took off from RAF Tarrant Rushton"
+        }
+      ]
+    },
+    {
+      "label": "First glider lands at the canal bridge",
+      "value": "00:16 on 6 June",
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § The operation › Flight and landings; article cites Ford and Zaloga (2009) p. 214 (revision 1380136817)",
+          "quote": "the number one glider crashed into the barbed wire surrounding the canal bridge defences at 00:16"
+        }
+      ]
+    },
+    {
+      "label": "German garrison of the bridges",
+      "value": "50 men of the 736th Grenadier Regiment (716th Infantry Division)",
+      "low": 50,
+      "high": 50,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § Background › German forces; article cites Fowler (2010) p. 10 (revision 1380136817)",
+          "quote": "The bridges were guarded by 50 men belonging to the German 736th Grenadier Regiment"
+        }
+      ]
+    },
+    {
+      "label": "Allied casualties, whole action (infobox)",
+      "value": "20 killed, 50 wounded",
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § infobox casualties1 (no page source given in the article) (revision 1380136817)",
+          "quote": "casualties1 = 20 killed <br> 50 wounded"
+        }
+      ]
+    },
+    {
+      "label": "German tanks lost",
+      "value": "14 (one during the night, 13 during the day); plus one gunboat on the canal",
+      "low": 14,
+      "high": 14,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § Aftermath › Casualties; article cites Ambrose (2003) pp. 130–131, 153–159, 162, 168 (revision 1380136817)",
+          "quote": "Fourteen tanks were lost during the fighting; the first during the night, and the remaining 13 throughout the day."
+        }
+      ]
+    },
+    {
+      "label": "German counter-attack on the day",
+      "value": "13 of 17 tanks knocked out by the coup-de-main force and 7th Parachute Battalion",
+      "low": 13,
+      "high": 13,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › 5th Parachute Brigade; article cites Ambrose (2003) pp. 155–159, 162, 168 (revision 1387295520)",
+          "quote": "knocking out 13 of the 17 tanks trying to get through"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "'D' Company, 2nd Bn Oxfordshire and Buckinghamshire Light Infantry (Maj. John Howard), reinforced by two platoons of 'B' Company",
+      "side": "allied",
+      "role": "Coup-de-main assault force",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § lead (revision 1380136817)",
+          "quote": "Responsibility for the operation was assigned to the members of 'D' Company"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § Background › British forces; article cites Fowler (2010) p. 12 (revision 1380136817)",
+          "quote": "Howard chose two from 'B' Company"
+        }
+      ]
+    },
+    {
+      "name": "249th (Airborne) Field Company, Royal Engineers (30 men, Capt. Jock Neilson)",
+      "side": "allied",
+      "role": "Searching for and removing demolition charges",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § Background › British forces; article cites Ambrose (2003) pp. 53–55 (revision 1380136817)",
+          "quote": "30 Royal Engineers from the 249th (Airborne) Field Company"
+        }
+      ]
+    },
+    {
+      "name": "'C' Squadron, Glider Pilot Regiment",
+      "side": "allied",
+      "role": "Pilots of the six Horsa gliders",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § Background › British forces; article cites Tugwell (1971) p. 39 (revision 1380136817)",
+          "quote": "piloted by 12 NCOs from 'C' Squadron, Glider Pilot Regiment"
+        }
+      ]
+    },
+    {
+      "name": "7th Parachute Battalion (Lt-Col Richard Pine-Coffin)",
+      "side": "allied",
+      "role": "Reinforcement and relief of the bridge garrison",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § Background › British forces; article cites Ambrose (2003) pp. 11, 61–63 (revision 1380136817)",
+          "quote": "The relief force would initially be a company from the 7th Parachute Battalion"
+        }
+      ]
+    },
+    {
+      "name": "3rd Infantry Division and 1st Special Service Brigade",
+      "side": "allied",
+      "role": "Seaborne relief from Sword Beach",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › 5th Parachute Brigade (revision 1387295520)",
+          "quote": "leading elements of the British 3rd Infantry Division arrived and began to relieve the airborne troops"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § Background › British forces; article cites Ambrose (2003) pp. 11, 61–63 (revision 1380136817)",
+          "quote": "The 3rd Infantry Division and the commandos of the 1st Commando Brigade were scheduled to land at Sword"
+        }
+      ]
+    },
+    {
+      "name": "736th Grenadier Regiment, 716th Infantry Division (Maj. Hans Schmidt)",
+      "side": "axis",
+      "role": "Bridge garrison",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § Background › German forces; article cites Fowler (2010) p. 10 and Ambrose (2003) p. 3 (revision 1380136817)",
+          "quote": "The bridges were guarded by 50 men belonging to the German 736th Grenadier Regiment"
+        }
+      ]
+    },
+    {
+      "name": "21st Panzer Division (incl. 2nd Bn, 192nd Panzergrenadier Regiment)",
+      "side": "axis",
+      "role": "Counter-attacks towards the bridges",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › 5th Parachute Brigade; article cites Ambrose (2003) pp. 155–159, 162, 168 (revision 1387295520)",
+          "quote": "the 2nd Battalion, 192nd Panzergrenadier Regiment counterattacked in the Bénouville area"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Pegasus Bridge (replacement of the 1944 bridge, Bénouville)",
+      "kind": "landmark",
+      "coordinates": [
+        -0.2741927,
+        49.2423913
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § Legacy (revision 1380136817)",
+          "quote": "In 1994, Pegasus Bridge was replaced by a new structure"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q594779 P625"
+        }
+      ]
+    },
+    {
+      "name": "Horsa Bridge (River Orne, Ranville)",
+      "kind": "landmark",
+      "coordinates": [
+        -0.26689722,
+        49.24036111
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § Legacy (revision 1380136817)",
+          "quote": "while the River Orne bridge became Horsa Bridge"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q1628940 P625"
+        }
+      ]
+    },
+    {
+      "name": "Mémorial Pegasus (museum; displays the original canal bridge)",
+      "kind": "museum",
+      "coordinates": [
+        -0.27375,
+        49.24209
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § Legacy (revision 1380136817)",
+          "quote": "the old bridge was added to the displays at the Pegasus Museum in Benouville"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q6815492 P625"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Pegasus_Bridge%2C_June_1944_B5288.jpg",
+      "alt": "Black-and-white photograph of a steel lift bridge over a canal. A soldier stands on a ladder at the near end of the bridge, two more stand on the road, and a jeep with a trailer and a lorry are driving across. On the far bank, in a field beyond the water, are dark shapes with striped markings.",
+      "caption": "Transport moving across the Caen Canal bridge at Bénouville, renamed Pegasus Bridge, 9 June 1944.",
+      "credit": "Christie (Sgt), No 5 Army Film & Photographic Unit",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Pegasus_Bridge,_June_1944_B5288.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Pegasus Bridge, June 1944 B5288.jpg, file description (revision 1304812850; Commons API extmetadata): 'Pegasus Bridge, 9 June 1944. Transport moving across the Caen Canal Bridge at Benouville.'; IWM photograph B 5288",
+          "quote": "Transport moving across the Caen Canal Bridge at Benouville."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Capture of the Caen Canal and Orne River bridges § Legacy; article cites Guard (2007) p. 227 (revision 1380136817)",
+          "quote": "The Caen Canal bridge was renamed Pegasus Bridge after the emblem of the British airborne forces"
+        }
+      ]
+    }
+  ]
 }

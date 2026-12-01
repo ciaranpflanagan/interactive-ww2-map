@@ -2,20 +2,31 @@
   "id": "battle-of-merville-gun-battery",
   "name": "Battle of Merville Gun Battery",
   "kind": "battle",
-  "parent": "normandy-landings",
+  "parent": "operation-tonga",
   "wikidata": "Q4871715",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Merville_Gun_Battery",
   "zoom": {
-    "min": 7
+    "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Status reset to unreviewed: the Wikidata-only record was rewritten for issue #14. Drafted for issue #14. Network as in earlier rounds: only en.wikipedia.org, www.wikidata.org and commons.wikimedia.org (API) answered; Ellis (Victory in the West vol. I), the Air Ministry 'By Air to Battle', Otway, Harclerode, Ambrose and Buckingham were NOT read (www.ibiblio.org and www.iwm.org.uk gave no response, history.army.mil returned 403; Nominatim and Overpass gave no response). Every cite is therefore to the pinned English Wikipedia revision named in its locator, used as a lead; each locator also names the work the article cites, with the page number taken from the article's own {{sfn}}/<ref> text, not from the book. Re-parented from normandy-landings to operation-tonga. Time: the article gives 6–7 June in its infobox and 'beginning 6 June' in the lead; no clock time for the assault is given in the article (the plan had the battalion clear of the battery by 05:00; the three gliders were due at 04:30 per the Tonga article), so precision is day. The battery stayed in German hands until 17 August per the article but the battle is dated 6–7 June. Geometry: the Wikipedia infobox coordinate (49°16′12″N 0°11′47″W, which the article marks as taken from French Wikipedia) is the same point Wikidata held for the battle; Wikidata's separate item for the battery site (Q466078) is 49.26944, -0.19778, about 130 m to the south-west. The battery is described as roughly 700 by 500 yd (Merville) or about 400 m across (Tonga), so the point is approximate. Strength: the article gives 600 for the battalion and, in a note, 635 'paratroopers and sappers' from other sources, hence a range flagged disputed. The 22 killed and 22 captured Germans come from the infobox and the body; the body's 130-strong garrison is 50 engineers and 80 artillerymen, so about 86 of them are unaccounted for in the article, which says the rest escaped by hiding in bunkers. Casualties of 75 are an arithmetic reading: the Merville article says 75 of the 150 who set out were left; the Tonga article says 50 dead and 25 wounded (also 75). The article gives no casualty numbers for the 7 June commando assault, so none are recorded. Present-day place: the Merville article only lists a 'Merville Gun Battery Museum' as an external (web-archive) link and shows a 2010 photograph of a casemate; the coordinate is Wikidata's for the battery site (Q466078, 'bunker in Merville'), not for the museum building, and the museum's present opening or whereabouts was not verified. Checked by check-sources (PR #43). Page attributions corrected to the article's footnotes: 150 men by 02:50 is Ferguson p. 18 (not Harclerode p. 318); the 130-man garrison is Zaloga and Johnson p. 35 (not Gregory p. 108); the 600 complement is Kershaw p. 135 only; 22 killed is Harclerode p. 319. Section locators fixed for the Commandos sentence (lead) and the Tonga 50 dead / 25 wounded (§ Battle of Merville Gun Battery). Quotes with raw {{convert}} wikitext replaced by the rendered text; a quote added for the 8,400 m range and one for 'near Franceville-Plage'."
   },
   "time": {
     "start": "1944-06-06",
+    "end": "1944-06-07",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Merville Gun Battery § lead (revision 1370449619)",
+        "quote": "a series of British assaults beginning 6 June 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Merville Gun Battery § infobox date (revision 1370449619)",
+        "quote": "date        = 6–7 June 1944"
+      },
       {
         "source": "wikidata",
         "locator": "Q4871715 P585"
@@ -28,21 +39,260 @@
       -0.19638889,
       49.27
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Merville Gun Battery § infobox coordinates (source:frwiki) (revision 1370449619)",
+        "quote": "coordinates = {{coord|49|16|12|N|0|11|47|W|source:frwiki|display=inline,title}}"
+      },
       {
         "source": "wikidata",
         "locator": "Q4871715 P625"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q466078 P625 (Merville Gun Battery site, 49.26944, -0.19778)"
       }
     ]
   },
   "summary": {
-    "text": "1944 battle part of Operation Tonga.",
+    "text": "The Merville Gun Battery, a coastal battery near Franceville-Plage, was believed by Allied planners to hold heavy guns able to fire on Sword Beach. On 6 June 1944 the 9th Parachute Battalion (Lt-Col Terence Otway) was ordered to destroy it, but a scattered drop left only about 150 of some 600 men at the assembly point. They stormed the battery anyway and found four casemates holding 100 mm howitzers, not the 150 mm guns that had been feared. They disabled the guns only partly; the Germans returned two to action, and a follow-up attack by No. 3 Commando on 7 June also failed to destroy them. The battery stayed under German control until the German withdrawal in mid-August.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4871715 description"
+        "source": "wikipedia",
+        "locator": "Operation Tonga § Prelude › British preparation; article cites Harclerode (2005) p. 307 (revision 1387295520)",
+        "quote": "located at Franceville Plage"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Merville Gun Battery § lead (revision 1370449619)",
+        "quote": "only 150 with neither arrived at the battalion assembly point"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Merville Gun Battery § lead (revision 1370449619)",
+        "quote": "the guns were World War I-era Czech M.14/19 100 mm field howitzers"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Merville Gun Battery § lead (revision 1370449619)",
+        "quote": "Another assault by British Commandos failed to disable the guns"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Merville Gun Battery § Aftermath; article cites Harclerode (2005) pp. 319–320 (revision 1370449619)",
+        "quote": "it remained under German control until 17 August"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "9th Parachute Battalion strength (planned)",
+      "value": "600–635 men",
+      "low": 600,
+      "high": 635,
+      "disputed": true,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Background › British forces; article cites Kershaw p. 135 (revision 1370449619)",
+          "quote": "The battalion's normal complement of 600 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Background › British forces, note (revision 1370449619)",
+          "quote": "Other sources give the number as 635 paratroopers and sappers."
+        }
+      ]
+    },
+    {
+      "label": "Men at the assembly point by 02:50",
+      "value": "about 150",
+      "low": 150,
+      "high": 150,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Assault 6 June 1944; article cites Ferguson p. 18 (revision 1370449619)",
+          "quote": "By 02:50, only 150 men had arrived at the battalion's assembly point"
+        }
+      ]
+    },
+    {
+      "label": "British casualties, 6 June assault",
+      "value": "about 75 (50 dead and 25 wounded per the Tonga article)",
+      "low": 75,
+      "high": 75,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Subsequent actions; article cites Cole p. 83 (revision 1370449619)",
+          "quote": "just 75 men of the 150 who had set out"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Tonga § Battle › Battle of Merville Gun Battery; article cites Harclerode (2005) p. 320 (revision 1387295520)",
+          "quote": "with fifty dead and twenty-five wounded; a casualty rate of exactly fifty per cent"
+        }
+      ]
+    },
+    {
+      "label": "German garrison",
+      "value": "about 130 (50 engineers and 80 artillerymen)",
+      "low": 130,
+      "high": 130,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Background › Battery; article cites Zaloga and Johnson p. 35 (revision 1370449619)",
+          "quote": "commanded 50 engineers and 80 artillerymen from the 1st Battery, Artillery Regiment 1716"
+        }
+      ]
+    },
+    {
+      "label": "German losses, 6 June",
+      "value": "22 killed and about 22 taken prisoner",
+      "low": 22,
+      "high": 22,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Assault 6 June 1944; article cites Harclerode p. 319 (revision 1370449619)",
+          "quote": "22 Germans were killed and a similar number made prisoners of war"
+        }
+      ]
+    },
+    {
+      "label": "Guns found in the battery",
+      "value": "100 mm Czech M.14/19 howitzers, effective range about 8,400 m (planners had expected 150 mm guns)",
+      "low": 100,
+      "high": 100,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § lead (revision 1370449619)",
+          "quote": "the guns were World War I-era Czech M.14/19 100 mm field howitzers"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § lead (revision 1370449619)",
+          "quote": "which only had an effective range of some 8,400 m"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Background (revision 1370449619)",
+          "quote": "guns must be around 150 millimetres (5.9 in) in calibre"
+        }
+      ]
+    },
+    {
+      "label": "Casemates",
+      "value": "4 steel-reinforced concrete casemates",
+      "low": 4,
+      "high": 4,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Background › Battery; article cites Zaloga and Johnson p. 29 (revision 1370449619)",
+          "quote": "composed of four 6-foot-thick (1.8 m) steel-reinforced concrete gun casemates"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "9th Parachute Battalion (Lt-Col Terence Otway), 3rd Parachute Brigade",
+      "side": "allied",
+      "role": "Assault on 6 June",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Background › British forces; article cites Kershaw p. 135 (revision 1370449619)",
+          "quote": "The unit assigned to destroy the battery was the 9th Parachute Battalion"
+        }
+      ]
+    },
+    {
+      "name": "Troop of 591st (Antrim) Parachute Squadron, Royal Engineers",
+      "side": "allied",
+      "role": "Sappers attached to the battalion (missing after the drop)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Background › British forces (revision 1370449619)",
+          "quote": "a troop of sappers from 591st (Antrim) Parachute Squadron, Royal Engineers"
+        }
+      ]
+    },
+    {
+      "name": "'A' Company, 1st Canadian Parachute Battalion",
+      "side": "allied",
+      "role": "Covering fire for the approach and withdrawal",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Background › British forces (revision 1370449619)",
+          "quote": "A Company of the 1st Canadian Parachute Battalion, tasked with providing covering fire"
+        }
+      ]
+    },
+    {
+      "name": "No. 3 Commando, 1st Special Service Brigade (Nos 4 and 5 Troops, Maj. John Pooley)",
+      "side": "allied",
+      "role": "Second assault on 7 June",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Assault 7 June 1944 (revision 1370449619)",
+          "quote": "Nos. 4 and 5 Troops of 3 Commando under command of Major John Pooley"
+        }
+      ]
+    },
+    {
+      "name": "1st Battery, Artillery Regiment 1716, 716th Infantry Division (Oblt. Raimund Steiner)",
+      "side": "axis",
+      "role": "Battery garrison",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Background › Battery; article cites Zaloga and Johnson p. 35 (revision 1370449619)",
+          "quote": "Oberleutnant Raimund Steiner, who commanded 50 engineers and 80 artillerymen"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Merville Gun Battery (preserved casemate site and museum)",
+      "kind": "museum",
+      "coordinates": [
+        -0.19777778,
+        49.26944444
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § External links (revision 1370449619)",
+          "quote": "Merville Gun Battery Museum"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Merville Gun Battery § Background › Battery (photograph caption) (revision 1370449619)",
+          "quote": "2010 photograph of one of the concrete gun"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q466078 P625"
+        }
+      ]
+    }
+  ]
 }
