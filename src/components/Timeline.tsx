@@ -27,6 +27,19 @@ export default function Timeline({ events, range, day, onChange }: Props) {
     return () => clearInterval(t);
   }, [playing, day, hi, onChange]);
 
+  // Arrows, Page Up/Down (a week) and Home/End are handled explicitly so every browser behaves the same.
+  const onKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    const delta: Record<string, number> = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 7, PageDown: -7 };
+    let next: number;
+    if (e.key in delta) next = day + delta[e.key] * DAY;
+    else if (e.key === 'Home') next = lo;
+    else if (e.key === 'End') next = hi;
+    else return;
+    e.preventDefault();
+    setPlaying(false);
+    onChange(Math.min(hi, Math.max(lo, next)));
+  };
+
   return (
     <footer className="timeline">
       <button className="play" onClick={() => setPlaying((p) => !p)} aria-label={playing ? 'Pause' : 'Play'}>{playing ? '❚❚' : '▶'}</button>
@@ -36,6 +49,7 @@ export default function Timeline({ events, range, day, onChange }: Props) {
         </div>
         <input
           type="range" min={0} max={days} step={1} value={Math.round((day - lo) / DAY)}
+          onKeyDown={onKeyDown}
           onChange={(e) => onChange(lo + Number(e.target.value) * DAY)}
           aria-label="Date" aria-valuetext={fmtDay(day)}
         />
