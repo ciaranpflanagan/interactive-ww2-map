@@ -834,5 +834,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Aerial_Gold_Beach.jpg",
+      "alt": "Black-and-white oblique aerial photograph of a flat coastline seen from above, with small landing craft in the water off the beach, fields and smoke inland, and an aircraft wing at upper right.",
+      "caption": "Oblique aerial view of the King Green and Jig beaches in the Gold area, between Mont Fleury and Le Hamel, during the landing of the 50th (Northumbrian) Division, 6 June 1944.",
+      "credit": "Official Aerial photograph",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Aerial_Gold_Beach.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Aerial Gold Beach.jpg (description)",
+          "quote": "during the landing of 50th (Northumbrian) Division, 6 June 1944"
+        }
+      ]
+    }
   ]
 }

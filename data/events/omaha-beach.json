@@ -94,5 +94,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+      "alt": "View over the lowered ramp of a landing craft of soldiers wading through surf towards a beach under a dark, cloudy sky.",
+      "caption": "Troops of Company A, 16th Infantry, 1st Infantry Division wade ashore from a landing craft onto the Fox Green sector of Omaha Beach on the morning of 6 June 1944.",
+      "credit": "Chief Photographer's Mate (CPHoM) Robert F. Sargent",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Into the Jaws of Death 23-0455M edit.jpg (description)",
+          "quote": "wading onto the Fox Green section of Omaha Beach (Calvados, Basse-Normandie, France) on the morning of June 6, 1944"
+        }
+      ]
+    }
   ]
 }

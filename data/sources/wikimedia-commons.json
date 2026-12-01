@@ -1,0 +1,9 @@
+{
+  "id": "wikimedia-commons",
+  "title": "Wikimedia Commons (file description pages)",
+  "publisher": "Wikimedia Foundation",
+  "url": "https://commons.wikimedia.org/",
+  "type": "database",
+  "license": "Varies per file; only the licences allowed in CLAUDE.md are used",
+  "notes": "Cited only for image captions, dates, credits and licences, read from each file's description page or the Commons API (action=query, prop=imageinfo, iiprop=extmetadata) in the session. Cite with locator 'File:<name> (description)'. The description is the uploader's transcription of the original caption, so each caption's what, where and when rests on it and on the original archive's caption it quotes."
+}

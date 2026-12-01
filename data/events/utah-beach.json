@@ -755,5 +755,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/German_prisoners_of_war_in_a_barbed-wire_enclosure_on_Utah_Beach.jpg",
+      "alt": "Men seated and lying behind tangled barbed wire on a sandy beach, with American soldiers standing near a tank and a landing craft beached behind them.",
+      "caption": "German prisoners of war held in a barbed-wire enclosure on Utah Beach, 6 June 1944, with a Sherman tank and a stranded landing craft behind them.",
+      "credit": "United States Army Signal Corps Post-work: User:W.wolny",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:German_prisoners_of_war_in_a_barbed-wire_enclosure_on_Utah_Beach.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:German prisoners of war in a barbed-wire enclosure on Utah Beach.jpg (description)",
+          "quote": "German prisoners of war in a barbed-wire enclosure on Utah Beach, 6 June 1944."
+        }
+      ]
+    }
   ]
 }
