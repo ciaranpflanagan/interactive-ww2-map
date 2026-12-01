@@ -1,0 +1,216 @@
+{
+  "id": "omaha-beach-charlie",
+  "name": "Charlie sector, Omaha Beach",
+  "kind": "landing",
+  "parent": "omaha-beach",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #6. Network: this session could reach en.wikipedia.org, commons.wikimedia.org, upload.wikimedia.org and tiles.openfreemap.org (the Wikimedia hosts rate-limit with HTTP 429; requests were spaced and retried). The official-history text (Harrison, Cross-Channel Attack; Omaha Beachhead) was not read: history.army.mil is blocked (#3), so those sources are NOT cited. Historical claims are cited to English Wikipedia 'Omaha Beach' at revision 1388011462; the sector limits and the company-level landing positions are read from two public-domain US Army maps on Commons (File:Omaha 1944 Initial assault.jpg, printed 'MAP No. V', 'First wave landings (infantry)'; File:Omaha Beach 1944 Second Assault.jpg, 'Later assault landings (infantry)'). The Commons file pages state their source as army.mil/cmh/books/wwii/100-11 (Omaha Beachhead) map05 and map06, but the book text itself was not read. GEOMETRY (all eight sectors and the Omaha polygon): the maps are not georeferenced, so the polygons are hand-georeferenced and 'approximate'. Map V has a 1000-yard scale bar (165.5 px = 914.4 m, about 5.5 m per pixel) and vertical sector-limit lines. Map x (pixels, 1500 px wide scan) of each limit: Dog Green 250, Dog White 418, Dog Red 530, Easy Green 612, Easy Red 747, Fox Green 1058, Fox Red 1247. Control points matched to present-day OSM roads read from OpenFreeMap tiles (planet build 20261122): the D-1 draw (Vierville, map x 248) with the D517 valley road meeting the shore at -0.8803, 49.3712; the D-3 draw (Les Moulins, map x 580) at -0.8635; the E-1 draw (St-Laurent, map x 828) at -0.8471. Between and beyond these, map x was converted to distance along the present-day coastline (piecewise linear; the map scale differs from the ground between D-1 and D-3, about 3.9 m/px on the ground against 5.5 m/px on the bar, so the control points were preferred to the bar), and the sea edge was set by offsetting perpendicular to the coast by the width of the stippled intertidal band measured on Map V at each limit (about 190 to 350 m; Wikipedia gives an average of 300 m between low and high water). East of E-1 the E-3 and F-1 draws were NOT matched to roads (none could be identified with confidence), so Fox Green and Fox Red limits are uncertain by a few hundred metres. The western end of Charlie (map x 162) is the end of its planned landing front as drawn; the eastern end of Fox Red (map x 1470) is the edge of the mapped shore. Neither is a limit stated on the map. The present-day coastline is the OSM mean high-water line and the shingle bank was removed after D-Day, so the 1944 high-water line differs. Open question: Wikipedia's plan paragraph lists ten sectors including Easy White and Fox White; the two official-history maps show eight (Charlie to Fox Red, no Easy White or Fox White), and the issue asks for eight, so eight are recorded. Charlie: the maps put the first-wave Company C landing on the Charlie side of the Charlie/Dog Green limit, Wikipedia's text puts it on Dog Green; both are given. Wikipedia says the second-wave 'three boats' landed too far west; Map VI labels two small landings west of Charlie 'Hq, 1st Bn' and 'B'. Which company of the 1st Battalion, 116th Infantry that was is not stated in the article text, so it is not named. "
+  },
+  "time": {
+    "start": "1944-06-06T06:30",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Plan (revision 1388011462)",
+        "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Charlie header, planned landing of Company C, 2nd Ranger Battalion (\"C ... 2 Rn\")"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -0.88457,
+          49.3726
+        ],
+        [
+          -0.88428,
+          49.3725
+        ],
+        [
+          -0.88369,
+          49.37229
+        ],
+        [
+          -0.8831,
+          49.37208
+        ],
+        [
+          -0.88251,
+          49.37188
+        ],
+        [
+          -0.88191,
+          49.37168
+        ],
+        [
+          -0.88132,
+          49.37148
+        ],
+        [
+          -0.88071,
+          49.3713
+        ],
+        [
+          -0.8802,
+          49.37115
+        ],
+        [
+          -0.87826,
+          49.37397
+        ],
+        [
+          -0.8788,
+          49.37407
+        ],
+        [
+          -0.87933,
+          49.37415
+        ],
+        [
+          -0.87989,
+          49.37426
+        ],
+        [
+          -0.88053,
+          49.3744
+        ],
+        [
+          -0.88114,
+          49.37453
+        ],
+        [
+          -0.88172,
+          49.37466
+        ],
+        [
+          -0.88236,
+          49.37481
+        ],
+        [
+          -0.88268,
+          49.37489
+        ],
+        [
+          -0.88457,
+          49.3726
+        ]
+      ]
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", sector Charlie, planned landing front drawn from about x 162 to the Charlie/Dog Green limit at x 250"
+      },
+      {
+        "source": "osm",
+        "locator": "natural=coastline between Vierville-sur-Mer and Sainte-Honorine-des-Pertes, read from OpenFreeMap planet build 20261122_124456_pt z14 vector tiles (ocean polygon edge); used as the landward (high-water) edge of the polygon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Terrain and defenses (revision 1388011462)",
+        "quote": "D-1, D-3, E-1, E-3 and F-1"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The westernmost sector shown on the official-history maps, at the foot of the cliffs west of Vierville. Company C of the 2nd Ranger Battalion was planned to land here, on the right of the 116th Regimental Combat Team, and then take the German positions at Pointe de la Percée. Map V shows its first-wave landing within Charlie, near the Charlie/Dog Green limit. Wikipedia places the survivors of the company on Dog Green at about 06:45, and says they had scaled the cliffs near the Vierville draw by 07:30, where they and a section of B/116 later took the strongpoint WN-73 covering the D-1 draw. Three boats of the later 1st Battalion, 116th Infantry landing, carrying headquarters and beach-master groups, came ashore too far west, under the cliffs, and those who reached the shore were pinned down by snipers for the rest of the day.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Plan (revision 1388011462)",
+        "quote": "C Company 2nd Rangers was to land on the right of the 116th RCT"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "Survivors of C company 2nd Rangers in the first wave landed on Dog Green around 06:45"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+        "quote": "Three boats, including their headquarters and beach-master groups, landed too far west, under the cliffs."
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Charlie, \"C ... 2 Rn\" actual landing"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "First wave planned (H-Hour)",
+      "value": "06:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Plan (revision 1388011462)",
+          "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+        }
+      ]
+    },
+    {
+      "label": "Company C, 2nd Rangers landed (Dog Green, per Wikipedia)",
+      "value": "about 06:45",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "landed on Dog Green around 06:45"
+        }
+      ]
+    },
+    {
+      "label": "Cliffs scaled near the Vierville draw",
+      "value": "by 07:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "by 07:30, they had scaled the cliffs near Dog Green and the Vierville draw"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 2nd Ranger Battalion, Company C",
+      "side": "allied",
+      "role": "First wave: Pointe de la Percée and the cliffs west of the Vierville draw",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Plan (revision 1388011462)",
+          "quote": "C Company 2nd Rangers was to land on the right of the 116th RCT and take the positions at Pointe de la Percée"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Charlie, \"C ... 2 Rn\""
+        }
+      ]
+    },
+    {
+      "name": "German 726th Grenadier Regiment",
+      "side": "axis",
+      "role": "Two companies held strongpoints in the Vierville area",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Terrain and defenses (revision 1388011462)",
+          "quote": "Two companies of the 726th manned strongpoints in the Vierville area"
+        }
+      ]
+    }
+  ]
+}

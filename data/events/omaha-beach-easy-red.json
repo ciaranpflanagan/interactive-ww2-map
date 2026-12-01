@@ -1,0 +1,477 @@
+{
+  "id": "omaha-beach-easy-red",
+  "name": "Easy Red sector, Omaha Beach",
+  "kind": "landing",
+  "parent": "omaha-beach",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #6. Network: this session could reach en.wikipedia.org, commons.wikimedia.org, upload.wikimedia.org and tiles.openfreemap.org (the Wikimedia hosts rate-limit with HTTP 429; requests were spaced and retried). The official-history text (Harrison, Cross-Channel Attack; Omaha Beachhead) was not read: history.army.mil is blocked (#3), so those sources are NOT cited. Historical claims are cited to English Wikipedia 'Omaha Beach' at revision 1388011462; the sector limits and the company-level landing positions are read from two public-domain US Army maps on Commons (File:Omaha 1944 Initial assault.jpg, printed 'MAP No. V', 'First wave landings (infantry)'; File:Omaha Beach 1944 Second Assault.jpg, 'Later assault landings (infantry)'). The Commons file pages state their source as army.mil/cmh/books/wwii/100-11 (Omaha Beachhead) map05 and map06, but the book text itself was not read. GEOMETRY (all eight sectors and the Omaha polygon): the maps are not georeferenced, so the polygons are hand-georeferenced and 'approximate'. Map V has a 1000-yard scale bar (165.5 px = 914.4 m, about 5.5 m per pixel) and vertical sector-limit lines. Map x (pixels, 1500 px wide scan) of each limit: Dog Green 250, Dog White 418, Dog Red 530, Easy Green 612, Easy Red 747, Fox Green 1058, Fox Red 1247. Control points matched to present-day OSM roads read from OpenFreeMap tiles (planet build 20261122): the D-1 draw (Vierville, map x 248) with the D517 valley road meeting the shore at -0.8803, 49.3712; the D-3 draw (Les Moulins, map x 580) at -0.8635; the E-1 draw (St-Laurent, map x 828) at -0.8471. Between and beyond these, map x was converted to distance along the present-day coastline (piecewise linear; the map scale differs from the ground between D-1 and D-3, about 3.9 m/px on the ground against 5.5 m/px on the bar, so the control points were preferred to the bar), and the sea edge was set by offsetting perpendicular to the coast by the width of the stippled intertidal band measured on Map V at each limit (about 190 to 350 m; Wikipedia gives an average of 300 m between low and high water). East of E-1 the E-3 and F-1 draws were NOT matched to roads (none could be identified with confidence), so Fox Green and Fox Red limits are uncertain by a few hundred metres. The western end of Charlie (map x 162) is the end of its planned landing front as drawn; the eastern end of Fox Red (map x 1470) is the edge of the mapped shore. Neither is a limit stated on the map. The present-day coastline is the OSM mean high-water line and the shingle bank was removed after D-Day, so the 1944 high-water line differs. Open question: Wikipedia's plan paragraph lists ten sectors including Easy White and Fox White; the two official-history maps show eight (Charlie to Fox Red, no Easy White or Fox White), and the issue asks for eight, so eight are recorded. Easy Red: the article's text gives 'E-1' and 'E-3' draw associations and WN numbers inconsistently (a caption puts WN-65 on the E-1 draw, the text puts WN-64 there and WN-62 on the E-3 draw), so no WN number is used for Easy Red. The article's obstacle paragraph says the outer obstacle line had a gap 'across the whole of Easy Red'; Map V's label '4 gaps in obstacles' and § Engineer landings agree that four gaps were cleared here. "
+  },
+  "time": {
+    "start": "1944-06-06T06:30",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Plan (revision 1388011462)",
+        "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Easy Red header, planned landing of Companies E and F (\"E\", \"F\")"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -0.85248,
+          49.36309
+        ],
+        [
+          -0.85189,
+          49.36293
+        ],
+        [
+          -0.8511,
+          49.36271
+        ],
+        [
+          -0.8503,
+          49.36249
+        ],
+        [
+          -0.84951,
+          49.36228
+        ],
+        [
+          -0.84871,
+          49.36208
+        ],
+        [
+          -0.8479,
+          49.36188
+        ],
+        [
+          -0.8471,
+          49.36168
+        ],
+        [
+          -0.84629,
+          49.3615
+        ],
+        [
+          -0.84549,
+          49.36129
+        ],
+        [
+          -0.84469,
+          49.36108
+        ],
+        [
+          -0.84389,
+          49.36087
+        ],
+        [
+          -0.84308,
+          49.3607
+        ],
+        [
+          -0.84226,
+          49.36053
+        ],
+        [
+          -0.84143,
+          49.36036
+        ],
+        [
+          -0.84061,
+          49.36021
+        ],
+        [
+          -0.83978,
+          49.36005
+        ],
+        [
+          -0.83896,
+          49.35989
+        ],
+        [
+          -0.83816,
+          49.35969
+        ],
+        [
+          -0.83734,
+          49.35952
+        ],
+        [
+          -0.83652,
+          49.35936
+        ],
+        [
+          -0.8357,
+          49.35919
+        ],
+        [
+          -0.83487,
+          49.35904
+        ],
+        [
+          -0.83404,
+          49.35889
+        ],
+        [
+          -0.83321,
+          49.35874
+        ],
+        [
+          -0.83237,
+          49.35863
+        ],
+        [
+          -0.83153,
+          49.35852
+        ],
+        [
+          -0.83139,
+          49.3585
+        ],
+        [
+          -0.83083,
+          49.36097
+        ],
+        [
+          -0.83092,
+          49.36098
+        ],
+        [
+          -0.83157,
+          49.36108
+        ],
+        [
+          -0.83233,
+          49.3612
+        ],
+        [
+          -0.83303,
+          49.36134
+        ],
+        [
+          -0.83386,
+          49.36149
+        ],
+        [
+          -0.83455,
+          49.36164
+        ],
+        [
+          -0.83537,
+          49.36181
+        ],
+        [
+          -0.83618,
+          49.36199
+        ],
+        [
+          -0.83694,
+          49.36215
+        ],
+        [
+          -0.83755,
+          49.36232
+        ],
+        [
+          -0.83871,
+          49.36257
+        ],
+        [
+          -0.83953,
+          49.36274
+        ],
+        [
+          -0.84025,
+          49.36289
+        ],
+        [
+          -0.84107,
+          49.36306
+        ],
+        [
+          -0.84188,
+          49.36324
+        ],
+        [
+          -0.84244,
+          49.36337
+        ],
+        [
+          -0.84316,
+          49.36357
+        ],
+        [
+          -0.84395,
+          49.36379
+        ],
+        [
+          -0.84492,
+          49.36405
+        ],
+        [
+          -0.84569,
+          49.36424
+        ],
+        [
+          -0.84644,
+          49.36444
+        ],
+        [
+          -0.84724,
+          49.36464
+        ],
+        [
+          -0.84793,
+          49.36483
+        ],
+        [
+          -0.84868,
+          49.36505
+        ],
+        [
+          -0.84946,
+          49.36527
+        ],
+        [
+          -0.85025,
+          49.3655
+        ],
+        [
+          -0.85084,
+          49.36567
+        ],
+        [
+          -0.85248,
+          49.36309
+        ]
+      ]
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", sector Easy Red, between the \"116 / 16\" limit at x 747 and the Easy Red / Fox Green limit at x 1058; legend \"4 gaps in obstacles\""
+      },
+      {
+        "source": "osm",
+        "locator": "natural=coastline between Vierville-sur-Mer and Sainte-Honorine-des-Pertes, read from OpenFreeMap planet build 20261122_124456_pt z14 vector tiles (ocean polygon edge); used as the landward (high-water) edge of the polygon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Terrain and defenses (revision 1388011462)",
+        "quote": "D-1, D-3, E-1, E-3 and F-1"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The longest sector, in front of the St-Laurent draw (E-1), reaching to the Colleville draw (E-3) at its eastern limit, and the western part of the 1st Division's 16th Infantry front. Companies E and F of the 16th were planned to land here, and elements of E/116 landed among them. Of the first-wave tanks, 27 of the 29 DD tanks of the 741st Tank Battalion foundered in the rough sea. Engineers cleared four gaps in the obstacles at Easy Red, on a stretch where the German obstacle line had a wide gap. G/16 and a support battalion came ashore between strongpoints and escaped the worst losses, while H/16 landed opposite the E-3 draw and was out of action for several hours. Between 07:30 and 08:30 elements of G/16, E/16 and E/116 climbed the bluff here. The 16th Infantry's commander landed at 08:15. The 18th Infantry's reinforcement landing was due at 09:30; its first battalion, 2/18, reached the E-1 draw about thirty minutes late.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Plan (revision 1388011462)",
+        "quote": "the 16th RCT of the 1st Infantry Division was also to land two battalions"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Tank landings (revision 1388011462)",
+        "quote": "27 of the initial 29 DD tanks of the 741st Tank Battalion were swamped"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Engineer landings (revision 1388011462)",
+        "quote": "the other four at Easy Red"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+        "quote": "H/16 came in a few hundred yards to the left, opposite the E-3 draw"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "Between 07:30 and 08:30 elements of G/16, E/16, and E/116 came together and climbed the bluffs at Easy Red"
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Easy Red, \"E\", \"F\" and \"4 gaps in obstacles\"",
+        "quote": "4 gaps in obstacles"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "First wave planned (H-Hour)",
+      "value": "06:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Plan (revision 1388011462)",
+          "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+        }
+      ]
+    },
+    {
+      "label": "DD tanks of the 741st Tank Battalion swamped (of 29)",
+      "value": "27",
+      "low": 27,
+      "high": 27,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Tank landings (revision 1388011462)",
+          "quote": "27 of the initial 29 DD tanks of the 741st Tank Battalion were swamped"
+        }
+      ]
+    },
+    {
+      "label": "Gaps cleared in the obstacles at Easy Red",
+      "value": "4",
+      "low": 4,
+      "high": 4,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Engineer landings (revision 1388011462)",
+          "quote": "the other four at Easy Red"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Easy Red, legend and label",
+          "quote": "4 gaps in obstacles"
+        }
+      ]
+    },
+    {
+      "label": "G/16 casualties on D-Day",
+      "value": "63",
+      "low": 63,
+      "high": 63,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "G/16's 63 casualties for the day"
+        }
+      ]
+    },
+    {
+      "label": "Colonel George Taylor (16th RCT) landed",
+      "value": "08:15",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "Colonel George Taylor had landed at 08:15"
+        }
+      ]
+    },
+    {
+      "label": "18th RCT reinforcement landing due",
+      "value": "09:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Beachhead (revision 1388011462)",
+          "quote": "beginning with the 18th RCT at 09:30 on Easy Red"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 16th Infantry, Companies E and F",
+      "side": "allied",
+      "role": "First wave; planned and actual landings in Easy Red",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+          "quote": "parts of E/16, F/16 and E/116 had intermingled"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Easy Red, \"E\" and \"F\""
+        }
+      ]
+    },
+    {
+      "name": "US 16th Infantry, Companies G and H",
+      "side": "allied",
+      "role": "Second wave (G/16 between strongpoints; H/16 opposite the E-3 draw)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "This allowed G/16 and the support battalion to escape complete destruction"
+        }
+      ]
+    },
+    {
+      "name": "US 116th Infantry, Company E (elements)",
+      "side": "allied",
+      "role": "Mis-landed on Easy Red among the 16th Infantry",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+          "quote": "Those scattered sections of E/116 landing at Easy Red were able to escape heavy casualties"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Easy Red, \"E (2 sec) 116\""
+        }
+      ]
+    },
+    {
+      "name": "US 741st Tank Battalion",
+      "side": "allied",
+      "role": "Tank support; most DD tanks lost in the swim",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Plan (revision 1388011462)",
+          "quote": "Their tank support was to be provided by the 741st Tank Battalion"
+        }
+      ]
+    },
+    {
+      "name": "US 18th Infantry",
+      "side": "allied",
+      "role": "Follow-up regiment, landing from 09:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Beachhead (revision 1388011462)",
+          "quote": "beginning with the 18th RCT at 09:30 on Easy Red"
+        }
+      ]
+    },
+    {
+      "name": "German 916th Grenadier Regiment",
+      "side": "axis",
+      "role": "Two companies held the St-Laurent area strongpoints",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Terrain and defenses (revision 1388011462)",
+          "quote": "two companies of the 916th occupied the St. Laurent area strongpoints"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "omaha-beach-dog-red",
+  "name": "Dog Red sector, Omaha Beach",
+  "kind": "landing",
+  "parent": "omaha-beach",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #6. Network: this session could reach en.wikipedia.org, commons.wikimedia.org, upload.wikimedia.org and tiles.openfreemap.org (the Wikimedia hosts rate-limit with HTTP 429; requests were spaced and retried). The official-history text (Harrison, Cross-Channel Attack; Omaha Beachhead) was not read: history.army.mil is blocked (#3), so those sources are NOT cited. Historical claims are cited to English Wikipedia 'Omaha Beach' at revision 1388011462; the sector limits and the company-level landing positions are read from two public-domain US Army maps on Commons (File:Omaha 1944 Initial assault.jpg, printed 'MAP No. V', 'First wave landings (infantry)'; File:Omaha Beach 1944 Second Assault.jpg, 'Later assault landings (infantry)'). The Commons file pages state their source as army.mil/cmh/books/wwii/100-11 (Omaha Beachhead) map05 and map06, but the book text itself was not read. GEOMETRY (all eight sectors and the Omaha polygon): the maps are not georeferenced, so the polygons are hand-georeferenced and 'approximate'. Map V has a 1000-yard scale bar (165.5 px = 914.4 m, about 5.5 m per pixel) and vertical sector-limit lines. Map x (pixels, 1500 px wide scan) of each limit: Dog Green 250, Dog White 418, Dog Red 530, Easy Green 612, Easy Red 747, Fox Green 1058, Fox Red 1247. Control points matched to present-day OSM roads read from OpenFreeMap tiles (planet build 20261122): the D-1 draw (Vierville, map x 248) with the D517 valley road meeting the shore at -0.8803, 49.3712; the D-3 draw (Les Moulins, map x 580) at -0.8635; the E-1 draw (St-Laurent, map x 828) at -0.8471. Between and beyond these, map x was converted to distance along the present-day coastline (piecewise linear; the map scale differs from the ground between D-1 and D-3, about 3.9 m/px on the ground against 5.5 m/px on the bar, so the control points were preferred to the bar), and the sea edge was set by offsetting perpendicular to the coast by the width of the stippled intertidal band measured on Map V at each limit (about 190 to 350 m; Wikipedia gives an average of 300 m between low and high water). East of E-1 the E-3 and F-1 draws were NOT matched to roads (none could be identified with confidence), so Fox Green and Fox Red limits are uncertain by a few hundred metres. The western end of Charlie (map x 162) is the end of its planned landing front as drawn; the eastern end of Fox Red (map x 1470) is the edge of the mapped shore. Neither is a limit stated on the map. The present-day coastline is the OSM mean high-water line and the shingle bank was removed after D-Day, so the 1944 high-water line differs. Open question: Wikipedia's plan paragraph lists ten sectors including Easy White and Fox White; the two official-history maps show eight (Charlie to Fox Red, no Easy White or Fox White), and the issue asks for eight, so eight are recorded. Dog Red: the two maps differ slightly in wording (Map VI's note says H Co, 116th Inf, landed 'from Dog Red to Easy Green'). Map V shows F's actual landing bracket straddling the Dog Red/Easy Green limit. "
+  },
+  "time": {
+    "start": "1944-06-06T06:30",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Plan (revision 1388011462)",
+        "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Dog Red header, planned landing of Company F (\"F\")"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -0.86603,
+          49.3669
+        ],
+        [
+          -0.86551,
+          49.36677
+        ],
+        [
+          -0.86491,
+          49.36658
+        ],
+        [
+          -0.8643,
+          49.36639
+        ],
+        [
+          -0.8637,
+          49.3662
+        ],
+        [
+          -0.86298,
+          49.36597
+        ],
+        [
+          -0.86221,
+          49.36573
+        ],
+        [
+          -0.86142,
+          49.3655
+        ],
+        [
+          -0.85984,
+          49.36794
+        ],
+        [
+          -0.86048,
+          49.36811
+        ],
+        [
+          -0.86124,
+          49.36835
+        ],
+        [
+          -0.86197,
+          49.36856
+        ],
+        [
+          -0.86257,
+          49.36875
+        ],
+        [
+          -0.86318,
+          49.36893
+        ],
+        [
+          -0.86386,
+          49.36914
+        ],
+        [
+          -0.86484,
+          49.36938
+        ],
+        [
+          -0.86603,
+          49.3669
+        ]
+      ]
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", sector Dog Red, between x 530 and x 612, opposite the Les Moulins strongpoint (D-3)"
+      },
+      {
+        "source": "osm",
+        "locator": "natural=coastline between Vierville-sur-Mer and Sainte-Honorine-des-Pertes, read from OpenFreeMap planet build 20261122_124456_pt z14 vector tiles (ocean polygon edge); used as the landward (high-water) edge of the polygon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Terrain and defenses (revision 1388011462)",
+        "quote": "D-1, D-3, E-1, E-3 and F-1"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The sector in front of the Les Moulins strongpoint, which defended the D-3 draw. Company F of the 116th Infantry was planned to land here; Map V shows it coming ashore across the Dog Red/Easy Green limit. Naval gunfire had set grass on fire here, and the smoke hid the landing troops from the defenders. In the second wave the defences at Les Moulins took a heavy toll on the 2nd Battalion, with H/116 and headquarters elements struggling ashore. Survivors joined the remnants of F/116 behind the shingle, and the battalion commander organised about 50 men for an advance across it; a further attempt up the bluffs just east of Les Moulins was too weak to have any effect and was forced back down.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+        "quote": "Where the naval bombardment set grass fires burning, as it had at Dog Red opposite the Les Moulins strongpoint"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+        "quote": "On the Dog Red/Easy Green boundary, the defenses around the Les Moulins strongpoint took a heavy toll on the remaining 2nd Battalion"
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Dog Red / Easy Green limit, \"F\" actual landing"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "First wave planned (H-Hour)",
+      "value": "06:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Plan (revision 1388011462)",
+          "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+        }
+      ]
+    },
+    {
+      "label": "Men organised for the advance across the shingle",
+      "value": "50",
+      "low": 50,
+      "high": 50,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "the battalion commander was able to organize 50 men for an improvised advance across the shingle"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 116th Infantry, Company F",
+      "side": "allied",
+      "role": "First wave; landed at the Dog Red/Easy Green limit, disorganised after losing its officers",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+          "quote": "the latter became disorganized after the loss of their officers"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Dog Red, \"F\""
+        }
+      ]
+    },
+    {
+      "name": "US 116th Infantry, Company H",
+      "side": "allied",
+      "role": "Second wave; scattered from Dog Red to Easy Green",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "with H/116 and headquarters elements struggling ashore there"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Omaha Beach 1944 Second Assault.jpg, file description (revision 1020001593); map \"LATER ASSAULT LANDINGS (INFANTRY)\", note: \"H Co, 116th Inf, from Dog Red to Easy Green\""
+        }
+      ]
+    },
+    {
+      "name": "German strongpoint WN-66 (Les Moulins)",
+      "side": "axis",
+      "role": "Defended the D-3 draw",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "WN-66 (which defended the D-3 draw at Les Moulins)"
+        }
+      ]
+    }
+  ]
+}

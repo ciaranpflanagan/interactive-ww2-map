@@ -1,0 +1,281 @@
+{
+  "id": "omaha-beach-dog-white",
+  "name": "Dog White sector, Omaha Beach",
+  "kind": "landing",
+  "parent": "omaha-beach",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #6. Network: this session could reach en.wikipedia.org, commons.wikimedia.org, upload.wikimedia.org and tiles.openfreemap.org (the Wikimedia hosts rate-limit with HTTP 429; requests were spaced and retried). The official-history text (Harrison, Cross-Channel Attack; Omaha Beachhead) was not read: history.army.mil is blocked (#3), so those sources are NOT cited. Historical claims are cited to English Wikipedia 'Omaha Beach' at revision 1388011462; the sector limits and the company-level landing positions are read from two public-domain US Army maps on Commons (File:Omaha 1944 Initial assault.jpg, printed 'MAP No. V', 'First wave landings (infantry)'; File:Omaha Beach 1944 Second Assault.jpg, 'Later assault landings (infantry)'). The Commons file pages state their source as army.mil/cmh/books/wwii/100-11 (Omaha Beachhead) map05 and map06, but the book text itself was not read. GEOMETRY (all eight sectors and the Omaha polygon): the maps are not georeferenced, so the polygons are hand-georeferenced and 'approximate'. Map V has a 1000-yard scale bar (165.5 px = 914.4 m, about 5.5 m per pixel) and vertical sector-limit lines. Map x (pixels, 1500 px wide scan) of each limit: Dog Green 250, Dog White 418, Dog Red 530, Easy Green 612, Easy Red 747, Fox Green 1058, Fox Red 1247. Control points matched to present-day OSM roads read from OpenFreeMap tiles (planet build 20261122): the D-1 draw (Vierville, map x 248) with the D517 valley road meeting the shore at -0.8803, 49.3712; the D-3 draw (Les Moulins, map x 580) at -0.8635; the E-1 draw (St-Laurent, map x 828) at -0.8471. Between and beyond these, map x was converted to distance along the present-day coastline (piecewise linear; the map scale differs from the ground between D-1 and D-3, about 3.9 m/px on the ground against 5.5 m/px on the bar, so the control points were preferred to the bar), and the sea edge was set by offsetting perpendicular to the coast by the width of the stippled intertidal band measured on Map V at each limit (about 190 to 350 m; Wikipedia gives an average of 300 m between low and high water). East of E-1 the E-3 and F-1 draws were NOT matched to roads (none could be identified with confidence), so Fox Green and Fox Red limits are uncertain by a few hundred metres. The western end of Charlie (map x 162) is the end of its planned landing front as drawn; the eastern end of Fox Red (map x 1470) is the edge of the mapped shore. Neither is a limit stated on the map. The present-day coastline is the OSM mean high-water line and the shingle bank was removed after D-Day, so the 1944 high-water line differs. Open question: Wikipedia's plan paragraph lists ten sectors including Easy White and Fox White; the two official-history maps show eight (Charlie to Fox Red, no Easy White or Fox White), and the issue asks for eight, so eight are recorded. Dog White: the 'more than 600' figure is the article's count for the whole penetration at this point and not only Dog White. The first-wave company letter G for Dog White is from Map V (planned landing sector); it landed at Easy Green per the article text. "
+  },
+  "time": {
+    "start": "1944-06-06T06:30",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Plan (revision 1388011462)",
+        "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Dog White header, planned landing of Company G (\"G\")"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -0.87183,
+          49.3684
+        ],
+        [
+          -0.87173,
+          49.36837
+        ],
+        [
+          -0.87112,
+          49.36818
+        ],
+        [
+          -0.87051,
+          49.368
+        ],
+        [
+          -0.8699,
+          49.36783
+        ],
+        [
+          -0.86929,
+          49.36765
+        ],
+        [
+          -0.86868,
+          49.36747
+        ],
+        [
+          -0.86806,
+          49.3673
+        ],
+        [
+          -0.86742,
+          49.36717
+        ],
+        [
+          -0.86678,
+          49.36705
+        ],
+        [
+          -0.86614,
+          49.36692
+        ],
+        [
+          -0.86603,
+          49.3669
+        ],
+        [
+          -0.86484,
+          49.36938
+        ],
+        [
+          -0.86498,
+          49.36941
+        ],
+        [
+          -0.8656,
+          49.3696
+        ],
+        [
+          -0.86621,
+          49.36978
+        ],
+        [
+          -0.8667,
+          49.36994
+        ],
+        [
+          -0.86689,
+          49.37006
+        ],
+        [
+          -0.86748,
+          49.3703
+        ],
+        [
+          -0.86806,
+          49.37053
+        ],
+        [
+          -0.86863,
+          49.37076
+        ],
+        [
+          -0.86917,
+          49.37098
+        ],
+        [
+          -0.86971,
+          49.37121
+        ],
+        [
+          -0.8698,
+          49.37125
+        ],
+        [
+          -0.87183,
+          49.3684
+        ]
+      ]
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", sector Dog White, between x 418 and x 530; \"gaps cleared in obstacles\" symbol at about x 490"
+      },
+      {
+        "source": "osm",
+        "locator": "natural=coastline between Vierville-sur-Mer and Sainte-Honorine-des-Pertes, read from OpenFreeMap planet build 20261122_124456_pt z14 vector tiles (ocean polygon edge); used as the landward (high-water) edge of the polygon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Terrain and defenses (revision 1388011462)",
+        "quote": "D-1, D-3, E-1, E-3 and F-1"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The sector between the Vierville (D-1) and Les Moulins (D-3) strongpoints. The first-wave company planned for it, G/116, landed instead to the east, at Easy Green, leaving a gap of about 900 m to A/116. In the second wave C/116 landed here almost alone, helped by smoke from grass fires, and was joined by the 5th Ranger Battalion, which its commander diverted from Dog Green, and by the 116th's regimental command group with Brig. Gen. Norman Cota. Engineers cleared one gap in the obstacles at Dog White. Around 07:50 Cota led a party through the wire and up the bluff between two strongpoints, and by about 09:00 more than 600 American troops had reached the crest in this area.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+        "quote": "G/116, aiming for Dog White, opened up a 900-meter (1,000 yd) gap"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+        "quote": "the troops of C/116 found themselves alone at Dog White"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Engineer landings (revision 1388011462)",
+        "quote": "one each at Dog White and Easy Green"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "At 07:50, Cota led the charge off of Dog White"
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Dog White, gaps cleared in obstacles"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "First wave planned (H-Hour)",
+      "value": "06:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Plan (revision 1388011462)",
+          "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+        }
+      ]
+    },
+    {
+      "label": "Gap between G/116 and A/116 after G/116 landed at Easy Green",
+      "value": "about 900 m",
+      "low": 900,
+      "high": 900,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+          "quote": "opened up a 900-meter (1,000 yd) gap"
+        }
+      ]
+    },
+    {
+      "label": "Cota led the advance off the beach",
+      "value": "07:50",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "At 07:50, Cota led the charge off of Dog White"
+        }
+      ]
+    },
+    {
+      "label": "American troops on the bluff crest in this area",
+      "value": "more than 600 by 09:00",
+      "low": 600,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "By 09:00, more than 600 American troops"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 116th Infantry, Company C",
+      "side": "allied",
+      "role": "Second wave; landed here with few casualties",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "the troops of C/116 found themselves alone at Dog White"
+        }
+      ]
+    },
+    {
+      "name": "US 5th Ranger Battalion",
+      "side": "allied",
+      "role": "Diverted into Dog White by its commander, Col. Max Schneider",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "the 5th Ranger Battalion almost in its entirety"
+        }
+      ]
+    },
+    {
+      "name": "US 29th Infantry Division, Brig. Gen. Norman Cota and the 116th RCT command group",
+      "side": "allied",
+      "role": "Landed relatively unscathed; led the advance off the beach",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "the 116th RCT regimental command group, including the 29th Division assistant commander Brig. Gen. Norman \"Dutch\" Cota"
+        }
+      ]
+    },
+    {
+      "name": "German strongpoints WN-68 and WN-70",
+      "side": "axis",
+      "role": "The bluff advance passed between them",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "between WN-68 and WN-70"
+        }
+      ]
+    }
+  ]
+}
