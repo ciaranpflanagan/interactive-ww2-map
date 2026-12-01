@@ -1,0 +1,325 @@
+{
+  "id": "omaha-beach-easy-green",
+  "name": "Easy Green sector, Omaha Beach",
+  "kind": "landing",
+  "parent": "omaha-beach",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #6. Network: this session could reach en.wikipedia.org, commons.wikimedia.org, upload.wikimedia.org and tiles.openfreemap.org (the Wikimedia hosts rate-limit with HTTP 429; requests were spaced and retried). The official-history text (Harrison, Cross-Channel Attack; Omaha Beachhead) was not read: history.army.mil is blocked (#3), so those sources are NOT cited. Historical claims are cited to English Wikipedia 'Omaha Beach' at revision 1388011462; the sector limits and the company-level landing positions are read from two public-domain US Army maps on Commons (File:Omaha 1944 Initial assault.jpg, printed 'MAP No. V', 'First wave landings (infantry)'; File:Omaha Beach 1944 Second Assault.jpg, 'Later assault landings (infantry)'). The Commons file pages state their source as army.mil/cmh/books/wwii/100-11 (Omaha Beachhead) map05 and map06, but the book text itself was not read. GEOMETRY (all eight sectors and the Omaha polygon; REDRAWN after the source check found the first control points one draw too far east): the maps are not georeferenced, so the polygons are hand-georeferenced and 'approximate'. Map V has a 1000-yard scale bar (165.5 px = 914.4 m, about 5.5 m per pixel) and vertical sector-limit lines. Map x (pixels, 1500 px wide scan) of each limit: Dog Green 250, Dog White 418, Dog Red 530, Easy Green 612, Easy Red 747, Fox Green 1058, Fox Red 1247. Five control points tie map x to the ground at the draws, which Map V labels D-1 (x 248), D-3 (x 580), E-1 (x 828), E-3 (x 1085) and F-1 (x 1300). Ground positions: D-1 Vierville exit, where the Vierville valley road meets the shore, -0.9031, 49.3790 (read from OpenFreeMap vector tiles, planet build 20261122; Wikidata Q140911601, Resistance Nest 72, is at -0.9033, 49.3794 and Q138478990, WN-73, which Wikipedia says defended D-1, at -0.9064, 49.3804); D-3 Les Moulins exit, where the valley road meets the shore, -0.8803, 49.3712 (OpenFreeMap tiles; Wikipedia says WN-66 defended the D-3 draw at Les Moulins; this is also where the Les Braves memorial stands); E-1 Le Ruquet/St-Laurent, Wikidata Q5857828 (WN-65, which an article caption says defended the E-1 draw) at -0.86366, 49.36448, matching the end of the Le Ruquet road in the tiles at -0.8635; E-3, Wikidata Q1588557 (WN-62, which Wikipedia ties to the E-3 draw) at -0.8472, 49.36; F-1, Wikidata Q1878743 (WN-60, which Wikipedia says defended F-1) at -0.83208, 49.35668. Between the control points map x was converted linearly to distance along the present-day OSM coastline (about 5.0 to 5.7 m per pixel on the ground, consistent with the 5.5 m/px of the scale bar, which the first, wrong control points were not). The Vierville and Hamel-au-Pretre places, which Map V draws between D-1 and D-3, lie west of D-3 on the present-day map, as they should. The sea edge is the coast offset perpendicular by the width of the stippled intertidal band measured on Map V at each limit (about 190 to 350 m; Wikipedia gives an average of 300 m between low and high water). Remaining uncertainty: a strongpoint's coordinate is not exactly the draw's mouth, the map x of each draw is read to about 15 px (80 m), and Wikipedia is inconsistent about which of WN-64/WN-65 defended E-1 (the caption and the Wikidata coordinate at the Le Ruquet road are used). The ends are extrapolated: Charlie's west end (map x 162) is the end of its planned landing front as drawn, and Fox Red's east end (map x 1470) is the edge of the mapped shore, about 170 px (900 m) beyond F-1 using the E-3 to F-1 scale; neither is a limit stated on the map. The present-day coastline is the OSM mean high-water line and the shingle bank was removed after D-Day, so the 1944 high-water line differs. Open question: Wikipedia's plan paragraph lists ten sectors including Easy White and Fox White; the two official-history maps show eight (Charlie to Fox Red, no Easy White or Fox White), and the issue asks for eight, so eight are recorded. Easy Green: the article calls the unit that landed between the draws on the Easy Green/Easy Red boundary the 116th's 'support battalion' without numbering it; the participant row names it that way. The participant row for the 3rd Battalion rests on the article's § Assaulting the bluffs.  Source check (check-sources, PR #52, 2026-12-01): every Wikipedia quote was found in revision 1388011462 (and Normandy landings 1386946425) and both Commons maps were viewed (Map V rev 1288083280; later-assault map rev 1020001593). Text fixes are listed in the PR comment. Second source check (check-sources, PR #52, 2026-12-01, after the geometry redraw): all Wikipedia quotes re-checked against revisions 1388011462 and 1386946425; Map V (Commons rev 1288083280) viewed and the sector-limit and draw pixel positions confirmed to about 10 px; Wikidata P625 for WN-60, WN-62, WN-65, WN-72 and WN-73 fetched and matching; polygons rendered on the OpenFreeMap basemap: D-1 at the Vierville exit, Vierville and Hamel au Pretre between D-1 and D-3, D-3 inside Dog Red, E-1, E-3 and F-1 each 80 to 340 m east of the limit Map V puts them just east of, and every polygon on the seaward side of the coastline. Geometry accepted as 'approximate'."
+  },
+  "time": {
+    "start": "1944-06-06T06:30",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Plan (revision 1388011462)",
+        "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Easy Green header, planned landing of Company E (\"E\")"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -0.8782,
+          49.37047
+        ],
+        [
+          -0.87744,
+          49.37018
+        ],
+        [
+          -0.87666,
+          49.3699
+        ],
+        [
+          -0.87587,
+          49.36964
+        ],
+        [
+          -0.87507,
+          49.36939
+        ],
+        [
+          -0.87427,
+          49.36914
+        ],
+        [
+          -0.87347,
+          49.3689
+        ],
+        [
+          -0.87267,
+          49.36866
+        ],
+        [
+          -0.87186,
+          49.36841
+        ],
+        [
+          -0.87106,
+          49.36817
+        ],
+        [
+          -0.87025,
+          49.36793
+        ],
+        [
+          -0.86944,
+          49.36769
+        ],
+        [
+          -0.86924,
+          49.36763
+        ],
+        [
+          -0.8675,
+          49.37019
+        ],
+        [
+          -0.86771,
+          49.37025
+        ],
+        [
+          -0.86852,
+          49.37047
+        ],
+        [
+          -0.86931,
+          49.37069
+        ],
+        [
+          -0.87009,
+          49.37091
+        ],
+        [
+          -0.8709,
+          49.37114
+        ],
+        [
+          -0.87171,
+          49.37137
+        ],
+        [
+          -0.87252,
+          49.37161
+        ],
+        [
+          -0.87333,
+          49.37184
+        ],
+        [
+          -0.87403,
+          49.37204
+        ],
+        [
+          -0.87481,
+          49.37229
+        ],
+        [
+          -0.8754,
+          49.37248
+        ],
+        [
+          -0.87618,
+          49.37276
+        ],
+        [
+          -0.8782,
+          49.37047
+        ]
+      ]
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", sector Easy Green, between x 612 and x 747, ending at the \"116 / 16\" regimental boundary"
+      },
+      {
+        "source": "osm",
+        "locator": "natural=coastline between Vierville-sur-Mer and Sainte-Honorine-des-Pertes, read from OpenFreeMap planet build 20261122_124456_pt z14 vector tiles (ocean polygon edge); used as the landward (high-water) edge of the polygon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Terrain and defenses (revision 1388011462)",
+        "quote": "D-1, D-3, E-1, E-3 and F-1"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-73, which defended draw D-1 at Vierville"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-66 (which defended the D-3 draw at Les Moulins)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Aftermath (revision 1388011462)",
+        "quote": "WN-65, which defended the route up the Ruquet Valley to Saint-Laurent-sur-Mer"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-62 (the E-3 draw)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-60, which defended the draw at F-1"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q1878743 P625 (Widerstandsnest 60, F-1)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q1588557 P625 (Resistance Nest 62, E-3)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q5857828 P625 (Widerstandsnest 65, E-1)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q140911601 P625 (Resistance Nest 72, Vierville, D-1)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The last sector of the 116th Infantry, ending at the boundary with the 1st Division's 16th Infantry shown on the maps. E/116 was meant to land here but ended up scattered across the 16th's beaches to the east, while G/116, aiming for Dog White, came ashore here instead. Engineers cleared one gap in the obstacles at Easy Green, and later landings were concentrated on Easy Green and Easy Red because the other gaps had not been cleared. The 116th's third battalion crossed the flats and climbed the bluff between the D-3 and E-1 draws, reaching the top by about 09:00.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+        "quote": "E/116, aiming for Easy Green, ended up scattered across the two beaches of the 16th RCT area"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+        "quote": "when they landed at Easy Green instead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Beachhead (revision 1388011462)",
+        "quote": "The failure to clear beach obstacles forced subsequent landings to concentrate on Easy Green and Easy Red."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "The 3rd battalion 116th RCT forced its way across the flats and up the bluff"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "had gained the top by 09:00"
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Easy Green / Easy Red limit labelled \"116 / 16\""
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "First wave planned (H-Hour)",
+      "value": "06:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Plan (revision 1388011462)",
+          "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+        }
+      ]
+    },
+    {
+      "label": "Obstacle gaps cleared by engineers (Dog White and Easy Green together)",
+      "value": "2 (one in each)",
+      "low": 2,
+      "high": 2,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Engineer landings (revision 1388011462)",
+          "quote": "one each at Dog White and Easy Green"
+        }
+      ]
+    },
+    {
+      "label": "3rd Battalion, 116th Infantry on the bluff top",
+      "value": "by 09:00",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "had gained the top by 09:00"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 116th Infantry, Company G",
+      "side": "allied",
+      "role": "First wave; planned for Dog White, landed at Easy Green",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+          "quote": "G/116, aiming for Dog White"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Easy Green, \"G (4 sec)\" and \"G (2 sec)\" actual landings"
+        }
+      ]
+    },
+    {
+      "name": "US 116th Infantry, Company E",
+      "side": "allied",
+      "role": "First wave; planned here, scattered to the east",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+          "quote": "E/116, aiming for Easy Green, ended up scattered across the two beaches of the 16th RCT area"
+        }
+      ]
+    },
+    {
+      "name": "US 116th Infantry, 3rd Battalion",
+      "side": "allied",
+      "role": "Second wave; climbed the bluff between the D-3 and E-1 draws",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "The 3rd battalion 116th RCT forced its way across the flats and up the bluff"
+        }
+      ]
+    },
+    {
+      "name": "US 116th Infantry, support battalion",
+      "side": "allied",
+      "role": "Second wave landing on the Easy Green/Easy Red boundary; scattered",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "the 116th RCT's support battalion landed without too much loss"
+        }
+      ]
+    }
+  ]
+}

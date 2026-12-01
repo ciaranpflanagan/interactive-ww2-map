@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Summary, parent and participants revised for issue #2 (previously a Wikidata description). Official histories (Harrison, Cross-Channel Attack; Ellis, Victory in the West vol. I; Stacey, The Victory Campaign) could not be fetched from the drafting session: the network proxy refused www.ibiblio.org, www.canada.ca and history.army.mil. Cites are therefore to English Wikipedia at a pinned revision, used only for uncontroversial facts (assaulting formation, location, objectives); they should be upgraded to the official histories once those can be read. Geometry unchanged: Wikidata representative point. Sources checked 2026-11-27 by an independent check-sources agent for PR #8: every cite, quote and section locator verified against the pinned Wikipedia revisions and the Wikidata statements; no history.army.mil citations are present. Image check (PR #37, 2026-12-01, check-sources): caption, cite quote, credit, licence, date, src and filePage verified against the Commons API extmetadata and imageinfo for the file; the image itself was viewed to check the alt text."
+    "notes": "Issue #6 changes (geometry, facts, summary and the eight sector child records). Network: this session could reach en.wikipedia.org, commons.wikimedia.org, upload.wikimedia.org and tiles.openfreemap.org (the Wikimedia hosts rate-limit with HTTP 429; requests were spaced and retried). The official-history text (Harrison, Cross-Channel Attack; Omaha Beachhead) was not read: history.army.mil is blocked (#3), so those sources are NOT cited. Historical claims are cited to English Wikipedia 'Omaha Beach' at revision 1388011462; the sector limits and the company-level landing positions are read from two public-domain US Army maps on Commons (File:Omaha 1944 Initial assault.jpg, printed 'MAP No. V', 'First wave landings (infantry)'; File:Omaha Beach 1944 Second Assault.jpg, 'Later assault landings (infantry)'). The Commons file pages state their source as army.mil/cmh/books/wwii/100-11 (Omaha Beachhead) map05 and map06, but the book text itself was not read. GEOMETRY (all eight sectors and the Omaha polygon; REDRAWN after the source check found the first control points one draw too far east): the maps are not georeferenced, so the polygons are hand-georeferenced and 'approximate'. Map V has a 1000-yard scale bar (165.5 px = 914.4 m, about 5.5 m per pixel) and vertical sector-limit lines. Map x (pixels, 1500 px wide scan) of each limit: Dog Green 250, Dog White 418, Dog Red 530, Easy Green 612, Easy Red 747, Fox Green 1058, Fox Red 1247. Five control points tie map x to the ground at the draws, which Map V labels D-1 (x 248), D-3 (x 580), E-1 (x 828), E-3 (x 1085) and F-1 (x 1300). Ground positions: D-1 Vierville exit, where the Vierville valley road meets the shore, -0.9031, 49.3790 (read from OpenFreeMap vector tiles, planet build 20261122; Wikidata Q140911601, Resistance Nest 72, is at -0.9033, 49.3794 and Q138478990, WN-73, which Wikipedia says defended D-1, at -0.9064, 49.3804); D-3 Les Moulins exit, where the valley road meets the shore, -0.8803, 49.3712 (OpenFreeMap tiles; Wikipedia says WN-66 defended the D-3 draw at Les Moulins; this is also where the Les Braves memorial stands); E-1 Le Ruquet/St-Laurent, Wikidata Q5857828 (WN-65, which an article caption says defended the E-1 draw) at -0.86366, 49.36448, matching the end of the Le Ruquet road in the tiles at -0.8635; E-3, Wikidata Q1588557 (WN-62, which Wikipedia ties to the E-3 draw) at -0.8472, 49.36; F-1, Wikidata Q1878743 (WN-60, which Wikipedia says defended F-1) at -0.83208, 49.35668. Between the control points map x was converted linearly to distance along the present-day OSM coastline (about 5.0 to 5.7 m per pixel on the ground, consistent with the 5.5 m/px of the scale bar, which the first, wrong control points were not). The Vierville and Hamel-au-Pretre places, which Map V draws between D-1 and D-3, lie west of D-3 on the present-day map, as they should. The sea edge is the coast offset perpendicular by the width of the stippled intertidal band measured on Map V at each limit (about 190 to 350 m; Wikipedia gives an average of 300 m between low and high water). Remaining uncertainty: a strongpoint's coordinate is not exactly the draw's mouth, the map x of each draw is read to about 15 px (80 m), and Wikipedia is inconsistent about which of WN-64/WN-65 defended E-1 (the caption and the Wikidata coordinate at the Le Ruquet road are used). The ends are extrapolated: Charlie's west end (map x 162) is the end of its planned landing front as drawn, and Fox Red's east end (map x 1470) is the edge of the mapped shore, about 170 px (900 m) beyond F-1 using the E-3 to F-1 scale; neither is a limit stated on the map. The present-day coastline is the OSM mean high-water line and the shingle bank was removed after D-Day, so the 1944 high-water line differs. Open question: Wikipedia's plan paragraph lists ten sectors including Easy White and Fox White; the two official-history maps show eight (Charlie to Fox Red, no Easy White or Fox White), and the issue asks for eight, so eight are recorded. Omaha polygon: the union of the eight sector polygons, from Charlie's planned-front west end (map x 162) to the east edge of the mapped shore (map x 1470). The Wikidata representative point is replaced. Casualties: Wikipedia gives 'between 5,000 and over 6,000' for V Corps on 6 June (§ End of day) but its infobox gives 2,000–5,000+ for the Allies; the text range is used and flagged disputed, the infobox range is not used because the article does not say what it counts. Earlier notes, kept: Summary, parent and participants revised for issue #2 (previously a Wikidata description). Official histories (Harrison, Cross-Channel Attack; Ellis, Victory in the West vol. I; Stacey, The Victory Campaign) could not be fetched from the drafting session: the network proxy refused www.ibiblio.org, www.canada.ca and history.army.mil. Cites are therefore to English Wikipedia at a pinned revision, used only for uncontroversial facts (assaulting formation, location, objectives); they should be upgraded to the official histories once those can be read. Geometry unchanged: Wikidata representative point. Sources checked 2026-11-27 by an independent check-sources agent for PR #8: every cite, quote and section locator verified against the pinned Wikipedia revisions and the Wikidata statements; no history.army.mil citations are present. Image check (PR #37, 2026-12-01, check-sources): caption, cite quote, credit, licence, date, src and filePage verified against the Commons API extmetadata and imageinfo for the file; the image itself was viewed to check the alt text. Source check (check-sources, PR #52, 2026-12-01): every Wikipedia quote was found in revision 1388011462 (and Normandy landings 1386946425) and both Commons maps were viewed (Map V rev 1288083280; later-assault map rev 1020001593). Text fixes are listed in the PR comment. Second source check (check-sources, PR #52, 2026-12-01, after the geometry redraw): all Wikipedia quotes re-checked against revisions 1388011462 and 1386946425; Map V (Commons rev 1288083280) viewed and the sector-limit and draw pixel positions confirmed to about 10 px; Wikidata P625 for WN-60, WN-62, WN-65, WN-72 and WN-73 fetched and matching; polygons rendered on the OpenFreeMap basemap: D-1 at the Vierville exit, Vierville and Hamel au Pretre between D-1 and D-3, D-3 inside Dog Red, E-1, E-3 and F-1 each 80 to 340 m east of the limit Map V puts them just east of, and every polygon on the seaward side of the coastline. Geometry accepted as 'approximate'. Fixes in this check: the evening-position sentence now follows § End of day (Wikipedia tags the lead's 'two small isolated footholds' as disputed); supporting cites added to the summary; the casualty fact widened to 2,400 (lead) to over 6,000 (§ End of day), disputed, because the same revision gives both. The infobox's 2,000-5,000+ is not used: it states no basis."
   },
   "time": {
     "start": "1944-06-06",
@@ -28,21 +28,611 @@
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "Polygon",
     "coordinates": [
-      -0.868611111,
-      49.368888888
+      [
+        [
+          -0.90857,
+          49.38223
+        ],
+        [
+          -0.90742,
+          49.38169
+        ],
+        [
+          -0.90613,
+          49.38109
+        ],
+        [
+          -0.90486,
+          49.38048
+        ],
+        [
+          -0.9036,
+          49.37985
+        ],
+        [
+          -0.90229,
+          49.37927
+        ],
+        [
+          -0.90095,
+          49.37873
+        ],
+        [
+          -0.89962,
+          49.37818
+        ],
+        [
+          -0.8983,
+          49.37761
+        ],
+        [
+          -0.89698,
+          49.37704
+        ],
+        [
+          -0.89563,
+          49.37651
+        ],
+        [
+          -0.89425,
+          49.376
+        ],
+        [
+          -0.89287,
+          49.37551
+        ],
+        [
+          -0.89146,
+          49.37504
+        ],
+        [
+          -0.89006,
+          49.37456
+        ],
+        [
+          -0.88868,
+          49.37407
+        ],
+        [
+          -0.88729,
+          49.37357
+        ],
+        [
+          -0.8859,
+          49.37308
+        ],
+        [
+          -0.88452,
+          49.37258
+        ],
+        [
+          -0.88313,
+          49.37209
+        ],
+        [
+          -0.88173,
+          49.37162
+        ],
+        [
+          -0.8803,
+          49.37118
+        ],
+        [
+          -0.87897,
+          49.37076
+        ],
+        [
+          -0.87769,
+          49.37028
+        ],
+        [
+          -0.8764,
+          49.36982
+        ],
+        [
+          -0.87507,
+          49.36939
+        ],
+        [
+          -0.87374,
+          49.36898
+        ],
+        [
+          -0.8724,
+          49.36857
+        ],
+        [
+          -0.87106,
+          49.36817
+        ],
+        [
+          -0.86971,
+          49.36777
+        ],
+        [
+          -0.86837,
+          49.36738
+        ],
+        [
+          -0.86696,
+          49.36708
+        ],
+        [
+          -0.86556,
+          49.36678
+        ],
+        [
+          -0.86423,
+          49.36636
+        ],
+        [
+          -0.86295,
+          49.36596
+        ],
+        [
+          -0.86169,
+          49.36557
+        ],
+        [
+          -0.86041,
+          49.36522
+        ],
+        [
+          -0.85913,
+          49.36486
+        ],
+        [
+          -0.85786,
+          49.36449
+        ],
+        [
+          -0.85656,
+          49.36415
+        ],
+        [
+          -0.85526,
+          49.36384
+        ],
+        [
+          -0.85397,
+          49.3635
+        ],
+        [
+          -0.85269,
+          49.36315
+        ],
+        [
+          -0.8514,
+          49.3628
+        ],
+        [
+          -0.85012,
+          49.36244
+        ],
+        [
+          -0.84883,
+          49.3621
+        ],
+        [
+          -0.84753,
+          49.36178
+        ],
+        [
+          -0.84616,
+          49.36147
+        ],
+        [
+          -0.84479,
+          49.36111
+        ],
+        [
+          -0.84341,
+          49.36076
+        ],
+        [
+          -0.842,
+          49.36048
+        ],
+        [
+          -0.84059,
+          49.3602
+        ],
+        [
+          -0.83917,
+          49.35994
+        ],
+        [
+          -0.83778,
+          49.35961
+        ],
+        [
+          -0.83637,
+          49.35933
+        ],
+        [
+          -0.83496,
+          49.35905
+        ],
+        [
+          -0.83354,
+          49.3588
+        ],
+        [
+          -0.8321,
+          49.35859
+        ],
+        [
+          -0.83065,
+          49.35842
+        ],
+        [
+          -0.82922,
+          49.35818
+        ],
+        [
+          -0.82779,
+          49.35794
+        ],
+        [
+          -0.82638,
+          49.35767
+        ],
+        [
+          -0.82495,
+          49.35744
+        ],
+        [
+          -0.8235,
+          49.35725
+        ],
+        [
+          -0.82205,
+          49.35708
+        ],
+        [
+          -0.8206,
+          49.35691
+        ],
+        [
+          -0.81988,
+          49.35681
+        ],
+        [
+          -0.819,
+          49.35976
+        ],
+        [
+          -0.81971,
+          49.35978
+        ],
+        [
+          -0.82133,
+          49.35983
+        ],
+        [
+          -0.82274,
+          49.35985
+        ],
+        [
+          -0.82422,
+          49.3599
+        ],
+        [
+          -0.8253,
+          49.35992
+        ],
+        [
+          -0.82695,
+          49.36009
+        ],
+        [
+          -0.82843,
+          49.36019
+        ],
+        [
+          -0.82998,
+          49.36031
+        ],
+        [
+          -0.83153,
+          49.36035
+        ],
+        [
+          -0.83285,
+          49.36052
+        ],
+        [
+          -0.83426,
+          49.36075
+        ],
+        [
+          -0.83558,
+          49.36103
+        ],
+        [
+          -0.83695,
+          49.36139
+        ],
+        [
+          -0.83822,
+          49.36178
+        ],
+        [
+          -0.83976,
+          49.36214
+        ],
+        [
+          -0.84106,
+          49.36248
+        ],
+        [
+          -0.84242,
+          49.36284
+        ],
+        [
+          -0.8435,
+          49.3632
+        ],
+        [
+          -0.84494,
+          49.36366
+        ],
+        [
+          -0.84624,
+          49.36404
+        ],
+        [
+          -0.8475,
+          49.36444
+        ],
+        [
+          -0.84864,
+          49.36476
+        ],
+        [
+          -0.84991,
+          49.36513
+        ],
+        [
+          -0.85118,
+          49.3655
+        ],
+        [
+          -0.85245,
+          49.36587
+        ],
+        [
+          -0.85383,
+          49.36625
+        ],
+        [
+          -0.8552,
+          49.36661
+        ],
+        [
+          -0.85625,
+          49.3669
+        ],
+        [
+          -0.85751,
+          49.36728
+        ],
+        [
+          -0.85882,
+          49.36767
+        ],
+        [
+          -0.86007,
+          49.36804
+        ],
+        [
+          -0.86116,
+          49.3684
+        ],
+        [
+          -0.86243,
+          49.36882
+        ],
+        [
+          -0.86387,
+          49.3693
+        ],
+        [
+          -0.86574,
+          49.36973
+        ],
+        [
+          -0.86676,
+          49.36995
+        ],
+        [
+          -0.86798,
+          49.37032
+        ],
+        [
+          -0.86931,
+          49.37069
+        ],
+        [
+          -0.87063,
+          49.37106
+        ],
+        [
+          -0.87198,
+          49.37145
+        ],
+        [
+          -0.87333,
+          49.37184
+        ],
+        [
+          -0.87455,
+          49.3722
+        ],
+        [
+          -0.87566,
+          49.37257
+        ],
+        [
+          -0.87696,
+          49.37305
+        ],
+        [
+          -0.87865,
+          49.37357
+        ],
+        [
+          -0.8799,
+          49.37395
+        ],
+        [
+          -0.88128,
+          49.3744
+        ],
+        [
+          -0.88259,
+          49.37491
+        ],
+        [
+          -0.8839,
+          49.37549
+        ],
+        [
+          -0.88522,
+          49.37607
+        ],
+        [
+          -0.88653,
+          49.37665
+        ],
+        [
+          -0.88792,
+          49.37725
+        ],
+        [
+          -0.88927,
+          49.37782
+        ],
+        [
+          -0.8907,
+          49.37831
+        ],
+        [
+          -0.89191,
+          49.37873
+        ],
+        [
+          -0.89322,
+          49.37921
+        ],
+        [
+          -0.89452,
+          49.37972
+        ],
+        [
+          -0.89566,
+          49.3802
+        ],
+        [
+          -0.89697,
+          49.38077
+        ],
+        [
+          -0.89849,
+          49.38138
+        ],
+        [
+          -0.89981,
+          49.38191
+        ],
+        [
+          -0.90078,
+          49.38226
+        ],
+        [
+          -0.90214,
+          49.3828
+        ],
+        [
+          -0.90363,
+          49.38337
+        ],
+        [
+          -0.90503,
+          49.38389
+        ],
+        [
+          -0.90628,
+          49.38435
+        ],
+        [
+          -0.90857,
+          49.38223
+        ]
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", all eight sectors, Charlie to Fox Red, shore band between the sector limits"
+      },
+      {
+        "source": "osm",
+        "locator": "natural=coastline between Vierville-sur-Mer and Sainte-Honorine-des-Pertes, read from OpenFreeMap planet build 20261122_124456_pt z14 vector tiles (ocean polygon edge); used as the landward (high-water) edge of the polygon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Terrain and defenses (revision 1388011462)",
+        "quote": "D-1, D-3, E-1, E-3 and F-1"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-73, which defended draw D-1 at Vierville"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-66 (which defended the D-3 draw at Les Moulins)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Aftermath (revision 1388011462)",
+        "quote": "WN-65, which defended the route up the Ruquet Valley to Saint-Laurent-sur-Mer"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-62 (the E-3 draw)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-60, which defended the draw at F-1"
+      },
+      {
         "source": "wikidata",
-        "locator": "Q464257 P625"
+        "locator": "Q1878743 P625 (Widerstandsnest 60, F-1)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q1588557 P625 (Resistance Nest 62, E-3)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q5857828 P625 (Widerstandsnest 65, E-1)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q140911601 P625 (Resistance Nest 72, Vierville, D-1)"
       }
     ]
   },
   "summary": {
-    "text": "The landing beach between Utah and Gold, on the coast from west of Sainte-Honorine-des-Pertes to east of Vierville-sur-Mer. The US 29th Infantry Division, with attached Rangers, assaulted the western half and the 1st Infantry Division the eastern half. The objective was a beachhead between Port-en-Bessin and the Vire linking the British at Gold with the US landing at Utah. It was the most heavily defended of the five beaches and had the highest casualties.",
+    "text": "The landing beach between Utah and Gold, on the coast from west of Sainte-Honorine-des-Pertes to east of Vierville-sur-Mer, divided on the official-history maps into eight sectors from Charlie in the west to Fox Red in the east. The US 29th Infantry Division, with attached Rangers, assaulted the western half and the 1st Infantry Division the eastern half; the boundary between the 116th and 16th Infantry lay between Easy Green and Easy Red. The objective was a beachhead between Port-en-Bessin and the Vire linking the British at Gold with the US landing at Utah. It was the most heavily defended of the five beaches and had the highest casualties. Very little went to plan: the bombardment did little damage, most of the 741st Tank Battalion's DD tanks were lost, the infantry landed scattered and east of their targets, and the engineers cleared only a few gaps. By evening the foothold reached about 2.5 km inland around Colleville, less west of St-Laurent, with a separate, isolated penetration at Vierville.",
     "cite": [
       {
         "source": "wikipedia",
@@ -57,6 +647,45 @@
         "source": "wikipedia",
         "locator": "Normandy landings § lead (revision 1386946425)",
         "quote": "The highest number of casualties was at Omaha"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Initial assault (revision 1388011462)",
+        "quote": "very little went according to plan"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § End of day (revision 1388011462)",
+        "quote": "foothold out two and a half kilometers (1.6 miles) deep in the Colleville area"
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", sector headers Charlie to Fox Red and the \"116 / 16\" boundary"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § End of day (revision 1388011462)",
+        "quote": "less than that west of St. Laurent, and an isolated penetration in the Vierville area"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Tank landings (revision 1388011462)",
+        "quote": "27 of the initial 29 DD tanks of the 741st Tank Battalion were swamped"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Initial assault (revision 1388011462)",
+        "quote": "The force only then discovered the ineffectiveness of the pre-landing bombardment."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Initial assault (revision 1388011462)",
+        "quote": "a strong current pushed them continually eastward"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § lead (revision 1388011462)",
+        "quote": "later landings bunched up around the few channels that were cleared"
       }
     ]
   },
@@ -109,6 +738,89 @@
           "source": "wikimedia-commons",
           "locator": "File:Into the Jaws of Death 23-0455M edit.jpg, file description (revision 1302080855)",
           "quote": "wading onto the Fox Green section of Omaha Beach (Calvados, Basse-Normandie, France) on the morning of June 6, 1944"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "H-Hour (first landings scheduled)",
+      "value": "06:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Plan (revision 1388011462)",
+          "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+        }
+      ]
+    },
+    {
+      "label": "Second wave landing",
+      "value": "07:00",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "at 07:00"
+        }
+      ]
+    },
+    {
+      "label": "US casualties at Omaha on 6 June (killed, wounded and missing)",
+      "value": "2,400 to over 6,000",
+      "low": 2400,
+      "high": 6000,
+      "side": "US",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § lead (revision 1388011462)",
+          "quote": "American forces suffered 2,400 casualties at Omaha on June 6"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § End of day (revision 1388011462)",
+          "quote": "sources vary between 5,000 and over 6,000 killed, wounded, and missing"
+        }
+      ]
+    },
+    {
+      "label": "German 352nd Infantry Division losses on 6 June (killed, wounded and missing)",
+      "value": "1,200",
+      "low": 1200,
+      "high": 1200,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § End of day (revision 1388011462)",
+          "quote": "The German 352nd division suffered 1,200 killed, wounded and missing"
+        }
+      ]
+    },
+    {
+      "label": "Landing beach sectors on the official-history maps",
+      "value": "8",
+      "low": 8,
+      "high": 8,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", sector headers: Charlie, Dog Green, Dog White, Dog Red, Easy Green, Easy Red, Fox Green, Fox Red"
+        }
+      ]
+    },
+    {
+      "label": "Average width of the tidal area (low to high water)",
+      "value": "300 m",
+      "low": 300,
+      "high": 300,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Terrain and defenses (revision 1388011462)",
+          "quote": "averaging 300 m (330 yd) between low and high-water marks"
         }
       ]
     }

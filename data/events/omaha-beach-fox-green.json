@@ -1,0 +1,377 @@
+{
+  "id": "omaha-beach-fox-green",
+  "name": "Fox Green sector, Omaha Beach",
+  "kind": "landing",
+  "parent": "omaha-beach",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #6. Network: this session could reach en.wikipedia.org, commons.wikimedia.org, upload.wikimedia.org and tiles.openfreemap.org (the Wikimedia hosts rate-limit with HTTP 429; requests were spaced and retried). The official-history text (Harrison, Cross-Channel Attack; Omaha Beachhead) was not read: history.army.mil is blocked (#3), so those sources are NOT cited. Historical claims are cited to English Wikipedia 'Omaha Beach' at revision 1388011462; the sector limits and the company-level landing positions are read from two public-domain US Army maps on Commons (File:Omaha 1944 Initial assault.jpg, printed 'MAP No. V', 'First wave landings (infantry)'; File:Omaha Beach 1944 Second Assault.jpg, 'Later assault landings (infantry)'). The Commons file pages state their source as army.mil/cmh/books/wwii/100-11 (Omaha Beachhead) map05 and map06, but the book text itself was not read. GEOMETRY (all eight sectors and the Omaha polygon; REDRAWN after the source check found the first control points one draw too far east): the maps are not georeferenced, so the polygons are hand-georeferenced and 'approximate'. Map V has a 1000-yard scale bar (165.5 px = 914.4 m, about 5.5 m per pixel) and vertical sector-limit lines. Map x (pixels, 1500 px wide scan) of each limit: Dog Green 250, Dog White 418, Dog Red 530, Easy Green 612, Easy Red 747, Fox Green 1058, Fox Red 1247. Five control points tie map x to the ground at the draws, which Map V labels D-1 (x 248), D-3 (x 580), E-1 (x 828), E-3 (x 1085) and F-1 (x 1300). Ground positions: D-1 Vierville exit, where the Vierville valley road meets the shore, -0.9031, 49.3790 (read from OpenFreeMap vector tiles, planet build 20261122; Wikidata Q140911601, Resistance Nest 72, is at -0.9033, 49.3794 and Q138478990, WN-73, which Wikipedia says defended D-1, at -0.9064, 49.3804); D-3 Les Moulins exit, where the valley road meets the shore, -0.8803, 49.3712 (OpenFreeMap tiles; Wikipedia says WN-66 defended the D-3 draw at Les Moulins; this is also where the Les Braves memorial stands); E-1 Le Ruquet/St-Laurent, Wikidata Q5857828 (WN-65, which an article caption says defended the E-1 draw) at -0.86366, 49.36448, matching the end of the Le Ruquet road in the tiles at -0.8635; E-3, Wikidata Q1588557 (WN-62, which Wikipedia ties to the E-3 draw) at -0.8472, 49.36; F-1, Wikidata Q1878743 (WN-60, which Wikipedia says defended F-1) at -0.83208, 49.35668. Between the control points map x was converted linearly to distance along the present-day OSM coastline (about 5.0 to 5.7 m per pixel on the ground, consistent with the 5.5 m/px of the scale bar, which the first, wrong control points were not). The Vierville and Hamel-au-Pretre places, which Map V draws between D-1 and D-3, lie west of D-3 on the present-day map, as they should. The sea edge is the coast offset perpendicular by the width of the stippled intertidal band measured on Map V at each limit (about 190 to 350 m; Wikipedia gives an average of 300 m between low and high water). Remaining uncertainty: a strongpoint's coordinate is not exactly the draw's mouth, the map x of each draw is read to about 15 px (80 m), and Wikipedia is inconsistent about which of WN-64/WN-65 defended E-1 (the caption and the Wikidata coordinate at the Le Ruquet road are used). The ends are extrapolated: Charlie's west end (map x 162) is the end of its planned landing front as drawn, and Fox Red's east end (map x 1470) is the edge of the mapped shore, about 170 px (900 m) beyond F-1 using the E-3 to F-1 scale; neither is a limit stated on the map. The present-day coastline is the OSM mean high-water line and the shingle bank was removed after D-Day, so the 1944 high-water line differs. Open question: Wikipedia's plan paragraph lists ten sectors including Easy White and Fox White; the two official-history maps show eight (Charlie to Fox Red, no Easy White or Fox White), and the issue asks for eight, so eight are recorded. Wikipedia says I/16 landed 'at 08:00' and Map V's note says 'Co I, 16th Inf, went two miles east and returned, landing at 0800'; the two agree. The first-wave regiment letters in the intermingled group (E 5th section 16th, E 4th section 116th, F 3rd section 16th) are as printed on Map V. Source check (check-sources, PR #52, 2026-12-01): every Wikipedia quote was found in revision 1388011462 (and Normandy landings 1386946425) and both Commons maps were viewed (Map V rev 1288083280; later-assault map rev 1020001593). Text fixes are listed in the PR comment. Second source check (check-sources, PR #52, 2026-12-01, after the geometry redraw): all Wikipedia quotes re-checked against revisions 1388011462 and 1386946425; Map V (Commons rev 1288083280) viewed and the sector-limit and draw pixel positions confirmed to about 10 px; Wikidata P625 for WN-60, WN-62, WN-65, WN-72 and WN-73 fetched and matching; polygons rendered on the OpenFreeMap basemap: D-1 at the Vierville exit, Vierville and Hamel au Pretre between D-1 and D-3, D-3 inside Dog Red, E-1, E-3 and F-1 each 80 to 340 m east of the limit Map V puts them just east of, and every polygon on the seaward side of the coastline. Geometry accepted as 'approximate'."
+  },
+  "time": {
+    "start": "1944-06-06T06:30",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Plan (revision 1388011462)",
+        "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Fox Green header, planned landing of Companies I and L (\"I\", \"L\")"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -0.84896,
+          49.36214
+        ],
+        [
+          -0.84831,
+          49.36198
+        ],
+        [
+          -0.84753,
+          49.36178
+        ],
+        [
+          -0.84671,
+          49.36159
+        ],
+        [
+          -0.84588,
+          49.3614
+        ],
+        [
+          -0.84506,
+          49.36118
+        ],
+        [
+          -0.84424,
+          49.36096
+        ],
+        [
+          -0.84341,
+          49.36076
+        ],
+        [
+          -0.84256,
+          49.36059
+        ],
+        [
+          -0.84172,
+          49.36042
+        ],
+        [
+          -0.84087,
+          49.36025
+        ],
+        [
+          -0.84002,
+          49.3601
+        ],
+        [
+          -0.83917,
+          49.35994
+        ],
+        [
+          -0.83835,
+          49.35973
+        ],
+        [
+          -0.8375,
+          49.35956
+        ],
+        [
+          -0.83666,
+          49.35938
+        ],
+        [
+          -0.83588,
+          49.35923
+        ],
+        [
+          -0.8351,
+          49.3609
+        ],
+        [
+          -0.83585,
+          49.3611
+        ],
+        [
+          -0.83668,
+          49.36131
+        ],
+        [
+          -0.83739,
+          49.36151
+        ],
+        [
+          -0.83822,
+          49.36178
+        ],
+        [
+          -0.83921,
+          49.36201
+        ],
+        [
+          -0.84002,
+          49.36221
+        ],
+        [
+          -0.84079,
+          49.36241
+        ],
+        [
+          -0.84161,
+          49.36262
+        ],
+        [
+          -0.84242,
+          49.36284
+        ],
+        [
+          -0.84297,
+          49.36302
+        ],
+        [
+          -0.84377,
+          49.36328
+        ],
+        [
+          -0.8446,
+          49.36356
+        ],
+        [
+          -0.84554,
+          49.36383
+        ],
+        [
+          -0.84624,
+          49.36404
+        ],
+        [
+          -0.84699,
+          49.36428
+        ],
+        [
+          -0.84762,
+          49.36448
+        ],
+        [
+          -0.84896,
+          49.36214
+        ]
+      ]
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", sector Fox Green, between x 1058 and x 1247; first-wave companies shown \"(intermingled)\""
+      },
+      {
+        "source": "osm",
+        "locator": "natural=coastline between Vierville-sur-Mer and Sainte-Honorine-des-Pertes, read from OpenFreeMap planet build 20261122_124456_pt z14 vector tiles (ocean polygon edge); used as the landward (high-water) edge of the polygon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Terrain and defenses (revision 1388011462)",
+        "quote": "D-1, D-3, E-1, E-3 and F-1"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-73, which defended draw D-1 at Vierville"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-66 (which defended the D-3 draw at Les Moulins)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Aftermath (revision 1388011462)",
+        "quote": "WN-65, which defended the route up the Ruquet Valley to Saint-Laurent-sur-Mer"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-62 (the E-3 draw)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-60, which defended the draw at F-1"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q1878743 P625 (Widerstandsnest 60, F-1)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q1588557 P625 (Resistance Nest 62, E-3)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q5857828 P625 (Widerstandsnest 65, E-1)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q140911601 P625 (Resistance Nest 72, Vierville, D-1)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The eastern end of the main assault front, reaching to the F-1 draw, which Wikipedia places on Fox Green and Map V draws at the Fox Green/Fox Red limit. Companies I and L of the 16th Infantry were planned here, but elements of several companies landed together and mixed, and the first wave was reduced to half strength by the time it reached the shingle. Map V labels the first-wave landing here as 'intermingled'. I/16 had drifted so far east that it landed only at about 08:00. Four sections of L/16, which landed to the east (see Fox Red), survived intact and, with parts of I/16, K/16 and E/116, climbed the bluff and eliminated the strongpoint covering the F-1 draw; by 09:00 the 3rd Battalion, 16th Infantry was moving inland. A German report at 07:35 said 100–200 American troops had broken through here.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § German situation (revision 1388011462)",
+        "quote": "defending Draw F-1 on Fox Green beach"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+        "quote": "scattered elements of three companies were reduced to half strength"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+        "quote": "elements of five different companies had become entangled"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+        "quote": "I/16 finally made their traumatic landing on Fox Green, at 08:00"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "this force eliminated WN-60, which defended the draw at F-1"
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Fox Green, \"E (5 sec) 16\", \"E (4 sec) 116\", \"F (3 sec) 16\" \"(intermingled)\"",
+        "quote": "(intermingled)"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "First wave planned (H-Hour)",
+      "value": "06:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Plan (revision 1388011462)",
+          "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+        }
+      ]
+    },
+    {
+      "label": "Company I, 16th Infantry landed on Fox Green",
+      "value": "about 08:00",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "at 08:00"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", legend note: \"Co I, 16th Inf, went two miles east and returned, landing at 0800\"",
+          "quote": "landing at 0800"
+        }
+      ]
+    },
+    {
+      "label": "Companies entangled on Fox Green",
+      "value": "5",
+      "low": 5,
+      "high": 5,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "elements of five different companies had become entangled"
+        }
+      ]
+    },
+    {
+      "label": "German report of a 100–200-strong penetration",
+      "value": "07:35",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § German situation (revision 1388011462)",
+          "quote": "By 07:35, the third battalion of the 726th Grenadier Regiment, defending Draw F-1 on Fox Green beach, was reporting that 100–200 American troops had penetrated the front"
+        }
+      ]
+    },
+    {
+      "label": "3rd Battalion, 16th Infantry moving inland",
+      "value": "by 09:00",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "by 09:00, the 3rd battalion 16th RCT was moving inland"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 16th Infantry, 3rd Battalion (Companies I, K, L, M)",
+      "side": "allied",
+      "role": "Fox Green assault; bluff climb at the F-1 draw",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "elements of I/16, K/16 and E/116 up the slopes"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Fox Green, \"I\" and \"L\""
+        }
+      ]
+    },
+    {
+      "name": "US 116th Infantry, Company E (elements)",
+      "side": "allied",
+      "role": "Mis-landed on Fox Green",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "leading elements of I/16, K/16 and E/116 up the slopes"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Fox Green, \"E (4 sec) 116\""
+        }
+      ]
+    },
+    {
+      "name": "German 726th Grenadier Regiment, 3rd Battalion",
+      "side": "axis",
+      "role": "Defended the F-1 draw",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § German situation (revision 1388011462)",
+          "quote": "the third battalion of the 726th Grenadier Regiment, defending Draw F-1 on Fox Green beach"
+        }
+      ]
+    }
+  ]
+}

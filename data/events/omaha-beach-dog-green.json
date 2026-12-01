@@ -1,0 +1,366 @@
+{
+  "id": "omaha-beach-dog-green",
+  "name": "Dog Green sector, Omaha Beach",
+  "kind": "landing",
+  "parent": "omaha-beach",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #6. Network: this session could reach en.wikipedia.org, commons.wikimedia.org, upload.wikimedia.org and tiles.openfreemap.org (the Wikimedia hosts rate-limit with HTTP 429; requests were spaced and retried). The official-history text (Harrison, Cross-Channel Attack; Omaha Beachhead) was not read: history.army.mil is blocked (#3), so those sources are NOT cited. Historical claims are cited to English Wikipedia 'Omaha Beach' at revision 1388011462; the sector limits and the company-level landing positions are read from two public-domain US Army maps on Commons (File:Omaha 1944 Initial assault.jpg, printed 'MAP No. V', 'First wave landings (infantry)'; File:Omaha Beach 1944 Second Assault.jpg, 'Later assault landings (infantry)'). The Commons file pages state their source as army.mil/cmh/books/wwii/100-11 (Omaha Beachhead) map05 and map06, but the book text itself was not read. GEOMETRY (all eight sectors and the Omaha polygon; REDRAWN after the source check found the first control points one draw too far east): the maps are not georeferenced, so the polygons are hand-georeferenced and 'approximate'. Map V has a 1000-yard scale bar (165.5 px = 914.4 m, about 5.5 m per pixel) and vertical sector-limit lines. Map x (pixels, 1500 px wide scan) of each limit: Dog Green 250, Dog White 418, Dog Red 530, Easy Green 612, Easy Red 747, Fox Green 1058, Fox Red 1247. Five control points tie map x to the ground at the draws, which Map V labels D-1 (x 248), D-3 (x 580), E-1 (x 828), E-3 (x 1085) and F-1 (x 1300). Ground positions: D-1 Vierville exit, where the Vierville valley road meets the shore, -0.9031, 49.3790 (read from OpenFreeMap vector tiles, planet build 20261122; Wikidata Q140911601, Resistance Nest 72, is at -0.9033, 49.3794 and Q138478990, WN-73, which Wikipedia says defended D-1, at -0.9064, 49.3804); D-3 Les Moulins exit, where the valley road meets the shore, -0.8803, 49.3712 (OpenFreeMap tiles; Wikipedia says WN-66 defended the D-3 draw at Les Moulins; this is also where the Les Braves memorial stands); E-1 Le Ruquet/St-Laurent, Wikidata Q5857828 (WN-65, which an article caption says defended the E-1 draw) at -0.86366, 49.36448, matching the end of the Le Ruquet road in the tiles at -0.8635; E-3, Wikidata Q1588557 (WN-62, which Wikipedia ties to the E-3 draw) at -0.8472, 49.36; F-1, Wikidata Q1878743 (WN-60, which Wikipedia says defended F-1) at -0.83208, 49.35668. Between the control points map x was converted linearly to distance along the present-day OSM coastline (about 5.0 to 5.7 m per pixel on the ground, consistent with the 5.5 m/px of the scale bar, which the first, wrong control points were not). The Vierville and Hamel-au-Pretre places, which Map V draws between D-1 and D-3, lie west of D-3 on the present-day map, as they should. The sea edge is the coast offset perpendicular by the width of the stippled intertidal band measured on Map V at each limit (about 190 to 350 m; Wikipedia gives an average of 300 m between low and high water). Remaining uncertainty: a strongpoint's coordinate is not exactly the draw's mouth, the map x of each draw is read to about 15 px (80 m), and Wikipedia is inconsistent about which of WN-64/WN-65 defended E-1 (the caption and the Wikidata coordinate at the Le Ruquet road are used). The ends are extrapolated: Charlie's west end (map x 162) is the end of its planned landing front as drawn, and Fox Red's east end (map x 1470) is the edge of the mapped shore, about 170 px (900 m) beyond F-1 using the E-3 to F-1 scale; neither is a limit stated on the map. The present-day coastline is the OSM mean high-water line and the shingle bank was removed after D-Day, so the 1944 high-water line differs. Open question: Wikipedia's plan paragraph lists ten sectors including Easy White and Fox White; the two official-history maps show eight (Charlie to Fox Red, no Easy White or Fox White), and the issue asks for eight, so eight are recorded. Dog Green: A/116 casualties are given as 'about 120' in the article text; a footnote cites Neillands and De Normann (p. 189) for 91 killed and almost as many wounded over the day and Ambrose for 96% of effective strength lost, and says official estimates ran as high as two thirds. These are different periods and measures, so no range or 'disputed' flag was recorded; the checker should consider it. Wikipedia's 'WN-73' for the D-1 draw is as stated in § Assaulting the bluffs; the article numbers other strongpoints inconsistently (e.g. E-1 draw as WN-65 in one caption and WN-64 in the text), so no strongpoint number other than the one tied to a draw by a cited sentence is used.  Source check (check-sources, PR #52, 2026-12-01): every Wikipedia quote was found in revision 1388011462 (and Normandy landings 1386946425) and both Commons maps were viewed (Map V rev 1288083280; later-assault map rev 1020001593). Text fixes are listed in the PR comment. Second source check (check-sources, PR #52, 2026-12-01, after the geometry redraw): all Wikipedia quotes re-checked against revisions 1388011462 and 1386946425; Map V (Commons rev 1288083280) viewed and the sector-limit and draw pixel positions confirmed to about 10 px; Wikidata P625 for WN-60, WN-62, WN-65, WN-72 and WN-73 fetched and matching; polygons rendered on the OpenFreeMap basemap: D-1 at the Vierville exit, Vierville and Hamel au Pretre between D-1 and D-3, D-3 inside Dog Red, E-1, E-3 and F-1 each 80 to 340 m east of the limit Map V puts them just east of, and every polygon on the seaward side of the coastline. Geometry accepted as 'approximate'."
+  },
+  "time": {
+    "start": "1944-06-06T06:30",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Plan (revision 1388011462)",
+        "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Dog Green header, planned landing of Company A (\"A\")"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -0.90297,
+          49.37955
+        ],
+        [
+          -0.90283,
+          49.37949
+        ],
+        [
+          -0.90203,
+          49.37916
+        ],
+        [
+          -0.90122,
+          49.37884
+        ],
+        [
+          -0.90041,
+          49.37852
+        ],
+        [
+          -0.89962,
+          49.37818
+        ],
+        [
+          -0.89883,
+          49.37784
+        ],
+        [
+          -0.89804,
+          49.37749
+        ],
+        [
+          -0.89725,
+          49.37715
+        ],
+        [
+          -0.89644,
+          49.37683
+        ],
+        [
+          -0.89563,
+          49.37651
+        ],
+        [
+          -0.8948,
+          49.3762
+        ],
+        [
+          -0.89398,
+          49.3759
+        ],
+        [
+          -0.89315,
+          49.3756
+        ],
+        [
+          -0.89231,
+          49.37532
+        ],
+        [
+          -0.8916,
+          49.37508
+        ],
+        [
+          -0.88941,
+          49.37788
+        ],
+        [
+          -0.89013,
+          49.37812
+        ],
+        [
+          -0.89093,
+          49.37839
+        ],
+        [
+          -0.89163,
+          49.37863
+        ],
+        [
+          -0.89246,
+          49.37894
+        ],
+        [
+          -0.89322,
+          49.37921
+        ],
+        [
+          -0.89398,
+          49.37951
+        ],
+        [
+          -0.89476,
+          49.37981
+        ],
+        [
+          -0.89539,
+          49.38008
+        ],
+        [
+          -0.89618,
+          49.38042
+        ],
+        [
+          -0.89697,
+          49.38077
+        ],
+        [
+          -0.89795,
+          49.38117
+        ],
+        [
+          -0.89874,
+          49.38149
+        ],
+        [
+          -0.89954,
+          49.3818
+        ],
+        [
+          -0.90035,
+          49.38213
+        ],
+        [
+          -0.90042,
+          49.38215
+        ],
+        [
+          -0.90297,
+          49.37955
+        ]
+      ]
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", sector Dog Green, between the limits at x 250 and x 418, in front of the Vierville draw (D-1)"
+      },
+      {
+        "source": "osm",
+        "locator": "natural=coastline between Vierville-sur-Mer and Sainte-Honorine-des-Pertes, read from OpenFreeMap planet build 20261122_124456_pt z14 vector tiles (ocean polygon edge); used as the landward (high-water) edge of the polygon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Terrain and defenses (revision 1388011462)",
+        "quote": "D-1, D-3, E-1, E-3 and F-1"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-73, which defended draw D-1 at Vierville"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-66 (which defended the D-3 draw at Les Moulins)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Aftermath (revision 1388011462)",
+        "quote": "WN-65, which defended the route up the Ruquet Valley to Saint-Laurent-sur-Mer"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-62 (the E-3 draw)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+        "quote": "WN-60, which defended the draw at F-1"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q1878743 P625 (Widerstandsnest 60, F-1)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q1588557 P625 (Resistance Nest 62, E-3)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q5857828 P625 (Widerstandsnest 65, E-1)"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q140911601 P625 (Resistance Nest 72, Vierville, D-1)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The western end of the main assault front, in front of the Vierville draw (D-1) and its strongpoint. Company A of the 116th Infantry landed here as planned and, within about fifteen minutes, was cut to pieces. The tanks of Company B, 743rd Tank Battalion, landed opposite the draw and lost half their DD tanks and nearly all their officers. Further companies of the 116th's 1st Battalion followed at about 07:00, some far to the west, and survivors of the first waves were pinned at the water's edge. The strongpoint on the D-1 draw was silenced by naval fire in the early afternoon, but the draw was not usable until nightfall.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+        "quote": "only Company A of the 116th RCT at Dog Green and the Rangers to their right landed where intended"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+        "quote": "A/116 had been cut to pieces"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Tank landings (revision 1388011462)",
+        "quote": "Company B of the 743rd Tank Battalion lost all but one of its officers and half of its DD tanks"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Omaha Beach § Beachhead (revision 1388011462)",
+        "quote": "the strong-point guarding the D-1 draw at Vierville was silenced by the navy"
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Dog Green, \"A\" actual landing within the sector"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "First wave planned (H-Hour)",
+      "value": "06:30",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Plan (revision 1388011462)",
+          "quote": "The landings were scheduled to start at 06:30, \"H-Hour\""
+        }
+      ]
+    },
+    {
+      "label": "Company A, 116th Infantry: casualties within 15 minutes of landing",
+      "value": "about 120",
+      "low": 120,
+      "high": 120,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+          "quote": "the leaders among the 120 or so casualties"
+        }
+      ]
+    },
+    {
+      "label": "Second wave (rest of 1st Battalion, 116th)",
+      "value": "from about 07:00",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "at 07:00"
+        }
+      ]
+    },
+    {
+      "label": "D-1 draw strongpoint silenced by naval fire",
+      "value": "early afternoon",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Beachhead (revision 1388011462)",
+          "quote": "By early afternoon, the strong-point guarding the D-1 draw at Vierville was silenced by the navy"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 116th Infantry, Company A",
+      "side": "allied",
+      "role": "First wave; landed on Dog Green as planned",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Infantry landings (revision 1388011462)",
+          "quote": "only Company A of the 116th RCT at Dog Green"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Omaha 1944 Initial assault.jpg, file description (revision 1288083280); map \"FIRST WAVE LANDINGS (INFANTRY)\", Dog Green, \"A\""
+        }
+      ]
+    },
+    {
+      "name": "US 116th Infantry, Companies B, C and D",
+      "side": "allied",
+      "role": "Second wave, due to land at Dog Green in support of A/116; scattered: three boats landed too far west, under the cliffs, and C/116 landed at Dog White",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "B/116, C/116 and D/116, were due to land in support of A/116 at Dog Green"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "Three boats, including their headquarters and beach-master groups, landed too far west, under the cliffs."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Second assault wave (revision 1388011462)",
+          "quote": "the troops of C/116 found themselves alone at Dog White"
+        }
+      ]
+    },
+    {
+      "name": "US 743rd Tank Battalion, Company B",
+      "side": "allied",
+      "role": "Tanks landed opposite the Vierville draw",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Tank landings (revision 1388011462)",
+          "quote": "Coming in opposite the well-defended Vierville draw"
+        }
+      ]
+    },
+    {
+      "name": "German strongpoint WN-73",
+      "side": "axis",
+      "role": "Defended the D-1 draw at Vierville",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Omaha Beach § Assaulting the bluffs (revision 1388011462)",
+          "quote": "WN-73, which defended draw D-1 at Vierville"
+        }
+      ]
+    }
+  ]
+}
