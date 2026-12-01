@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (official histories unreachable; upgrade later). Dates 25–27 July from the lead and infobox; the narrative covers fighting on 25–26 July. Parent changed from operation-overlord to battle-for-caen, supported by the Battle for Caen article's own 'Operation Spring' section. Geometry unchanged: Wikidata representative point (Verrières Ridge area, about 5 mi south of Caen per the infobox); no cited map for a shape. Casualty figures left out: the infobox figure (450 killed, 1,100 wounded) has no citation there and the body gives only unit-level losses."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (official histories unreachable; upgrade later). Dates 25–27 July from the lead and infobox; the narrative covers fighting on 25–26 July. Parent changed from operation-overlord to battle-for-caen, supported by the Battle for Caen article's own 'Operation Spring' section. Geometry unchanged: Wikidata representative point (Verrières Ridge area, about 5 mi south of Caen per the infobox); no cited map for a shape. Casualty figures left out: the infobox figure (450 killed, 1,100 wounded) has no citation there and the body gives only unit-level losses. check-sources (PR #58): the Background sentence naming Dietrich is about Goodwood, so the Spring infobox (commander2) is now cited for him, and the I SS Panzer Corps participant cites the German preparations section."
   },
   "time": {
     "start": "1944-07-25",
@@ -92,6 +92,11 @@
       "cite": [
         {
           "source": "wikipedia",
+          "locator": "Operation Spring (revision 1384366057) § infobox (commander2)",
+          "quote": "Josef Dietrich"
+        },
+        {
+          "source": "wikipedia",
           "locator": "Operation Spring (revision 1384366057) § Background",
           "quote": "I SS Panzer Corps (General Sepp Dietrich)"
         }
@@ -130,8 +135,8 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Operation Spring (revision 1384366057) § Background",
-          "quote": "I SS Panzer Corps (General Sepp Dietrich)"
+          "locator": "Operation Spring (revision 1384366057) § Prelude § German preparations",
+          "quote": "The divisions were supported by the artillery of the I SS Panzer Corps"
         }
       ]
     }

@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (official histories unreachable; upgrade later). Dates 18–20 July from the lead and infobox. Parent battle-for-caen: lead says Goodwood was 'part of the larger battle for Caen'. Geometry is a two-point approximate line from Cagny to Bourguébus, joining two places the plan/narrative names on the advance towards Bourguébus Ridge; coordinates are Wikipedia article coordinates for those villages (Cagny, Calvados 49.1461,-0.2569; Bourguébus 49.1222,-0.2964). It does not show the start in the Orne bridgehead or the flank attacks, and is not drawn from a cited map. Not included: German casualty figures (the infobox figure is sourced to a book not read here); casualty claims are disputed ranges."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (official histories unreachable; upgrade later). Dates 18–20 July from the lead and infobox. Parent battle-for-caen: lead says Goodwood was 'part of the larger battle for Caen'. Geometry is a two-point approximate line from Cagny to Bourguébus, joining two places the plan/narrative names on the advance towards Bourguébus Ridge; coordinates are Wikipedia article coordinates for those villages (Cagny, Calvados 49.1461,-0.2569; Bourguébus 49.1222,-0.2964). It does not show the start in the Orne bridgehead or the flank attacks, and is not drawn from a cited map. Not included: German casualty figures (the infobox figure is sourced to a book not read here); casualty claims are disputed ranges. check-sources (PR #58): casualty label changed from 'I and VIII Corps' because the 4,011 figure is Trew's first estimate for all of Second Army; the article infobox gives 3,474–5,000 (5,000 cited there to Buckley 2014 p.109, while the body gives Buckley's 5,500 for Goodwood and Atlantic together), so the upper end is not settled and a researcher could widen the range from the books. Eberbach cite moved to the sentence naming him as Panzer Group West commander. 21st Panzer and 3rd Infantry roles reworded: the earlier text came from pre-battle intelligence and plans."
   },
   "time": {
     "start": "1944-07-18",
@@ -84,7 +84,7 @@
   },
   "facts": [
     {
-      "label": "British casualties (I and VIII Corps)",
+      "label": "British casualties (estimates)",
       "value": "3,474–4,011",
       "low": 3474,
       "high": 4011,
@@ -99,7 +99,7 @@
         {
           "source": "wikipedia",
           "locator": "Operation Goodwood (revision 1386663376) § Aftermath § Casualties",
-          "quote": "Second Army had lost 4,011 men"
+          "quote": "the first estimates of Allied losses for Operation Goodwood appeared horrific, that Second Army had lost 4,011 men"
         }
       ]
     },
@@ -137,8 +137,8 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Operation Goodwood (revision 1386663376) § Battle § 18 July",
-          "quote": "General Eberbach ordered a counter-attack"
+          "locator": "Operation Goodwood (revision 1386663376) § Prelude § German preparations",
+          "quote": "General Heinrich Eberbach, the commanding officer of Panzer Group West"
         }
       ]
     }
@@ -195,36 +195,41 @@
     {
       "name": "British 3rd Infantry Division",
       "side": "allied",
-      "role": "Secured the eastern flank",
+      "role": "Tasked with securing the eastern flank (Émiéville, Touffréville, Troarn)",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
-          "quote": "to secure the eastern flank"
+          "quote": "was to secure the eastern flank by capturing the area around Émiéville, Touffréville and Troarn"
         }
       ]
     },
     {
       "name": "16th Luftwaffe Field Division",
       "side": "axis",
-      "role": "First-line defence",
+      "role": "Defended the front line; bombed before the attack and lost many men as prisoners",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
           "quote": "resistance from the 16th Luftwaffe Field Division"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Goodwood (revision 1386663376) § Battle § 18 July",
+          "quote": "large numbers of prisoners from the 16th Luftwaffe Division had been taken"
         }
       ]
     },
     {
       "name": "21st Panzer Division",
       "side": "axis",
-      "role": "Battle groups near Route nationale 13",
+      "role": "Ordered to recover lost ground in the Cagny area",
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Operation Goodwood (revision 1386663376) § Prelude § Goodwood plan",
-          "quote": "Battle groups of the 21st Panzer Division"
+          "locator": "Operation Goodwood (revision 1386663376) § Battle § 18 July",
+          "quote": "in the Cagny area the 21st Panzer Division was to recover the lost ground"
         }
       ]
     },

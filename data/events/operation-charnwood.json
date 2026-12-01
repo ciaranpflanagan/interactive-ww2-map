@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (official histories unreachable: Stacey, Ellis and CMH could not be fetched; upgrade cites later). Dates 8–9 July from the article lead; the Battle for Caen article's section heading says 8–11 July, a difference not resolved here. Parent battle-for-caen: the article lead says Charnwood took place 'during the Battle for Caen'. Geometry unchanged (Wikidata representative point, northern Caen); no cited map of the assault front was found, so no line/area drawn."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (official histories unreachable: Stacey, Ellis and CMH could not be fetched; upgrade cites later). Dates 8–9 July from the article lead; the Battle for Caen article's section heading says 8–11 July, a difference not resolved here. Parent battle-for-caen: the article lead says Charnwood took place 'during the Battle for Caen'. Geometry unchanged (Wikidata representative point, northern Caen); no cited map of the assault front was found, so no line/area drawn. check-sources (PR #58): 12th SS and 16th Luftwaffe Field Division roles corrected to what the article says (the arc of villages north of Caen was held by 12th SS units, not the Luftwaffe division); summary now gives all three attack directions."
   },
   "time": {
     "start": "1944-07-08",
@@ -48,7 +48,7 @@
     ]
   },
   "summary": {
-    "text": "Anglo-Canadian offensive of 8–9 July 1944 to clear Caen of its defenders up to the Orne. It followed a heavy-bomber raid on the city on the night of 7 July. On 8 July three infantry divisions of British I Corps, supported by three armoured brigades, attacked from the north and north-west against the 12th SS Panzer Division and the 16th Luftwaffe Field Division. On 9 July Carpiquet airfield was taken and by 18:00 the northern half of Caen was under Allied control; the remaining bridges were blocked or defended and I Corps ended the operation. The raid destroyed much of the Old City.",
+    "text": "Anglo-Canadian offensive of 8–9 July 1944 to clear Caen of its defenders up to the Orne. It followed a heavy-bomber raid on the city on the night of 7 July. On 8 July three infantry divisions of British I Corps, supported by three armoured brigades, attacked from the north-east, north and north-west against the 12th SS Panzer Division and the 16th Luftwaffe Field Division. On 9 July Carpiquet airfield was taken and by 18:00 the northern half of Caen was under Allied control; the remaining bridges were defended or impassable and I Corps ended the operation. The raid destroyed much of the Old City.",
     "cite": [
       {
         "source": "wikipedia",
@@ -172,24 +172,34 @@
     {
       "name": "12th SS Panzer Division Hitlerjugend (Kurt Meyer)",
       "side": "axis",
-      "role": "Defence of Caen's northern approaches",
+      "role": "Held the north-west approaches to Caen and Carpiquet airfield",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Operation Charnwood (revision 1384212105) § Prelude § Germans",
           "quote": "The 12th SS Panzer Division, commanded by Kurt Meyer"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Charnwood (revision 1384212105) § Prelude § Germans",
+          "quote": "12th SS Panzer was holding the northwest approaches to Caen"
         }
       ]
     },
     {
       "name": "16th Luftwaffe Field Division",
       "side": "axis",
-      "role": "Held villages north of Caen",
+      "role": "One of the two divisions defending Caen; faced the British 3rd Infantry Division",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Operation Charnwood (revision 1384212105) § Prelude § Germans",
           "quote": "Caen's defence fell to two divisions"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Charnwood (revision 1384212105) § Battle § 8 July",
+          "quote": "The British 3rd Division brushed aside 16th Luftwaffe"
         }
       ]
     }

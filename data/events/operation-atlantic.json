@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (Stacey and other official histories unreachable; upgrade later). DATES: imported 18–21 July is supported by the article lead ('18–21 July 1944') and its narrative (Canadian actions on 21 July), but the same article's infobox gives 'July 18–20, 1944', and the merged Battle for Caen record says 18–20 July; this record uses 21 July as the end. Placement unchanged: Wikidata representative point in Caen; the operation covered Colombelles/Vaucelles south of the Orne and approaches to Verrières Ridge, with no cited map for a shape. Parent battle-for-caen: lead says it was part of operations to seize Caen. German casualties (infobox) not included: unsourced there."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #47 from English Wikipedia at pinned revisions (Stacey and other official histories unreachable; upgrade later). DATES: imported 18–21 July is supported by the article lead ('18–21 July 1944') and its narrative (Canadian actions on 21 July), but the same article's infobox gives 'July 18–20, 1944', and the merged Battle for Caen record says 18–20 July; this record uses 21 July as the end. Placement unchanged: Wikidata representative point in Caen; the operation covered Colombelles/Vaucelles south of the Orne and approaches to Verrières Ridge, with no cited map for a shape. Parent battle-for-caen: lead says it was part of operations to seize Caen. German casualties (infobox) not included: unsourced there. check-sources (PR #58): 'Maj-Gen' removed from Keller and Foulkes (the article says only 'Gen.'); summary no longer says the 2nd Division crossed the Orne, because the article names only the battalions that did."
   },
   "time": {
     "start": "1944-07-18",
@@ -58,7 +58,7 @@
     ]
   },
   "summary": {
-    "text": "Offensive by Lieutenant-General Guy Simonds's II Canadian Corps, launched on 18 July 1944 alongside Operation Goodwood, to take Colombelles and the part of Caen south of the Orne and then be ready to move on Verrières Ridge. The 3rd Canadian Infantry Division took Colombelles and the Vaucelles suburb and the 2nd Canadian Infantry Division crossed the Orne; the later attack by the 4th and 6th Canadian Infantry Brigades on the ridge was a costly failure. Canadian forces held several footholds on the ridge when the operation ended, while the ridge itself stayed in German hands.",
+    "text": "Offensive by Lieutenant-General Guy Simonds's II Canadian Corps, launched on 18 July 1944 alongside Operation Goodwood, to take Colombelles and the part of Caen south of the Orne and then be ready to move on Verrières Ridge. Advance elements of the 3rd Canadian Infantry Division took Colombelles and Faubourg-de-Vaucelles, and other battalions crossed the Orne and pushed south to Saint-André-sur-Orne; the later attack by the 4th and 6th Canadian Infantry Brigades on the ridge was a costly failure. Canadian forces held several footholds on the ridge when the operation ended, while the ridge itself stayed in German hands.",
     "cite": [
       {
         "source": "wikipedia",
@@ -73,6 +73,11 @@
         "source": "wikipedia",
         "locator": "Operation Atlantic (revision 1370630744) § Battle",
         "quote": "Canadian forces held several footholds on the ridge"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Atlantic (revision 1370630744) § Battle",
+        "quote": "Additional Battalions from 5th Brigade managed to push southward to Saint-André-sur-Orne"
       }
     ]
   },
@@ -114,7 +119,7 @@
     {
       "name": "3rd Canadian Infantry Division",
       "side": "allied",
-      "role": "Crossed the Orne near Colombelles (Maj-Gen Rod Keller)",
+      "role": "Crossed the Orne near Colombelles (commander Rod Keller)",
       "cite": [
         {
           "source": "wikipedia",
@@ -126,7 +131,7 @@
     {
       "name": "2nd Canadian Infantry Division",
       "side": "allied",
-      "role": "Attacked from Caen towards Vaucelles and Verrières Ridge (Maj-Gen Charles Foulkes)",
+      "role": "Attacked from Caen towards Vaucelles and Verrières Ridge (commander Charles Foulkes)",
       "cite": [
         {
           "source": "wikipedia",
