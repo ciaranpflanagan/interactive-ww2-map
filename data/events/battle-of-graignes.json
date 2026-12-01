@@ -9,8 +9,8 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Revised for issue #15. Was an unverified Wikidata import (the brief called the date a '1944-01-01' placeholder; on main it already read 10–12 June, cited only to Wikidata; it is now cited to Wikipedia). Source: English Wikipedia Battle of Graignes rev. 1388715592 only; the article's sources (Ruppenthal, Harrison and others) were not read. Parent changed from normandy-landings to mission-boston: the defenders were mis-dropped men of the 3rd Battalion, 507th PIR (attached to the 82nd). The article's own placing of the drop (to 'drop zone T') matches the Boston air movement table (3rd Bn 507th on DZ T). Geometry unchanged and still the Wikidata/infobox point (49.25, -1.2), a rounded value 'representative' of the village; not checked against a map. Civilian deaths: the article's lead and body say 44 villagers shot, its infobox says 26 civilians murdered; recorded as a disputed range.  Left out: German losses (the article says unknown)."
+    "status": "agent-checked",
+    "notes": "Revised for issue #15. Was an unverified Wikidata import (the brief called the date a '1944-01-01' placeholder; on main it already read 10–12 June, cited only to Wikidata; it is now cited to Wikipedia). Source: English Wikipedia Battle of Graignes rev. 1388715592 only; the article's sources (Ruppenthal, Harrison and others) were not read. Parent changed from normandy-landings to mission-boston: the defenders were mis-dropped men of the 3rd Battalion, 507th PIR (attached to the 82nd). The article's own placing of the drop (to 'drop zone T') matches the Boston air movement table (3rd Bn 507th on DZ T). Geometry unchanged and still the Wikidata/infobox point (49.25, -1.2), a rounded value 'representative' of the village; not checked against a map. Civilian deaths: the article's lead and body say 44 villagers shot, its infobox says 26 civilians murdered; recorded as a disputed range.  Left out: German losses (the article says unknown). Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-06-10",
@@ -39,6 +39,10 @@
       {
         "source": "wikidata",
         "locator": "Q4871133 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Graignes § infobox, coordinates (49.25, -1.2) (revision 1388715592)"
       }
     ]
   },
@@ -64,11 +68,6 @@
         "source": "wikipedia",
         "locator": "Battle of Graignes § lead (revision 1388715592)",
         "quote": "the German troops massacred 44 civilians and a number of prisoners of war"
-      },
-      {
-        "source": "wikipedia",
-        "locator": "Mission Boston § Parachute assault › Missed drop zones (revision 1381301049)",
-        "quote": "Montmartin-en-Graignes"
       }
     ]
   },

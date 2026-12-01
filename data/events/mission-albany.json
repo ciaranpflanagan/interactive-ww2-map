@@ -8,8 +8,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #15. English Wikipedia only (Mission Albany rev. 1372483415; American airborne landings in Normandy rev. 1381407932); official histories unreadable (see parent record). Times are British Double Summer Time, as the article states. Geometry: Sainte-Marie-du-Mont (Wikipedia infobox coordinate for the commune) stands in for the 101st's area; the article places the drop zones east and south of Sainte-Mère-Église and, in the parent article, northeast of Carentan. Aircraft count: the article's lead says 443 C-47s and its Mission description says 432; the article's own air movement table sums to 432 for the ten main serials and 443 once the 11 pathfinder aircraft are added, which would reconcile the two, but the article does not say so, so the figure is recorded as a disputed range. The Albany casualty breakdown (338 wounded) disagrees with the parent article (557 wounded); see the parent record. Drop zones A and D are not given their own records: the only readable locator is relative (A northernmost, D southernmost, both east and south of Sainte-Mère-Église), which is not enough to place a point honestly. Time: first jump 00:48, last serial over the zone 01:40 per the article's air movement table and text."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #15. English Wikipedia only (Mission Albany rev. 1372483415; American airborne landings in Normandy rev. 1381407932); official histories unreadable (see parent record). Times are British Double Summer Time, as the article states. Geometry: Sainte-Marie-du-Mont (Wikipedia infobox coordinate for the commune) stands in for the 101st's area; the article places the drop zones east and south of Sainte-Mère-Église and, in the parent article, northeast of Carentan. Aircraft count: the article's lead says 443 C-47s and its Mission description says 432; the article's own air movement table sums to 432 for the ten main serials and 443 once the 11 pathfinder aircraft are added, which would reconcile the two, but the article does not say so, so the figure is recorded as a disputed range. The Albany casualty breakdown (338 wounded) disagrees with the parent article (557 wounded); see the parent record. Drop zones A and D are not given their own records: the only readable locator is relative (A northernmost, D southernmost, both east and south of Sainte-Mère-Église), which is not enough to place a point honestly. Time: first jump 00:48, last serial over the zone 01:40 per the article's air movement table and text. Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-06-06T00:48",
@@ -47,7 +47,7 @@
     ]
   },
   "summary": {
-    "text": "The night parachute drop of the US 101st Airborne Division on the Cotentin Peninsula behind Utah Beach, the first of the two American parachute missions. 6,928 paratroopers of the 501st, 502nd and 506th Parachute Infantry Regiments jumped from C-47 transports in ten serials. Their tasks were to take the four causeway exits behind the beach, destroy a coastal battery at Saint-Martin-de-Varreville, and secure the Douve valley and the crossings at Carentan. Bad weather and flak scattered the drop over about twice the planned area; the division took most of its objectives on D-Day but needed four days to consolidate.",
+    "text": "The night parachute drop of the US 101st Airborne Division on the Cotentin Peninsula behind Utah Beach, the first of the two American parachute missions. 6,928 paratroopers of the 501st, 502nd and 506th Parachute Infantry Regiments jumped from C-47 transports in ten serials. Their tasks were to take the four causeway exits behind the beach, destroy a coastal battery at Saint-Martin-de-Varreville, capture the Douve lock at la Barquette opposite Carentan, and secure the Douve valley. Bad weather and flak scattered the drop over about twice the planned area; the division took most of its objectives on D-Day but needed four days to consolidate.",
     "cite": [
       {
         "source": "wikipedia",
@@ -58,6 +58,16 @@
         "source": "wikipedia",
         "locator": "Mission Albany § Overview (revision 1372483415)",
         "quote": "secure the four causeway exits behind Utah Beach"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § Overview (revision 1372483415)",
+        "quote": "destroy a German coastal artillery battery at Saint-Martin-de-Varreville"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Mission Albany § Overview (revision 1372483415)",
+        "quote": "capture the Douve River lock at la Barquette (opposite Carentan)"
       },
       {
         "source": "wikipedia",
@@ -91,7 +101,7 @@
     {
       "name": "US 501st, 502nd and 506th Parachute Infantry Regiments",
       "side": "allied",
-      "role": "Dropped on zones D (501st), A (502nd) and C (506th)",
+      "role": "Assigned to zones A (502nd), C (1st and 2nd Battalions, 506th, with the 3rd Battalion, 501st) and D (501st, with the 3rd Battalion, 506th)",
       "cite": [
         {
           "source": "wikipedia",
@@ -176,7 +186,7 @@
         {
           "source": "wikipedia",
           "locator": "Mission Albany § lead (revision 1372483415)",
-          "quote": "The troops were meant to land in an area of roughly"
+          "quote": "The troops were meant to land in an area of roughly 15 square miles (39 km2), but were scattered by bad weather and German ground fire over an area twice as large"
         }
       ]
     },

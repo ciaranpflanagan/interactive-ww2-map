@@ -9,8 +9,8 @@
     "min": 11
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Revised for issue #15. Was an unverified Wikidata import. Now cited to English Wikipedia (Brécourt Manor assault rev. 1387069507; Mission Albany rev. 1372483415); the official history is reported by Wikipedia to be 'quiet' about the action, and no primary account was read. Parent changed from normandy-landings to mission-albany (the article says it was part of the American airborne landings, by 101st Airborne elements). Zoom raised from 7 to 11 (a company-sized action). Geometry unchanged: the Wikidata point (49.38806, -1.22611) is about 220 m south of the article's infobox coordinate (49°23'24.2\"N 1°13'34.0\"W = 49.39006, -1.22611); both are representative. Open: Wikipedia distance 'three miles southwest of Utah Beach' and 'north of Sainte-Marie-du-Mont' are not reconciled with the point. Casualty figures in the infobox (4 killed, 2 wounded; 20 German killed) are not recorded because they are not in the article text."
+    "status": "agent-checked",
+    "notes": "Revised for issue #15. Was an unverified Wikidata import. Now cited to English Wikipedia (Brécourt Manor assault rev. 1387069507; Mission Albany rev. 1372483415); the official history is reported by Wikipedia to be 'quiet' about the action, and no primary account was read. Parent changed from normandy-landings to mission-albany (the article says it was part of the American airborne landings, by 101st Airborne elements). Zoom raised from 7 to 11 (a company-sized action). Geometry: the Wikidata point (49.38806, -1.22611) was about 220 m south of the article's infobox coordinate (49°23'24.2\"N 1°13'34.0\"W = 49.39006, -1.22611); the source checker moved the point to the infobox value and cited it; representative. Open: Wikipedia distance 'three miles southwest of Utah Beach' and 'north of Sainte-Marie-du-Mont' are not reconciled with the point. Casualty figures in the infobox (4 killed, 2 wounded; 20 German killed) are not recorded because they are not in the article text. Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-06-06",
@@ -30,19 +30,19 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -1.22611111,
-      49.38805556
+      -1.22611,
+      49.39006
     ],
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q28703 P625"
+        "source": "wikipedia",
+        "locator": "Brécourt Manor assault § infobox, location (49°23'24.2\"N 1°13'34.0\"W) (revision 1387069507)"
       }
     ]
   },
   "summary": {
-    "text": "A small-unit action on the morning of D-Day, in which a team of about a dozen paratroopers from E Company, 506th Parachute Infantry Regiment, 101st Airborne Division, led by 1st Lt Richard Winters, attacked a German battery of four 105 mm howitzers at Brécourt Manor, north of Sainte-Marie-du-Mont. The guns were firing on causeway exit 2 behind Utah Beach. The team, reinforced by men of D Company, disabled all four guns and then withdrew under machine-gun fire.",
+    "text": "A small-unit action on the morning of D-Day, in which a team of twelve men from E Company, 2nd Battalion, 506th Parachute Infantry Regiment, 101st Airborne Division, and other companies, led by 1st Lt Richard Winters, attacked a German battery of four 105 mm howitzers at Brécourt Manor, north of Sainte-Marie-du-Mont. The guns were firing on causeway exit 2 behind Utah Beach. The team, reinforced by men of D Company, disabled all four guns and then withdrew under machine-gun fire.",
     "cite": [
       {
         "source": "wikipedia",
@@ -78,6 +78,11 @@
         "source": "wikipedia",
         "locator": "Mission Albany § D-Day assault › Other actions (revision 1372483415)",
         "quote": "destroyed four guns at Brécourt Manor"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Brécourt Manor assault § Objective (revision 1387069507)",
+        "quote": "Company E, 2nd Battalion, 506th Parachute Infantry Regiment of the 101st Airborne Division"
       }
     ]
   },

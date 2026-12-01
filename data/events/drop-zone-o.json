@@ -7,8 +7,8 @@
     "min": 11
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #15. English Wikipedia only (Mission Boston rev. 1381301049; American airborne landings in Normandy rev. 1381407932). Geometry: a single point placed by hand about 1.3 km northwest of the Sainte-Mère-Église commune coordinate (49.4089, -1.3181), from the sentence 'just northwest of Sainte Mère Église'; the parent article says only that O lay west of the town. It is not taken from a map, so it stands for the area and its true position and extent are unknown; the actual drop was scattered (see facts). Times are from Mission Boston's air movement table: pathfinders 01:21, 2nd Bn 505th 01:51, 3rd Bn 01:57, 1st Bn 02:03."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #15. English Wikipedia only (Mission Boston rev. 1381301049; American airborne landings in Normandy rev. 1381407932). Geometry: a single point placed by hand about 1.3 km northwest of the Sainte-Mère-Église commune coordinate (49.4089, -1.3181), from the sentence 'just northwest of Sainte Mère Église'; the parent article says only that O lay west of the town. It is not taken from a map, so it stands for the area and its true position and extent are unknown; the actual drop was scattered (see facts). Times are from Mission Boston's air movement table: pathfinders 01:21, 2nd Bn 505th 01:51, 3rd Bn 01:57, 1st Bn 02:03. Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-06-06T01:51",

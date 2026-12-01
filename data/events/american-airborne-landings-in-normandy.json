@@ -8,8 +8,8 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #15. Sources: English Wikipedia at pinned revisions only (American airborne landings in Normandy, Mission Albany, Mission Boston, Sainte-Mère-Église, Battle of Graignes, Battle of Carentan, Battle of Bloody Gulch, Brécourt Manor assault), fetched through the MediaWiki API in this session. The official histories the articles rely on (Harrison, Cross-Channel Attack; Ruppenthal, Utah Beach to Cherbourg; Warren, USAF Historical Study 97) could not be read: history.army.mil answers HTTP 403, and no copy of them was fetched, so every figure is verified only as far as Wikipedia, and locators name the work Wikipedia cites so the claims can be upgraded. Wikipedia has no wikidata id read for this article, so no wikidata field is set. Geometry is a single representative point at Sainte-Mère-Église (Wikipedia infobox coordinate), the town at the centre of the 82nd Airborne objectives; the operation covered the whole southern Cotentin behind Utah, so no area is drawn. Open questions: (1) the article gives D-Day casualties as 1,240 (101st) and 1,259 (82nd) and the Mission Albany article breaks the 1,240 down as 182 killed, 338 wounded, 501 missing, which does not add up (the parent article has 557 wounded, which does; 182+557+501 = 1,240); the 557 is used. (2) Casualties 'through June 30' (4,670 and 4,480) count men still missing on that date, so they are a different measure from the D-Day totals and are recorded as separate facts, not as a range. (3) Parent article infobox gives different campaign totals; not used."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #15. Sources: English Wikipedia at pinned revisions only (American airborne landings in Normandy, Mission Albany, Mission Boston, Sainte-Mère-Église, Battle of Graignes, Battle of Carentan, Battle of Bloody Gulch, Brécourt Manor assault), fetched through the MediaWiki API in this session. The official histories the articles rely on (Harrison, Cross-Channel Attack; Ruppenthal, Utah Beach to Cherbourg; Warren, USAF Historical Study 97) could not be read: history.army.mil answers HTTP 403, and no copy of them was fetched, so every figure is verified only as far as Wikipedia, and locators name the work Wikipedia cites so the claims can be upgraded. Wikipedia has no wikidata id read for this article, so no wikidata field is set. Geometry is a single representative point at Sainte-Mère-Église (Wikipedia infobox coordinate), the town at the centre of the 82nd Airborne objectives; the operation covered the whole southern Cotentin behind Utah, so no area is drawn. Open questions: (1) the article gives D-Day casualties as 1,240 (101st) and 1,259 (82nd) and the Mission Albany article breaks the 1,240 down as 182 killed, 338 wounded, 501 missing, which does not add up (the parent article has 557 wounded, which does; 182+557+501 = 1,240); the 557 is used. (2) Casualties 'through June 30' (4,670 and 4,480) count men still missing on that date, so they are a different measure from the D-Day totals and are recorded as separate facts, not as a range. (3) Parent article infobox gives different campaign totals; not used. Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-06-06",
@@ -41,7 +41,7 @@
     ]
   },
   "summary": {
-    "text": "The airborne part of the American assault on the night of 5–6 June 1944. About 13,100 paratroopers of the 82nd and 101st Airborne Divisions, followed by about 3,900 glider infantrymen, were dropped behind Utah Beach in two parachute missions (Albany for the 101st, Boston for the 82nd) and six glider missions. Their tasks were to block the approaches to the Utah landings, capture the causeway exits off the beach and secure crossings over the Douve at Carentan. Bad weather, ground fog and German anti-aircraft fire scattered many units far from their drop zones, and the divisions needed about three days to secure their objectives.",
+    "text": "The airborne part of the American assault on the night of 5–6 June 1944. About 13,100 paratroopers of the 82nd and 101st Airborne Divisions, followed by about 3,900 glider infantrymen, were dropped behind Utah Beach in two parachute missions (Albany for the 101st, Boston for the 82nd) and six glider missions. Their tasks were to block the approaches to the Utah landings, capture the causeway exits off the beach and secure crossings over the Douve at Carentan. Cloud, ground fog and German anti-aircraft fire scattered many units far from their drop zones, and it took three days to block the approaches to Utah Beach.",
     "cite": [
       {
         "source": "wikipedia",
@@ -67,6 +67,11 @@
         "source": "wikipedia",
         "locator": "American airborne landings in Normandy § lead (revision 1381407932)",
         "quote": "The assaulting force took three days to block the approaches to Utah, mostly because many troops landed off-target during their drops."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "American airborne landings in Normandy § Combat jumps › Scattered drops (revision 1381407932)",
+        "quote": "an opaque ground fog over many drop zones"
       }
     ]
   },
