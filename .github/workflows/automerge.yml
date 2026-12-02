@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     if: github.event_name == 'pull_request_target' || github.event.workflow_run.conclusion == 'success'
     steps:
-      - uses: actions/checkout@v4   # default branch: trusted script only
+      - uses: actions/checkout@v7   # default branch: trusted script only
       - run: bash .github/scripts/automerge.sh
         env:
           GH_TOKEN: ${{ github.token }}
