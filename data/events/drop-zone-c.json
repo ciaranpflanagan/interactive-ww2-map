@@ -7,8 +7,8 @@
     "min": 11
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Drafted for issue #15. English Wikipedia only (Mission Albany rev. 1372483415). Geometry: a single point placed by hand 1.6 km (one mile) due west of the Sainte-Marie-du-Mont commune coordinate (49.3792, -1.225), from the sentence 'one mile west of Sainte Marie-du-Mont'; not taken from a map, so it stands for the area and its true position and extent are unknown. Times from Mission Albany's air movement table (pathfinders 00:25 and 00:27; 1st Bn 506th 01:14; 2nd Bn 506th and 3rd Bn 501st with division headquarters 01:20). The article says 2/3 of the 1st Battalion's sticks landed on or within a mile of the zone and that the 2nd Battalion came down mostly too far west; the 3rd Battalion 501st was 'partly scattered'. Drop zones A and D are left out: only relative placement is readable. Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes."
+    "status": "unreviewed",
+    "notes": "Drafted for issue #15. English Wikipedia only (Mission Albany rev. 1372483415). Geometry: a single point placed by hand 1.6 km (one mile) due west of the Sainte-Marie-du-Mont commune coordinate (49.3792, -1.225), from the sentence 'one mile west of Sainte Marie-du-Mont'; not taken from a map, so it stands for the area and its true position and extent are unknown. Times from Mission Albany's air movement table (pathfinders 00:25 and 00:27; 1st Bn 506th 01:14; 2nd Bn 506th and 3rd Bn 501st with division headquarters 01:20). The article says 2/3 of the 1st Battalion's sticks landed on or within a mile of the zone and that the 2nd Battalion came down mostly too far west; the 3rd Battalion 501st was 'partly scattered'. Drop zones A and D are left out: only relative placement is readable. Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes. Geometry (issue #88): the planned drop-zone ovals read off CMH Map II (Utah Beach to Cherbourg, 'Airborne Plan, 6 June 1944', via its Commons scan), not the actual drop, which was widely scattered. Georeferencing: a six-parameter affine fit from map pixels to lon/lat using nine villages printed on the map (Montebourg, Sainte-Mère-Église, Carentan, Saint-Côme-du-Mont, Ravenoville, Beuzeville-au-Plain, Turqueville, Picauville, Baupte) and each place's English Wikipedia coordinate (revisions in the cites). Pixel positions were read by eye from the 1300x1208 image; residuals at the control points were 25-290 m, so shapes are good to about 0.3-0.5 km. Each oval was outlined by eye on the map and drawn as a 24-vertex ellipse; the drawn extent is the map's symbol, not a measured boundary. Accuracy 'approximate'. Zone C is the oval labelled DZ 'C' with the 506th (and 3rd Bn 501st, Div Res), west of Sainte-Marie-du-Mont. Glider zone E, drawn beside it, is not included. The earlier representative point ([-1.247, 49.3792]) is superseded."
   },
   "time": {
     "start": "1944-06-06T01:14",
@@ -22,21 +22,82 @@
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "Polygon",
     "coordinates": [
-      -1.247,
-      49.3792
+      [
+        [-1.2258, 49.3784],
+        [-1.2265, 49.3769],
+        [-1.2287, 49.3756],
+        [-1.2323, 49.3744],
+        [-1.237, 49.3734],
+        [-1.2425, 49.3728],
+        [-1.2485, 49.3725],
+        [-1.2544, 49.3725],
+        [-1.26, 49.373],
+        [-1.2648, 49.3738],
+        [-1.2686, 49.3748],
+        [-1.271, 49.3761],
+        [-1.2718, 49.3775],
+        [-1.2711, 49.379],
+        [-1.2689, 49.3803],
+        [-1.2653, 49.3815],
+        [-1.2606, 49.3825],
+        [-1.2551, 49.3831],
+        [-1.2492, 49.3834],
+        [-1.2432, 49.3833],
+        [-1.2376, 49.3829],
+        [-1.2328, 49.3821],
+        [-1.229, 49.381],
+        [-1.2266, 49.3798],
+        [-1.2258, 49.3784]
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikipedia",
-        "locator": "Mission Albany § D-Day assault › Drop Zone C (revision 1372483415)",
-        "quote": "west of Sainte Marie-du-Mont"
+        "source": "cmh-utah-beach-to-cherbourg",
+        "locator": "Map II, 'Airborne Plan, 6 June 1944' (read from File:Planned airborne drop zones, D-Day, 6 June 1944.JPG)"
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Planned airborne drop zones, D-Day, 6 June 1944.JPG, file description (revision 1235847968)",
+        "quote": "Planned airborne drop zones on the Cotentin Peninsula, D-Day, 6 June 1944"
       },
       {
         "source": "wikipedia",
-        "locator": "Sainte-Marie-du-Mont, Manche § infobox coordinates (49.3792, -1.225), (revision 1381911908)"
+        "locator": "Montebourg (revision 1381945589) § coordinates (49.4883, -1.3783) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Mère-Église (revision 1382019853) § coordinates (49.4089, -1.3181) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Carentan-les-Marais (revision 1381927302) § coordinates (49.304, -1.247) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Saint-Côme-du-Mont (revision 1382032730) § coordinates (49.3367, -1.2711) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ravenoville (revision 1382032542) § coordinates (49.4575, -1.2694) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Beuzeville-au-Plain (revision 1381799851) § coordinates (49.4314, -1.285) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Turqueville (revision 1381981159) § coordinates (49.4056, -1.2753) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Picauville (revision 1381878226) § coordinates (49.3794, -1.4002) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Baupte (revision 1381795169) § coordinates (49.3089, -1.36) [georeferencing control point]"
       }
     ]
   },

@@ -8,8 +8,8 @@
     "min": 7
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Drafted for issue #15. English Wikipedia only (Mission Albany rev. 1372483415; American airborne landings in Normandy rev. 1381407932); official histories unreadable (see parent record). Times are British Double Summer Time, as the article states. Geometry: Sainte-Marie-du-Mont (Wikipedia infobox coordinate for the commune) stands in for the 101st's area; the article places the drop zones east and south of Sainte-Mère-Église and, in the parent article, northeast of Carentan. Aircraft count: the article's lead says 443 C-47s and its Mission description says 432; the article's own air movement table sums to 432 for the ten main serials and 443 once the 11 pathfinder aircraft are added, which would reconcile the two, but the article does not say so, so the figure is recorded as a disputed range. The Albany casualty breakdown (338 wounded) disagrees with the parent article (557 wounded); see the parent record. Drop zones A and D are not given their own records: the only readable locator is relative (A northernmost, D southernmost, both east and south of Sainte-Mère-Église), which is not enough to place a point honestly. Time: first jump 00:48, last serial over the zone 01:40 per the article's air movement table and text. Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes."
+    "status": "unreviewed",
+    "notes": "Drafted for issue #15. English Wikipedia only (Mission Albany rev. 1372483415; American airborne landings in Normandy rev. 1381407932); official histories unreadable (see parent record). Times are British Double Summer Time, as the article states. Geometry: Sainte-Marie-du-Mont (Wikipedia infobox coordinate for the commune) stands in for the 101st's area; the article places the drop zones east and south of Sainte-Mère-Église and, in the parent article, northeast of Carentan. Aircraft count: the article's lead says 443 C-47s and its Mission description says 432; the article's own air movement table sums to 432 for the ten main serials and 443 once the 11 pathfinder aircraft are added, which would reconcile the two, but the article does not say so, so the figure is recorded as a disputed range. The Albany casualty breakdown (338 wounded) disagrees with the parent article (557 wounded); see the parent record. Drop zones A and D are not given their own records: the only readable locator is relative (A northernmost, D southernmost, both east and south of Sainte-Mère-Église), which is not enough to place a point honestly. Time: first jump 00:48, last serial over the zone 01:40 per the article's air movement table and text. Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes. Geometry (issue #88): the planned drop-zone ovals read off CMH Map II (Utah Beach to Cherbourg, 'Airborne Plan, 6 June 1944', via its Commons scan), not the actual drop, which was widely scattered. Georeferencing: a six-parameter affine fit from map pixels to lon/lat using nine villages printed on the map (Montebourg, Sainte-Mère-Église, Carentan, Saint-Côme-du-Mont, Ravenoville, Beuzeville-au-Plain, Turqueville, Picauville, Baupte) and each place's English Wikipedia coordinate (revisions in the cites). Pixel positions were read by eye from the 1300x1208 image; residuals at the control points were 25-290 m, so shapes are good to about 0.3-0.5 km. Each oval was outlined by eye on the map and drawn as a 24-vertex ellipse; the drawn extent is the map's symbol, not a measured boundary. Accuracy 'approximate'. Ovals: DZ 'A' (502nd Prcht), DZ 'C' (506th with 3rd Bn 501st) and DZ 'D' (506th 3rd Bn and 501st (-)), as labelled on the map. The earlier representative point ([-1.225, 49.3792]) is superseded."
   },
   "time": {
     "start": "1944-06-06T00:48",
@@ -28,21 +28,142 @@
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "MultiPolygon",
     "coordinates": [
-      -1.225,
-      49.3792
+      [
+        [
+          [-1.2442, 49.4207],
+          [-1.2447, 49.4193],
+          [-1.2464, 49.4181],
+          [-1.249, 49.417],
+          [-1.2526, 49.4161],
+          [-1.2567, 49.4155],
+          [-1.2612, 49.4152],
+          [-1.2656, 49.4153],
+          [-1.2699, 49.4158],
+          [-1.2735, 49.4165],
+          [-1.2763, 49.4175],
+          [-1.2781, 49.4187],
+          [-1.2788, 49.42],
+          [-1.2783, 49.4214],
+          [-1.2766, 49.4227],
+          [-1.2739, 49.4238],
+          [-1.2704, 49.4247],
+          [-1.2663, 49.4252],
+          [-1.2618, 49.4255],
+          [-1.2573, 49.4254],
+          [-1.2531, 49.425],
+          [-1.2495, 49.4242],
+          [-1.2467, 49.4232],
+          [-1.2449, 49.422],
+          [-1.2442, 49.4207]
+        ]
+      ],
+      [
+        [
+          [-1.2258, 49.3784],
+          [-1.2265, 49.3769],
+          [-1.2287, 49.3756],
+          [-1.2323, 49.3744],
+          [-1.237, 49.3734],
+          [-1.2425, 49.3728],
+          [-1.2485, 49.3725],
+          [-1.2544, 49.3725],
+          [-1.26, 49.373],
+          [-1.2648, 49.3738],
+          [-1.2686, 49.3748],
+          [-1.271, 49.3761],
+          [-1.2718, 49.3775],
+          [-1.2711, 49.379],
+          [-1.2689, 49.3803],
+          [-1.2653, 49.3815],
+          [-1.2606, 49.3825],
+          [-1.2551, 49.3831],
+          [-1.2492, 49.3834],
+          [-1.2432, 49.3833],
+          [-1.2376, 49.3829],
+          [-1.2328, 49.3821],
+          [-1.229, 49.381],
+          [-1.2266, 49.3798],
+          [-1.2258, 49.3784]
+        ]
+      ],
+      [
+        [
+          [-1.2211, 49.343],
+          [-1.2217, 49.3413],
+          [-1.2234, 49.3397],
+          [-1.2264, 49.3383],
+          [-1.2302, 49.3372],
+          [-1.2347, 49.3365],
+          [-1.2396, 49.3361],
+          [-1.2444, 49.3363],
+          [-1.249, 49.3368],
+          [-1.253, 49.3378],
+          [-1.2561, 49.3391],
+          [-1.2581, 49.3406],
+          [-1.2588, 49.3423],
+          [-1.2583, 49.344],
+          [-1.2565, 49.3456],
+          [-1.2536, 49.347],
+          [-1.2498, 49.3481],
+          [-1.2453, 49.3488],
+          [-1.2404, 49.3491],
+          [-1.2355, 49.349],
+          [-1.2309, 49.3484],
+          [-1.2269, 49.3475],
+          [-1.2239, 49.3462],
+          [-1.2219, 49.3447],
+          [-1.2211, 49.343]
+        ]
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikipedia",
-        "locator": "Mission Albany § Mission description (revision 1372483415)",
-        "quote": "The drop zones of the 101st Airborne Division were east and south of Sainte-Mère-Église and lettered A, C and D from north to south."
+        "source": "cmh-utah-beach-to-cherbourg",
+        "locator": "Map II, 'Airborne Plan, 6 June 1944' (read from File:Planned airborne drop zones, D-Day, 6 June 1944.JPG)"
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Planned airborne drop zones, D-Day, 6 June 1944.JPG, file description (revision 1235847968)",
+        "quote": "Planned airborne drop zones on the Cotentin Peninsula, D-Day, 6 June 1944"
       },
       {
         "source": "wikipedia",
-        "locator": "Sainte-Marie-du-Mont, Manche § infobox coordinates (49.3792, -1.225), (revision 1381911908)"
+        "locator": "Montebourg (revision 1381945589) § coordinates (49.4883, -1.3783) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Mère-Église (revision 1382019853) § coordinates (49.4089, -1.3181) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Carentan-les-Marais (revision 1381927302) § coordinates (49.304, -1.247) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Saint-Côme-du-Mont (revision 1382032730) § coordinates (49.3367, -1.2711) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ravenoville (revision 1382032542) § coordinates (49.4575, -1.2694) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Beuzeville-au-Plain (revision 1381799851) § coordinates (49.4314, -1.285) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Turqueville (revision 1381981159) § coordinates (49.4056, -1.2753) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Picauville (revision 1381878226) § coordinates (49.3794, -1.4002) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Baupte (revision 1381795169) § coordinates (49.3089, -1.36) [georeferencing control point]"
       }
     ]
   },

@@ -8,8 +8,8 @@
     "min": 7
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Drafted for issue #15. English Wikipedia only (Mission Boston rev. 1381301049; American airborne landings in Normandy rev. 1381407932); official histories unreadable (see parent record). Geometry: the Sainte-Mère-Église commune coordinate stands in for the 82nd's area, which lay on both sides of the Merderet. Drop zones: the two Wikipedia articles disagree on the layout (Mission Boston: T and N west of the Merderet from north to south, O east of it and northwest of Sainte-Mère-Église; parent article: T and O west of Sainte-Mère-Église from west to east, N southwest). Only DZ O, where both say west or northwest of the town, has its own record; N and T are left out. Aircraft: lead says 'nearly 370', body and parent say 369; 369 used. The disputed account of whether Company A, 505th held the La Fière bridge is not recorded here (not needed for the drop). The Mission Boston article carries a 'citation needed' tag on its sentence about the night drop being the primary limiting factor; that sentence is not used. Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes."
+    "status": "unreviewed",
+    "notes": "Drafted for issue #15. English Wikipedia only (Mission Boston rev. 1381301049; American airborne landings in Normandy rev. 1381407932); official histories unreadable (see parent record). Geometry: the Sainte-Mère-Église commune coordinate stands in for the 82nd's area, which lay on both sides of the Merderet. Drop zones: the two Wikipedia articles disagree on the layout (Mission Boston: T and N west of the Merderet from north to south, O east of it and northwest of Sainte-Mère-Église; parent article: T and O west of Sainte-Mère-Église from west to east, N southwest). Only DZ O, where both say west or northwest of the town, has its own record; N and T are left out. Aircraft: lead says 'nearly 370', body and parent say 369; 369 used. The disputed account of whether Company A, 505th held the La Fière bridge is not recorded here (not needed for the drop). The Mission Boston article carries a 'citation needed' tag on its sentence about the night drop being the primary limiting factor; that sentence is not used. Source check (PR #44): every cite verified against the pinned Wikipedia revisions (and Wikidata where cited) by an independent check-sources session; see the PR comment for the verification table and fixes. Geometry (issue #88): the planned drop-zone ovals read off CMH Map II (Utah Beach to Cherbourg, 'Airborne Plan, 6 June 1944', via its Commons scan), not the actual drop, which was widely scattered. Georeferencing: a six-parameter affine fit from map pixels to lon/lat using nine villages printed on the map (Montebourg, Sainte-Mère-Église, Carentan, Saint-Côme-du-Mont, Ravenoville, Beuzeville-au-Plain, Turqueville, Picauville, Baupte) and each place's English Wikipedia coordinate (revisions in the cites). Pixel positions were read by eye from the 1300x1208 image; residuals at the control points were 25-290 m, so shapes are good to about 0.3-0.5 km. Each oval was outlined by eye on the map and drawn as a 24-vertex ellipse; the drawn extent is the map's symbol, not a measured boundary. Accuracy 'approximate'. Ovals: DZ 'T' (507th Prcht), DZ 'O' (505th) and DZ 'N' (508th), as labelled on the map; this settles the T/N/O layout where the two Wikipedia articles disagreed (T northwest, O east of the Merderet, N southwest). The earlier representative point ([-1.3181, 49.4089]) is superseded."
   },
   "time": {
     "start": "1944-06-06T01:51",
@@ -27,21 +27,142 @@
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "MultiPolygon",
     "coordinates": [
-      -1.3181,
-      49.4089
+      [
+        [
+          [-1.3783, 49.4234],
+          [-1.3788, 49.4223],
+          [-1.3804, 49.4212],
+          [-1.383, 49.4203],
+          [-1.3865, 49.4195],
+          [-1.3905, 49.419],
+          [-1.3948, 49.4188],
+          [-1.3992, 49.4189],
+          [-1.4032, 49.4192],
+          [-1.4067, 49.4198],
+          [-1.4095, 49.4207],
+          [-1.4112, 49.4217],
+          [-1.4118, 49.4228],
+          [-1.4113, 49.4239],
+          [-1.4097, 49.4249],
+          [-1.4071, 49.4259],
+          [-1.4037, 49.4266],
+          [-1.3997, 49.4271],
+          [-1.3954, 49.4273],
+          [-1.391, 49.4273],
+          [-1.3869, 49.4269],
+          [-1.3834, 49.4263],
+          [-1.3807, 49.4255],
+          [-1.379, 49.4245],
+          [-1.3783, 49.4234]
+        ]
+      ],
+      [
+        [
+          [-1.3235, 49.4146],
+          [-1.324, 49.4133],
+          [-1.3255, 49.4121],
+          [-1.328, 49.411],
+          [-1.3313, 49.4102],
+          [-1.3352, 49.4096],
+          [-1.3394, 49.4094],
+          [-1.3436, 49.4094],
+          [-1.3476, 49.4099],
+          [-1.351, 49.4106],
+          [-1.3536, 49.4116],
+          [-1.3553, 49.4127],
+          [-1.356, 49.414],
+          [-1.3555, 49.4153],
+          [-1.354, 49.4165],
+          [-1.3514, 49.4176],
+          [-1.3481, 49.4185],
+          [-1.3442, 49.419],
+          [-1.3401, 49.4193],
+          [-1.3358, 49.4192],
+          [-1.3319, 49.4188],
+          [-1.3285, 49.418],
+          [-1.3258, 49.4171],
+          [-1.3241, 49.4159],
+          [-1.3235, 49.4146]
+        ]
+      ],
+      [
+        [
+          [-1.3896, 49.3949],
+          [-1.39, 49.3936],
+          [-1.3913, 49.3923],
+          [-1.3933, 49.3912],
+          [-1.3961, 49.3903],
+          [-1.3994, 49.3898],
+          [-1.4029, 49.3895],
+          [-1.4064, 49.3896],
+          [-1.4097, 49.3901],
+          [-1.4126, 49.3909],
+          [-1.4148, 49.3919],
+          [-1.4163, 49.3931],
+          [-1.4168, 49.3944],
+          [-1.4164, 49.3958],
+          [-1.4152, 49.397],
+          [-1.4131, 49.3981],
+          [-1.4103, 49.399],
+          [-1.4071, 49.3996],
+          [-1.4035, 49.3998],
+          [-1.4, 49.3997],
+          [-1.3967, 49.3992],
+          [-1.3938, 49.3985],
+          [-1.3916, 49.3974],
+          [-1.3901, 49.3962],
+          [-1.3896, 49.3949]
+        ]
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikipedia",
-        "locator": "Mission Boston § Overview (revision 1381301049)",
-        "quote": "to capture the town of Sainte Mère Église, a crucial communications crossroad behind Utah Beach"
+        "source": "cmh-utah-beach-to-cherbourg",
+        "locator": "Map II, 'Airborne Plan, 6 June 1944' (read from File:Planned airborne drop zones, D-Day, 6 June 1944.JPG)"
+      },
+      {
+        "source": "wikimedia-commons",
+        "locator": "File:Planned airborne drop zones, D-Day, 6 June 1944.JPG, file description (revision 1235847968)",
+        "quote": "Planned airborne drop zones on the Cotentin Peninsula, D-Day, 6 June 1944"
       },
       {
         "source": "wikipedia",
-        "locator": "Sainte-Mère-Église § infobox, coordinates (49.4089, -1.3181) (revision 1382019853)"
+        "locator": "Montebourg (revision 1381945589) § coordinates (49.4883, -1.3783) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Sainte-Mère-Église (revision 1382019853) § coordinates (49.4089, -1.3181) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Carentan-les-Marais (revision 1381927302) § coordinates (49.304, -1.247) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Saint-Côme-du-Mont (revision 1382032730) § coordinates (49.3367, -1.2711) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ravenoville (revision 1382032542) § coordinates (49.4575, -1.2694) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Beuzeville-au-Plain (revision 1381799851) § coordinates (49.4314, -1.285) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Turqueville (revision 1381981159) § coordinates (49.4056, -1.2753) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Picauville (revision 1381878226) § coordinates (49.3794, -1.4002) [georeferencing control point]"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Baupte (revision 1381795169) § coordinates (49.3089, -1.36) [georeferencing control point]"
       }
     ]
   },
