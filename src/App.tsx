@@ -1,8 +1,8 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Source, WW2Event } from './types';
 import { DAY, span, toDay } from './time';
 import { buildSearch, parseLink, type LinkState } from './deeplink';
-import MapView from './components/MapView';
+import MapLoading from './components/MapLoading';
 import Timeline from './components/Timeline';
 import EventPanel from './components/EventPanel';
 import AboutDialog from './components/AboutDialog';
@@ -10,6 +10,9 @@ import ThemeSwitch from './components/ThemeSwitch';
 import { useTheme } from './theme';
 import { useBasemap } from './basemap';
 import BasemapToggle from './components/BasemapToggle';
+
+// MapLibre GL is the largest dependency; it loads in its own chunk when the map mounts.
+const MapView = lazy(() => import('./components/MapView'));
 import Legend from './components/Legend';
 import Search from './components/Search';
 import FilterPanel from './components/Filters';
@@ -165,7 +168,9 @@ export default function App() {
       </header>
       {error && <div className="error" role="alert">Could not load data: {error}</div>}
       <main className="stage">
-        <MapView initialView={initial} onViewChange={onViewChange} theme={theme} basemap={basemap} events={mapEvents} day={day} selectedId={selectedId} onSelect={setSelectedId} />
+        <Suspense fallback={<MapLoading />}>
+          <MapView initialView={initial} onViewChange={onViewChange} theme={theme} basemap={basemap} events={mapEvents} day={day} selectedId={selectedId} onSelect={setSelectedId} />
+        </Suspense>
         <BasemapToggle basemap={basemap} onChange={setBasemap} />
         <Legend shifted={!!selected} />
         {selected && (
