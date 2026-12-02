@@ -260,3 +260,7 @@ button.link:hover { background: var(--accent-soft); color: var(--accent-strong);
   .filters { position: static; }
   .filters-panel { top: 100%; left: var(--space-3); right: var(--space-3); width: auto; }
 }
+.modern-facts { margin: .2rem 0 .4rem; font-size: var(--text-sm); }
+.modern-facts div { display: flex; gap: var(--space-3); }
+.modern-facts dt { color: var(--muted); }
+.modern-facts dd { margin: 0; font-variant-numeric: tabular-nums; }
