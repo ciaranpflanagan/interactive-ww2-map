@@ -13,7 +13,7 @@ export default function AboutDialog({ sources, events, onClose }: { sources: Rec
       <button className="close" onClick={() => ref.current?.close()} aria-label="Close">×</button>
       <h2>Sources &amp; method</h2>
       <p>
-        Every date, place, figure and description on this map carries a citation. Records start life <em>unreviewed</em>
+        Every date, place, figure and description on this map carries a citation. Records start life <em>unreviewed</em>{" "}
         (imported from Wikidata or drafted by a research agent), are <em>agent-checked</em> when an independent agent has
         confirmed each citation supports its claim, and become <em>approved</em> only after the maintainer reviews them.
         Where reputable sources disagree, figures are shown as ranges and marked disputed.
