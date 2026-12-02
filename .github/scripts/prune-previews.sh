@@ -30,16 +30,28 @@ open_prs=$(jq -r '.[].number' <<<"$open_json") \
 names=$(jq -r '.[].name | select(test("^[0-9]+$"))' <<<"$envs_json") \
   || { warn "could not parse environment list; nothing deleted"; exit 0; }
 
+# Delete the build resource directly instead of `az staticwebapp environment delete`: that command waits on the
+# long-running operation by reading a subscription-scoped `locations/.../staticSitesOperationStatuses/<id>`, which the
+# deployer (Contributor on the resource group only) is not allowed to do (run 46755895130: AuthorizationFailed).
+# `az rest` sends the DELETE and returns on the 202 without polling. The api-version is the one used by azure-cli 2.94.
+API_VERSION=2025-05-01
+
 kept=0; deleted=0; failed=0
 for name in $names; do
   if grep -qx "$name" <<<"$open_prs"; then
     echo "keep:   preview $name (PR #$name is open)"; kept=$((kept + 1))
-  elif az staticwebapp environment delete -n "$SITE_NAME" -g "$RESOURCE_GROUP" \
-        --environment-name "$name" --yes; then
-    echo "delete: preview $name (PR #$name is not open)"; deleted=$((deleted + 1))
+  elif az rest --method delete --only-show-errors \
+        --url "/subscriptions/{subscriptionId}/resourceGroups/$RESOURCE_GROUP/providers/Microsoft.Web/staticSites/$SITE_NAME/builds/$name?api-version=$API_VERSION"; then
+    echo "delete: preview $name (PR #$name is not open): delete requested"; deleted=$((deleted + 1))
   else
     warn "failed to delete preview $name"; failed=$((failed + 1))
   fi
 done
-echo "prune-previews: kept $kept, deleted $deleted, failed $failed"
+echo "prune-previews: kept $kept, delete requested $deleted, failed $failed"
+
+# Informational only: deletion is asynchronous, so just-requested previews may still be listed.
+if [[ $deleted -gt 0 ]]; then
+  echo "environments listed after the delete requests (may lag):"
+  az staticwebapp environment list -n "$SITE_NAME" -g "$RESOURCE_GROUP" --query "[].name" -o tsv || true
+fi
 exit 0
