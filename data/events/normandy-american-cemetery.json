@@ -157,6 +157,116 @@
           "locator": "Q2134416 P402",
           "quote": "9390140"
         }
+      ],
+      "facts": [
+        {
+          "label": "Gravesites",
+          "value": "9,387–9,389",
+          "low": 9387,
+          "high": 9389,
+          "disputed": true,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § lead (oldid 1361186778)",
+              "quote": "contains 9,389 gravesites"
+            },
+            {
+              "source": "wikidata",
+              "locator": "Q2134416 P1971",
+              "quote": "9387"
+            }
+          ]
+        },
+        {
+          "label": "Unknown servicemembers buried",
+          "value": "304",
+          "low": 304,
+          "high": 304,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § Burials § Number of burials (oldid 1361186778)",
+              "quote": "Three hundred four unknown soldiers are buried"
+            }
+          ]
+        },
+        {
+          "label": "Latin cross headstones",
+          "value": "9,238",
+          "low": 9238,
+          "high": 9238,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § Burials § Number of burials (oldid 1361186778)",
+              "quote": "9,238 of which are Latin crosses"
+            }
+          ]
+        },
+        {
+          "label": "Star of David headstones",
+          "value": "151",
+          "low": 151,
+          "high": 151,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § Burials § Number of burials (oldid 1361186778)",
+              "quote": "151 of which are stars of David"
+            }
+          ]
+        },
+        {
+          "label": "Names on the Wall of the Missing",
+          "value": "1,557",
+          "low": 1557,
+          "high": 1557,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § Burials § Number of burials (oldid 1361186778)",
+              "quote": "the names of 1,557 servicemembers declared missing in action"
+            }
+          ]
+        },
+        {
+          "label": "Wall of the Missing names marked with a bronze rosette (remains later identified)",
+          "value": "19",
+          "low": 19,
+          "high": 19,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § Wall of the Missing (oldid 1361186778)",
+              "quote": "Nineteen of these names bear a bronze rosette"
+            }
+          ]
+        },
+        {
+          "label": "Area",
+          "value": "172.5 acres (69.8 ha)",
+          "low": 69.8,
+          "high": 69.8,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § lead (oldid 1361186778)",
+              "quote": "covers 172.5 acres (69.8 ha)"
+            }
+          ]
+        },
+        {
+          "label": "Dedicated",
+          "value": "19 July 1956",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § History (oldid 1361186778)",
+              "quote": "It was dedicated on July 19, 1956"
+            }
+          ]
+        }
       ]
     }
   ]
