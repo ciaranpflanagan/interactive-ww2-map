@@ -47,6 +47,7 @@ HTTP 429 wait and retry a few times instead of switching to memory.
 - `geometry.accuracy`: use `precise` only when the shape or point is drawn from a cited map or source,
   `approximate` for hand placement from a described location, and `representative` for a single point standing in for an area.
 - Coordinates are GeoJSON `[longitude, latitude]`. Normandy longitudes are around -1.5 to 0.5 and latitudes around 48.5 to 49.7.
+- `modern` entries (present-day places) may carry cited `facts` (e.g. a cemetery's burials), under the same rules as event facts: `cite` on every fact, a `quote` for numbers, ranges and `disputed` where sources disagree.
 - `review.status`: `unreviewed` (imported or drafted) → `agent-checked` (an independent `check-sources` agent
   verified every cite) → `approved` (the maintainer personally verified it). Data reaches `main` only through the
   data-gate (source-verified head commit), and the app shows each record's status to readers.

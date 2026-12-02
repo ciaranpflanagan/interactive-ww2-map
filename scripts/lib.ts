@@ -15,7 +15,7 @@ export interface EventRecord {
   summary: { text: string; cite: Cite[] };
   facts?: { label: string; value: string; low?: number; high?: number; side?: string; disputed?: boolean; cite: Cite[] }[];
   participants?: { name: string; side: string; role?: string; cite: Cite[] }[];
-  modern?: { name: string; kind: string; coordinates: [number, number]; osm?: string; url?: string; cite: Cite[] }[];
+  modern?: { name: string; kind: string; coordinates: [number, number]; osm?: string; url?: string; cite: Cite[]; facts?: EventRecord['facts'] }[];
 }
 export interface SourceRecord { id: string; title: string; type: string; license: string; url?: string; author?: string; publisher?: string; year?: number; accessed?: string; notes?: string }
 

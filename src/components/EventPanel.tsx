@@ -34,7 +34,7 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose,
   const key = (c: Cite) => `${c.source}|${c.locator ?? ''}|${c.quote ?? ''}`;
   const add = (c: Cite) => { if (!list.some((x) => key(x) === key(c))) list.push(c); };
   [...(hero ? [hero.cite] : []), e.time.cite, e.summary.cite, ...(e.facts ?? []).map((f) => f.cite), ...(e.participants ?? []).map((p) => p.cite),
-    ...gallery.map((i) => i.cite), ...(e.modern ?? []).map((m) => m.cite), e.geometry.cite].forEach((cs) => cs.forEach(add));
+    ...gallery.map((i) => i.cite), ...(e.modern ?? []).flatMap((m) => [m.cite, ...(m.facts ?? []).map((f) => f.cite)]), e.geometry.cite].forEach((cs) => cs.forEach(add));
   // Every field rendered with marks() below must be in this walk, or its markers would read [0].
   const index = (c: Cite) => list.findIndex((x) => key(x) === key(c)) + 1;
 
@@ -112,6 +112,16 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose,
               <li key={i}>
                 {m.url ? <a href={m.url} target="_blank" rel="noreferrer">{m.name}</a> : m.name} <span className="muted">({m.kind})</span>
                 {marks(m.cite)}
+                {!!m.facts?.length && (
+                  <dl className="modern-facts">
+                    {m.facts.map((f, j) => (
+                      <div key={j}>
+                        <dt>{f.label}</dt>
+                        <dd>{f.value}{f.disputed && <span className="disputed" title="Sources disagree"> disputed</span>}{marks(f.cite)}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
               </li>
             ))}
           </ul>
