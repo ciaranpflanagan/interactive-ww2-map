@@ -20,12 +20,12 @@ for (const scheme of ['light', 'dark'] as const) {
     expect(eager.some((u) => /MapView-/.test(u))).toBe(false);
     const box = await loading.boundingBox();
     expect(box!.width).toBeGreaterThan(200);
-    await page.screenshot({ path: `/tmp/claude-0/shots/loading-${scheme}-${info.project.name}.png` });
+    await page.screenshot({ path: info.outputPath(`loading-${scheme}.png`) });
 
     release();
     await page.waitForFunction(() => (window as unknown as { __mapReady?: boolean }).__mapReady === true, null, { timeout: 20_000 });
     await expect(loading).toHaveCount(0);
     expect(await page.getByTestId('map').boundingBox()).toEqual(box);
-    await page.screenshot({ path: `/tmp/claude-0/shots/loaded-${scheme}-${info.project.name}.png` });
+    await page.screenshot({ path: info.outputPath(`loaded-${scheme}.png`) });
   });
 }

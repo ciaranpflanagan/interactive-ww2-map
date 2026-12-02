@@ -11,8 +11,6 @@ import { useTheme } from './theme';
 import { useBasemap } from './basemap';
 import BasemapToggle from './components/BasemapToggle';
 
-// MapLibre GL is the largest dependency; it loads in its own chunk when the map mounts.
-const MapView = lazy(() => import('./components/MapView'));
 import Legend from './components/Legend';
 import Search from './components/Search';
 import FilterPanel from './components/Filters';
@@ -20,6 +18,9 @@ import { hasSide, matches, type Filters } from './filters';
 
 const DEFAULT_DATE = '1944-06-06';
 const fmtIso = (ms: number) => new Date(ms).toISOString().slice(0, 10);
+
+// MapLibre GL is the largest dependency; it loads in its own chunk when the map mounts.
+const MapView = lazy(() => import('./components/MapView'));
 
 export default function App() {
   const initial = useRef<LinkState>(parseLink(window.location.search)).current;
