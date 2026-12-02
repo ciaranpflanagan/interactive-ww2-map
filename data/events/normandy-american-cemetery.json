@@ -9,8 +9,8 @@
     "min": 12
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for #5. A present-day place: time.start is the date the cemetery was established, not a battle date. Wikipedia's History paragraph is internally inconsistent: it says a temporary cemetery was established on 6 June 1944 and then 'After the war, on June 8, 1944, the present-day cemetery was established'; Wikidata P571 also gives 8 June 1944. 8 June is used for time.start, and the 6 June temporary cemetery is recorded as a separate fact. Confirm both against ABMC (abmc.gov is not reachable from this session). Gravesite counts disagree slightly (Wikipedia 9,389, Wikidata 9,387), so they are recorded as a disputed range. Coordinate is Wikidata P625 (4 decimals), a single point for a ~70 ha site, so accuracy is representative. OSM relation id comes from Wikidata P402 and was not checked against OSM directly (overpass-api.de connections failed)."
+    "status": "agent-checked",
+    "notes": "Drafted for #5. A present-day place: time.start is the date the cemetery was established, not a battle date. Wikipedia's History paragraph is internally inconsistent: it says a temporary cemetery was established on 6 June 1944 and then 'After the war, on June 8, 1944, the present-day cemetery was established'; Wikidata P571 also gives 8 June 1944. 8 June is used for time.start, and the 6 June temporary cemetery is recorded as a separate fact. Confirm both against ABMC (abmc.gov is not reachable from this session). Gravesite counts disagree slightly (Wikipedia 9,389, Wikidata 9,387), so they are recorded as a disputed range. Coordinate is Wikidata P625 (4 decimals), a single point for a ~70 ha site, so accuracy is representative. OSM relation id comes from Wikidata P402 and was not checked against OSM directly (overpass-api.de connections failed). check-sources (PR #96): every cite re-checked against Wikipedia oldid 1361186778 and Wikidata Q2134416 (rev 2575603298); the Wikidata gravesite count is on P2351 (number of graves), not P1971 (number of children), so both locators were corrected. The 9,387 low end rests on Wikidata alone; confirm against ABMC when reachable."
   },
   "time": {
     "start": "1944-06-08",
@@ -70,7 +70,7 @@
         },
         {
           "source": "wikidata",
-          "locator": "Q2134416 P1971",
+          "locator": "Q2134416 P2351",
           "quote": "9387"
         }
       ]
@@ -156,6 +156,116 @@
           "source": "wikidata",
           "locator": "Q2134416 P402",
           "quote": "9390140"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Gravesites",
+          "value": "9,387–9,389",
+          "low": 9387,
+          "high": 9389,
+          "disputed": true,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § lead (oldid 1361186778)",
+              "quote": "contains 9,389 gravesites"
+            },
+            {
+              "source": "wikidata",
+              "locator": "Q2134416 P2351",
+              "quote": "9387"
+            }
+          ]
+        },
+        {
+          "label": "Unknown servicemembers buried",
+          "value": "304",
+          "low": 304,
+          "high": 304,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § Burials § Number of burials (oldid 1361186778)",
+              "quote": "Three hundred four unknown soldiers are buried"
+            }
+          ]
+        },
+        {
+          "label": "Latin cross headstones",
+          "value": "9,238",
+          "low": 9238,
+          "high": 9238,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § Burials § Number of burials (oldid 1361186778)",
+              "quote": "9,238 of which are Latin crosses"
+            }
+          ]
+        },
+        {
+          "label": "Star of David headstones",
+          "value": "151",
+          "low": 151,
+          "high": 151,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § Burials § Number of burials (oldid 1361186778)",
+              "quote": "151 of which are stars of David"
+            }
+          ]
+        },
+        {
+          "label": "Names on the Wall of the Missing",
+          "value": "1,557",
+          "low": 1557,
+          "high": 1557,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § Burials § Number of burials (oldid 1361186778)",
+              "quote": "the names of 1,557 servicemembers declared missing in action"
+            }
+          ]
+        },
+        {
+          "label": "Wall of the Missing names marked with a bronze rosette (remains later identified)",
+          "value": "19",
+          "low": 19,
+          "high": 19,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § Wall of the Missing (oldid 1361186778)",
+              "quote": "Nineteen of these names bear a bronze rosette"
+            }
+          ]
+        },
+        {
+          "label": "Area",
+          "value": "172.5 acres (69.8 ha)",
+          "low": 69.8,
+          "high": 69.8,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § lead (oldid 1361186778)",
+              "quote": "covers 172.5 acres (69.8 ha)"
+            }
+          ]
+        },
+        {
+          "label": "Dedicated",
+          "value": "19 July 1956",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Normandy American Cemetery and Memorial § History (oldid 1361186778)",
+              "quote": "It was dedicated on July 19, 1956"
+            }
+          ]
         }
       ]
     }
