@@ -8,7 +8,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia coordinate of Oosterbeek, beside the landing area the article places west of the village; the Arnhem bridge is about 8-13 km east (the article says 13 km separated the bridge from divisional HQ in a drop zone). No source read locates the zones, so no area is drawn. The 1,485 dead is the only figure in the article for deaths; the 8,000 'casualties' figure is a different measure and is recorded separately. Rank given for Sosabowski by the article is 'Major General'. Landing time of 13:30 is from the article."
   },
   "time": {

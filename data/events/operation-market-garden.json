@@ -8,7 +8,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia page coordinate of Nijmegen, roughly central to the corridor; it is not a place of any one action (the corridor ran from the Belgian border to Arnhem; see the Garden axis record). No Wikidata id was added because none was read this session. Dates: the infobox gives 17-25 September 1944; the withdrawal from Arnhem began on the night of 25-26 September. Casualties: the article's infobox ranges are recorded as disputed; the German range spans an official figure (3,300, challenged) and later estimates, see the facts. Not done (follow-up issue): key actions as child events (Son, Nijmegen bridge and Waal crossing, Arnhem bridge, Oosterbeek perimeter, Polish drop at Driel), drop and landing zones as polygons (no fetched map or source locates them), the Freedom Museum (Groesbeek), Wings of Liberation Museum and Airborne Museum Hartenstein (no coordinate read from a source)."
   },
   "time": {
@@ -68,6 +68,11 @@
       {
         "source": "wikipedia",
         "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 9: Monday 25 September"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Background › Intelligence › Allied",
+        "quote": "its battle state was far beyond our expectation"
       }
     ]
   },
@@ -108,17 +113,23 @@
     },
     {
       "label": "Dutch civilian casualties",
-      "value": "500",
+      "value": "500 (the article's casualty table); the article's note on that figure reports Ryan giving fewer than 500 civilian casualties in the Arnhem area and having heard of up to 10,000 civilians killed, wounded or displaced across the operation area",
       "low": 500,
       "high": 500,
       "side": "Dutch civilians",
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Operation Market Garden (revision 1389347488) § Casualties",
-          "quote": "Dutch civilians"
+          "locator": "Operation Market Garden (revision 1389347488) § Casualties (table)",
+          "quote": "Dutch civilians 500"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Casualties (table, note on the Dutch civilian figure)",
+          "quote": "Ryan claims civilian casualties in the Arnhem area are less than 500, while he had heard of up to 10,000 killed, wounded or displaced civilians"
         }
-      ]
+      ],
+      "disputed": true
     },
     {
       "label": "German casualties",
@@ -210,7 +221,7 @@
       "cite": [
         {
           "source": "wikimedia-commons",
-          "locator": "File:Waves of paratroops land in Holland.jpg, file description (revision 1198942170)",
+          "locator": "File:Waves of paratroops land in Holland.jpg, file description and date (1944-09) (revision 1198942170)",
           "quote": "waves of paratroops land in Holland during operations by the 1st Allied Airborne Army"
         }
       ]
