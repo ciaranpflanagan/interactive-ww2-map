@@ -16,9 +16,9 @@ const defs = [
 async function fixture(page: Page) {
   await routeEvents(page, async (route) => {
     const real = (await (await route.fetch()).json()) as Record<string, any>[];
-    const tpl = real.find((e) => e.geometry.type === 'Point')!;
+    const tpl = real.find((e) => e.geometry.type === 'Point' && e.theatre === 'western-europe')!;
     const events = defs.map((d, i) => ({
-      ...tpl, id: d.id, name: d.name, kind: d.kind, parent: undefined, images: undefined, facts: undefined, modern: undefined,
+      ...tpl, theatre: 'western-europe', id: d.id, name: d.name, kind: d.kind, parent: undefined, images: undefined, facts: undefined, modern: undefined,
       review: { status: d.status },
       participants: d.side ? [{ name: 'Someone', side: d.side, cite: tpl.time.cite }] : undefined,
       time: { ...tpl.time, start: DATE, end: DATE }, zoom: { min: 4 },
