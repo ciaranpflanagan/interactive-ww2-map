@@ -5,13 +5,14 @@ export const toDay = (iso: string) => Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7
 export const fmtDay = (ms: number) =>
   new Date(ms).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
-/** Inclusive day range of an event. Month-precision dates cover the whole month. */
+/** Inclusive day range of an event. A month- or year-precision date covers its whole month or year, at the end as well as the start. */
 export function span(e: WW2Event): [number, number] {
+  const { precision } = e.time;
   const start = toDay(e.time.start);
   let end = e.time.end ? toDay(e.time.end) : start;
-  if (e.time.precision === 'month' && !e.time.end) {
-    const d = new Date(start);
-    end = Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0);
+  if (precision === 'month' || precision === 'year') {
+    const d = new Date(end);
+    end = precision === 'month' ? Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0) : Date.UTC(d.getUTCFullYear(), 11, 31);
   }
   return [start, end];
 }
@@ -22,11 +23,15 @@ export function phase(e: WW2Event, day: number): Phase {
   return day < s ? 'future' : day > en ? 'past' : 'active';
 }
 
+const fmtMonth = (ms: number) => new Date(ms).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const fmtYear = (ms: number) => String(new Date(ms).getUTCFullYear());
+
+/** Formats at the precision the source gives, so a month-precision date never shows an invented day. */
 export function fmtRange(e: WW2Event) {
   const [s, en] = span(e);
-  if (e.time.precision === 'month' && !e.time.end)
-    return new Date(s).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
-  return s === en ? fmtDay(s) : `${fmtDay(s)} – ${fmtDay(en)}`;
+  const f = e.time.precision === 'month' ? fmtMonth : e.time.precision === 'year' ? fmtYear : fmtDay;
+  const [a, b] = [f(s), f(en)];
+  return a === b ? a : `${a} – ${b}`;
 }
 
 /** The whole war: 1 Sep 1939 (Germany invades Poland) to 2 Sep 1945 (Japanese surrender signed). The timeline always spans this. */

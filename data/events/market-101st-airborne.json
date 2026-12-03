@@ -1,0 +1,102 @@
+{
+  "id": "market-101st-airborne",
+  "name": "Market: US 101st Airborne Division at Son and Veghel",
+  "kind": "airborne",
+  "theatre": "western-europe",
+  "parent": "operation-market-garden",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia coordinate of Son en Breugel (Veghel's coordinate is also cited); the division used two drop areas and no source read locates them, so no area is drawn. The article names the division commander as Maxwell D. Taylor."
+  },
+  "time": {
+    "start": "1944-09-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § infobox (Date)",
+        "quote": "17–25 September 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.5,
+      51.51666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Son en Breugel (revision 1376879784) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Veghel (revision 1377155356) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Background › The plan › Market",
+        "quote": "would drop in two locations just north of XXX Corps to take the bridges north of Eindhoven at Son and Veghel"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The US 101st Airborne Division, under Maj Gen Maxwell D. Taylor, was to drop in two places just north of the XXX Corps start line and take the bridges north of Eindhoven at Son and Veghel. On 17 September it met little resistance and captured four of its five assigned bridges; the Germans blew the bridge at Son as the Americans approached, after a brief delay caused by 88 mm guns and a machine gun post. German 59th Infantry Division attacks that day were beaten off, and small units moved south towards Eindhoven. Later the division also had to fight German troops retreating from the XXX Corps advance.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Background › The plan › Market",
+        "quote": "would drop in two locations just north of XXX Corps to take the bridges north of Eindhoven at Son and Veghel"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944 › Early successes",
+        "quote": "the 101st met little resistance and captured four of five bridges assigned to them"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Casualties",
+        "quote": "they also had to combat German troops retreating from the XXX Corps advance"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Bridges captured on the first day",
+      "value": "4 of 5 assigned",
+      "low": 4,
+      "high": 4,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944 › Early successes",
+          "quote": "captured four of five bridges assigned to them"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 101st Airborne Division (Maj Gen Maxwell D. Taylor)",
+      "side": "allied",
+      "role": "Seize bridges at Son and Veghel",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Background › The plan › Market",
+          "quote": "The U.S. 101st Airborne Division, under Major General Maxwell D. Taylor"
+        }
+      ]
+    }
+  ]
+}
