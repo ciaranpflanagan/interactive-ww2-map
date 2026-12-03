@@ -41,7 +41,7 @@ test.describe('logic', () => {
   });
   test('timeline windows: whole war, calendar year, calendar month, clipped to the war', () => {
     const d = Date.UTC(1944, 5, 6);
-    expect(windowFor('war', d)).toEqual([WAR_START, WAR_END]);
+    expect(windowFor('campaign', d)).toEqual([WAR_START, WAR_END]);
     expect(windowFor('year', d)).toEqual([Date.UTC(1944, 0, 1), Date.UTC(1944, 11, 31)]);
     expect(windowFor('month', d)).toEqual([Date.UTC(1944, 5, 1), Date.UTC(1944, 5, 30)]);
     expect(windowFor('month', Date.UTC(2030, 0, 1))[0]).toBeLessThanOrEqual(windowFor('month', Date.UTC(2030, 0, 1))[1]); // out-of-war dates never invert the window
@@ -112,7 +112,7 @@ test.describe('timeline spans the whole war', () => {
     await levels(page).getByRole('button', { name: 'Year' }).click();
     await expect(win).toHaveText('1943');
     await expect(slider(page)).toHaveAttribute('max', '364');
-    await levels(page).getByRole('button', { name: 'War' }).click();
+    await levels(page).getByRole('button', { name: 'Campaigns' }).click();
     await expect(win).toHaveText('1939–45');
     await expect(slider(page)).toHaveAttribute('max', String(Math.round((WAR_END - WAR_START) / 86_400_000)));
     await expect(page.getByTestId('current-date')).toHaveText('10 July 1943');

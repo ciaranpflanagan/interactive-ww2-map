@@ -291,3 +291,4 @@ button.link:hover { background: var(--accent-soft); color: var(--accent-strong);
 .modern-facts div { display: flex; gap: var(--space-3); }
 .modern-facts dt { color: var(--muted); }
 .modern-facts dd { margin: 0; font-variant-numeric: tabular-nums; }
+.campaign-select { max-width: 14rem; font: inherit; font-size: var(--text-xs); background: var(--surface-2); color: var(--fg); border: 1px solid var(--border, transparent); border-radius: var(--radius-pill); padding: 2px var(--space-2); }

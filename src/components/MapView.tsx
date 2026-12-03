@@ -19,7 +19,7 @@ const STYLE_DARK = import.meta.env.VITE_MAP_STYLE ?? 'https://tiles.openfreemap.
 const styleFor = (t: Theme) => (t === 'dark' ? STYLE_DARK : STYLE_LIGHT);
 const token = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
-interface Props { initialView?: LinkState; home: { center: [number, number]; zoom: number; key: number }; onViewChange?: (v: { z: number; lat: number; lon: number }) => void; theme: Theme; basemap: Basemap; events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
+interface Props { initialView?: LinkState; home: { center: [number, number]; zoom: number; key: number; bounds?: [number, number, number, number] }; onViewChange?: (v: { z: number; lat: number; lon: number }) => void; theme: Theme; basemap: Basemap; events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
 
 /** Bearing (degrees clockwise from north) of the last segment of a line, with longitude scaled by latitude so it reads right on the map. */
 function endBearing(coords: [number, number][]): number {
@@ -226,7 +226,9 @@ export default function MapView({ initialView, home, onViewChange, theme, basema
   useEffect(() => {
     if (home.key === homeRef.current.key) return;
     homeRef.current = home;
-    map.current?.easeTo({ center: home.center, zoom: home.zoom, duration: reducedMotion() ? 0 : 800 });
+    const duration = reducedMotion() ? 0 : 800;
+    if (home.bounds) map.current?.fitBounds([[home.bounds[0], home.bounds[1]], [home.bounds[2], home.bounds[3]]], { padding: 60, maxZoom: 8, duration });
+    else map.current?.easeTo({ center: home.center, zoom: home.zoom, duration });
   }, [home]);
 
   // Swap the basemap when the effective theme changes. The style.load handler re-adds the event layers.
