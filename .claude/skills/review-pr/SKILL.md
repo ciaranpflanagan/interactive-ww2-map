@@ -19,4 +19,7 @@ description: Independently review a code PR, fix or request fixes, and mark it r
    paths, in which case it goes to the maintainer.
 5. Comment a short review summary: what you checked, what you changed.
 
-If the PR touches `data/`, don't review the data. Remove `review:passed` if you added it and note that a `check-sources` pass is needed.
+If the PR also touches `data/`, review only the code: data is verified separately by `check-sources` and the data-gate
+(a `Sources-Verified:` trailer on the head commit). Still add `review:passed` when the code is right: automerge needs
+both for a mixed PR. Don't push to a data PR whose head carries `Sources-Verified:`, because that would undo the
+verification; comment instead. If no `check-sources` comment exists yet, say in your review that one is needed.
