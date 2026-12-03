@@ -1,0 +1,156 @@
+{
+  "id": "dragoon-battle-of-toulon",
+  "name": "Battle of Toulon (1944)",
+  "kind": "battle",
+  "parent": "operation-dragoon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Toulon_(1944)",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #112. Network: this session could reach en.wikipedia.org and commons.wikimedia.org only (frequent HTTP 429, retried with back-off); history.army.mil, www.ibiblio.org and api.openstreetmap.org were refused by the proxy (HTTP 403), so no official history was read and no OSM id could be looked up. Every cite is therefore English Wikipedia at a pinned revision, mostly the Operation Dragoon article (revision 1385155615); the article's own references (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Gaujac 1985 etc.) were not read. These claims should be upgraded to 'Riviera to the Rhine' or another official history once it can be fetched. The `theatre` field (#102) had not merged when this was drafted (it is not in schema/event.schema.json), so it is not set. Geometry: one `representative` point, the Wikipedia page coordinate of Toulon; no shape drawn. Dates: 20–26 August is the lead of the 'Battle of Toulon (1944)' article (revision 1370591352); the Dragoon article agrees on 26 August for the surrender of the remaining units, but the Toulon article's body also describes naval-base fighting and a surrender after 27 August, with the garrison marching out the next day, and does not give a precise date for the surrender. The end date therefore marks the 'liberation of the city' as the lead describes it, not the final surrender. Disagreements between the two articles: (1) German prisoners 17,000 vs 18,000, recorded as a disputed range; (2) the Toulon article credits Larminat with command, while the Dragoon article says de Lattre took over and dismissed him; (3) the Dragoon article says Monsabert swung around and cut the Toulon–Marseille road. The Toulon article's bibliography (Gaujac 1985; de Lattre 1949; de Linares 2005) was not read. The Mont Faron memorial was not recorded as a `modern` place: its page could not be fetched (HTTP 429) and no OSM id was reachable."
+  },
+  "time": {
+    "start": "1944-08-20",
+    "end": "1944-08-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Toulon (1944) (revision 1370591352) § lead",
+        "quote": "took place 20–26 August 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Liberation of Marseille and Toulon",
+        "quote": "By 26 August, the remaining German units had surrendered."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.93,
+      43.1222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Toulon (1944) (revision 1370591352) § page coordinates (MediaWiki API prop=coordinates; primary)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The liberation of the French naval port of Toulon by French Army B in the second half of August 1944. The German 242nd Infantry Division had been ordered to hold the city to the last man and, failing that, to wreck the harbour. De Lattre de Tassigny attacked early rather than wait for further landings. The 3rd Algerian Division reached the Mont Faron suburbs on 20 August, the city was surrounded the next day and fighting in the streets followed. The two articles read differ on who led the attack. Most of the town was in French hands by about 23–26 August, but resistance at the naval base continued and the garrison there surrendered after 27 August. French casualties were about 2,700 and the garrison was captured.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Toulon (1944) (revision 1370591352) § 15 August-13 September 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Liberation of Marseille and Toulon"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "French casualties",
+      "value": "About 2,700",
+      "low": 2700,
+      "high": 2700,
+      "side": "French",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Liberation of Marseille and Toulon",
+          "quote": "The battle for Toulon cost the French 2,700 casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Toulon (1944) (revision 1370591352) § Aftermath",
+          "quote": "The nine-day battle had cost 2,700 casualties"
+        }
+      ]
+    },
+    {
+      "label": "German prisoners",
+      "value": "17,000–18,000 (the two Wikipedia articles differ)",
+      "low": 17000,
+      "high": 18000,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Liberation of Marseille and Toulon",
+          "quote": "which lost their entire garrison of 18,000 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Toulon (1944) (revision 1370591352) § Aftermath",
+          "quote": "they had taken 17,000 prisoners"
+        }
+      ]
+    },
+    {
+      "label": "Naval base garrison that marched out",
+      "value": "1,880 (after surrender, the day after the 27th)",
+      "low": 1880,
+      "high": 1880,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Toulon (1944) (revision 1370591352) § 15 August-13 September 1944",
+          "quote": "The garrison of 1,880 marched out next day."
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "French Army B (Gen Jean de Lattre de Tassigny)",
+      "side": "allied",
+      "role": "Directed the attack; took direct command during the battle",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Liberation of Marseille and Toulon",
+          "quote": "de Tassigny took over direct command of the operation"
+        }
+      ]
+    },
+    {
+      "name": "French II Corps (Gen Edgard de Larminat)",
+      "side": "allied",
+      "role": "Commanded the attack on Toulon until relieved, according to the Dragoon article",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Toulon (1944) (revision 1370591352) § lead",
+          "quote": "under the command of General Edgard de Larminat"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Liberation of Marseille and Toulon",
+          "quote": "dismissing Larminat"
+        }
+      ]
+    },
+    {
+      "name": "German 242nd Infantry Division",
+      "side": "axis",
+      "role": "Defended Toulon",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › German withdrawal",
+          "quote": "Blaskowitz now decided to sacrifice the 242nd Infantry Division in Toulon"
+        }
+      ]
+    }
+  ]
+}

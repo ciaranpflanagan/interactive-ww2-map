@@ -1,0 +1,162 @@
+{
+  "id": "dragoon-battle-of-montelimar",
+  "name": "Battle of Montélimar (Task Force Butler)",
+  "kind": "battle",
+  "parent": "operation-dragoon",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #112. Network: this session could reach en.wikipedia.org and commons.wikimedia.org only (frequent HTTP 429, retried with back-off); history.army.mil, www.ibiblio.org and api.openstreetmap.org were refused by the proxy (HTTP 403), so no official history was read and no OSM id could be looked up. Every cite is therefore English Wikipedia at a pinned revision, mostly the Operation Dragoon article (revision 1385155615); the article's own references (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Gaujac 1985 etc.) were not read. These claims should be upgraded to 'Riviera to the Rhine' or another official history once it can be fetched. The `theatre` field (#102) had not merged when this was drafted (it is not in schema/event.schema.json), so it is not set. Geometry: one `representative` point, the Wikipedia page coordinate of the town of Montélimar; the Allied positions were the hills north of the town, which no source read locates, so no shape is drawn. Dates: 20 August is the day the article says Task Force Butler and the 36th Division were tasked with blocking the Germans at Montélimar; 29 August is the article's capture of the town. The article also dates the escape of most of the German force to 26–28 August. All numbers come from the one Dragoon article and are not independently confirmed (no second source read), so none is marked disputed. The 19th Army figure of 57,000 is a running total for the whole retreat, not just this battle. Wikipedia has no page titled 'Task Force Butler' (the API reported it missing), so the force is cited from the Dragoon article only. Task Force Butler's earlier advance (Digne on 18 August) is not a separate record: no coordinates for Digne were fetched."
+  },
+  "time": {
+    "start": "1944-08-20",
+    "end": "1944-08-29",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+        "quote": "Together, they were tasked on 20 August with blocking the German force at Montélimar"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+        "quote": "On 29 August, the Allies captured Montélimar"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.7508,
+      44.5581
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Montélimar (revision 1382030255) § page coordinates (MediaWiki API prop=coordinates; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+        "quote": "Taskforce Butler occupied the hills north of the town of Montélimar"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The attempt to block the German retreat up the Rhône valley at Montélimar. Task Force Butler, a mechanised force, was sent north towards Grenoble and then turned to Montélimar, followed by the US 36th Infantry Division. On 21 August it took the hills north of the town and fired on the retreating Germans, short of fuel and supplies. The 11th Panzer Division and ad hoc Luftwaffe groups attacked in response; Task Force Butler was dissolved on 23 August under the 36th Division's commander. Allied attacks and German counter-attacks continued, with a temporary roadblock on 25 August but no lasting block, and most of the German force escaped between 26 and 28 August. The Allies captured Montélimar on 29 August.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "German casualties",
+      "value": "2,100 battle casualties plus 8,000 prisoners",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+          "quote": "The Germans suffered 2,100 battle casualties plus 8,000 POWs"
+        }
+      ]
+    },
+    {
+      "label": "US casualties",
+      "value": "1,575",
+      "low": 1575,
+      "high": 1575,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+          "quote": "while the Americans had 1,575 casualties"
+        }
+      ]
+    },
+    {
+      "label": "German 19th Army prisoners, cumulative",
+      "value": "57,000",
+      "low": 57000,
+      "high": 57000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+          "quote": "Total POW losses of the 19th Army now amounted to 57,000."
+        }
+      ]
+    },
+    {
+      "label": "German vehicles and horses left behind",
+      "value": "4,000 burnt-out vehicles and 1,500 dead horses",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+          "quote": "leaving behind 4,000 burnt-out vehicles and 1,500 dead horses"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Task Force Butler",
+      "side": "allied",
+      "role": "Mechanised force that reached Montélimar; dissolved 23 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+          "quote": "Taskforce Butler was officially dissolved on 23 August"
+        }
+      ]
+    },
+    {
+      "name": "US 36th Infantry Division (Maj Gen John E. Dahlquist)",
+      "side": "allied",
+      "role": "Reinforced Task Force Butler and took over its units on 23 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+          "quote": "John E. Dahlquist, commander of the now fully arrived 36th Infantry Division, assumed direct control of its units"
+        }
+      ]
+    },
+    {
+      "name": "German 11th Panzer Division (Wend von Wietersheim)",
+      "side": "axis",
+      "role": "Counter-attacked and kept the escape route open",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+          "quote": "Wietersheim's 11th Panzer Division was called in"
+        }
+      ]
+    },
+    {
+      "name": "French Forces of the Interior",
+      "side": "allied",
+      "role": "Harassed the German troops throughout the battle",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+          "quote": "Troops from the FFI supported the Americans"
+        }
+      ]
+    }
+  ]
+}

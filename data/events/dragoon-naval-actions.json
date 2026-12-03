@@ -1,0 +1,98 @@
+{
+  "id": "dragoon-naval-actions",
+  "name": "Naval actions off Port-Cros and La Ciotat",
+  "kind": "naval",
+  "parent": "operation-dragoon",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #112. Network: this session could reach en.wikipedia.org and commons.wikimedia.org only (frequent HTTP 429, retried with back-off); history.army.mil, www.ibiblio.org and api.openstreetmap.org were refused by the proxy (HTTP 403), so no official history was read and no OSM id could be looked up. Every cite is therefore English Wikipedia at a pinned revision, mostly the Operation Dragoon article (revision 1385155615); the article's own references (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Gaujac 1985 etc.) were not read. These claims should be upgraded to 'Riviera to the Rhine' or another official history once it can be fetched. The `theatre` field (#102) had not merged when this was drafted (it is not in schema/event.schema.json), so it is not set. Geometry: one `representative` point, the Wikipedia page coordinate of Port-Cros, where the 15 August action took place. The 17 August action off La Ciotat has no position: the La Ciotat page could not be fetched (HTTP 429), so no coordinate is given. The sources read do not name the German ships or give casualties. The article's section is headed 'German counterattacks' because the naval paragraph sits in it; the dates are from the text. The Allied destroyer escort in the 17 August action is not named."
+  },
+  "time": {
+    "start": "1944-08-15",
+    "end": "1944-08-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+        "quote": "On 15 August, off Port-Cros, the US destroyer USS Somers encountered two German warships and in a short action sank both."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+        "quote": "On 17 August, off La Ciotat, a force of two German warships encountered a force of PT boats and gunboats staging a diversionary attack."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.395372,
+      43.001219
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Port-Cros (revision 1376123745) § page coordinates (MediaWiki API prop=coordinates; primary)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The German navy's response to Dragoon was minimal. The main anti-invasion force, the 10th Torpedo Boat Flotilla at Genoa, had four torpedo boats fit for service and took no action. Two actions took place: on 15 August the US destroyer USS Somers met two German warships off Port-Cros and sank both; on 17 August two German warships met Allied PT boats and gunboats staging a diversionary attack off La Ciotat, and after an hour-long gun battle with the destroyer escort both German vessels were sunk. The U-boat force at Toulon, down to eight boats by summer, lost five to air raids; one grounded leaving harbour on the night of 17 August and was scuttled, and the other two were scuttled before Toulon fell.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "German navy strength facing Dragoon",
+      "value": "About 25 surface ships, four torpedo boats of the 10th Torpedo Boat Flotilla fit for service",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+          "quote": "The Kriegsmarine had some 25 surface ships"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+          "quote": "had just four torpedo boats fit for service during Dragoon"
+        }
+      ]
+    },
+    {
+      "label": "German U-boats at Toulon",
+      "value": "Eight by summer 1944; five destroyed in air raids before Dragoon",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+          "quote": "by the summer of 1944 this had been reduced to eight U-boats, and in air-raids prior to Dragoon five were destroyed"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "USS Somers",
+      "side": "allied",
+      "role": "Destroyer that sank two German warships off Port-Cros on 15 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+          "quote": "the US destroyer USS Somers encountered two German warships"
+        }
+      ]
+    }
+  ]
+}
