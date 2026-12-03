@@ -7,8 +7,8 @@
     "min": 12
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #117 from English Wikipedia 'Liberation of Paris' revision 1375254748. Point is the building's coordinate from its own Wikipedia article (page coordinates via the MediaWiki API), placed by description, hence approximate. `theatre` not set (PR #114 unmerged)."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #117 from English Wikipedia 'Liberation of Paris' revision 1375254748. Point is the building's coordinate from its own Wikipedia article (page coordinates via the MediaWiki API), placed by description, hence approximate. `theatre` not set (PR #114 unmerged). Checked by check-sources (PR #118) against the fetched revisions."
   },
   "time": {
     "start": "1944-08-24",

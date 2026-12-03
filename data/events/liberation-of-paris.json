@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Expanded in depth (issue #117). Every Wikipedia cite is to English Wikipedia 'Liberation of Paris' revision 1375254748, fetched in this session; the article's own book references (Cobb, Beevor, Collins & Lapierre) and the US Army CMH volume could not be read here (CMH returns HTTP 403; other hosts are not reachable), so no claim rests on them. Point = infobox coordinate (Place de l'Étoile area), standing in for the whole city; no polygon is drawn because no fetched source gives the extent of the fighting. Casualty figures are as the Wikipedia article states them; its infobox and its Aftermath section give different Resistance figures, recorded as a disputed range. The article states no civilian casualty figure, so none is recorded. Left out on purpose: the article's German strength figure (16,000 troops, 80 tanks) and its truce-observance and German-control-of-districts claims, which the article itself flags 'Better source needed'. `theatre` not set: PR #114 had not merged when this was drafted."
+    "status": "agent-checked",
+    "notes": "Expanded in depth (issue #117). Every Wikipedia cite is to English Wikipedia 'Liberation of Paris' revision 1375254748. Checked by check-sources (PR #118) against that revision's wikitext; the article's own book references could not be read (history.army.mil and web.archive.org refuse this environment). Point = infobox coordinate (Place de l'Étoile area), standing in for the whole city; no polygon, as no fetched source gives the extent of the fighting. Casualties: only the article's Aftermath figures are recorded (Resistance 800–1,000 killed and 1,500 wounded, cited there to Thornton 1962; 2nd Armoured Division 71 killed and 225 wounded, cited to Mordal). The infobox figures (Resistance 1,600 dead; 'French liberation army' 130 dead, 319 wounded; German 3,200 dead, 12,800 prisoners) were removed by the checker: the article cites them only to a primary-school class worksheet and an unspecified TV episode, which do not meet the source hierarchy for contested numbers, and the archived worksheet could not be fetched. No German or civilian casualty figure is recorded for want of a reputable source. Left out on purpose: claims the article flags 'Better source needed' (German strength, truce observance, district control, the Eiffel Tower not being wired) and Hitler's 'complete debris' order, whose citation in the article is a 'Citation needed' placeholder. `theatre` not set: PR #114 had not merged when this was drafted."
   },
   "time": {
     "start": "1944-08-19",
@@ -39,7 +39,7 @@
     ]
   },
   "summary": {
-    "text": "From 19 August 1944 the French Forces of the Interior, the military structure of the Resistance, rose against the German garrison of Paris after weeks of strikes. A truce arranged by the Swedish consul general Raoul Nordling slowed the fighting but was never fully observed. A vanguard of the French 2nd Armoured Division reached the city centre on the evening of 24 August and the US 4th Infantry Division entered early on 25 August. The German commander, Dietrich von Choltitz, surrendered the garrison that afternoon, and Charles de Gaulle arrived the same day to take control of the city as head of the Provisional Government.",
+    "text": "From 19 August 1944 the French Forces of the Interior, the military structure of the Resistance, rose against the German garrison of Paris after weeks of strikes. The Swedish consul general Raoul Nordling brokered a truce between the Resistance and the German commander. A vanguard of the French 2nd Armoured Division reached the city centre on the evening of 24 August and the US 4th Infantry Division entered early on 25 August. The German commander, Dietrich von Choltitz, surrendered the garrison that afternoon, and Charles de Gaulle arrived the same day to take control of the city as head of the Provisional Government.",
     "cite": [
       {
         "source": "wikipedia",
@@ -49,12 +49,7 @@
       {
         "source": "wikipedia",
         "locator": "Liberation of Paris (revision 1375254748) § lead",
-        "quote": "Swedish Consul General Raoul Nordling brokered a truce"
-      },
-      {
-        "source": "wikipedia",
-        "locator": "Liberation of Paris (revision 1375254748) § lead",
-        "quote": "but was never fully observed"
+        "quote": "Swedish Consul General Raoul Nordling brokered a truce between the Resistance and German military governor Dietrich von Choltitz"
       },
       {
         "source": "wikipedia",
@@ -182,21 +177,15 @@
   "facts": [
     {
       "label": "Resistance fighters killed",
-      "value": "~800–1,600 (the article's Aftermath section gives 800–1,000; its infobox gives 1,600)",
+      "value": "~800–1,000",
       "low": 800,
-      "high": 1600,
+      "high": 1000,
       "side": "French Resistance",
-      "disputed": true,
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Liberation of Paris (revision 1375254748) § Aftermath",
           "quote": "An estimated 800 to 1,000 Resistance fighters were killed during the Battle for Paris"
-        },
-        {
-          "source": "wikipedia",
-          "locator": "Liberation of Paris (revision 1375254748) § infobox (casualties1)",
-          "quote": "1,600 dead"
         }
       ]
     },
@@ -229,46 +218,8 @@
       ]
     },
     {
-      "label": "French liberation army casualties (infobox)",
-      "value": "130 dead, 319 wounded (infobox category 'French liberation army'; scope not defined in the article)",
-      "low": 130,
-      "high": 130,
-      "side": "Free French",
-      "cite": [
-        {
-          "source": "wikipedia",
-          "locator": "Liberation of Paris (revision 1375254748) § infobox (casualties1)",
-          "quote": "130 dead"
-        },
-        {
-          "source": "wikipedia",
-          "locator": "Liberation of Paris (revision 1375254748) § infobox (casualties1)",
-          "quote": "319 wounded"
-        }
-      ]
-    },
-    {
-      "label": "German casualties and prisoners",
-      "value": "3,200 dead; 12,800 prisoners (infobox; the article gives no other German figure)",
-      "low": 3200,
-      "high": 3200,
-      "side": "German",
-      "cite": [
-        {
-          "source": "wikipedia",
-          "locator": "Liberation of Paris (revision 1375254748) § infobox (casualties2)",
-          "quote": "3,200 dead"
-        },
-        {
-          "source": "wikipedia",
-          "locator": "Liberation of Paris (revision 1375254748) § infobox (casualties2)",
-          "quote": "12,800 prisoners"
-        }
-      ]
-    },
-    {
       "label": "Order for maximum destruction",
-      "value": "Hitler ordered maximum damage to the city on 23 August; the Eiffel Tower had not been wired for demolition",
+      "value": "Hitler ordered maximum damage to the city on 23 August",
       "cite": [
         {
           "source": "wikipedia",

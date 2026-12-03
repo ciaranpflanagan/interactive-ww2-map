@@ -7,8 +7,8 @@
     "min": 12
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #117 from English Wikipedia 'Liberation of Paris' revision 1375254748. Point is the building's coordinate from its own Wikipedia article (page coordinates via the MediaWiki API), placed by description, hence approximate. `theatre` not set (PR #114 unmerged)."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #117 from English Wikipedia 'Liberation of Paris' revision 1375254748. Point is the building's coordinate from its own Wikipedia article (page coordinates via the MediaWiki API), placed by description, hence approximate. `theatre` not set (PR #114 unmerged). Checked by check-sources (PR #118): Hitler's 'complete debris' order removed (the article's citation for it is a 'Citation needed' placeholder)."
   },
   "time": {
     "start": "1944-08-25",
@@ -42,7 +42,7 @@
     ]
   },
   "summary": {
-    "text": "At 3:30 p.m. on 25 August Gen Dietrich von Choltitz, commander of the German garrison and military governor of Paris, surrendered at the Hôtel Meurice, despite Hitler's orders that the city must not fall to the enemy except in complete debris. He was then taken to the Police Prefecture, where he signed the official surrender, and to the Gare Montparnasse, where Leclerc had his command post, to sign the surrender of the German troops in Paris. De Gaulle reached the city the same day and spoke at the Hôtel de Ville.",
+    "text": "At 3:30 p.m. on 25 August Gen Dietrich von Choltitz, commander of the German garrison and military governor of Paris, surrendered at the Hôtel Meurice. He was then taken to the Police Prefecture, where he signed the official surrender, and to the Gare Montparnasse, where Leclerc had his command post, to sign the surrender of the German troops in Paris. De Gaulle reached the city the same day and spoke at the Hôtel de Ville.",
     "cite": [
       {
         "source": "wikipedia",
@@ -53,11 +53,6 @@
         "source": "wikipedia",
         "locator": "Liberation of Paris (revision 1375254748) § German surrender (25 August)",
         "quote": "where he signed the official surrender, and then to the Gare Montparnasse"
-      },
-      {
-        "source": "wikipedia",
-        "locator": "Liberation of Paris (revision 1375254748) § German surrender (25 August)",
-        "quote": "must not fall into the enemy's hand except lying in complete debris"
       },
       {
         "source": "wikipedia",
