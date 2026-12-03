@@ -133,6 +133,8 @@ button.link:hover { background: var(--accent-soft); color: var(--accent-strong);
 .map-loading { display: flex; align-items: center; justify-content: center; gap: var(--space-3); background: var(--surface-2); color: var(--muted); font-size: var(--text-sm); }
 .map-loading-spinner { width: 1.1rem; height: 1.1rem; border-radius: 50%; border: 2px solid var(--line); border-top-color: var(--muted); animation: map-spin 1s linear infinite; }
 @keyframes map-spin { to { transform: rotate(360deg); } }
+.data-loading { position: absolute; z-index: 5; top: var(--space-3); left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: var(--space-3); padding: var(--space-2) var(--space-4); border-radius: var(--radius-pill); background: var(--surface); color: var(--muted); border: 1px solid var(--line); font-size: var(--text-sm); box-shadow: 0 1px 4px rgb(0 0 0 / .2); }
+.data-loading[hidden] { display: none; }
 .error { padding: var(--space-2) var(--space-4); background: var(--danger-bg); color: var(--danger-fg); }
 
 .panel { position: absolute; top: var(--space-3); left: var(--space-3); bottom: var(--space-3); width: min(390px, calc(100% - 1.5rem)); overflow-y: auto;
