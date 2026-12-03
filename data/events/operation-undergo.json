@@ -1,0 +1,250 @@
+{
+  "id": "operation-undergo",
+  "name": "Operation Undergo (Calais and Cap Gris Nez)",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "parent": "operation-overlord",
+  "wikidata": "Q7097674",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Undergo",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "New record for issue #119, from English Wikipedia 'Operation Undergo' revision 1370700548 (fetched in this session; the previous session had been rate-limited on it). All cites are to that tertiary source; the official histories it leans on (Stacey; Monahan 1947) could not be fetched (history.army.mil HTTP 403; ibiblio.org, canada.ca, forces.gc.ca unreachable) and should be used to upgrade these cites. DATES: the infobox and Wikidata Q7097674 P580/P582 give 22 September - 1 October 1944, which is kept for the event. The article body dates the main assault on Calais to 25-30 September (attack opened 25 September; truce 29 September; surrender 30 September) and the Cap Gris Nez attack to 29 September, with an earlier failed Cap Gris Nez attempt on 16-17 September; the summary uses those body dates. The article gives no reason for the 22 September start or 1 October end, so the field is a record of the infobox/Wikidata range, not an independent finding. FIGURES: Canadian casualties 260 killed or wounded and 9,128 German prisoners (including 1,600 from Cap Gris Nez) are infobox figures with no source attached in the infobox; the garrison figure of 7,500 is the article's account of the commander's own statement. German shelling of Dover killed 5 service personnel and 16 civilians, from the article body (the infobox cites the Dover War Memorial Project, not fetched). No disagreement within the article was found. GEOMETRY: Wikidata has no coordinate; the point is the article infobox coordinate (50°57'22.12\"N 1°50'28.90\"E), a representative point for Calais; the Cap Gris Nez batteries lie to the west and no shape is drawn. No modern places added: OpenStreetMap was refused or unreachable from this environment and the skill requires OSM coordinates (Batterie Todt, Fort Nieulay and the Sangatte/Noires Mottes sites are candidates for a follow-up). No image added: none could be viewed."
+  },
+  "time": {
+    "start": "1944-09-22",
+    "end": "1944-10-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § infobox (revision 1370700548)",
+        "quote": "22 September – 1 October 1944"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q7097674 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.841361,
+      50.956144
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § infobox coordinates (50°57′22.12″N 1°50′28.90″E) (revision 1370700548)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Canadian assault on the fortified Channel port of Calais and on the heavy coastal batteries around Cap Gris Nez, late September 1944, by the 3rd Canadian Infantry Division of the First Canadian Army. It repeated the method used at Boulogne in Operation Wellhit: seal the town, bombard from land, sea and air, then attack with infantry supported by armour and flamethrowing tanks. The Allies wanted the batteries silenced because they threatened Boulogne-bound shipping and could bombard Dover. The 7th and 8th Canadian Infantry Brigades attacked from the south-west on 25 September; Cap Blanc Nez fell quickly and the Noires Mottes position near Sangatte surrendered at first light on 26 September. A truce on 29 September allowed 20,000 civilians to be evacuated. When it expired on 30 September the garrison, under Oberstleutnant Ludwig Schroeder, had been ordered to stop resisting and surrendered. Meanwhile the 9th Canadian Infantry Brigade took the Cap Gris Nez batteries on 29 September; this ended four years of cross-Channel artillery exchanges, and Dover had been shelled for the last time between 23 and 26 September, killing five service personnel and 16 civilians. The damage to the port was severe and its facilities were not available until November.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § lead (revision 1370700548)",
+        "quote": "an attack by the 3rd Canadian Infantry Division on the German garrison and fortifications of the French port of Calais"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § lead (revision 1370700548)",
+        "quote": "The assault on Calais used the tactics of Operation Wellhit at Boulogne"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § Prelude (revision 1370700548)",
+        "quote": "which could threaten Boulogne-bound shipping and bombard Dover and inland targets"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § Battle, Calais (revision 1370700548)",
+        "quote": "opened their attack on Calais and its western coastal defences at 10:15 a.m., on 25 September"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § Battle, Calais (revision 1370700548)",
+        "quote": "The capture of Cap Blanc Nez proved to be unexpectedly easy"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § Battle, Calais (revision 1370700548)",
+        "quote": "the Noires Mottes garrison surrendered at first light on the following morning, 26 September"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § Battle, Calais (revision 1370700548)",
+        "quote": "a truce was agreed on 29 September to allow the safe evacuation of 20,000 civilians"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § Battle, Calais (revision 1370700548)",
+        "quote": "Schroeder had ordered the garrison to cease resistance"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § Battle, Cap Gris Nez (revision 1370700548)",
+        "quote": "On 29 September, artillery opened fire at 6:35 a.m."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § Aftermath (revision 1370700548)",
+        "quote": "The capture of the German guns on Cap Gris Nez ended four years of artillery exchanges"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § Aftermath (revision 1370700548)",
+        "quote": "Five military personnel and 16 civilians were killed by shelling in Dover from 23 to 26 September"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Undergo § Aftermath (revision 1370700548)",
+        "quote": "the facilities were not available until November"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Allied (Canadian and British) casualties, killed or wounded (infobox, no source attached)",
+      "value": "260",
+      "low": 260,
+      "high": 260,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Undergo § infobox (revision 1370700548)",
+          "quote": "260 killed or wounded"
+        }
+      ]
+    },
+    {
+      "label": "German garrison of Calais (per the commander, Oberstleutnant Schroeder; only 2,500 fit as infantry)",
+      "value": "7,500",
+      "low": 7500,
+      "high": 7500,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Undergo § Background, Allied break-out (revision 1370700548)",
+          "quote": "consisting of 7,500 sailors, airmen and soldiers, of whom only 2,500 were fit for use as infantry"
+        }
+      ]
+    },
+    {
+      "label": "German troops captured (infobox; includes 1,600 from Cap Gris Nez)",
+      "value": "9,128",
+      "low": 9128,
+      "high": 9128,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Undergo § infobox (revision 1370700548)",
+          "quote": "9,128 captured"
+        }
+      ]
+    },
+    {
+      "label": "Civilians evacuated from Calais under the truce of 29 September",
+      "value": "20,000",
+      "low": 20000,
+      "high": 20000,
+      "side": "French civilians",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Undergo § Battle, Calais (revision 1370700548)",
+          "quote": "safe evacuation of 20,000 civilians"
+        }
+      ]
+    },
+    {
+      "label": "Killed in Dover by German shelling, 23-26 September 1944 (5 service personnel, 16 civilians)",
+      "value": "21",
+      "low": 21,
+      "high": 21,
+      "side": "British",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Undergo § Aftermath (revision 1370700548)",
+          "quote": "Five military personnel and 16 civilians were killed by shelling in Dover from 23 to 26 September"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "3rd Canadian Infantry Division (First Canadian Army)",
+      "side": "allied",
+      "role": "Assaulted Calais and Cap Gris Nez",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Undergo § lead (revision 1370700548)",
+          "quote": "an attack by the 3rd Canadian Infantry Division"
+        }
+      ]
+    },
+    {
+      "name": "7th and 8th Canadian Infantry Brigades",
+      "side": "allied",
+      "role": "Main attack on Calais from the south-west and west",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Undergo § lead (revision 1370700548)",
+          "quote": "The 7th and 8th Canadian Infantry Brigades started the main attack from south-west of Calais"
+        }
+      ]
+    },
+    {
+      "name": "9th Canadian Infantry Brigade",
+      "side": "allied",
+      "role": "Took the Cap Gris Nez heavy batteries on 29 September",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Undergo § lead (revision 1370700548)",
+          "quote": "The 9th Brigade took the heavy batteries on Cap Gris Nez at the same time"
+        }
+      ]
+    },
+    {
+      "name": "79th Armoured Division (specialised armour)",
+      "side": "allied",
+      "role": "Flail tanks, Crocodiles and AVREs",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Undergo § Battle, Cap Gris Nez (revision 1370700548)",
+          "quote": "flail tanks, Churchill Crocodiles and Armoured Vehicle Royal Engineers (AVRE) from the 79th Armoured Division"
+        }
+      ]
+    },
+    {
+      "name": "Calais garrison (Oberstleutnant Ludwig Schroeder)",
+      "side": "axis",
+      "role": "Defended the fortress; surrendered 30 September",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Undergo § Background, Allied break-out (revision 1370700548)",
+          "quote": "the fortress commander, Oberstleutnant Ludwig Schroeder"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Undergo § Battle, Calais (revision 1370700548)",
+          "quote": "Schroeder had ordered the garrison to cease resistance"
+        }
+      ]
+    }
+  ]
+}

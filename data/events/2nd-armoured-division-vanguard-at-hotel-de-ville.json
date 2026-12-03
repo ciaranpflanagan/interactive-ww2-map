@@ -2,6 +2,7 @@
   "id": "2nd-armoured-division-vanguard-at-hotel-de-ville",
   "name": "2nd Armoured Division vanguard reaches the Hôtel de Ville",
   "kind": "action",
+  "theatre": "western-europe",
   "parent": "liberation-of-paris",
   "zoom": {
     "min": 12

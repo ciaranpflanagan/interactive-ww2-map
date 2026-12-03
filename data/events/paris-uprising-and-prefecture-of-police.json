@@ -2,6 +2,7 @@
   "id": "paris-uprising-and-prefecture-of-police",
   "name": "FFI uprising and the Préfecture de Police",
   "kind": "action",
+  "theatre": "western-europe",
   "parent": "liberation-of-paris",
   "zoom": {
     "min": 12
