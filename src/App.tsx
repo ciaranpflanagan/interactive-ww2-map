@@ -232,8 +232,8 @@ export default function App() {
         </div>
       </header>
       {error && <div className="error" role="alert">Could not load data: {error}</div>}
-      <DataLoading theatres={pending} />
       <main className="stage">
+        <DataLoading theatres={pending} />
         <Suspense fallback={<MapLoading />}>
           <MapView initialView={initial} home={home} onViewChange={onViewChange} theme={theme} basemap={basemap} events={mapEvents} day={day} selectedId={selectedId} onSelect={setSelectedId} />
         </Suspense>
