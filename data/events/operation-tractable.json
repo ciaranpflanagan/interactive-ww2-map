@@ -2,6 +2,7 @@
   "id": "operation-tractable",
   "name": "Operation Tractable",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q683912",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Tractable",

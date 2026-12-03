@@ -2,6 +2,7 @@
   "id": "invasion-of-normandy",
   "name": "Invasion of Normandy",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q16471",
   "wikipedia": "https://en.wikipedia.org/wiki/Invasion_of_Normandy",

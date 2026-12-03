@@ -7,7 +7,7 @@ export const SOURCES_DIR = join(ROOT, 'data/sources');
 
 export interface Cite { source: string; locator?: string; quote?: string }
 export interface EventRecord {
-  id: string; name: string; kind: string; parent?: string; wikidata?: string; wikipedia?: string;
+  id: string; name: string; kind: string; theatre?: string; parent?: string; wikidata?: string; wikipedia?: string;
   zoom: { min: number; max?: number };
   review: { status: 'unreviewed' | 'agent-checked' | 'approved'; by?: string; date?: string; notes?: string };
   time: { start: string; end?: string; precision: string; cite: Cite[] };

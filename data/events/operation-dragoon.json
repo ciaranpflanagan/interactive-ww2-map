@@ -2,6 +2,7 @@
   "id": "operation-dragoon",
   "name": "Operation Dragoon",
   "kind": "operation",
+  "theatre": "western-europe",
   "wikidata": "Q221111",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Dragoon",
   "zoom": {

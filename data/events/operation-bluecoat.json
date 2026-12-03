@@ -2,6 +2,7 @@
   "id": "operation-bluecoat",
   "name": "Operation Bluecoat",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q714293",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Bluecoat",

@@ -2,6 +2,7 @@
   "id": "attack-on-panzer-group-west-s-headquarters-at-la-caine",
   "name": "Attack on Panzer Group West's headquarters at La Caine",
   "kind": "other",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q717777",
   "wikipedia": "https://en.wikipedia.org/wiki/Raid_on_La_Caine",

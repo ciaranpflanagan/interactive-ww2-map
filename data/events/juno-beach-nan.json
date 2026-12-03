@@ -2,6 +2,7 @@
   "id": "juno-beach-nan",
   "name": "Nan sector, Juno Beach",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "juno-beach",
   "zoom": {
     "min": 12

@@ -2,6 +2,7 @@
   "id": "operation-cobra",
   "name": "Operation Cobra",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Cobra",
   "zoom": {

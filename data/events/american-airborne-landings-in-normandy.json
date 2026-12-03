@@ -2,6 +2,7 @@
   "id": "american-airborne-landings-in-normandy",
   "name": "American airborne landings in Normandy",
   "kind": "airborne",
+  "theatre": "western-europe",
   "parent": "d-day-landings",
   "wikipedia": "https://en.wikipedia.org/wiki/American_airborne_landings_in_Normandy",
   "zoom": {

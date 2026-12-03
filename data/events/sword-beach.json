@@ -2,6 +2,7 @@
   "id": "sword-beach",
   "name": "Sword Beach",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "d-day-landings",
   "wikidata": "Q1138519",
   "wikipedia": "https://en.wikipedia.org/wiki/Sword_Beach",

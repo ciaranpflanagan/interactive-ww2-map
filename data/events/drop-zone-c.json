@@ -2,6 +2,7 @@
   "id": "drop-zone-c",
   "name": "Drop Zone C (101st Airborne, 506th PIR)",
   "kind": "airborne",
+  "theatre": "western-europe",
   "parent": "mission-albany",
   "zoom": {
     "min": 11

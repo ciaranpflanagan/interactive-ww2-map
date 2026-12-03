@@ -3,7 +3,7 @@ export interface Cite { source: string; locator?: string; quote?: string }
 export interface Fact { label: string; value: string; low?: number; high?: number; side?: string; disputed?: boolean; cite: Cite[] }
 export type ReviewStatus = 'unreviewed' | 'agent-checked' | 'approved';
 export interface WW2Event {
-  id: string; name: string; kind: string; parent?: string; wikidata?: string; wikipedia?: string;
+  id: string; name: string; kind: string; theatre?: string; parent?: string; wikidata?: string; wikipedia?: string;
   zoom: { min: number; max?: number };
   review: { status: ReviewStatus; by?: string; date?: string; notes?: string };
   time: { start: string; end?: string; precision: string; cite: Cite[] };

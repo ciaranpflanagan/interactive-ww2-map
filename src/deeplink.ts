@@ -1,10 +1,12 @@
 import { BASEMAPS, type Basemap } from './basemap';
 import { SIDES, STATUSES, type Side } from './filters';
 import type { ReviewStatus } from './types';
+import { isTheatreChoice, type TheatreChoice } from './theatres';
 
 /** App state that lives in the URL query string. Every field is optional; invalid values are dropped. */
 export interface LinkState {
   event?: string;
+  theatre?: TheatreChoice;
   date?: string; // YYYY-MM-DD
   z?: number;
   lat?: number;
@@ -33,6 +35,8 @@ export function parseLink(search: string): LinkState {
   const out: LinkState = {};
   const event = q.get('event');
   if (event && /^[a-z0-9][a-z0-9-]*$/i.test(event) && event.length <= 200) out.event = event;
+  const theatre = q.get('theatre');
+  if (theatre && isTheatreChoice(theatre)) out.theatre = theatre;
   const date = q.get('date');
   if (date && isValidDate(date)) out.date = date;
   const z = num(q.get('z'), 0, 22), lat = num(q.get('lat'), -90, 90), lon = num(q.get('lon'), -180, 180);
@@ -56,6 +60,7 @@ const round = (n: number, p: number) => String(Number(n.toFixed(p)));
 export function buildSearch(s: LinkState): string {
   const q = new URLSearchParams();
   if (s.event) q.set('event', s.event);
+  if (s.theatre) q.set('theatre', s.theatre);
   if (s.date) q.set('date', s.date);
   if (s.z !== undefined) q.set('z', round(s.z, 2));
   if (s.lat !== undefined && s.lon !== undefined) { q.set('lat', round(s.lat, 4)); q.set('lon', round(s.lon, 4)); }

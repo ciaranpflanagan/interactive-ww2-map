@@ -2,6 +2,7 @@
   "id": "battle-of-douvres-radar-station",
   "name": "Battle of Douvres Radar Station",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "normandy-landings",
   "wikidata": "Q20203039",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Douvres_Radar_Station",

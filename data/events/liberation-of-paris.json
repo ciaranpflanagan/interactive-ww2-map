@@ -2,6 +2,7 @@
   "id": "liberation-of-paris",
   "name": "Liberation of Paris",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q696835",
   "wikipedia": "https://en.wikipedia.org/wiki/Liberation_of_Paris",

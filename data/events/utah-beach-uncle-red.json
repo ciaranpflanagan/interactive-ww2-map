@@ -2,6 +2,7 @@
   "id": "utah-beach-uncle-red",
   "name": "Uncle Red (Utah Beach)",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "utah-beach",
   "zoom": {
     "min": 12

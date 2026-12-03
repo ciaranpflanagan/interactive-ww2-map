@@ -2,6 +2,7 @@
   "id": "gold-beach",
   "name": "Gold Beach",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "d-day-landings",
   "wikidata": "Q745883",
   "wikipedia": "https://en.wikipedia.org/wiki/Gold_Beach",

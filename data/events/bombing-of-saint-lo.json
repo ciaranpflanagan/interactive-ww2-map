@@ -2,6 +2,7 @@
   "id": "bombing-of-saint-lo",
   "name": "Allied bombing of Saint-Lô",
   "kind": "air",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "zoom": {
     "min": 10

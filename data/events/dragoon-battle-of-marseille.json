@@ -2,6 +2,7 @@
   "id": "dragoon-battle-of-marseille",
   "name": "Battle of Marseille (1944)",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-dragoon",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Marseille",
   "zoom": {

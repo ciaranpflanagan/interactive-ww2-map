@@ -2,6 +2,7 @@
   "id": "dragoon-camel-beach",
   "name": "Camel Beach (Operation Dragoon)",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "operation-dragoon",
   "zoom": {
     "min": 8

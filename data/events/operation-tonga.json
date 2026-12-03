@@ -2,6 +2,7 @@
   "id": "operation-tonga",
   "name": "Operation Tonga",
   "kind": "airborne",
+  "theatre": "western-europe",
   "parent": "d-day-landings",
   "wikidata": "Q1756029",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Tonga",

@@ -2,6 +2,7 @@
   "id": "operation-epsom",
   "name": "Operation Epsom",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "battle-for-caen",
   "wikidata": "Q2348027",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Epsom",

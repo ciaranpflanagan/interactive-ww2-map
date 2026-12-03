@@ -2,6 +2,7 @@
   "id": "operation-coup-de-main",
   "name": "Operation Coup de Main (Caen Canal and Orne bridges)",
   "kind": "airborne",
+  "theatre": "western-europe",
   "parent": "operation-tonga",
   "wikidata": "Q3817010",
   "wikipedia": "https://en.wikipedia.org/wiki/Capture_of_the_Caen_Canal_and_Orne_River_bridges",

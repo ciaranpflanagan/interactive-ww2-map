@@ -2,6 +2,7 @@
   "id": "battle-for-caen",
   "name": "Battle for Caen",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q696823",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_for_Caen",

@@ -2,6 +2,7 @@
   "id": "normandy-american-cemetery",
   "name": "Normandy American Cemetery and Memorial",
   "kind": "other",
+  "theatre": "western-europe",
   "parent": "omaha-beach",
   "wikidata": "Q2134416",
   "wikipedia": "https://en.wikipedia.org/wiki/Normandy_American_Cemetery_and_Memorial",

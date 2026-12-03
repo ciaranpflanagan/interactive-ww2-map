@@ -2,6 +2,7 @@
   "id": "drop-zone-o",
   "name": "Drop Zone O (82nd Airborne, 505th PIR)",
   "kind": "airborne",
+  "theatre": "western-europe",
   "parent": "mission-boston",
   "zoom": {
     "min": 11

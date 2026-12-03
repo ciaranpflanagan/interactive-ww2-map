@@ -2,6 +2,7 @@
   "id": "operation-windsor",
   "name": "Operation Windsor",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "battle-for-caen",
   "wikidata": "Q3354892",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Windsor",

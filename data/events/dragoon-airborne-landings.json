@@ -2,6 +2,7 @@
   "id": "dragoon-airborne-landings",
   "name": "Airborne landings in southern France (1st Airborne Task Force)",
   "kind": "airborne",
+  "theatre": "western-europe",
   "parent": "operation-dragoon",
   "zoom": {
     "min": 8

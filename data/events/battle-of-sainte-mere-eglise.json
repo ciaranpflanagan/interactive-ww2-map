@@ -2,6 +2,7 @@
   "id": "battle-of-sainte-mere-eglise",
   "name": "Capture of Sainte-Mère-Église",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "mission-boston",
   "zoom": {
     "min": 11

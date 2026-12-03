@@ -2,6 +2,7 @@
   "id": "operation-perch",
   "name": "Operation Perch",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "battle-for-caen",
   "wikidata": "Q2643015",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Perch",

@@ -2,6 +2,7 @@
   "id": "battle-for-brest",
   "name": "Battle for Brest",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q714223",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_for_Brest",

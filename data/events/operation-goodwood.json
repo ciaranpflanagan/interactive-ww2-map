@@ -2,6 +2,7 @@
   "id": "operation-goodwood",
   "name": "Operation Goodwood",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "battle-for-caen",
   "wikidata": "Q2427503",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Goodwood",

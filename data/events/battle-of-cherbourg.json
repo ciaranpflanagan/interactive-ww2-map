@@ -2,6 +2,7 @@
   "id": "battle-of-cherbourg",
   "name": "Battle of Cherbourg",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q516202",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cherbourg",

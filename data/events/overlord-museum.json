@@ -2,6 +2,7 @@
   "id": "overlord-museum",
   "name": "Overlord Museum",
   "kind": "other",
+  "theatre": "western-europe",
   "parent": "omaha-beach",
   "wikidata": "Q106833385",
   "wikipedia": "https://en.wikipedia.org/wiki/Overlord_Museum",

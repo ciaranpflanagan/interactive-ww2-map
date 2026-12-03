@@ -2,6 +2,7 @@
   "id": "battle-of-bloody-gulch",
   "name": "Battle of Bloody Gulch",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "battle-of-carentan",
   "wikidata": "Q4870503",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bloody_Gulch",

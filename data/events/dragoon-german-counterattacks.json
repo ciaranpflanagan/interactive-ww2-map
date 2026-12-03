@@ -2,6 +2,7 @@
   "id": "dragoon-german-counterattacks",
   "name": "German counter-attacks at Les Arcs and Saint-Raphaël",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-dragoon",
   "zoom": {
     "min": 8

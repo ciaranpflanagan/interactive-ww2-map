@@ -2,6 +2,7 @@
   "id": "operation-jupiter",
   "name": "Operation Jupiter",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "battle-for-caen",
   "wikidata": "Q2998523",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Jupiter_(1944)",

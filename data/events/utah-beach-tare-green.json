@@ -2,6 +2,7 @@
   "id": "utah-beach-tare-green",
   "name": "Tare Green (Utah Beach)",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "utah-beach",
   "zoom": {
     "min": 12

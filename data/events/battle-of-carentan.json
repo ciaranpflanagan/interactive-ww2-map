@@ -2,6 +2,7 @@
   "id": "battle-of-carentan",
   "name": "Battle of Carentan",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q576774",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Carentan",

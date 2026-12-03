@@ -2,6 +2,7 @@
   "id": "dragoon-hyeres-islands",
   "name": "Hyères Islands (Operation Sitka)",
   "kind": "action",
+  "theatre": "western-europe",
   "parent": "operation-dragoon",
   "zoom": {
     "min": 8

@@ -2,6 +2,7 @@
   "id": "mission-albany",
   "name": "Mission Albany (101st Airborne parachute drop)",
   "kind": "airborne",
+  "theatre": "western-europe",
   "parent": "american-airborne-landings-in-normandy",
   "wikipedia": "https://en.wikipedia.org/wiki/Mission_Albany",
   "zoom": {

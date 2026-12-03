@@ -2,6 +2,7 @@
   "id": "normandy-landings",
   "name": "Normandy landings",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "invasion-of-normandy",
   "wikidata": "Q16470",
   "wikipedia": "https://en.wikipedia.org/wiki/Normandy_landings",

@@ -2,6 +2,7 @@
   "id": "brecourt-manor-assault",
   "name": "Brécourt Manor Assault",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "mission-albany",
   "wikidata": "Q28703",
   "wikipedia": "https://en.wikipedia.org/wiki/Br%C3%A9court_Manor_assault",

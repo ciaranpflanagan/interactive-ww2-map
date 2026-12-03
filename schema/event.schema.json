@@ -10,6 +10,7 @@
     "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Slug; must equal the file name." },
     "name": { "type": "string", "minLength": 1 },
     "kind": { "enum": ["campaign", "operation", "battle", "landing", "airborne", "naval", "air", "action", "atrocity", "other"] },
+    "theatre": { "enum": ["western-europe", "eastern-front", "mediterranean-north-africa", "pacific", "atlantic", "other"], "description": "Theatre of war, used only to scope the map view and its filter. A classification, not a historical claim, so it carries no cite." },
     "parent": { "type": "string", "description": "id of the containing event (e.g. omaha-beach -> normandy-landings)." },
     "wikidata": { "type": "string", "pattern": "^Q[0-9]+$" },
     "wikipedia": { "type": "string", "format": "uri" },

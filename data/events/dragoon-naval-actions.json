@@ -2,6 +2,7 @@
   "id": "dragoon-naval-actions",
   "name": "Naval actions off Port-Cros and La Ciotat",
   "kind": "naval",
+  "theatre": "western-europe",
   "parent": "operation-dragoon",
   "zoom": {
     "min": 8

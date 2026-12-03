@@ -2,6 +2,7 @@
   "id": "operation-charnwood",
   "name": "Operation Charnwood",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "battle-for-caen",
   "wikidata": "Q579936",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Charnwood",
