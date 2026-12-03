@@ -1,0 +1,87 @@
+{
+  "id": "dragoon-camel-beach",
+  "name": "Camel Beach (Operation Dragoon)",
+  "kind": "landing",
+  "parent": "operation-dragoon",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #110. Network: this session could reach en.wikipedia.org and commons.wikimedia.org (with HTTP 429 back-offs); history.army.mil returned 403 and www.ibiblio.org, www.openstreetmap.org and archive.org were not reachable. No official history or named historian was read directly, so every historical cite is to English Wikipedia at a pinned revision; each locator names the section, and the page numbers of the works the article cites (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Tucker-Jones 2010, Warren 1955) are recorded in the notes only where the article attaches them to the claim. Those claims should be upgraded to the books or the US Army 'Riviera to the Rhine' volume once they can be read. The `theatre` field (#102) had not merged when this was drafted, so it is not set. Geometry: one `representative` point, the Wikipedia page coordinate of Saint-Raphaël, Var, the town the article names for this beach; it is the commune centre, not the beach, and no polygon is drawn because no readable source gives the extent of the beach or its sectors. Time: 08:00 is the article's time for the landing craft heading ashore across the whole landing; no source read gives a separate time for this beach."
+  },
+  "time": {
+    "start": "1944-08-15T08:00",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "Naval gunfire ceased as the landing craft headed ashore at 08:00."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "The landing started on the morning of 15 August."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7684,
+      43.4252
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Saint-Raphaël, Var (revision 1381909560) § page coordinates (MediaWiki API prop=coordinates; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "Saint-Raphaël"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The right-hand (eastern) landing beach of Operation Dragoon, at Saint-Raphaël, where the US 36th Infantry Division landed on 15 August 1944. It saw the most serious fighting of the three beaches: it was defended by emplaced coastal guns and flak batteries. At the Camel Red sector the landing failed; 90 B-24 bombers were called in against a strongpoint there, but landing ships still could not get close, so the landing was made only at Camel Blue and Camel Green, where it succeeded.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "36th Infantry Division landed on the right at Camel Beach"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "The most serious fighting was on Camel Beach near the town of Saint-Raphaël."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "A bombing run of 90 Allied B-24 bombers was called in against a German strongpoint there."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "They decided to avoid Camel Red and land only at the sectors of Camel Blue and Camel Green"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "US 36th Infantry Division",
+      "side": "allied",
+      "role": "Seaborne assault on the right flank",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+          "quote": "36th Infantry Division landed on the right at Camel Beach"
+        }
+      ]
+    }
+  ]
+}

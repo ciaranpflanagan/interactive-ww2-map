@@ -1,0 +1,82 @@
+{
+  "id": "dragoon-alpha-beach",
+  "name": "Alpha Beach (Operation Dragoon)",
+  "kind": "landing",
+  "parent": "operation-dragoon",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #110. Network: this session could reach en.wikipedia.org and commons.wikimedia.org (with HTTP 429 back-offs); history.army.mil returned 403 and www.ibiblio.org, www.openstreetmap.org and archive.org were not reachable. No official history or named historian was read directly, so every historical cite is to English Wikipedia at a pinned revision; each locator names the section, and the page numbers of the works the article cites (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Tucker-Jones 2010, Warren 1955) are recorded in the notes only where the article attaches them to the claim. Those claims should be upgraded to the books or the US Army 'Riviera to the Rhine' volume once they can be read. The `theatre` field (#102) had not merged when this was drafted, so it is not set. Geometry: one `representative` point, the Wikipedia page coordinate of Cavalaire-sur-Mer, the town the article names for this beach; it is the commune centre, not the beach, and no polygon is drawn because no readable source gives the extent of the beach or its sectors. Time: 08:00 is the article's time for the landing craft heading ashore across the whole landing; no source read gives a separate time for this beach."
+  },
+  "time": {
+    "start": "1944-08-15T08:00",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "Naval gunfire ceased as the landing craft headed ashore at 08:00."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "The landing started on the morning of 15 August."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5297,
+      43.1719
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Cavalaire-sur-Mer (revision 1381813877) § page coordinates (MediaWiki API prop=coordinates; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "Cavalaire-sur-Mer"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The left-hand (western) landing beach of Operation Dragoon, at Cavalaire-sur-Mer. The US 3rd Infantry Division landed here on 15 August 1944. German resistance on Alpha and neighbouring Delta was low: the eastern-volunteer (Osttruppen) defenders surrendered quickly and mines were the main danger to the Allies. The division secured a beachhead and linked up with the paratroopers inland.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "3rd Infantry Division landed on the left at Alpha Beach (Cavalaire-sur-Mer)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "On Delta and Alpha beaches, German resistance was low."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "The Osttruppen surrendered quickly, and the biggest threats to the Allies were the mines."
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "US 3rd Infantry Division",
+      "side": "allied",
+      "role": "Seaborne assault on the left flank",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+          "quote": "3rd Infantry Division landed on the left at Alpha Beach"
+        }
+      ]
+    }
+  ]
+}
