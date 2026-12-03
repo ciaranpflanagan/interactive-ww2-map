@@ -1,0 +1,307 @@
+{
+  "id": "operation-astonia",
+  "name": "Operation Astonia (Le Havre)",
+  "kind": "operation",
+  "wikidata": "Q3054171",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Astonia",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record for issue #116, from English Wikipedia 'Operation Astonia' revision 1380376901 (fetched in this session). All cites are to that tertiary source; the official histories it leans on (Ellis, Victory in the West vol. II; Stacey, The Victory Campaign) were not fetched, and the article reports their figures second-hand ('In the British official history, Lionel Ellis recorded...'); they should be used to upgrade these cites. DATES: 10-12 September 1944 per the article lead and Wikidata P580/P582. FIGURES: Allied casualties are a range, 388 (Stacey, I Corps) to under 500 (Ellis), and the infobox says 388-500; French civilian deaths differ by source and by what they count (a municipal assessment of 1,536 dead plus 517 missing against the lead's 'over 2,000'); both are disputed. The German death figure of 600 is the infobox's alone and the infobox gives no source for it. GEOMETRY: Wikidata Q3054171 has no coordinate; the point is the article infobox coordinate (49°29'N 0°06'E, about the town), a representative point. IMAGE: upload.wikimedia.org returned HTTP 429, so the photograph could not be viewed; the alt text restates the Commons description. No map of the German perimeter was read, so no shape is drawn. IMAGE: the Commons description dates the photograph to 13 September, the day after the surrender; the caption therefore says only where and when it was taken. No modern places added: OpenStreetMap could not be fetched from this environment."
+  },
+  "time": {
+    "start": "1944-09-10",
+    "end": "1944-09-12",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § lead (revision 1380376901)",
+        "quote": "Fought from 10 to 12 September 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § Assault § 11–12 September (revision 1380376901)",
+        "quote": "forcing the German garrison commander's official surrender at 11:45, 12 September"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q3054171 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      0.1,
+      49.4833
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § infobox coordinates (49°29′N 0°06′E) (revision 1380376901)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The British-led attack on Le Havre, the most important of the Channel ports, which Hitler had declared a fortress to be held to the last man. The Allied aim was to take the harbour facilities intact so supplies could reach the armies on the continent. From 26 August Royal Navy ships and RAF aircraft blockaded and bombarded the city; heavy bombing came ninety minutes before the ground attack began on 10 September. British I Corps attacked with the 49th (West Riding) and 51st (Highland) Infantry Divisions, supported by specialised armour of the 79th Armoured Division, including Canadian armoured carriers. Gaps were cleared through minefields and the anti-tank ditch on the first day, the outer strongpoints surrendered on the second, and the town centre was cleared on the third. The garrison commander, Colonel Hermann-Eberhard Wildermuth, surrendered at 11:45 on 12 September. The port was badly damaged and was re-opened on 9 October; the bombardment killed over 2,000 French civilians by the lead's count.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § lead (revision 1380376901)",
+        "quote": "Allied attack on the German-held Channel port of Le Havre"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § lead (revision 1380376901)",
+        "quote": "declared a Festung (fortress) by Hitler, to be held to the last man"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § lead (revision 1380376901)",
+        "quote": "the Allied objective was to secure the harbour facilities intact"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § lead (revision 1380376901)",
+        "quote": "From 26 August, Royal Navy ships and Royal Air Force aircraft carried out a blockade"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § Assault § 10 September (revision 1380376901)",
+        "quote": "with naval bombardment vessels engaging the coastal batteries"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § Assault § 10 September (revision 1380376901)",
+        "quote": "ninety minutes before zero hour"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § Assault § 10 September (revision 1380376901)",
+        "quote": "The 49th (West Riding) Infantry Division penetrated the north-eastern section of the Le Havre perimeter first, followed by the 51st (Highland) Infantry Division"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § Assault § 10 September (revision 1380376901)",
+        "quote": "gaps cleared through the minefield and anti-tank ditches breached"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § Assault § 11–12 September (revision 1380376901)",
+        "quote": "the last outer defence strongpoints surrendered at 14:00 hours"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § Assault § 11–12 September (revision 1380376901)",
+        "quote": "the town centre was cleared by the infantry of both divisions"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § Prelude § German defences (revision 1380376901)",
+        "quote": "Colonel Hermann-Eberhard Wildermuth took command of the fortress"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § lead (revision 1380376901)",
+        "quote": "the port was badly damaged but it was re-opened on 9 October"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Astonia § lead (revision 1380376901)",
+        "quote": "killed over 2,000 civilians"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "German garrison (total personnel; Wildermuth put the effective strength at about 8,000)",
+      "value": "more than 11,000",
+      "low": 11000,
+      "high": 11000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § Prelude § German defences (revision 1380376901)",
+          "quote": "put the effective strength of the garrison at around 8,000 men, from a total of more than 11,000 personnel"
+        }
+      ]
+    },
+    {
+      "label": "German troops captured (Ellis: 11,300; Stacey: 11,302)",
+      "value": "11,300–11,302",
+      "low": 11300,
+      "high": 11302,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § Assault § 11–12 September (revision 1380376901)",
+          "quote": "11,300 German troops were captured"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § Aftermath § Casualties (revision 1380376901)",
+          "quote": "gave 11,302 prisoners and 388 casualties in I Corps"
+        }
+      ]
+    },
+    {
+      "label": "German killed (infobox figure; the infobox gives no source)",
+      "value": "600",
+      "low": 600,
+      "high": 600,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § infobox (revision 1380376901)",
+          "quote": "600 killed"
+        }
+      ]
+    },
+    {
+      "label": "Allied casualties (Stacey: 388 in I Corps; Ellis: fewer than 500; infobox 388–500)",
+      "value": "388–500",
+      "low": 388,
+      "high": 500,
+      "side": "Allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § Aftermath § Casualties (revision 1380376901)",
+          "quote": "gave 11,302 prisoners and 388 casualties in I Corps"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § Aftermath § Casualties (revision 1380376901)",
+          "quote": "fewer than 500 Allied casualties"
+        }
+      ]
+    },
+    {
+      "label": "French civilians killed by the bombardment (1,536 dead plus 517 missing in the municipal assessment of February 1945, against “over 2,000” in the lead; counts differ in scope; the high value is the stated lower bound of “over 2,000”)",
+      "value": "1,536 to over 2,000",
+      "low": 1536,
+      "high": 2000,
+      "side": "French civilian",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § Aftermath § Casualties (revision 1380376901)",
+          "quote": "the municipality of Le Havre assessed casualties from the September bombings at 1,536 dead and 517 missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § lead (revision 1380376901)",
+          "quote": "killed over 2,000 civilians"
+        }
+      ]
+    },
+    {
+      "label": "French civilians remaining in the port (of a normal population of about 160,000)",
+      "value": "about 50,000",
+      "low": 50000,
+      "high": 50000,
+      "side": "French civilian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § Prelude § German defences (revision 1380376901)",
+          "quote": "About 50,000 French civilians remained in the port from the normal population of about 160,000 people"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "British I Corps",
+      "side": "allied",
+      "role": "Conducted the attack",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § Prelude § Allied plan (revision 1380376901)",
+          "quote": "In the I Corps plan, phase I had the 49th (West Riding) Infantry Division breaking through"
+        }
+      ]
+    },
+    {
+      "name": "49th (West Riding) and 51st (Highland) Infantry Divisions",
+      "side": "allied",
+      "role": "Assaulting divisions",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § Assault § 10 September (revision 1380376901)",
+          "quote": "The 49th (West Riding) Infantry Division penetrated the north-eastern section of the Le Havre perimeter first, followed by the 51st (Highland) Infantry Division"
+        }
+      ]
+    },
+    {
+      "name": "79th Armoured Division and 1st Canadian Armoured Carrier Regiment",
+      "side": "allied",
+      "role": "Specialised armour and Kangaroo infantry carriers",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § Assault § 10 September (revision 1380376901)",
+          "quote": "With the assistance of specialist units from the 79th Armoured Division and the 1st Canadian Armoured Carrier Regiment"
+        }
+      ]
+    },
+    {
+      "name": "Royal Navy and Royal Air Force",
+      "side": "allied",
+      "role": "Blockade, naval bombardment and bombing",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § lead (revision 1380376901)",
+          "quote": "From 26 August, Royal Navy ships and Royal Air Force aircraft carried out a blockade"
+        }
+      ]
+    },
+    {
+      "name": "Le Havre garrison (Col. Hermann-Eberhard Wildermuth)",
+      "side": "axis",
+      "role": "Held the fortress; surrendered 12 September",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § Prelude § German defences (revision 1380376901)",
+          "quote": "Colonel Hermann-Eberhard Wildermuth took command of the fortress"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Astonia § Assault § 11–12 September (revision 1380376901)",
+          "quote": "forcing the German garrison commander's official surrender at 11:45, 12 September"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/The_British_Army_in_North-west_Europe_1944-45_BU859.jpg",
+      "alt": "Photograph of Churchill bridgelayer tanks, Sherman flail tanks and infantry at Le Havre, as described on the file page.",
+      "caption": "Churchill bridgelayers, Sherman flail tanks and infantry at Le Havre, 13 September 1944.",
+      "credit": "Collins (Sgt), No 5 Army Film & Photographic Unit",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:The_British_Army_in_North-west_Europe_1944-45_BU859.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:The British Army in North-west Europe 1944-45 BU859.jpg, file description (revision 934314305)",
+          "quote": "Churchill bridgelayers, Sherman flail tanks and infantry during the assault on Le Havre, 13 September 1944"
+        }
+      ]
+    }
+  ]
+}

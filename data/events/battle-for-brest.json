@@ -10,13 +10,23 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Revised for issue #116 against English Wikipedia 'Battle for Brest' revision 1375115628 (fetched in this session). All cites are to that tertiary source because the official history it relies on (Blumenson, Breakout and Pursuit, on ibiblio.org) and history.army.mil could not be fetched from this environment (the proxy refused ibiblio.org); they should be used to upgrade these cites. DATES: start 7 August (arrival of US troops) is kept from Wikidata P580 and confirmed by the article body; the assault proper began 25 August. The article's infobox gives 20 September as the end (the date the last outpost, at Audierne, surrendered), while its body says Ramcke surrendered the city on 19 September; the end is kept at 19 September (city surrender), 20 September is recorded in the summary. FIGURES: the article gives the German garrison as 45,000 in its infobox and as 'some 40,000' twice in the body, so it is recorded as a disputed range. US casualties are 9,831 killed or wounded (infobox, attributed there to Blumenson p. 653) against 'of which 10,000 would become casualties' (body, attributed to Balkoski p. xiii); recorded as a range. The article's own tags ('more footnotes needed') apply. GEOMETRY: no map of the siege lines was read, so the Wikidata point is kept as a representative point (the article's infobox coordinate 48°23'27\"N 4°29'08\"W agrees to about 10 m). No modern places added: OpenStreetMap could not be fetched from this environment, and the skill requires OSM coordinates. Brittany breakout context and Boulogne/Calais are left to a follow-up issue. IMAGE: upload.wikimedia.org returned HTTP 429 for every request in this session, so the photograph could not be viewed; its alt text restates the Commons file description and a human or the checker should look at it. The credit is the 'Credit' field's wording ('United States Army'); the 'Artist' field reads 'Unknown author'."
   },
   "time": {
     "start": "1944-08-07",
     "end": "1944-09-19",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Prelude (revision 1375115628)",
+        "quote": "Brest was reached by American troops on 7 August 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Battle (revision 1375115628)",
+        "quote": "General Ramcke surrendered the city on 19 September 1944"
+      },
       {
         "source": "wikidata",
         "locator": "Q714223 P580 / P582"
@@ -38,12 +48,257 @@
     ]
   },
   "summary": {
-    "text": "1944 battle fought on the Western Front during World War II.",
+    "text": "The siege and assault of the fortified Atlantic port of Brest in Brittany by the US VIII Corps, August–September 1944. The Allies needed port capacity to supply their armies, and Brest, the westernmost major French port, was a prime objective. After the breakout from Normandy, VIII Corps was diverted into Brittany, and the German troops there fell back into fortified ports. Brest, held by a garrison under General der Fallschirmtruppe Hermann-Bernhard Ramcke with orders to fight to the last man, was reached by American troops on 7 August and surrounded; the assault began on 25 August. The 2nd, 8th and 29th Infantry Divisions fought house to house with armour and engineer support, and elements of the British 79th Armoured Division, including Churchill Crocodile flamethrower tanks, helped take Fort Montbarey. The old city was largely destroyed. Ramcke surrendered the city on 19 September after wrecking the port facilities, and the last German outpost, at Audierne, surrendered on 20 September. The port was not repaired in time to help the campaign, and the cost of the battle led the Allies to contain the remaining German-held ports rather than storm them, apart from those that could be taken on the march.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714223 description"
+        "source": "wikipedia",
+        "locator": "Battle for Brest § lead (revision 1375115628)",
+        "quote": "Battle for Brest was fought in August and September 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Background (revision 1375115628)",
+        "quote": "The capture of ports on the European Atlantic coast was a necessity"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Background (revision 1375115628)",
+        "quote": "the westernmost port in France"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Prelude (revision 1375115628)",
+        "quote": "The US VIII Corps was diverted into Brittany to capture Brest"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Prelude (revision 1375115628)",
+        "quote": "retreated to the fortified ports in the peninsula"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Prelude (revision 1375115628)",
+        "quote": "who had been ordered by Hitler to fight to the last man"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Prelude (revision 1375115628)",
+        "quote": "This began on 25 August 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Battle (revision 1375115628)",
+        "quote": "Brest was stormed by the U.S. VIII Corps, comprising the 2nd, 8th, and 29th Infantry Divisions"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Battle (revision 1375115628)",
+        "quote": "the troops moving from house to house"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Battle (revision 1375115628)",
+        "quote": "Flamethrowing Churchill Crocodile tanks along with US infantry took three days to overcome the fort"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Battle (revision 1375115628)",
+        "quote": "Eventually the old city of Brest was razed to the ground during the battle"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Battle (revision 1375115628)",
+        "quote": "General Ramcke surrendered the city on 19 September 1944 to the Americans after rendering the port facilities useless"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Battle (revision 1375115628)",
+        "quote": "The last German outpost surrendered at Audierne on 20 September"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Battle (revision 1375115628)",
+        "quote": "They would not be repaired in time to help the war effort"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brest § Aftermath (revision 1375115628)",
+        "quote": "resulted in the decision to only surround the remaining German-occupied ports in France"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "US forces committed (VIII Corps, with Rangers, armour and engineers)",
+      "value": "about 75,000",
+      "low": 75000,
+      "high": 75000,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Battle (revision 1375115628)",
+          "quote": "some 75,000 men in all"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Aftermath (revision 1375115628)",
+          "quote": "committing 75,000 troops to the capture of Brest"
+        }
+      ]
+    },
+    {
+      "label": "German garrison (article gives 40,000 in the body and 45,000 in the infobox; what is counted is not stated)",
+      "value": "40,000–45,000",
+      "low": 40000,
+      "high": 45000,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Prelude (revision 1375115628)",
+          "quote": "in all some 40,000 fighting men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Battle (revision 1375115628)",
+          "quote": "altogether some 40,000 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § infobox (revision 1375115628)",
+          "quote": "45,000 men"
+        }
+      ]
+    },
+    {
+      "label": "US casualties (killed or wounded; the article gives 9,831 in the infobox and 10,000 in the body)",
+      "value": "9,831–10,000",
+      "low": 9831,
+      "high": 10000,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § infobox (revision 1375115628)",
+          "quote": "9,831 killed or wounded"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Aftermath (revision 1375115628)",
+          "quote": "of which 10,000 would become casualties"
+        }
+      ]
+    },
+    {
+      "label": "German troops captured",
+      "value": "38,000",
+      "low": 38000,
+      "high": 38000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § infobox (revision 1375115628)",
+          "quote": "38,000 captured"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US VIII Corps",
+      "side": "allied",
+      "role": "Stormed Brest",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Battle (revision 1375115628)",
+          "quote": "Brest was stormed by the U.S. VIII Corps, comprising the 2nd, 8th, and 29th Infantry Divisions"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Prelude (revision 1375115628)",
+          "quote": "The US VIII Corps was diverted into Brittany to capture Brest"
+        }
+      ]
+    },
+    {
+      "name": "US 2nd, 8th and 29th Infantry Divisions",
+      "side": "allied",
+      "role": "Infantry divisions of the assault",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Battle (revision 1375115628)",
+          "quote": "Brest was stormed by the U.S. VIII Corps, comprising the 2nd, 8th, and 29th Infantry Divisions"
+        }
+      ]
+    },
+    {
+      "name": "British 79th Armoured Division (elements)",
+      "side": "allied",
+      "role": "Specialised armour used against Fort Montbarey",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Battle (revision 1375115628)",
+          "quote": "Elements of the specialised British 79th Armoured Division came in to attack the heavily fortified Fort Montbarey"
+        }
+      ]
+    },
+    {
+      "name": "Fortress Brest garrison (Gen. der Fallschirmtruppe Hermann-Bernhard Ramcke)",
+      "side": "axis",
+      "role": "Defended Brest; Ramcke surrendered it on 19 September",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Prelude (revision 1375115628)",
+          "quote": "was put under the command of General der Fallschirmtruppe Hermann-Bernhard Ramcke"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Battle (revision 1375115628)",
+          "quote": "General Ramcke surrendered the city on 19 September 1944"
+        }
+      ]
+    },
+    {
+      "name": "German 2nd Parachute, 266th and 343rd Infantry Divisions, with naval and other personnel",
+      "side": "axis",
+      "role": "Units of the garrison",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Prelude (revision 1375115628)",
+          "quote": "His forces consisted of his own 2nd Parachute Division"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brest § Battle (revision 1375115628)",
+          "quote": "made up of the 266th and 343rd Infantry Divisions"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Battle_of_Brittany_-_Brest_02.jpg",
+      "alt": "Photograph of soldiers of the US 2nd Infantry Division advancing in the outskirts of Brest, as described on the file page.",
+      "caption": "Members of the US 2nd Infantry Division advancing under machine-gun fire into the outskirts of Brest, 9 September 1944.",
+      "credit": "United States Army",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Battle_of_Brittany_-_Brest_02.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Battle of Brittany - Brest 02.jpg, file description (revision 1274226605)",
+          "quote": "advance under machine gun fire into the outskirts of Brest, France. 9 September 1944"
+        }
+      ]
+    }
+  ]
 }
