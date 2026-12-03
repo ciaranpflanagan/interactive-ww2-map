@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Dates and summary re-sourced to English Wikipedia Liberation of Paris rev. 1375254748. Summary limited to what the lead states. Point equals the infobox coordinate (Place de l'Étoile area) and stands in for the whole city; no shape drawn, as no fetched source gives the extent of the fighting. Casualty figures in the article were not recorded."
+    "notes": "Expanded in depth (issue #117). Every Wikipedia cite is to English Wikipedia 'Liberation of Paris' revision 1375254748. Checked by check-sources (PR #118) against that revision's wikitext; the article's own book references could not be read (history.army.mil and web.archive.org refuse this environment). Point = infobox coordinate (Place de l'Étoile area), standing in for the whole city; no polygon, as no fetched source gives the extent of the fighting. Casualties: only the article's Aftermath figures are recorded (Resistance 800–1,000 killed and 1,500 wounded, cited there to Thornton 1962; 2nd Armoured Division 71 killed and 225 wounded, cited to Mordal). The infobox figures (Resistance 1,600 dead; 'French liberation army' 130 dead, 319 wounded; German 3,200 dead, 12,800 prisoners) were removed by the checker: the article cites them only to a primary-school class worksheet and an unspecified TV episode, which do not meet the source hierarchy for contested numbers, and the archived worksheet could not be fetched. No German or civilian casualty figure is recorded for want of a reputable source. Left out on purpose: claims the article flags 'Better source needed' (German strength, truce observance, district control, the Eiffel Tower not being wired) and Hitler's 'complete debris' order, whose citation in the article is a 'Citation needed' placeholder. `theatre` not set: PR #114 had not merged when this was drafted."
   },
   "time": {
     "start": "1944-08-19",
@@ -39,13 +39,247 @@
     ]
   },
   "summary": {
-    "text": "A battle in Paris that began on 19 August 1944 and ended when the German garrison surrendered the French capital on 25 August 1944.",
+    "text": "From 19 August 1944 the French Forces of the Interior, the military structure of the Resistance, rose against the German garrison of Paris after weeks of strikes. The Swedish consul general Raoul Nordling brokered a truce between the Resistance and the German commander. A vanguard of the French 2nd Armoured Division reached the city centre on the evening of 24 August and the US 4th Infantry Division entered early on 25 August. The German commander, Dietrich von Choltitz, surrendered the garrison that afternoon, and Charles de Gaulle arrived the same day to take control of the city as head of the Provisional Government.",
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Liberation of Paris § lead (revision 1375254748)",
-        "quote": "from 19 August 1944 until the German garrison surrendered the French capital on 25 August 1944"
+        "locator": "Liberation of Paris (revision 1375254748) § lead",
+        "quote": "with the French Forces of the Interior—the military structure of the French Resistance—staging an uprising against the German garrison"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § lead",
+        "quote": "Swedish Consul General Raoul Nordling brokered a truce between the Resistance and German military governor Dietrich von Choltitz"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+        "quote": "reached the Hôtel de Ville at 9:22 pm"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+        "quote": "also entered through the Porte d'Italie in the early hours of 25 August"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § German surrender (25 August)",
+        "quote": "surrendered at 3:30 p.m. at the Hôtel Meurice"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § lead",
+        "quote": "de Gaulle arrived the same day to assume control of the city as head of the Provisional Government"
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "French Forces of the Interior (Col Henri Rol-Tanguy, regional commander)",
+      "side": "allied",
+      "role": "Staged the uprising from 19 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § FFI uprising (18–23 August) › Initial armed conflict (18–19 August)",
+          "quote": "FFI regional commander Colonel Henri Rol-Tanguy"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § lead",
+          "quote": "the French Forces of the Interior—the military structure of the French Resistance—staging an uprising"
+        }
+      ]
+    },
+    {
+      "name": "French 2nd Armoured Division (Gen Philippe Leclerc)",
+      "side": "allied",
+      "role": "Sent a vanguard into Paris on 24 August; the division followed on 25 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+          "quote": "sent a vanguard to Paris with the message that the entire division would be there the following day"
+        }
+      ]
+    },
+    {
+      "name": "9th Company, Régiment de marche du Tchad ('La Nueve', Capt Raymond Dronne)",
+      "side": "allied",
+      "role": "Vanguard of the 2nd Armoured Division; 146 of its 160 men were Spanish Republicans",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+          "quote": "because of its 160 men under French command, 146 of them were Spanish Republicans"
+        }
+      ]
+    },
+    {
+      "name": "US 4th Infantry Division (Maj Gen Raymond Barton)",
+      "side": "allied",
+      "role": "Entered through the Porte d'Italie in the early hours of 25 August, covering the 2nd Armoured Division's right flank",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+          "quote": "The 4th US Infantry Division commanded by Raymond Barton also entered through the Porte d'Italie in the early hours of 25 August."
+        }
+      ]
+    },
+    {
+      "name": "No. 30 Commando (30 Assault Unit, British)",
+      "side": "allied",
+      "role": "Entered at the Porte d'Orléans on 25 August and searched buildings for intelligence",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+          "quote": "the British 30 Assault Unit had entered the Porte d'Orléans"
+        }
+      ]
+    },
+    {
+      "name": "German garrison (military governor Gen Dietrich von Choltitz; 325th Security Division)",
+      "side": "axis",
+      "role": "Surrendered on 25 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § German surrender (25 August)",
+          "quote": "Choltitz, as commander of the German garrison and military governor of Paris, surrendered"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § infobox (units2)",
+          "quote": "325th Security Division"
+        }
+      ]
+    },
+    {
+      "name": "Milice (Vichy paramilitary)",
+      "side": "axis",
+      "role": "Listed among the German side's units; militiamen are reported firing from rooftops during the 26 August parade",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § infobox (units2)",
+          "quote": "Milice"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § Victory parades (26 and 29 August) › 26 August",
+          "quote": "scattered gunfire erupted from remaining German snipers and Vichy militiamen positioned on surrounding rooftops"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "Resistance fighters killed",
+      "value": "~800–1,000",
+      "low": 800,
+      "high": 1000,
+      "side": "French Resistance",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § Aftermath",
+          "quote": "An estimated 800 to 1,000 Resistance fighters were killed during the Battle for Paris"
+        }
+      ]
+    },
+    {
+      "label": "Resistance fighters wounded",
+      "value": "~1,500",
+      "low": 1500,
+      "high": 1500,
+      "side": "French Resistance",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § Aftermath",
+          "quote": "and another 1,500 were wounded"
+        }
+      ]
+    },
+    {
+      "label": "French 2nd Armoured Division casualties",
+      "value": "71 killed, 225 wounded (the article's Aftermath section; the division only)",
+      "low": 71,
+      "high": 71,
+      "side": "Free French",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § Aftermath",
+          "quote": "The 2nd Armored Division suffered 71 killed and 225 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Order for maximum destruction",
+      "value": "Hitler ordered maximum damage to the city on 23 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § FFI uprising (18–23 August) › Choltitz and Hitler's final orders (23 August)",
+          "quote": "Hitler gave the order to inflict maximum damage on the city"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Crowds_of_French_patriots_line_the_Champs_Elysees-edit2.jpg/1280px-Crowds_of_French_patriots_line_the_Champs_Elysees-edit2.jpg",
+      "alt": "Colour photograph of a tree-lined avenue packed with spectators, a banner reading 'Vive de Gaulle' among them, as a light tank and half-tracks carrying soldiers drive toward the Arc de Triomphe, where a tricolour hangs in the arch.",
+      "caption": "Crowds line the Champs-Élysées as vehicles of General Leclerc's French 2nd Armoured Division pass the Arc de Triomphe, Paris, 26 August 1944.",
+      "credit": "Jack Downey, U.S. Office of War Information",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Crowds_of_French_patriots_line_the_Champs_Elysees-edit2.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Crowds of French patriots line the Champs Elysees-edit2.jpg, file description (revision 1301855333)",
+          "quote": "Free French tanks and half tracks of General Leclerc's 2nd Armored Division passes through the Arc du Triomphe, after Paris was liberated on August 26, 1944"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Musée de la Libération de Paris – Musée du Général Leclerc – Musée Jean Moulin",
+      "kind": "museum",
+      "coordinates": [
+        2.33239444,
+        48.83435
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Place Denfert-Rochereau (revision 1366814896) § Description; page coordinates (MediaWiki API prop=coordinates) are those of the square, not the building",
+          "quote": "since October 2019 is now the Musée de la Libération and Musée Jean Moulin"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Subject and opening",
+          "value": "Commemorates Jean Moulin, the occupation of Paris and the liberation of Paris; opened in 1994 as the Musée Jean Moulin; moved in October 2019 to the Ledoux pavilion at Place Denfert-Rochereau, in time for the 75th anniversary of the liberation",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Musée du Général Leclerc de Hauteclocque et de la Libération de Paris – Musée Jean Moulin (revision 1283740773) § lead",
+              "quote": "The museum opened in 1994 as Musée Jean Moulin"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Musée du Général Leclerc de Hauteclocque et de la Libération de Paris – Musée Jean Moulin (revision 1283740773) § lead",
+              "quote": "opened in October 2019, in time to mark the 75th anniversary of the liberation of Paris"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

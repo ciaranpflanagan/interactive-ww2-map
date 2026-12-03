@@ -1,0 +1,69 @@
+{
+  "id": "paris-uprising-and-prefecture-of-police",
+  "name": "FFI uprising and the Préfecture de Police",
+  "kind": "action",
+  "parent": "liberation-of-paris",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #117 from English Wikipedia 'Liberation of Paris' revision 1375254748. Point is the building's coordinate from its own Wikipedia article (page coordinates via the MediaWiki API), placed by description, hence approximate. `theatre` not set (PR #114 unmerged). Checked by check-sources (PR #118) against the fetched revisions."
+  },
+  "time": {
+    "start": "1944-08-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § FFI uprising (18–23 August) › Initial armed conflict (18–19 August)",
+        "quote": "On the morning of 19 August, the insurrection turned into open armed conflict"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.3468,
+      48.8544
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Paris Police Prefecture (revision 1385696053) § page coordinates (MediaWiki API prop=coordinates)",
+        "quote": "48.8544, 2.3468"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § FFI uprising (18–23 August) › Initial armed conflict (18–19 August)",
+        "quote": "stormed and occupied the Préfecture de Police on the Île de la Cité"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 18 August the Parisian Committee of Liberation and the FFI regional commander posted tracts calling a general strike and a mobilisation. On the morning of 19 August plain-clothes police officers occupied the Préfecture de Police on the Île de la Cité and raised the tricolour, while FFI units elsewhere attacked German garrisons, administrative headquarters and supply depots. Nordling arranged a ceasefire around the besieged Préfecture the same day.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § FFI uprising (18–23 August) › Initial armed conflict (18–19 August)",
+        "quote": "transforming earlier sectoral walkouts into an insurrection"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § FFI uprising (18–23 August) › Initial armed conflict (18–19 August)",
+        "quote": "Clandestine police officers in civilian clothes stormed and occupied the Préfecture de Police on the Île de la Cité, raising the French Tricolour above the building"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § FFI uprising (18–23 August) › Initial armed conflict (18–19 August)",
+        "quote": "FFI units across the city attacked German garrisons, administrative headquarters, and supply depots"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § FFI uprising (18–23 August) › Nordling truce, barricade-building, street skirmishes (19–22 August)",
+        "quote": "persuaded him to accept a ceasefire around the besieged Préfecture de Police on 19 August"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "german-surrender-of-paris",
+  "name": "German surrender of Paris",
+  "kind": "action",
+  "parent": "liberation-of-paris",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #117 from English Wikipedia 'Liberation of Paris' revision 1375254748. Point is the building's coordinate from its own Wikipedia article (page coordinates via the MediaWiki API), placed by description, hence approximate. `theatre` not set (PR #114 unmerged). Checked by check-sources (PR #118): Hitler's 'complete debris' order removed (the article's citation for it is a 'Citation needed' placeholder)."
+  },
+  "time": {
+    "start": "1944-08-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § German surrender (25 August)",
+        "quote": "surrendered at 3:30 p.m. at the Hôtel Meurice"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.32833333,
+      48.86527778
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Le Meurice (revision 1370327279) § page coordinates (MediaWiki API prop=coordinates)",
+        "quote": "48.86527778, 2.32833333"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § German surrender (25 August)",
+        "quote": "surrendered at 3:30 p.m. at the Hôtel Meurice"
+      }
+    ]
+  },
+  "summary": {
+    "text": "At 3:30 p.m. on 25 August Gen Dietrich von Choltitz, commander of the German garrison and military governor of Paris, surrendered at the Hôtel Meurice. He was then taken to the Police Prefecture, where he signed the official surrender, and to the Gare Montparnasse, where Leclerc had his command post, to sign the surrender of the German troops in Paris. De Gaulle reached the city the same day and spoke at the Hôtel de Ville.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § German surrender (25 August)",
+        "quote": "Choltitz, as commander of the German garrison and military governor of Paris, surrendered at 3:30 p.m. at the Hôtel Meurice"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § German surrender (25 August)",
+        "quote": "where he signed the official surrender, and then to the Gare Montparnasse"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § De Gaulle's speech (25 August)",
+        "quote": "made a speech at the Hôtel de Ville"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "Gen Dietrich von Choltitz",
+      "side": "axis",
+      "role": "German military governor of Paris; signed the surrender",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § German surrender (25 August)",
+          "quote": "Choltitz, as commander of the German garrison and military governor of Paris, surrendered"
+        }
+      ]
+    },
+    {
+      "name": "Gen Philippe Leclerc",
+      "side": "allied",
+      "role": "Command post at the Gare Montparnasse, where the surrender of German troops was signed",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § German surrender (25 August)",
+          "quote": "where General Leclerc had established his command post"
+        }
+      ]
+    }
+  ]
+}
