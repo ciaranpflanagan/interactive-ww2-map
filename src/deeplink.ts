@@ -15,6 +15,7 @@ export interface LinkState {
   kind?: string[];
   side?: Side[];
   status?: ReviewStatus[];
+  panel?: 'changelog'; // `?view=changelog` opens the "What's new" dialog
 }
 
 const NUM = /^-?\d+(\.\d+)?$/;
@@ -45,6 +46,7 @@ export function parseLink(search: string): LinkState {
   const basemap = q.get('basemap');
   const known = BASEMAPS.find((b) => b.id === basemap);
   if (known) out.basemap = known.id;
+  if (q.get('view') === 'changelog') out.panel = 'changelog';
   const list = (key: string) => [...new Set((q.get(key) ?? '').split(',').map((v) => v.trim()).filter(Boolean))];
   const kind = list('kind').filter((k) => /^[a-z0-9-]{1,40}$/.test(k)).slice(0, 30);
   const side = list('side').filter((v): v is Side => (SIDES as readonly string[]).includes(v));
@@ -68,6 +70,7 @@ export function buildSearch(s: LinkState): string {
   if (s.kind?.length) q.set('kind', s.kind.join(','));
   if (s.side?.length) q.set('side', s.side.join(','));
   if (s.status?.length) q.set('status', s.status.join(','));
+  if (s.panel) q.set('view', s.panel);
   const str = q.toString().replace(/%2C/g, ','); // keep the lists readable: kind=landing,battle
   return str ? `?${str}` : '';
 }

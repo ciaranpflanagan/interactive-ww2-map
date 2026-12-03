@@ -16,7 +16,7 @@ description: Implement one app/code GitHub issue end to end and open a PR. Use w
 5. `git fetch origin main`; if main moved, rebase onto it. Then `npm run check && npm run test:e2e` must pass locally.
 6. Open the PR:
    - Title: imperative, e.g. "Add deep links for selected events"
-   - Body: `Closes #n`, what changed, how you verified it (commands, what the screenshot showed), and any follow-ups (open them as issues)
+   - Body: `Closes #n`, a `Changelog:` line (one reader-friendly sentence for the "What's new" page, or `Changelog: none` for pure infra/test/docs changes), what changed, how you verified it (commands, what the screenshot showed), and any follow-ups (open them as issues)
    - Labels: `feature` (or `bug`). Do **not** add `review:passed`; an independent reviewer does that.
 7. Start an independent reviewer: a new cloud session in the `ww2-map` environment at your PR branch, model `sonnet`,
    with the plain-words prompt "Use the review-pr skill to review pull request #<PR> (branch <branch>)." (a prompt may
