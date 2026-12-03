@@ -1,0 +1,116 @@
+{
+  "id": "market-82nd-airborne",
+  "name": "Market: US 82nd Airborne Division at Grave, Groesbeek and Nijmegen",
+  "kind": "airborne",
+  "theatre": "western-europe",
+  "parent": "operation-market-garden",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia coordinate of Groesbeek (the heights the division chose to hold); Grave's coordinate is cited too. No source read locates the drop zones, so no area is drawn. The article's heading for the Waal crossing is 'Day 4: Wednesday 20 September › Nijmegen'."
+  },
+  "time": {
+    "start": "1944-09-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § infobox (Date)",
+        "quote": "17–25 September 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.93333333,
+      51.78333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Groesbeek (revision 1375956451) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Grave, Netherlands (revision 1375954517) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Background › The plan › Market",
+        "quote": "would drop northeast of them to take the bridges at Grave and Nijmegen"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The US 82nd Airborne Division, under Brig Gen James M. Gavin, was to drop north-east of the 101st and take the bridges at Grave and Nijmegen. On 17 September it landed accurately (89% of troops on or within 1,000 metres of their drop zones), secured the Grave bridge and one Maas–Waal canal lock-bridge at Heumen, and concentrated on holding the Groesbeek Heights. The 508th Parachute Infantry Regiment, which jumped from 13:28, reached the Nijmegen road bridge only that evening, after German reinforcements had arrived, and the attack failed. All its troops were dropped south of the Waal, so the bridge was finally taken on 20 September by a river crossing and a combined assault with XXX Corps.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Background › The plan › Market",
+        "quote": "would drop northeast of them to take the bridges at Grave and Nijmegen"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944 › Early successes",
+        "quote": "89% of troops landed on or within 1,000 metres"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+        "quote": "The 82nd did not drop on both sides of the Nijmegen bridge"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Landing accuracy",
+      "value": "89% of troops landed on or within 1,000 metres of their drop zones",
+      "low": 89,
+      "high": 89,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944 › Early successes",
+          "quote": "89% of troops landed on or within 1,000 metres (3,300 ft) of their drop zones"
+        }
+      ]
+    },
+    {
+      "label": "508th PIR jump",
+      "value": "1,922 men, from 13:28",
+      "low": 1922,
+      "high": 1922,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944 › Early successes",
+          "quote": "Lindquist's 508th started jumping at 13:28 with 1,922 men"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 82nd Airborne Division (Brig Gen James M. Gavin)",
+      "side": "allied",
+      "role": "Seize bridges at Grave and Nijmegen; hold Groesbeek Heights",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Background › The plan › Market",
+          "quote": "The 82nd Airborne Division, under Brigadier General James M. Gavin"
+        }
+      ]
+    }
+  ]
+}
