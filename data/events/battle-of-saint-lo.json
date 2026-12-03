@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-saint-lo",
+  "name": "Battle of Saint-Lô",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q2237217",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Saint-L%C3%B4",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-07-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237217 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -1.09,
+      49.12
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237217 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 military engagement in France during WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237217 description"
+      }
+    ]
+  }
+}

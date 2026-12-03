@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-heartbreak-crossroads",
+  "name": "Battle of Heartbreak Crossroads",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q20744051",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Heartbreak_Crossroads",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-12-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q20744051 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.3275,
+      50.50194444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q20744051 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 engagement prior to the battle of the Bulge.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q20744051 description"
+      }
+    ]
+  }
+}

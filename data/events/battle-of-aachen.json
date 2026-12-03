@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-aachen",
+  "name": "Battle of Aachen",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q327052",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Aachen",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-02",
+    "end": "1944-10-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q327052 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.083333333,
+      50.776388888
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q327052 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 major conflict of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q327052 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bataille-de-bruyeres",
+  "name": "Bataille de Bruyères",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q2888205",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-30",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2888205 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.72111,
+      48.2083
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2888205 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2888205 description"
+      }
+    ]
+  }
+}

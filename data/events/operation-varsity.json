@@ -1,0 +1,48 @@
+{
+  "id": "operation-varsity",
+  "name": "Operation Varsity",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q1360624",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Varsity",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-03-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1360624 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6025,
+      51.7025
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1360624 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 Allied operation in WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1360624 description"
+      }
+    ]
+  }
+}

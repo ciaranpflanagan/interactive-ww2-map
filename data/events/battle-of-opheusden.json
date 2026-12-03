@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-opheusden",
+  "name": "Battle of Opheusden",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q121432702",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-04",
+    "end": "1944-10-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q121432702 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.629722222,
+      51.933330555
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q121432702 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle in the Netherlands (WW-II).",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q121432702 description"
+      }
+    ]
+  }
+}

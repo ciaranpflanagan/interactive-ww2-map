@@ -1,0 +1,49 @@
+{
+  "id": "convoy-hg-76",
+  "name": "Convoy HG 76",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q3689898",
+  "wikipedia": "https://en.wikipedia.org/wiki/Convoy_HG_76",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-19",
+    "end": "1941-12-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3689898 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -4.33333333,
+      45.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3689898 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 Gibraltar to Liverpool convoy.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3689898 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "operation-basalt",
+  "name": "Operation Basalt",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q2225555",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Basalt",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-10-03",
+    "end": "1942-10-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2225555 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -2.365,
+      49.43
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2225555 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 small British raid conducted during World War II on the German occupied British Channel Island of Sark.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2225555 description"
+      }
+    ]
+  }
+}

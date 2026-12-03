@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-metz",
+  "name": "Battle of Metz",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q1723307",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Metz",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-09-27",
+    "end": "1944-12-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1723307 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.17777778,
+      49.12027778
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1723307 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 siege.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1723307 description"
+      }
+    ]
+  }
+}

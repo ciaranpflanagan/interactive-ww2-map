@@ -1,0 +1,47 @@
+{
+  "id": "battle-of-nice",
+  "name": "Battle of Nice",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q3237998",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-08-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3237998 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.271388888,
+      43.695833333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3237998 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3237998 description"
+      }
+    ]
+  }
+}

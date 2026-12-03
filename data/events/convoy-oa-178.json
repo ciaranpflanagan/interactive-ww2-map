@@ -1,0 +1,48 @@
+{
+  "id": "convoy-oa-178",
+  "name": "Convoy OA 178",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q5166635",
+  "wikipedia": "https://en.wikipedia.org/wiki/Convoy_OA_178",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-07-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5166635 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -2.43333333,
+      50.51666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5166635 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Convoy damaged in 4 July 1940, causing subsequent convoys to be routed from Scotland.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5166635 description"
+      }
+    ]
+  }
+}

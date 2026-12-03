@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-abbeville",
+  "name": "Battle of Abbeville",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q2237269",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Abbeville",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-06-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237269 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.835833,
+      50.105833
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237269 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237269 description"
+      }
+    ]
+  }
+}

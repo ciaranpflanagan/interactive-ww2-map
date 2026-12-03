@@ -1,0 +1,48 @@
+{
+  "id": "battle-for-hill-140",
+  "name": "Battle for Hill 140",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q9172673",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_for_Hill_140",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-08-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9172673 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -0.200863888,
+      49.01325
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9172673 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle as part of Operation Totalize.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9172673 description"
+      }
+    ]
+  }
+}

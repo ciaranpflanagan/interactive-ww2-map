@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-midtskogen",
+  "name": "Battle of Midtskogen",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q1061048",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Midtskogen",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-04-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1061048 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.4681,
+      60.8767
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1061048 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1061048 description"
+      }
+    ]
+  }
+}

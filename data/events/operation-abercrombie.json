@@ -1,0 +1,49 @@
+{
+  "id": "operation-abercrombie",
+  "name": "Operation Abercrombie",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q2749196",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Abercrombie",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-04-21",
+    "end": "1942-04-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2749196 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.642,
+      50.619
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2749196 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Raid on Hardelot, France scheduled for 18–19 April, 1942, but delayed by bad weather until 21–22 April.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2749196 description"
+      }
+    ]
+  }
+}

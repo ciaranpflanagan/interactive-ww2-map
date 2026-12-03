@@ -1,0 +1,47 @@
+{
+  "id": "bombing-of-vall",
+  "name": "Bombing of Vallø",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q11958113",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11958113 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.500591,
+      59.25655306
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11958113 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Norway 1945.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11958113 description"
+      }
+    ]
+  }
+}

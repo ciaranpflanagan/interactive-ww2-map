@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-meximieux",
+  "name": "Battle of Meximieux",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q15816796",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-08-31",
+    "end": "1944-09-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15816796 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.195277777,
+      45.905277777
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15816796 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15816796 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "siege-of-dunkirk",
+  "name": "Siege of Dunkirk",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q3485883",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Dunkirk_(1944%E2%80%931945)",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-09-15",
+    "end": "1945-05-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3485883 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.376388888,
+      51.037777777
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3485883 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944-1945 battle in France during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3485883 description"
+      }
+    ]
+  }
+}

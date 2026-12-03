@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-st-vith",
+  "name": "Battle of St. Vith",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "parent": "battle-of-the-bulge",
+  "wikidata": "Q714298",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_St._Vith",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-12-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714298 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.12666667,
+      50.28194444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714298 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714298 description"
+      }
+    ]
+  }
+}

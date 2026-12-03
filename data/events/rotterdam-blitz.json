@@ -1,0 +1,48 @@
+{
+  "id": "rotterdam-blitz",
+  "name": "Rotterdam Blitz",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q714349",
+  "wikipedia": "https://en.wikipedia.org/wiki/German_bombing_of_Rotterdam",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-14",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714349 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.45123611,
+      51.96443056
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714349 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Aerial bombardment of Rotterdam by the Luftwaffe (German air force) on 14 May 1940, during the German invasion of the Netherlands in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714349 description"
+      }
+    ]
+  }
+}

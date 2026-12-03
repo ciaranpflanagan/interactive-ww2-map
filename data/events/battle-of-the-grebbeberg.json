@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-the-grebbeberg",
+  "name": "Battle of the Grebbeberg",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q610000",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Grebbeberg",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-11",
+    "end": "1940-05-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q610000 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.6,
+      51.954
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q610000 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 major engagement during the battle of the Netherlands in WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q610000 description"
+      }
+    ]
+  }
+}

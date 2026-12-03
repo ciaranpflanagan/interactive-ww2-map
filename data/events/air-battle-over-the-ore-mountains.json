@@ -1,0 +1,48 @@
+{
+  "id": "air-battle-over-the-ore-mountains",
+  "name": "Air battle over the Ore Mountains",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q1875790",
+  "wikipedia": "https://en.wikipedia.org/wiki/Air_battle_over_the_Ore_Mountains",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-09-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1875790 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.05777778,
+      50.43861111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1875790 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle between US and German air forces.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1875790 description"
+      }
+    ]
+  }
+}

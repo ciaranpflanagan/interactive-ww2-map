@@ -1,0 +1,48 @@
+{
+  "id": "altmark-incident",
+  "name": "Altmark Incident",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q177283",
+  "wikipedia": "https://en.wikipedia.org/wiki/Altmark_incident",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-02-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q177283 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.336388888,
+      58.316944444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q177283 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 WW II naval incident between British and German ships.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q177283 description"
+      }
+    ]
+  }
+}

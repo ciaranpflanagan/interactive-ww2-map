@@ -1,0 +1,48 @@
+{
+  "id": "dachau-liberation-reprisals",
+  "name": "Dachau liberation reprisals",
+  "kind": "atrocity",
+  "theatre": "western-europe",
+  "wikidata": "Q707038",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dachau_liberation_reprisals",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-29",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q707038 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.468055555,
+      48.270277777
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q707038 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Reprisals against Germans during the liberation of Dachau.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q707038 description"
+      }
+    ]
+  }
+}

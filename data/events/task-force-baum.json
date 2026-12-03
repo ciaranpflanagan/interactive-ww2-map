@@ -1,0 +1,48 @@
+{
+  "id": "task-force-baum",
+  "name": "Task Force Baum",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q445201",
+  "wikipedia": "https://en.wikipedia.org/wiki/Task_Force_Baum",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-03-29",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q445201 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.90249,
+      50.08416
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q445201 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "United States task force in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q445201 description"
+      }
+    ]
+  }
+}

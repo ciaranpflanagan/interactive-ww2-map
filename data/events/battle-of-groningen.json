@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-groningen",
+  "name": "Battle of Groningen",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q2234138",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Groningen",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-14",
+    "end": "1945-04-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2234138 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.56722,
+      53.2186
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2234138 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Second World War battle from April 14-18, 1945.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2234138 description"
+      }
+    ]
+  }
+}

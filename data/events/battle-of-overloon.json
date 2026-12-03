@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-overloon",
+  "name": "Battle of Overloon",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q1332237",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Overloon",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-09-30",
+    "end": "1944-10-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1332237 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.95833333,
+      51.57027778
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1332237 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1332237 description"
+      }
+    ]
+  }
+}

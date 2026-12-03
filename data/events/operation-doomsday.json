@@ -1,0 +1,49 @@
+{
+  "id": "operation-doomsday",
+  "name": "Operation Doomsday",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q7096999",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Doomsday",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-05-09",
+    "end": "1945-08-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7096999 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.72265556,
+      59.910975
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7096999 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 occupation of Norway by the 1st Airborne Division.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7096999 description"
+      }
+    ]
+  }
+}

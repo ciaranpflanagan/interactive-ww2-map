@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-vinjesvingen",
+  "name": "Battle of Vinjesvingen",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q2890351",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vinjesvingen",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-03",
+    "end": "1940-05-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890351 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.80638889,
+      59.62027778
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890351 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890351 description"
+      }
+    ]
+  }
+}

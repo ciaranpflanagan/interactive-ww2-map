@@ -1,0 +1,49 @@
+{
+  "id": "operation-luttich",
+  "name": "Operation Lüttich",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q698220",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_L%C3%BCttich",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-08-07",
+    "end": "1944-08-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q698220 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -0.93972,
+      48.6486
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q698220 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Conflict.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q698220 description"
+      }
+    ]
+  }
+}

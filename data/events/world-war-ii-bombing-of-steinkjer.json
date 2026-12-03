@@ -1,0 +1,49 @@
+{
+  "id": "world-war-ii-bombing-of-steinkjer",
+  "name": "World War II bombing of Steinkjer",
+  "kind": "other",
+  "theatre": "western-europe",
+  "parent": "operation-weserubung",
+  "wikidata": "Q97363755",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-04-21",
+    "end": "1940-04-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q97363755 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.495340358,
+      64.015587463
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q97363755 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 airstrike.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q97363755 description"
+      }
+    ]
+  }
+}

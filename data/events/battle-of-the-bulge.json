@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-the-bulge",
+  "name": "Battle of the Bulge",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q151018",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Bulge",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-12-16",
+    "end": "1945-01-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q151018 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.13724,
+      50.6243
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q151018 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944-1945 World War II battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q151018 description"
+      }
+    ]
+  }
+}

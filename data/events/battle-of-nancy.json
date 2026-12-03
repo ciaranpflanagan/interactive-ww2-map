@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-nancy",
+  "name": "Battle of Nancy",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q767510",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nancy_(1944)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-09-05",
+    "end": "1944-09-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q767510 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.18444,
+      48.6933
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q767510 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q767510 description"
+      }
+    ]
+  }
+}

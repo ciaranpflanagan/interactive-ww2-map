@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-boulogne",
+  "name": "Battle of Boulogne",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q11636595",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Boulogne",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-22",
+    "end": "1940-05-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11636595 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.6125,
+      50.725
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11636595 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 battle for the port and town of Boulogne-sur-Mer during the German blitzkrieg.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11636595 description"
+      }
+    ]
+  }
+}

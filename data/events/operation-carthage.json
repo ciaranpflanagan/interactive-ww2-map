@@ -1,0 +1,48 @@
+{
+  "id": "operation-carthage",
+  "name": "Operation Carthage",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q1810832",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Carthage",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-03-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1810832 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.5617,
+      55.6778
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1810832 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Air raid on Gestapo Copenhagen 1945.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1810832 description"
+      }
+    ]
+  }
+}

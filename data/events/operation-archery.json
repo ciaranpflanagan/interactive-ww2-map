@@ -1,0 +1,48 @@
+{
+  "id": "operation-archery",
+  "name": "Operation Archery",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q1964451",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Archery",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1964451 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.116666666,
+      61.927777777
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1964451 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 British Combined Operations raid during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1964451 description"
+      }
+    ]
+  }
+}

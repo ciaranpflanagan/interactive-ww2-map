@@ -1,0 +1,48 @@
+{
+  "id": "operation-juno",
+  "name": "Operation Juno",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q2484596",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Juno",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-06-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2484596 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4,
+      69
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2484596 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 German naval victory in the Norwegian Sea.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2484596 description"
+      }
+    ]
+  }
+}

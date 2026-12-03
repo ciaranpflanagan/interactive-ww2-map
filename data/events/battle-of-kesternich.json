@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-kesternich",
+  "name": "Battle of Kesternich",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q15197283",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kesternich",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-12-13",
+    "end": "1945-02-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15197283 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.32915,
+      50.60753
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15197283 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle during World War Two.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15197283 description"
+      }
+    ]
+  }
+}

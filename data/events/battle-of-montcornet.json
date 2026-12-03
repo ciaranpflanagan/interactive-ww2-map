@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-montcornet",
+  "name": "Battle of Montcornet",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q2889367",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Montcornet",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2889367 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.018055555,
+      49.696388888
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2889367 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Engagement of the Battle of France on 17 May 1940.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2889367 description"
+      }
+    ]
+  }
+}

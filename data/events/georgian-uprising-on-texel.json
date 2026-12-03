@@ -1,0 +1,49 @@
+{
+  "id": "georgian-uprising-on-texel",
+  "name": "Georgian uprising on Texel",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q161391",
+  "wikipedia": "https://en.wikipedia.org/wiki/Georgian_uprising_on_Texel",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-05",
+    "end": "1945-05-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q161391 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.8,
+      53.05
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q161391 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Insurgency.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q161391 description"
+      }
+    ]
+  }
+}

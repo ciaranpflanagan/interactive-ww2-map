@@ -1,0 +1,50 @@
+{
+  "id": "siege-of-bastogne",
+  "name": "Siege of Bastogne",
+  "kind": "other",
+  "theatre": "western-europe",
+  "parent": "battle-of-the-bulge",
+  "wikidata": "Q708181",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Bastogne",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-12-20",
+    "end": "1944-12-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q708181 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.72,
+      50.004166666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q708181 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Engagement in December 1944 between American and German forces.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q708181 description"
+      }
+    ]
+  }
+}

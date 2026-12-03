@@ -1,0 +1,48 @@
+{
+  "id": "bombing-of-braunschweig-in-world-war-ii",
+  "name": "Bombing of Braunschweig in World War II",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q877137",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bombing_of_Braunschweig",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q877137 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.52417855,
+      52.264315972
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q877137 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 bombing in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q877137 description"
+      }
+    ]
+  }
+}

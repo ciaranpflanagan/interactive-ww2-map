@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-kassel",
+  "name": "Battle of Kassel",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q245743",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kassel_(1945)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-01",
+    "end": "1945-04-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q245743 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.43222222,
+      51.28916667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q245743 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q245743 description"
+      }
+    ]
+  }
+}
