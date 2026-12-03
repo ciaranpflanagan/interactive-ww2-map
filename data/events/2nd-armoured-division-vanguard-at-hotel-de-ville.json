@@ -1,0 +1,82 @@
+{
+  "id": "2nd-armoured-division-vanguard-at-hotel-de-ville",
+  "name": "2nd Armoured Division vanguard reaches the Hôtel de Ville",
+  "kind": "action",
+  "parent": "liberation-of-paris",
+  "zoom": {
+    "min": 12
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #117 from English Wikipedia 'Liberation of Paris' revision 1375254748. Point is the building's coordinate from its own Wikipedia article (page coordinates via the MediaWiki API), placed by description, hence approximate. `theatre` not set (PR #114 unmerged)."
+  },
+  "time": {
+    "start": "1944-08-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+        "quote": "On 24 August, after combat and poor roads had delayed his 2nd Armored Division"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.3525,
+      48.8564
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Hôtel de Ville, Paris (revision 1384384592) § page coordinates (MediaWiki API prop=coordinates)",
+        "quote": "48.8564, 2.3525"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+        "quote": "reached the Hôtel de Ville at 9:22 pm"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 24 August General Leclerc disobeyed his V Corps superior, Maj Gen Leonard Gerow, and sent a vanguard ahead of the delayed division. The 9th Company of the Régiment de marche du Tchad, 'La Nueve', mostly Spanish Republicans, entered by the Porte d'Italie and reached the Hôtel de Ville at 9:22 pm, where the half-track 'Ebro' fired on a group of German troops. Civilians sang La Marseillaise and church bells rang as news of the arrival was broadcast.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+        "quote": "Leclerc disobeyed his direct superior, American V Corps commander Major General Leonard T. Gerow, and sent a vanguard to Paris"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+        "quote": "The 9th Company broke into the centre of Paris by the Porte d'Italie and reached the Hôtel de Ville at 9:22 pm"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+        "quote": "the half-track \"Ebro\" fired the first rounds at a large group of German fusiliers and machine guns"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+        "quote": "Civilians went out to the street and sang \"La Marseillaise\""
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "9th Company, Régiment de marche du Tchad ('La Nueve', Capt Raymond Dronne)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Paris (revision 1375254748) § Allies enter Paris (24–25 August)",
+          "quote": "146 of them were Spanish Republicans"
+        }
+      ]
+    }
+  ]
+}
