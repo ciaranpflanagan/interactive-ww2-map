@@ -86,6 +86,8 @@ test('kind, side and status filters narrow the map, combine, and are written to 
   await input.fill('battle');
   await expect(page.getByTestId('search-status')).toHaveText('No matching events');
 
+  await expect(p).toBeHidden(); // focusing search dismissed the panel
+  await page.getByRole('button', { name: /^Filters/ }).click();
   await p.getByRole('button', { name: 'Clear filters' }).click();
   await expect(count(page)).toHaveText('5 events');
   await expect.poll(async () => (await drawn(page)).length).toBe(5);
@@ -143,3 +145,59 @@ for (const scheme of ['light', 'dark'] as const) {
     });
   }
 }
+
+test.describe('filter panel dismissal', () => {
+  const toggle = (page: Page) => page.getByRole('button', { name: /^Filters/ });
+
+  test('clicking outside closes it; clicking inside does not', async ({ page }) => {
+    await open(page);
+    const p = await panel(page);
+    await p.getByRole('checkbox').first().check();
+    await expect(p).toBeVisible();
+    await page.getByTestId('side-note').click();
+    await expect(p).toBeVisible();
+    await page.mouse.click(600, 400);
+    await expect(p).toBeHidden();
+    await expect(toggle(page)).toHaveAttribute('aria-expanded', 'false');
+    await expect(count(page)).toContainText('events match'); // filter stays applied
+  });
+
+  test('Esc closes it and returns focus to the Filters button', async ({ page }) => {
+    await open(page);
+    const p = await panel(page);
+    await p.getByRole('checkbox').first().focus();
+    await page.keyboard.press('Escape');
+    await expect(p).toBeHidden();
+    await expect(toggle(page)).toBeFocused();
+  });
+
+  test('moving keyboard focus out closes it; moving within does not', async ({ page }) => {
+    await open(page);
+    const p = await panel(page);
+    await p.getByRole('checkbox').first().focus();
+    await page.keyboard.press('Tab');
+    await expect(p).toBeVisible();
+    await page.getByRole('combobox', { name: 'Search events by name' }).focus();
+    await expect(p).toBeHidden();
+  });
+
+  test('toggle button still opens and closes it', async ({ page }) => {
+    await open(page);
+    const p = await panel(page);
+    await toggle(page).click();
+    await expect(p).toBeHidden();
+  });
+
+  test.describe('mobile', () => {
+    test.use({ viewport: { width: 390, height: 800 }, hasTouch: true });
+    test('tapping outside closes it', async ({ page }) => {
+      await open(page);
+      const p = await panel(page);
+      await p.getByRole('checkbox').first().tap();
+      await expect(p).toBeVisible();
+      await page.touchscreen.tap(200, 600);
+      await expect(p).toBeHidden();
+      await page.screenshot({ path: process.env.SHOT_DIR ? `${process.env.SHOT_DIR}/closed-mobile.png` : undefined });
+    });
+  });
+});

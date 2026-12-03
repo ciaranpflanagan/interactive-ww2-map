@@ -1,4 +1,4 @@
-import { useId, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { isFiltered, NO_FILTERS, SIDES, STATUSES, type Filters } from '../filters';
 
 interface Props { filters: Filters; onChange: (f: Filters) => void; kinds: string[]; shown: number; total: number; noSide: number }
@@ -8,10 +8,21 @@ const toggle = <T extends string>(list: T[], v: T) => (list.includes(v) ? list.f
 export default function FilterPanel({ filters, onChange, kinds, shown, total, noSide }: Props) {
   const id = useId();
   const [open, setOpen] = useState(false);
+  const root = useRef<HTMLDivElement>(null);
+  const toggleBtn = useRef<HTMLButtonElement>(null);
+  // Dismiss like a popover: tap/click outside, Esc (focus returns to the opener) or keyboard focus moving out.
+  useEffect(() => {
+    if (!open) return;
+    const outside = (e: PointerEvent) => { if (!root.current?.contains(e.target as Node)) setOpen(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') { setOpen(false); toggleBtn.current?.focus(); } };
+    document.addEventListener('pointerdown', outside);
+    document.addEventListener('keydown', esc);
+    return () => { document.removeEventListener('pointerdown', outside); document.removeEventListener('keydown', esc); };
+  }, [open]);
   const n = filters.kind.length + filters.side.length + filters.status.length;
   return (
-    <div className="filters">
-      <button className="link filters-toggle" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}>
+    <div className="filters" ref={root} onBlur={(e) => { const to = e.relatedTarget as Node | null; if (open && to && !e.currentTarget.contains(to)) setOpen(false); }}>
+      <button ref={toggleBtn} className="link filters-toggle" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}>
         Filters{n ? ` (${n})` : ''}
       </button>
       <span className="filters-count" role="status" data-testid="filter-count">
