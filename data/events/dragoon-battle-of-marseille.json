@@ -1,0 +1,165 @@
+{
+  "id": "dragoon-battle-of-marseille",
+  "name": "Battle of Marseille (1944)",
+  "kind": "battle",
+  "parent": "operation-dragoon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Marseille",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #112. Network: this session could reach en.wikipedia.org and commons.wikimedia.org only (frequent HTTP 429, retried with back-off); history.army.mil, www.ibiblio.org and api.openstreetmap.org were refused by the proxy (HTTP 403), so no official history was read and no OSM id could be looked up. Every cite is therefore English Wikipedia at a pinned revision, mostly the Operation Dragoon article (revision 1385155615); the article's own references (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Gaujac 1985 etc.) were not read. These claims should be upgraded to 'Riviera to the Rhine' or another official history once it can be fetched. The `theatre` field (#102) had not merged when this was drafted (it is not in schema/event.schema.json), so it is not set. Geometry: one `representative` point, the Wikipedia page coordinate of Marseille; no shape drawn. Dates: 21–28 August is the lead of the 'Battle of Marseille' article (revision 1370449159). That article is internally inconsistent about the surrender: its '15–29 August' section says the garrison surrendered on 27 August and its 'Port' section says Schäfer and his troops surrendered on 28 August; the Dragoon article says the official surrender was on 28 August. The end date follows the lead and the Dragoon article. The issue text gave 19–28 August; the sources read start the battle on 21 August (approaches cut) and the 19 August date is not recorded. Casualties: 1,825 (Dragoon) and 'over 1,800' (Marseille) agree within rounding and are given as a range, not marked disputed. The battle article (revision 1370449159) cites Gaujac 1985, de Lattre 1949 and de Linares 2005 in its bibliography; none was read. Checked by check-sources (PR #115): every quote and page coordinate confirmed against the pinned revisions. Added the Defences, Resistance and Port locators the summary draws on."
+  },
+  "time": {
+    "start": "1944-08-21",
+    "end": "1944-08-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Marseille (revision 1370449159) § lead",
+        "quote": "took place August 21–28, 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Liberation of Marseille and Toulon",
+        "quote": "on 28 August, German troops issued the official surrender"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.38,
+      43.33
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Marseille (revision 1370449159) § page coordinates (MediaWiki API prop=coordinates; primary)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The liberation of Marseille by French Army B in the last third of August 1944, fought in parallel with Toulon. The German 244th Infantry Division held the city; its approaches were cut on 21 August, and the Resistance took over the Prefecture on 23 August. The 3rd Algerian Infantry Division occupied the centre on 24 August, and the main German resistance, at Fort Saint-Nicolas, ended in a surrender which one article dates 27 August and the other, together with the official surrender, 28 August. French casualties were about 1,800; about 11,000 Germans were captured. German engineers had wrecked the port facilities, but the harbour was working again within weeks.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Marseille (revision 1370449159) § 15–29 August"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Liberation of Marseille and Toulon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Marseille (revision 1370449159) § Defences"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Marseille (revision 1370449159) § Resistance"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Marseille (revision 1370449159) § Port"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "French casualties",
+      "value": "About 1,800–1,825",
+      "low": 1800,
+      "high": 1825,
+      "side": "French",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Liberation of Marseille and Toulon",
+          "quote": "The battle caused 1,825 French casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Marseille (revision 1370449159) § 15–29 August",
+          "quote": "French casualties were over 1,800"
+        }
+      ]
+    },
+    {
+      "label": "German prisoners",
+      "value": "About 11,000",
+      "low": 11000,
+      "high": 11000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Liberation of Marseille and Toulon",
+          "quote": "but 11,000 German troops were captured"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Marseille (revision 1370449159) § 15–29 August",
+          "quote": "they took 11,000 prisoners"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "French Army B (Gen Jean de Lattre de Tassigny)",
+      "side": "allied",
+      "role": "Took the city",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Marseille (revision 1370449159) § lead",
+          "quote": "liberation of Marseille by Free French forces under the command of General Jean de Lattre de Tassigny"
+        }
+      ]
+    },
+    {
+      "name": "3rd Algerian Infantry Division (Gen Joseph de Goislard de Monsabert)",
+      "side": "allied",
+      "role": "Occupied the centre of Marseille on 24 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Marseille (revision 1370449159) § 15–29 August",
+          "quote": "3rd Algerian Infantry Division occupied the centre of Marseille"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Liberation of Marseille and Toulon",
+          "quote": "Monsabert's attempt to liberate Marseille commenced"
+        }
+      ]
+    },
+    {
+      "name": "Resistance (MUR and FTP)",
+      "side": "allied",
+      "role": "Took the Prefecture on 23 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Marseille (revision 1370449159) § Resistance",
+          "quote": "the Resistance took over the city's Prefecture"
+        }
+      ]
+    },
+    {
+      "name": "German 244th Infantry Division",
+      "side": "axis",
+      "role": "Main German defence of the city",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Marseille (revision 1370449159) § Defences",
+          "quote": "the 244th Infantry Division (Wehrmacht) provided the main defence"
+        }
+      ]
+    }
+  ]
+}
