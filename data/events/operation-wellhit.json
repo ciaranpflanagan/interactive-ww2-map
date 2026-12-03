@@ -1,0 +1,251 @@
+{
+  "id": "operation-wellhit",
+  "name": "Operation Wellhit (Boulogne)",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "parent": "operation-overlord",
+  "wikidata": "Q7097710",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Wellhit",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record for issue #119, from English Wikipedia 'Operation Wellhit' revision 1370700848 (fetched in this session; plain text and wikitext infobox read). All cites are to that tertiary source: the official histories it leans on (Stacey, The Victory Campaign; Monahan 1947, which the article cites for the Canadian casualty figure) could not be fetched from this environment (history.army.mil returned HTTP 403; ibiblio.org, canada.ca and forces.gc.ca were unreachable), so they should be used to upgrade these cites. DATES: 17-22 September 1944 per the article infobox and lead and Wikidata Q7097710 P580/P582. FIGURES: the infobox gives Canadian casualties as 600 killed or wounded (citing Monahan 1947 para 84), German garrison 10,000 and 9,500 captured; the infobox also gives c. 500 German killed or wounded, which is left out because its rendered form was not checked against a quote. No source disagreement appears within the article. GEOMETRY: Wikidata Q7097710 has no coordinate; the point is the article infobox coordinate (50°43'35\"N 1°36'53\"E), a representative point for the whole battle; no map of the lines was read, so no shape is drawn. No modern places added: OpenStreetMap (api.openstreetmap.org, overpass-api.de, nominatim) was refused or unreachable from this environment and the skill requires OSM coordinates. No image added: none could be viewed. The article's phrase 'Their commander, Ferdinand Heim' is cited for his name; the infobox also names Daniel Spry as the Canadian commander."
+  },
+  "time": {
+    "start": "1944-09-17",
+    "end": "1944-09-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § infobox (revision 1370700848)",
+        "quote": "September 17–22, 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § lead (revision 1370700848)",
+        "quote": "from 17 to 22 September 1944"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q7097710 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.61472,
+      50.72639
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § infobox coordinates (50°43′35″N 1°36′53″E) (revision 1370700848)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The set-piece assault by the 3rd Canadian Division of the First Canadian Army on the fortified Channel port of Boulogne, 17–22 September 1944. Hitler had named Boulogne one of several fortress ports, but its landward defences were incomplete and many of its garrison were second-rate and demoralised. The Allies needed the port for supply, and the Canadian army commander, Harry Crerar, judged that a full assault with heavy bombardment and specialised armour was necessary. The main attack went in from the east, with the 8th and 9th Canadian Infantry Brigades side by side after a heavy air bombardment that proved less effective against the defenders than hoped. Mont Lambert, regarded by both sides as the key to the defence, was largely taken on 17–18 September; the upper town (citadel) was entered and the River Liane crossed on 18 September, with armour from the 79th Armoured Division, including flamethrowing Churchill Crocodiles, in support. Wimereux and Fort de la Crèche fell on 22 September, and at the Le Portel forts a cease-fire came into force at 16:17; the garrison commander, Ferdinand Heim, was reported captured at 16:30. The harbour was not open to shipping until 14 October.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § lead (revision 1370700848)",
+        "quote": "was an operation of the Second World War by the 3rd Canadian Division of the First Canadian Army to take the fortified port of Boulogne"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Background, Fortress Boulogne (revision 1370700848)",
+        "quote": "Boulogne was one of several Channel ports to be named as a fortress by Adolf Hitler"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Background, Fortress Boulogne (revision 1370700848)",
+        "quote": "Boulogne's landward defences were incomplete, many of its garrison troops were second-rate and demoralized"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Background, Allied supply (revision 1370700848)",
+        "quote": "a full set-piece assault would be necessary"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Prelude, Allied preparations (revision 1370700848)",
+        "quote": "This attempt at the destruction of defences was surprisingly ineffective"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Prelude, Canadian plan (revision 1370700848)",
+        "quote": "the main attack would drive into Boulogne from the east"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Assault, 17 September (revision 1370700848)",
+        "quote": "Mont Lambert was appreciated by both sides as the defensive key to Boulogne"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Assault, 18 September (revision 1370700848)",
+        "quote": "The 9th Brigade's North Nova Scotias finally subdued Mont Lambert by 11:00"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Assault, 18 September (revision 1370700848)",
+        "quote": "Later, the HLI stormed across, under the protection of heavy fire from all available weapons"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Assault, 17 September (revision 1370700848)",
+        "quote": "Armoured Vehicle Royal Engineers (AVREs) and Churchill Crocodile flame-throwing tanks from the 79th Armoured Division"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Assault, 22 September (revision 1370700848)",
+        "quote": "The disheartened garrison of Fort de la Crèche surrendered to the Queen's Own Rifles"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Assault, 22 September (revision 1370700848)",
+        "quote": "a cease-fire came into force at 16:17"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Assault, 22 September (revision 1370700848)",
+        "quote": "At 16:30, Heim was reported as captured"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Wellhit § Aftermath (revision 1370700848)",
+        "quote": "the harbour was not open to shipping until 14 October"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Canadian casualties (killed or wounded; infobox, citing Monahan 1947 para 84)",
+      "value": "600",
+      "low": 600,
+      "high": 600,
+      "side": "Canadian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Wellhit § infobox (revision 1370700848)",
+          "quote": "600 killed or wounded"
+        }
+      ]
+    },
+    {
+      "label": "German garrison strength (infobox)",
+      "value": "10,000",
+      "low": 10000,
+      "high": 10000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Wellhit § infobox (revision 1370700848)",
+          "quote": "strength2= 10,000"
+        }
+      ]
+    },
+    {
+      "label": "German troops captured (infobox)",
+      "value": "9,500",
+      "low": 9500,
+      "high": 9500,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Wellhit § infobox (revision 1370700848)",
+          "quote": "9,500 captured"
+        }
+      ]
+    },
+    {
+      "label": "Civilians expelled from Boulogne by the German occupiers",
+      "value": "8,000",
+      "low": 8000,
+      "high": 8000,
+      "side": "French civilians",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Wellhit § Prelude, Allied preparations (revision 1370700848)",
+          "quote": "8,000 were expelled by the occupiers"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "3rd Canadian Division (First Canadian Army)",
+      "side": "allied",
+      "role": "Assaulted Boulogne",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Wellhit § lead (revision 1370700848)",
+          "quote": "by the 3rd Canadian Division of the First Canadian Army"
+        }
+      ]
+    },
+    {
+      "name": "8th Canadian Infantry Brigade",
+      "side": "allied",
+      "role": "Main attack north of the La Capelle road; then cleared Wimille, Wimereux and Fort de la Crèche",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Wellhit § Prelude, Canadian plan (revision 1370700848)",
+          "quote": "the 8th Canadian Infantry Brigade (comprising Le Régiment de la Chaudière and Queen's Own Rifles of Canada) would be north of the road"
+        }
+      ]
+    },
+    {
+      "name": "9th Canadian Infantry Brigade",
+      "side": "allied",
+      "role": "Main attack south of the La Capelle road; then cleared the Outreau peninsula",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Wellhit § Prelude, Canadian plan (revision 1370700848)",
+          "quote": "the 9th Canadian Infantry Brigade (Stormont, Dundas and Glengarry Highlanders and North Nova Scotia Highlanders) would be south of it"
+        }
+      ]
+    },
+    {
+      "name": "79th Armoured Division (specialised armour)",
+      "side": "allied",
+      "role": "AVREs and Churchill Crocodile flamethrowers in support",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Wellhit § Assault, 17 September (revision 1370700848)",
+          "quote": "Armoured Vehicle Royal Engineers (AVREs) and Churchill Crocodile flame-throwing tanks from the 79th Armoured Division"
+        }
+      ]
+    },
+    {
+      "name": "Boulogne garrison (commander Ferdinand Heim)",
+      "side": "axis",
+      "role": "Defended the fortress port; Heim surrendered 22 September",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Wellhit § Background, Fortress Boulogne (revision 1370700848)",
+          "quote": "Their commander, Ferdinand Heim"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Wellhit § Assault, 22 September (revision 1370700848)",
+          "quote": "Heim was reported as captured and en route to brigade headquarters"
+        }
+      ]
+    }
+  ]
+}

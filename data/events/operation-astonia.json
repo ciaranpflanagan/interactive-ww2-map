@@ -2,6 +2,7 @@
   "id": "operation-astonia",
   "name": "Operation Astonia (Le Havre)",
   "kind": "operation",
+  "theatre": "western-europe",
   "wikidata": "Q3054171",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Astonia",
   "zoom": {
