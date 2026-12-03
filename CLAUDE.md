@@ -76,6 +76,10 @@ HTTP 429 wait and retry a few times instead of switching to memory.
 - Labels: `agent:ready`, `agent:in-progress`, `needs-human`, `review:passed`, `data`, `feature`, `bug`, `correction`, `infra`, `epic`.
 - `needs-human` is the maintainer's to-do list. Add it to anything only they can move forward (a decision, a data PR
   verified by check-sources, a PR touching protected paths). Don't add it to anything that agents can still progress.
+- **Blocked on the maintainer? Say so on GitHub before stopping.** If a worker can't continue without the maintainer
+  (a permission prompt or denial in its session, a decision, a credential), it labels its issue (or PR, if one exists)
+  `needs-human` and comments exactly what's needed and where (e.g. the session link to approve in). A block that only
+  exists inside a session is invisible on the maintainer's to-do list. Remove the label when work resumes.
 - Data PRs flow: `research-event` opens it → it starts `check-sources` → the checker fixes or removes what the sources
   don't support and, if everything left is supported, ends with a `Sources-Verified:` commit → the data-gate passes →
   automerge merges. A judgement call it can't make → `needs-human` with one specific question.
