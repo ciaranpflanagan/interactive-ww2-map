@@ -1,4 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
+import { routeEvents } from './helpers/data-route';
 
 type W = { __mapReady?: boolean; __map: import('maplibre-gl').Map };
 const ready = (page: Page) => page.waitForFunction(() => (window as unknown as W).__mapReady === true, null, { timeout: 20_000 });
@@ -13,7 +14,7 @@ const defs = [
   { id: 'fx-museum', name: 'Echo Museum', kind: 'museum', side: 'other', status: 'approved' },
 ];
 async function fixture(page: Page) {
-  await page.route('**/data/events.json', async (route) => {
+  await routeEvents(page, async (route) => {
     const real = (await (await route.fetch()).json()) as Record<string, any>[];
     const tpl = real.find((e) => e.geometry.type === 'Point')!;
     const events = defs.map((d, i) => ({

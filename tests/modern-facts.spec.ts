@@ -1,4 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
+import { routeEvents } from './helpers/data-route';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 import { readFileSync, readdirSync } from 'node:fs';
@@ -7,7 +8,7 @@ const FX = 'fx-modern-facts';
 const c = (n: number) => [{ source: 'wikidata', locator: `Q1 P${n}`, quote: `figure ${n}` }];
 
 async function open(page: Page) {
-  await page.route('**/data/events.json', async (route) => {
+  await routeEvents(page, async (route) => {
     const res = await route.fetch();
     const events = await res.json();
     const tpl = events.find((e: { id: string }) => e.id === 'omaha-beach');

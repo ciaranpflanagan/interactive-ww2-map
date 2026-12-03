@@ -1,4 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
+import { routeEvents } from './helpers/data-route';
 
 // 1x1 grey PNG, served in place of Commons so the test needs no network.
 const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==', 'base64');
@@ -10,7 +11,7 @@ const mk = (name: string, extra = {}) => ({
 });
 
 async function open(page: Page, id: string, images: unknown[]) {
-  await page.route('**/data/events.json', async (route) => {
+  await routeEvents(page, async (route) => {
     const res = await route.fetch();
     const events = await res.json();
     events.find((e: { id: string }) => e.id === id).images = images;
