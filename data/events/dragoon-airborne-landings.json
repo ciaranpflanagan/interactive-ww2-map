@@ -1,0 +1,257 @@
+{
+  "id": "dragoon-airborne-landings",
+  "name": "Airborne landings in southern France (1st Airborne Task Force)",
+  "kind": "airborne",
+  "parent": "operation-dragoon",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #110. Network: this session could reach en.wikipedia.org and commons.wikimedia.org (with HTTP 429 back-offs); history.army.mil returned 403 and www.ibiblio.org, www.openstreetmap.org and archive.org were not reachable. No official history or named historian was read directly, so every historical cite is to English Wikipedia at a pinned revision; each locator names the section, and the page numbers of the works the article cites (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Tucker-Jones 2010, Warren 1955) are recorded in the notes only where the article attaches them to the claim. Those claims should be upgraded to the books or the US Army 'Riviera to the Rhine' volume once they can be read. The `theatre` field (#102) had not merged when this was drafted, so it is not set. Geometry: one representative point, the Wikipedia coordinate of Le Muy, the village around which the three drop and landing zones lay; no polygon is drawn because no readable source locates the zones more precisely than 'north of', 'west of' and 'south-east of' Le Muy. Codename: the 1st Airborne Task Force article calls the force's whole part 'Operation Rugby'; the Operation Dragoon article uses 'Operation Rugby' only for the British 2nd Parachute Brigade landing and names the US missions Albatross, Dove, Bluebird and Canary. The name here avoids the codename for that reason. Prisoners at Le Muy: the two articles differ (700 vs 500–700) and are recorded as a disputed range. Time: the articles give no hour for the first drops (only 'the early hours'); the start is recorded at day precision. Open: the Dragoon article's 104 dead is not tied there to a unit or period."
+  },
+  "time": {
+    "start": "1944-08-15",
+    "end": "1944-08-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Airborne landings",
+        "quote": "The first to land in the early hours were the airborne and glider troops."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon › In combat",
+        "quote": "Early on the morning of the 17th forward elements of the U.S. 36th Division arrived at Le Muy"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "1st Airborne Task Force (revision 1339047106) § lead",
+        "quote": "it took part in the Dragoon landings on 15 August 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5667,
+      43.4736
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Le Muy (revision 1387164309) § page coordinates (MediaWiki API prop=coordinates; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon",
+        "quote": "They were to land around the village of Le Muy"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The airborne component of Operation Dragoon. The 1st Airborne Task Force, formed in July 1944 from US and British parachute units withdrawn from combat in Italy, and two US battalions previously stationed in Panama (the 550th Glider Infantry and 551st Parachute Infantry Battalions), dropped and landed around Le Muy, in the Argens valley between Draguignan and the beaches at Fréjus and Saint-Raphaël, to stop German reinforcements reaching the landing beaches. Heavy fog scattered the drops over a wide area and by dawn only about 60% of the troops had assembled; the British artillery gliders due at 08:00 had to abort. The British 2nd Parachute Brigade took the high ground east and north of Le Muy, the Americans west and south. An attack on Le Muy by the 550th Glider Infantry Battalion failed that night and succeeded in the afternoon of 16 August; forward elements of the 36th Division arrived on the morning of 17 August. After the landings the task force moved north-east, covering the right flank of the Seventh Army.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "1st Airborne Task Force (revision 1339047106) § Formation"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon › The landings"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon › In combat"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Airborne landings"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Task force size",
+      "value": "9,000",
+      "low": 9000,
+      "high": 9000,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § infobox (size)",
+          "quote": "size= 9,000"
+        }
+      ]
+    },
+    {
+      "label": "Troops assembled in drop zones by dawn",
+      "value": "About 60%, because of heavy fog",
+      "low": 60,
+      "high": 60,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon › The landings; article cites Warren (1955) p. 95",
+          "quote": "only about 60% of the task force troops had assembled in their drop zones"
+        }
+      ]
+    },
+    {
+      "label": "Prisoners taken at Le Muy",
+      "value": "500–700",
+      "low": 500,
+      "high": 700,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon › In combat; article cites Warren (1955) pp. 108–109",
+          "quote": "between 500 and 700 prisoners were captured"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Airborne landings",
+          "quote": "Le Muy, along with 700 prisoners"
+        }
+      ]
+    },
+    {
+      "label": "Le Muy taken",
+      "value": "By 14:45 on 16 August 1944",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon › In combat; article cites Warren (1955) pp. 108–109",
+          "quote": "by 14:45 it was taken"
+        }
+      ]
+    },
+    {
+      "label": "Deaths in the airborne landings",
+      "value": "104 dead, of which 24 from glider accidents and 18 from parachute accidents",
+      "low": 104,
+      "high": 104,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Airborne landings; article cites Zaloga (2009) pp. 36–41 and Vogel (1983) p. 597",
+          "quote": "104 dead, 24 of which were caused by glider accidents and 18 by parachute accidents"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "1st Airborne Task Force (Maj Gen Robert T. Frederick)",
+      "side": "allied",
+      "role": "Parent formation of the airborne units",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § lead",
+          "quote": "Created in July 1944 under the command of Major General Robert T. Frederick"
+        }
+      ]
+    },
+    {
+      "name": "British 2nd Independent Parachute Brigade (Brig. C. H. V. Pritchard)",
+      "side": "allied",
+      "role": "DZ/LZ O, north of Le Muy; detached 26 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Order of battle › Main force",
+          "quote": "British 2nd (Independent) Parachute Brigade – Brig. Charles Hilary Vaughan Pritchard"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon",
+          "quote": "designated DZ/LZ \"O\", 400 yards north of Le Muy"
+        }
+      ]
+    },
+    {
+      "name": "US 517th Parachute Regimental Combat Team (517th Parachute Infantry Regiment: Col. Rupert D. Graves)",
+      "side": "allied",
+      "role": "DZ/LZ A, about two miles west of Le Muy",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Order of battle › Main force",
+          "quote": "517th Parachute Infantry Regiment – Col. Rupert D. Graves"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon",
+          "quote": "designated DZ/LZ \"A\""
+        }
+      ]
+    },
+    {
+      "name": "US 509th Parachute Infantry Battalion (Lt Col William P. Yarborough) and 463rd Parachute Field Artillery Battalion",
+      "side": "allied",
+      "role": "DZ C, about two miles south-east of Le Muy",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Order of battle › Main force",
+          "quote": "509th Parachute Infantry Battalion – Lt. Col. William P. Yarborough"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon",
+          "quote": "designated DZ \"C\", about two miles south-east of Le Muy"
+        }
+      ]
+    },
+    {
+      "name": "US 550th Glider Infantry Battalion (Lt Col Edward I. Sachs)",
+      "side": "allied",
+      "role": "Attacked Le Muy on 15 and 16 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Airborne landings",
+          "quote": "Lieutenant Colonel Edward Sachs"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon › In combat",
+          "quote": "On the morning of the 16th the 550th attacked Le Muy again"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Order of battle › Main force",
+          "quote": "550th Airborne Infantry Battalion (Glider) – Lt. Col. Edward I. Sachs"
+        }
+      ]
+    },
+    {
+      "name": "US 551st Parachute Infantry Battalion (Lt Col Wood G. Joerg)",
+      "side": "allied",
+      "role": "Its 1st Battalion was assigned to follow later in the day to DZ/LZ A",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Order of battle › Main force",
+          "quote": "551st Parachute Infantry Battalion – Lt. Col. Wood G. Joerg"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § Operation Dragoon",
+          "quote": "The 1st Battalion, 551st Parachute Infantry Regiment would follow later in the day."
+        }
+      ]
+    }
+  ]
+}
