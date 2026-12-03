@@ -14,12 +14,11 @@
   },
   "time": {
     "start": "1941-06-29",
-    "end": "1942-04-01",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q2915791 P580 / P582"
+        "locator": "Q2915791 P580"
       }
     ]
   },

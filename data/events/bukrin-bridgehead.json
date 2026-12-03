@@ -13,12 +13,11 @@
   },
   "time": {
     "start": "1943-09-22",
-    "end": "1943-11-01",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q4098652 P580 / P582"
+        "locator": "Q4098652 P580"
       }
     ]
   },

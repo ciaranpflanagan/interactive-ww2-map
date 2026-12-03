@@ -13,12 +13,11 @@
   },
   "time": {
     "start": "1945-03-17",
-    "end": "1945-05-01",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q57452634 P580 / P582"
+        "locator": "Q57452634 P580"
       }
     ]
   },
