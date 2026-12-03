@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-dr-bak-sound",
+  "name": "Battle of Drøbak Sound",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "parent": "operation-weserubung",
+  "wikidata": "Q567787",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Dr%C3%B8bak_Sound",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-04-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q567787 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.5927,
+      59.7009
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q567787 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 battle of World War II in the Norwegian Campaign.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q567787 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "operation-biting",
+  "name": "Operation Biting",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q304403",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Biting",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-02-27",
+    "end": "1942-02-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q304403 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      0.161833333,
+      49.671127777
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q304403 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 British Combined Operations raid during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q304403 description"
+      }
+    ]
+  }
+}

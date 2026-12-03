@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-the-scheldt",
+  "name": "Battle of the Scheldt",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q697022",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Scheldt",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-02",
+    "end": "1944-11-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q697022 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.65271,
+      51.552313
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q697022 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle in northern Belgium and southwestern Netherlands during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q697022 description"
+      }
+    ]
+  }
+}

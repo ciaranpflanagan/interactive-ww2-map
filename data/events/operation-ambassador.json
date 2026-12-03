@@ -1,0 +1,49 @@
+{
+  "id": "operation-ambassador",
+  "name": "Operation Ambassador",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q2750804",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Ambassador",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-07-14",
+    "end": "1940-07-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2750804 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -2.5307,
+      49.4228
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2750804 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Operation carried out by British Commandos on Guernsey on 14–15 July 1940.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2750804 description"
+      }
+    ]
+  }
+}

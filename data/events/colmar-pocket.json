@@ -1,0 +1,49 @@
+{
+  "id": "colmar-pocket",
+  "name": "Colmar Pocket",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q708253",
+  "wikipedia": "https://en.wikipedia.org/wiki/Colmar_Pocket",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-11-01",
+    "end": "1945-02-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q708253 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.36,
+      48.0806
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q708253 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle in Alsace, France (1945).",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q708253 description"
+      }
+    ]
+  }
+}

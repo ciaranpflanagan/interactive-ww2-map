@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-verrieres-ridge",
+  "name": "Battle of Verrières Ridge",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q2890620",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Verri%C3%A8res_Ridge",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-07-19",
+    "end": "1944-07-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890620 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -0.33236,
+      49.11038
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890620 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890620 description"
+      }
+    ]
+  }
+}

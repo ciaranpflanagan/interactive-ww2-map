@@ -1,0 +1,47 @@
+{
+  "id": "battle-of-konigshofen",
+  "name": "Battle of Königshofen",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q99455352",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q99455352 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.739315,
+      49.5479622
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q99455352 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 engagement.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q99455352 description"
+      }
+    ]
+  }
+}

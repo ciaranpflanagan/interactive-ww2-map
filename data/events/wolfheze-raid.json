@@ -1,0 +1,47 @@
+{
+  "id": "wolfheze-raid",
+  "name": "Wolfheze raid",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q95422802",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-07-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q95422802 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.791666666,
+      52.005
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q95422802 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 Nazi roundup.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q95422802 description"
+      }
+    ]
+  }
+}

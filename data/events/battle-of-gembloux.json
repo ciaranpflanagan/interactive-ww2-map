@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-gembloux",
+  "name": "Battle of Gembloux",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q714265",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Gembloux_(1940)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-14",
+    "end": "1940-05-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714265 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.666,
+      50.6
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714265 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714265 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "clydebank-blitz",
+  "name": "Clydebank Blitz",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q5137071",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clydebank_Blitz",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-03-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5137071 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -4.4006,
+      55.8997
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5137071 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 WWII aerial bombardment of city in Scotland.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5137071 description"
+      }
+    ]
+  }
+}

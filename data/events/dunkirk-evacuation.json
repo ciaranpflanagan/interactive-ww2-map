@@ -1,0 +1,49 @@
+{
+  "id": "dunkirk-evacuation",
+  "name": "Dunkirk evacuation",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q911972",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dunkirk_evacuation",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-26",
+    "end": "1940-06-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q911972 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.3575,
+      51.0575
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q911972 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Evacuation of Allied soldiers from the beaches and harbour of Dunkirk, France, between 27 May and 4 June 1940.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q911972 description"
+      }
+    ]
+  }
+}

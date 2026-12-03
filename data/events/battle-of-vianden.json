@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-vianden",
+  "name": "Battle of Vianden",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q4872665",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vianden",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-11-15",
+    "end": "1944-11-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872665 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.207627,
+      49.933994
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872665 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872665 description"
+      }
+    ]
+  }
+}

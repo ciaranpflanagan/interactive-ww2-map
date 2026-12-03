@@ -1,0 +1,48 @@
+{
+  "id": "liberation-of-strasbourg",
+  "name": "Liberation of Strasbourg",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q65129037",
+  "wikipedia": "https://en.wikipedia.org/wiki/Liberation_of_Strasbourg",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-11-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q65129037 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7458,
+      48.5833
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q65129037 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Liberation of Strasbourg.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q65129037 description"
+      }
+    ]
+  }
+}

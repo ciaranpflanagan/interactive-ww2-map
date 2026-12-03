@@ -1,0 +1,48 @@
+{
+  "id": "feldmann-case",
+  "name": "Feldmann case",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q5441655",
+  "wikipedia": "https://en.wikipedia.org/wiki/Feldmann_case",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-10-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5441655 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.349529,
+      59.599277
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5441655 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Criminal case in Norway.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5441655 description"
+      }
+    ]
+  }
+}

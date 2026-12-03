@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-fort-eben-emael",
+  "name": "Battle of Fort Eben-Emael",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q714288",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fort_%C3%89ben-%C3%89mael",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-10",
+    "end": "1940-05-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714288 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.68083333,
+      50.79722222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714288 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 battle (World War II).",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714288 description"
+      }
+    ]
+  }
+}

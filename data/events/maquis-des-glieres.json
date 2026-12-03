@@ -1,0 +1,48 @@
+{
+  "id": "maquis-des-glieres",
+  "name": "Maquis des Glières",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q931676",
+  "wikipedia": "https://en.wikipedia.org/wiki/Maquis_des_Gli%C3%A8res",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-01-31",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q931676 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.33388889,
+      45.965
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q931676 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Free French resistance group (1944).",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q931676 description"
+      }
+    ]
+  }
+}

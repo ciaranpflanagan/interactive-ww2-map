@@ -1,0 +1,47 @@
+{
+  "id": "bombardment-of-brussels",
+  "name": "Bombardment of Brussels",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q42153385",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-09-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q42153385 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.3921,
+      50.8252
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q42153385 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Allied bombardment during World War Two.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q42153385 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-britain",
+  "name": "Battle of Britain",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q154720",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Britain",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-07-10",
+    "end": "1940-10-31",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q154720 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -2,
+      54
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q154720 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Air battle waged between German and British air forces in 1940.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q154720 description"
+      }
+    ]
+  }
+}

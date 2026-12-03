@@ -1,0 +1,49 @@
+{
+  "id": "allied-siege-of-la-rochelle",
+  "name": "Allied Siege of La Rochelle",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q3392944",
+  "wikipedia": "https://en.wikipedia.org/wiki/Allied_siege_of_La_Rochelle",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-09-01",
+    "end": "1945-05-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3392944 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -1.151388888,
+      46.159444444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3392944 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944/45 containment of German troops holding French port.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3392944 description"
+      }
+    ]
+  }
+}

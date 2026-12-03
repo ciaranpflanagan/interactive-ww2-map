@@ -1,0 +1,48 @@
+{
+  "id": "bombing-of-obersalzberg",
+  "name": "Bombing of Obersalzberg",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q71715134",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bombing_of_Obersalzberg",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q71715134 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.055833333,
+      47.631111111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q71715134 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "25 April 1945 air raid on Germany.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q71715134 description"
+      }
+    ]
+  }
+}

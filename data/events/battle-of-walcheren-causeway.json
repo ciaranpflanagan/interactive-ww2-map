@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-walcheren-causeway",
+  "name": "Battle of Walcheren Causeway",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "parent": "battle-of-the-scheldt",
+  "wikidata": "Q2890604",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Walcheren_Causeway",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-31",
+    "end": "1944-11-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890604 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.705,
+      51.5031
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890604 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 engagement in the battle of the Scheldt during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890604 description"
+      }
+    ]
+  }
+}

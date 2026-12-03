@@ -1,0 +1,48 @@
+{
+  "id": "black-friday",
+  "name": "Black Friday",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q2748375",
+  "wikipedia": "https://en.wikipedia.org/wiki/Black_Friday_(1945)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-02-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2748375 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.64,
+      61.4625
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2748375 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Military operation on 9 February 1945.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2748375 description"
+      }
+    ]
+  }
+}

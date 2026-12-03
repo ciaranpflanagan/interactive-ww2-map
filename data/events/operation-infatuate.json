@@ -1,0 +1,50 @@
+{
+  "id": "operation-infatuate",
+  "name": "Operation Infatuate",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "parent": "battle-of-the-scheldt",
+  "wikidata": "Q2321851",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Infatuate",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-11-01",
+    "end": "1944-11-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2321851 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.705,
+      51.5031
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2321851 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Code name for a World War II Anglo-Canadian operation in November 1944.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2321851 description"
+      }
+    ]
+  }
+}

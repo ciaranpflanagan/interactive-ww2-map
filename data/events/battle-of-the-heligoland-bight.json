@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-the-heligoland-bight",
+  "name": "Battle of the Heligoland Bight",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q1861428",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Heligoland_Bight_(1939)",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-12-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1861428 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2562256,
+      54.03036
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1861428 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 first major aerial battle of the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1861428 description"
+      }
+    ]
+  }
+}

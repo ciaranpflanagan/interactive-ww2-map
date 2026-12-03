@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-the-lys",
+  "name": "Battle of the Lys",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q1581815",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Lys_(1940)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-23",
+    "end": "1940-05-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1581815 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.73416667,
+      51.055
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1581815 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Major battle between Belgian and German forces during the German Invasion of Belgium of 1940.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1581815 description"
+      }
+    ]
+  }
+}

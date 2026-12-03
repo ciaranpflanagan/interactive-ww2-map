@@ -1,0 +1,47 @@
+{
+  "id": "sinking-of-hms-royal-oak",
+  "name": "Sinking of HMS Royal Oak",
+  "kind": "naval",
+  "theatre": "western-europe",
+  "wikidata": "Q5710379",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-10-14",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5710379 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -3.05,
+      58.9
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5710379 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 sinking.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5710379 description"
+      }
+    ]
+  }
+}

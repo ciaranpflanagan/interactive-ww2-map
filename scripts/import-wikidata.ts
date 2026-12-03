@@ -6,7 +6,7 @@
  *   npm run data:import-wikidata -- --dry-run            # report only: counts per theatre + samples, writes nothing
  *   npm run data:import-wikidata                         # write new records
  *   npm run data:import-wikidata -- Q8641370 Q3390891    # restrict to other roots (instead of the whole war)
- *   flags: --years=1942,1943   --samples=5
+ *   flags: --years=1942,1943   --samples=5   --theatre=western-europe   --exclude=Q1,Q2 (QIDs left to curated work)
  *
  * Imported records are review.status "unreviewed" and every field cites Wikidata with the exact
  * QID + property, so the provenance is visible in the app. Each record's theatre comes from its
@@ -27,6 +27,8 @@ const DRY = args.includes('--dry-run');
 const SAMPLES = Number(flag('samples') ?? 3);
 const customRoots = args.filter((a) => /^Q\d+$/.test(a));
 const ROOTS = customRoots.length ? customRoots : [WW2_QID, ...THEATRE_ROOTS.map((t) => t.qid)];
+const THEATRE = flag('theatre');
+const EXCLUDE = new Set((flag('exclude') ?? '').split(',').filter(Boolean));
 const years = (flag('years')?.split(',').map(Number)) ?? [1939, 1940, 1941, 1942, 1943, 1944, 1945];
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -105,7 +107,9 @@ for (const { file, data } of readJsonDir<EventRecord>(EVENTS_DIR)) {
   existing.ids.add(file);
   if (data.wikidata) existing.qids.set(data.wikidata, file);
 }
-const { planned, skipped } = plan(collapse(rows), parts, existing);
+const { planned: allPlanned, skipped } = plan(collapse(rows), parts, existing);
+const planned = allPlanned.filter((p) => (!THEATRE || p.theatre === THEATRE) && !EXCLUDE.has(p.record.wikidata ?? ''));
+if (planned.length !== allPlanned.length) console.error(`filtered ${allPlanned.length - planned.length} records (theatre=${THEATRE ?? 'any'}, excluded QIDs=${[...EXCLUDE].join(' ') || '-'})`);
 
 // 4. Report, then write unless --dry-run. Existing files are never overwritten.
 const byTheatre = Object.fromEntries(THEATRES.map((t) => [t, { total: 0, viaChain: 0, viaRegion: 0 }]));

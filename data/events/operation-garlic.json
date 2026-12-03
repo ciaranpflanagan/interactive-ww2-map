@@ -1,0 +1,48 @@
+{
+  "id": "operation-garlic",
+  "name": "Operation Garlic",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q54945425",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Garlic",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-09-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q54945425 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.710165,
+      52.136583
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q54945425 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Air raids on the Glane culverts in the Dortmund-Ems Canal in September 1943.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q54945425 description"
+      }
+    ]
+  }
+}

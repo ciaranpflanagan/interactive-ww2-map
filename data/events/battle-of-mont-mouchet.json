@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-mont-mouchet",
+  "name": "Battle of Mont Mouchet",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q2890796",
+  "wikipedia": "https://en.wikipedia.org/wiki/Maquis_du_Mont_Mouchet",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-05-20",
+    "end": "1944-06-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890796 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.372777777,
+      44.975555555
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890796 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890796 description"
+      }
+    ]
+  }
+}

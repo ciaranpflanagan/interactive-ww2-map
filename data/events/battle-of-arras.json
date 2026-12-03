@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-arras",
+  "name": "Battle of Arras",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q696839",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Arras_(1940)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696839 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.7,
+      50.25
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696839 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 World War II event.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696839 description"
+      }
+    ]
+  }
+}

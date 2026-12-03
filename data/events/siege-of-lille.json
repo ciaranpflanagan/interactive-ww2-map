@@ -1,0 +1,49 @@
+{
+  "id": "siege-of-lille",
+  "name": "Siege of Lille",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q714207",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Lille_(1940)",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-28",
+    "end": "1940-05-31",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714207 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.0575,
+      50.631944444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714207 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 Military battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714207 description"
+      }
+    ]
+  }
+}

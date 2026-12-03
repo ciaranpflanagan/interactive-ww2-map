@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-crucifix-hill",
+  "name": "Battle of Crucifix Hill",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q4870811",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Crucifix_Hill",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870811 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.13941667,
+      50.79934167
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870811 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870811 description"
+      }
+    ]
+  }
+}

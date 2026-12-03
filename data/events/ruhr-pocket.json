@@ -1,0 +1,48 @@
+{
+  "id": "ruhr-pocket",
+  "name": "Ruhr Pocket",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q699093",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ruhr_pocket",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q699093 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.55,
+      51.466666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q699093 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle of encirclement that took place in April 1945, on the Western Front near the end of the second World War, in the Ruhr Area of Germany.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q699093 description"
+      }
+    ]
+  }
+}

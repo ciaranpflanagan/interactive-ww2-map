@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-hannut",
+  "name": "Battle of Hannut",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q2032618",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hannut",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-12",
+    "end": "1940-05-14",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2032618 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.0833,
+      50.6667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2032618 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 WWII battle in Belgium.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2032618 description"
+      }
+    ]
+  }
+}

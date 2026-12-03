@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-arracourt",
+  "name": "Battle of Arracourt",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q2887891",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Arracourt",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-09-18",
+    "end": "1944-09-29",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2887891 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.61416667,
+      48.74166667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2887891 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 major clash between US and German armored forces near the French town of Arracourt.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2887891 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-roquefixade",
+  "name": "Battle of Roquefixade",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q99238349",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-07-06",
+    "end": "1944-07-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q99238349 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.7685,
+      42.932527777
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q99238349 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 ambush.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q99238349 description"
+      }
+    ]
+  }
+}

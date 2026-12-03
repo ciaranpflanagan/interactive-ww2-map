@@ -1,0 +1,49 @@
+{
+  "id": "razing-of-friesoythe",
+  "name": "Razing of Friesoythe",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q48815990",
+  "wikipedia": "https://en.wikipedia.org/wiki/Razing_of_Friesoythe",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-13",
+    "end": "1945-04-14",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q48815990 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.85861111,
+      53.02055556
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q48815990 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Demolition of the German town of Friesoythe by Canadian Forces during WW2.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q48815990 description"
+      }
+    ]
+  }
+}

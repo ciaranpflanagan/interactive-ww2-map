@@ -1,0 +1,48 @@
+{
+  "id": "exercise-tiger",
+  "name": "Exercise Tiger",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q2748496",
+  "wikipedia": "https://en.wikipedia.org/wiki/Exercise_Tiger",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-04-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2748496 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -3.6475,
+      50.28
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2748496 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "D-Day rehearsal in 1944.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2748496 description"
+      }
+    ]
+  }
+}

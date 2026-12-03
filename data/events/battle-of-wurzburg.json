@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-wurzburg",
+  "name": "Battle of Würzburg",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q2237229",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_W%C3%BCrzburg_(1945)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-03-31",
+    "end": "1945-04-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237229 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.92958333,
+      49.79344444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237229 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237229 description"
+      }
+    ]
+  }
+}

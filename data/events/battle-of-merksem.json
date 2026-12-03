@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-merksem",
+  "name": "Battle of Merksem",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q101628069",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-09-04",
+    "end": "1944-10-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q101628069 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.441111111,
+      51.242222222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q101628069 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle in northern Belgium during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q101628069 description"
+      }
+    ]
+  }
+}

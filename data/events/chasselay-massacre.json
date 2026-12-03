@@ -1,0 +1,48 @@
+{
+  "id": "chasselay-massacre",
+  "name": "Chasselay massacre",
+  "kind": "atrocity",
+  "theatre": "western-europe",
+  "wikidata": "Q117305727",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chasselay_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-06-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q117305727 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.755,
+      45.882
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q117305727 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 massacre perpetrated by German troops.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q117305727 description"
+      }
+    ]
+  }
+}

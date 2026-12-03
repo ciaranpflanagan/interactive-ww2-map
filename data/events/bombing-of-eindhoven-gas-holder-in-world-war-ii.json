@@ -1,0 +1,47 @@
+{
+  "id": "bombing-of-eindhoven-gas-holder-in-world-war-ii",
+  "name": "Bombing of Eindhoven Gas Holder in World War II",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q109450882",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-03-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q109450882 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.488244444,
+      51.438641666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q109450882 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 British aerial bombing attack on the city of Eindhoven.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q109450882 description"
+      }
+    ]
+  }
+}

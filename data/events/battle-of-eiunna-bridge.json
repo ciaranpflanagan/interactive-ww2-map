@@ -1,0 +1,47 @@
+{
+  "id": "battle-of-eiunna-bridge",
+  "name": "Battle of Eiunna Bridge",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q113239692",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-04-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q113239692 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.382799547,
+      62.199450297
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q113239692 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q113239692 description"
+      }
+    ]
+  }
+}

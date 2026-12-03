@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-castle-itter",
+  "name": "Battle of Castle Itter",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "wikidata": "Q14303815",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Castle_Itter",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-05-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q14303815 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.139722222,
+      47.470555555
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q14303815 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle year 1945 in which U.S. infantry and armour, Wehrmacht Heer, French prisoners and Austrian partisans took Castle Itter from the occupying Waffen SS.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q14303815 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "operation-lumberjack",
+  "name": "Operation Lumberjack",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q1342285",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Lumberjack",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-03-07",
+    "end": "1945-03-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1342285 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.24416667,
+      50.57916667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1342285 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 military operation.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1342285 description"
+      }
+    ]
+  }
+}

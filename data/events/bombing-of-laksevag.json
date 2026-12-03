@@ -1,0 +1,47 @@
+{
+  "id": "bombing-of-laksevag",
+  "name": "Bombing of Laksevåg",
+  "kind": "other",
+  "theatre": "western-europe",
+  "wikidata": "Q17750728",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q17750728 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.28777778,
+      60.39111111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q17750728 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "WW II allied air raid over Laksevåg in Bergen, Norway.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q17750728 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "scuttling-of-the-french-fleet-in-toulon",
+  "name": "Scuttling of the French fleet in Toulon",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q690197",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scuttling_of_the_French_fleet_at_Toulon",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-11-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q690197 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.90694444,
+      43.1125
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q690197 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 destruction of the French naval fleet by Vichy France.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q690197 description"
+      }
+    ]
+  }
+}
