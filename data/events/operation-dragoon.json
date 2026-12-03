@@ -8,7 +8,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #110 (M6, first item). Network: this session could reach en.wikipedia.org and commons.wikimedia.org (with HTTP 429 back-offs); history.army.mil returned 403 and www.ibiblio.org, www.openstreetmap.org and archive.org were not reachable. No official history or named historian was read directly, so every historical cite is to English Wikipedia at a pinned revision; each locator names the section, and the page numbers of the works the article cites (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Tucker-Jones 2010, Warren 1955) are recorded in the notes only where the article attaches them to the claim. Those claims should be upgraded to the books or the US Army 'Riviera to the Rhine' volume once they can be read. The `theatre` field (#102) had not merged when this was drafted, so it is not set. Geometry: a single representative point, the coordinate the English Wikipedia article carries for the whole operation (infobox, scale 1:50,000, event region); it marks the Var coast where the landings took place, not a place of fighting. The operation ran on well beyond the Var (Montélimar, Lyon, Dijon, the Vosges); those later actions are not yet separate records (follow-up issue). Dates: the article's infobox gives 15 August – 14 September 1944; the end date is the halt order of 14 September, not a battle end. Casualties: all figures come from the one article's infobox, each attached there to named books; no second source for the same figure was readable, so no disagreement could be shown and none is marked disputed. Open questions: (1) US casualties 15,574 are cited in the article to a Statistical and Accounting Branch, Adjutant General volume, p. 93, not to the books used for the other figures; (2) the French casualty figure is only 'more than 10,000'; (3) the German figures mix killed, wounded and captured and no total is recorded here; (4) the infobox lists Allied 'Entire invasion force' 576,833 which includes follow-up forces, not the initial landing; (5) Monument and museum places on the Var coast (e.g. the Saint-Tropez monument seen in the article's photo) were not given coordinates by a source read and are left out."
   },
   "time": {
@@ -53,6 +53,21 @@
       {
         "source": "wikipedia",
         "locator": "Operation Dragoon (revision 1385155615) § lead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Background › Planning",
+        "quote": "The chief objectives of Operation Dragoon were the important French ports of Marseille and Toulon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
+        "quote": "Generally, the troops of the German divisions were only second- and third-rate."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "The main landing force consisted of three divisions of the VI Corps."
       },
       {
         "source": "wikipedia",
@@ -181,7 +196,7 @@
     },
     {
       "label": "Naval and air bombardment on 15 August",
-      "value": "Bombing from shortly before 06:00 by about 1,300 bombers; naval gunfire ceased at 08:00 as landing craft headed ashore",
+      "value": "Bombing from shortly before 06:00 by 1,300 Allied bombers from Italy, Sardinia and Corsica; naval gunfire ceased at 08:00 as landing craft headed ashore",
       "low": 1300,
       "high": 1300,
       "cite": [
@@ -243,7 +258,7 @@
     },
     {
       "label": "German casualties, whole operation",
-      "value": "About 7,000 killed, about 21,000 wounded and 131,250 captured",
+      "value": "7,000 killed, about 21,000 wounded and 131,250 captured",
       "side": "German",
       "cite": [
         {
@@ -317,6 +332,11 @@
           "source": "wikipedia",
           "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
           "quote": "VI Corps, commanded by Major General Lucian Truscott, would carry out the initial landing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+          "quote": "while pursuing them with his three divisions from VI Corps"
         }
       ]
     },
@@ -373,7 +393,7 @@
         {
           "source": "wikipedia",
           "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
-          "quote": "They were aided by Allied special forces from the Office of Strategic Services"
+          "quote": "The FFI tied down German troops by sabotaging bridges and communication lines"
         }
       ]
     },
@@ -391,6 +411,11 @@
           "source": "wikipedia",
           "locator": "Operation Dragoon (revision 1385155615) § Background › Planning",
           "quote": "Johannes Blaskowitz's Army Group G headquarters"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § lead",
+          "quote": "The Germans withdrew to the north through the Rhône valley"
         }
       ]
     },
@@ -415,6 +440,11 @@
           "source": "wikipedia",
           "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
           "quote": "The only potent unit inside Army Group G was the 11th Panzer Division, which was commanded by Wend von Wietersheim."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat",
+          "quote": "a defensive shield by the 11th Panzer Division"
         }
       ]
     }

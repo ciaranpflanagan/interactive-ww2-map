@@ -7,7 +7,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #110. Network: this session could reach en.wikipedia.org and commons.wikimedia.org (with HTTP 429 back-offs); history.army.mil returned 403 and www.ibiblio.org, www.openstreetmap.org and archive.org were not reachable. No official history or named historian was read directly, so every historical cite is to English Wikipedia at a pinned revision; each locator names the section, and the page numbers of the works the article cites (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Tucker-Jones 2010, Warren 1955) are recorded in the notes only where the article attaches them to the claim. Those claims should be upgraded to the books or the US Army 'Riviera to the Rhine' volume once they can be read. The `theatre` field (#102) had not merged when this was drafted, so it is not set. Geometry: one `representative` point, the Wikipedia page coordinate of Saint-Tropez, the town the article names for this beach; it is the commune centre, not the beach, and no polygon is drawn because no readable source gives the extent of the beach or its sectors. Time: 08:00 is the article's time for the landing craft heading ashore across the whole landing; no source read gives a separate time for this beach. The article labels Delta '(Le Muy, Saint-Tropez)'; Le Muy is about 20 km inland, so only Saint-Tropez is used for the point."
   },
   "time": {
@@ -46,12 +46,17 @@
     ]
   },
   "summary": {
-    "text": "The central landing beach of Operation Dragoon, in the Saint-Tropez area, where the US 45th Infantry Division landed on 15 August 1944. As at Alpha, German resistance was low and the Osttruppen surrendered quickly; a single German gun and a mortar position were silenced by destroyer fire. The division secured a beachhead and linked up with the paratroopers, taking Saint-Tropez and Le Muy.",
+    "text": "The central landing beach of Operation Dragoon, in the Saint-Tropez area, where the US 45th Infantry Division landed on 15 August 1944. On Delta and neighbouring Alpha German resistance was low: the Osttruppen surrendered quickly, and a single German gun and a mortar position were silenced by destroyer fire. The Allied units on the two beaches secured a beachhead, linked up with the paratroopers, and Saint-Tropez and Le Muy were taken.",
     "cite": [
       {
         "source": "wikipedia",
         "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
         "quote": "45th Infantry Division landed in the center at Delta Beach"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "On Delta and Alpha beaches, German resistance was low."
       },
       {
         "source": "wikipedia",
