@@ -1,0 +1,48 @@
+{
+  "id": "bukrin-bridgehead",
+  "name": "Bukrin Bridgehead",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q4098652",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-09-22",
+    "end": "1943-11-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4098652 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      31.313903,
+      49.954189
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4098652 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Soviet bridgehead during the 1943 Battle for the Dnieper.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4098652 description"
+      }
+    ]
+  }
+}

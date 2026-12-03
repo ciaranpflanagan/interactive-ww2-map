@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-kuuterselka",
+  "name": "Battle of Kuuterselkä",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q7114127",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-06-14",
+    "end": "1944-06-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7114127 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      29.540277777,
+      60.310555555
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7114127 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 USSR Army offensive against Finland during World War 2.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7114127 description"
+      }
+    ]
+  }
+}

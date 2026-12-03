@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-lwow",
+  "name": "Battle of Lwów",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q3636512",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lw%C3%B3w_(1939)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-12",
+    "end": "1939-09-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636512 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.0315,
+      49.841888888
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636512 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Lwów besieged by Germany during the Invasion of Poland of 1939 at the outbreak of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636512 description"
+      }
+    ]
+  }
+}

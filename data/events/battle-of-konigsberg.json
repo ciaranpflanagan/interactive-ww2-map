@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-konigsberg",
+  "name": "Battle of Königsberg",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q671528",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_K%C3%B6nigsberg",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-06",
+    "end": "1945-04-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q671528 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      20.516666666,
+      54.716666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q671528 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 battle of the East Prussian Offensive in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q671528 description"
+      }
+    ]
+  }
+}

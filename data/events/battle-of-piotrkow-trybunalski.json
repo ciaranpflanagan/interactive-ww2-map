@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-piotrkow-trybunalski",
+  "name": "Battle of Piotrków Trybunalski",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q4872049",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Piotrk%C3%B3w_Trybunalski",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-04",
+    "end": "1939-09-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872049 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      19.68333333,
+      51.4
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872049 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872049 description"
+      }
+    ]
+  }
+}

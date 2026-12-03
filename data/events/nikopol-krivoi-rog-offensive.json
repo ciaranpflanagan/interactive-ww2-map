@@ -1,0 +1,49 @@
+{
+  "id": "nikopol-krivoi-rog-offensive",
+  "name": "Nikopol–Krivoi Rog Offensive",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q4321178",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nikopol%E2%80%93Krivoi_Rog_offensive",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-01-30",
+    "end": "1944-02-29",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4321178 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      33.98,
+      47.697
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4321178 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "30 January – 29 February 1944 military offensive.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4321178 description"
+      }
+    ]
+  }
+}

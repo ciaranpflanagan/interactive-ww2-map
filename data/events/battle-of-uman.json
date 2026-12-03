@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-uman",
+  "name": "Battle of Uman",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q327078",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Uman",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-07-15",
+    "end": "1941-08-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q327078 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      30.666666666,
+      48.583333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q327078 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Encirclement of the 6th and 12th Soviet armies during 1941 German offensive on the Eastern Front.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q327078 description"
+      }
+    ]
+  }
+}

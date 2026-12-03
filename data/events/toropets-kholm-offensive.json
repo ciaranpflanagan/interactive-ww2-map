@@ -1,0 +1,48 @@
+{
+  "id": "toropets-kholm-offensive",
+  "name": "Toropets–Kholm Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q23965844",
+  "wikipedia": "https://en.wikipedia.org/wiki/Toropets%E2%80%93Kholm_offensive",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-02-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q23965844 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      31.1833,
+      57.15
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q23965844 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 world War II Red Army military operation.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q23965844 description"
+      }
+    ]
+  }
+}

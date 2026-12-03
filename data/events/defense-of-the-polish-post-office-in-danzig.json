@@ -1,0 +1,48 @@
+{
+  "id": "defense-of-the-polish-post-office-in-danzig",
+  "name": "Defense of the Polish Post Office in Danzig",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q564388",
+  "wikipedia": "https://en.wikipedia.org/wiki/Defence_of_the_Polish_Post_Office_in_Danzig",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q564388 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      18.65694444,
+      54.355
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q564388 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q564388 description"
+      }
+    ]
+  }
+}

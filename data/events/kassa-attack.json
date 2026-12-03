@@ -1,0 +1,48 @@
+{
+  "id": "kassa-attack",
+  "name": "Kassa attack",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q1035922",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bombing_of_Kassa",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-06-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1035922 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      21.250463844,
+      48.722034683
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1035922 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 aerial bombing of the city of Kassa.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1035922 description"
+      }
+    ]
+  }
+}

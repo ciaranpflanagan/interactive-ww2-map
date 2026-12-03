@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-prudnik",
+  "name": "Battle of Prudnik",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q57452634",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-03-17",
+    "end": "1945-05-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q57452634 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      17.579167,
+      50.319722
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q57452634 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q57452634 description"
+      }
+    ]
+  }
+}

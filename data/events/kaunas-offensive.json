@@ -1,0 +1,48 @@
+{
+  "id": "kaunas-offensive",
+  "name": "Kaunas Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q2222246",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kaunas_offensive",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-08-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2222246 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24,
+      54.9167
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2222246 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 offensive of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2222246 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "riga-offensive",
+  "name": "Riga Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q2662170",
+  "wikipedia": "https://en.wikipedia.org/wiki/Riga_offensive_(1944)",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-09-14",
+    "end": "1944-10-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2662170 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.316666666,
+      56.966666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2662170 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 Soviet offensive against Nazi Germany during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2662170 description"
+      }
+    ]
+  }
+}

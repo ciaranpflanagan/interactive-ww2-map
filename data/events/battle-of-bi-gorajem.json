@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-bi-gorajem",
+  "name": "Battle of Biłgorajem",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q63373294",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-16",
+    "end": "1939-09-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q63373294 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      22.716667,
+      50.533333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q63373294 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle of Biłgorajem.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q63373294 description"
+      }
+    ]
+  }
+}

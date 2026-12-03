@@ -1,0 +1,49 @@
+{
+  "id": "operation-ostra-brama",
+  "name": "Operation Ostra Brama",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q719515",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Ostra_Brama",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-07-07",
+    "end": "1944-07-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q719515 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      25.3167,
+      54.6833
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q719515 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q719515 description"
+      }
+    ]
+  }
+}

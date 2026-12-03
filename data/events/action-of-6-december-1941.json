@@ -1,0 +1,48 @@
+{
+  "id": "action-of-6-december-1941",
+  "name": "Action of 6 December 1941",
+  "kind": "naval",
+  "theatre": "eastern-front",
+  "wikidata": "Q43080115",
+  "wikipedia": "https://en.wikipedia.org/wiki/Action_of_6_December_1941",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q43080115 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.899,
+      42.701
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q43080115 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Action of 6 December 1941.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q43080115 description"
+      }
+    ]
+  }
+}

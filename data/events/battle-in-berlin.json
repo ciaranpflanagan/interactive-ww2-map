@@ -1,0 +1,50 @@
+{
+  "id": "battle-in-berlin",
+  "name": "Battle in Berlin",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "parent": "battle-of-berlin",
+  "wikidata": "Q713400",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_in_Berlin",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-23",
+    "end": "1945-05-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q713400 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.37611111,
+      52.51861111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q713400 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 military operations in the city of Berlin near the end of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q713400 description"
+      }
+    ]
+  }
+}

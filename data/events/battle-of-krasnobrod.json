@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-krasnobrod",
+  "name": "Battle of Krasnobród",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q4871491",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Krasnobr%C3%B3d_(1939)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871491 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.2181,
+      50.5447
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871491 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "WWII battle during invasion of Poland in 1939.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871491 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "trip-to-wawrzyszew",
+  "name": "Trip to Wawrzyszew",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "parent": "siege-of-warsaw",
+  "wikidata": "Q136414539",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q136414539 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      20.926944444,
+      52.278888888
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q136414539 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Trip to Wawrzyszew.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q136414539 description"
+      }
+    ]
+  }
+}

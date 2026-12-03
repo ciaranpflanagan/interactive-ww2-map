@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-the-seelow-heights",
+  "name": "Battle of the Seelow Heights",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q7879625",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Seelow_Heights",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-16",
+    "end": "1945-04-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7879625 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.3959,
+      52.5347
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7879625 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 engagement between German and Soviet forces during World War Two.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7879625 description"
+      }
+    ]
+  }
+}

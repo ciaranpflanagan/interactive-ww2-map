@@ -1,0 +1,49 @@
+{
+  "id": "first-battle-of-kharkov",
+  "name": "First Battle of Kharkov",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q697658",
+  "wikipedia": "https://en.wikipedia.org/wiki/First_Battle_of_Kharkov",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-10-20",
+    "end": "1941-10-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q697658 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      36.22,
+      49.99
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q697658 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 Eastern front battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q697658 description"
+      }
+    ]
+  }
+}

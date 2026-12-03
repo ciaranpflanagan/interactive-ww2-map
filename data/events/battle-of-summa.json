@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-summa",
+  "name": "Battle of Summa",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q3486941",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Summa",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-12-16",
+    "end": "1940-02-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3486941 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      29.012389,
+      60.507342
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3486941 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle during Winter War (1939-1940).",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3486941 description"
+      }
+    ]
+  }
+}

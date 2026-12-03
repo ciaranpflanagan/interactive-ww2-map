@@ -1,0 +1,49 @@
+{
+  "id": "operation-spring-awakening",
+  "name": "Operation Spring Awakening",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q155995",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Spring_Awakening",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-03-06",
+    "end": "1945-03-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q155995 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      18.35,
+      46.98333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q155995 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Last major German offensive of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q155995 description"
+      }
+    ]
+  }
+}

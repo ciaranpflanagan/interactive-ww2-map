@@ -1,0 +1,49 @@
+{
+  "id": "metgethen-massacre",
+  "name": "Metgethen massacre",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "wikidata": "Q477332",
+  "wikipedia": "https://en.wikipedia.org/wiki/Metgethen_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-01-01",
+    "end": "1945-02-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q477332 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      20.37,
+      54.72
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q477332 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 Soviet killing of German civilians.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q477332 description"
+      }
+    ]
+  }
+}

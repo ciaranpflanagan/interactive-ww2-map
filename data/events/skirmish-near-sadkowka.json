@@ -1,0 +1,47 @@
+{
+  "id": "skirmish-near-sadkowka",
+  "name": "Skirmish near Sadkówka",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q24945173",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-03-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q24945173 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      20.426944,
+      50.452222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q24945173 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Skirmish near Sadkówka.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q24945173 description"
+      }
+    ]
+  }
+}

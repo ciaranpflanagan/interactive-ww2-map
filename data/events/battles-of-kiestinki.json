@@ -1,0 +1,49 @@
+{
+  "id": "battles-of-kiestinki",
+  "name": "Battles of Kiestinki",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q18693631",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battles_of_Kiestinki",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-04-24",
+    "end": "1942-05-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q18693631 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      31.831388888,
+      65.885555555
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q18693631 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle of the Continuation War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q18693631 description"
+      }
+    ]
+  }
+}

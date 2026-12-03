@@ -1,0 +1,49 @@
+{
+  "id": "attack-on-stalingrad",
+  "name": "Attack on Stalingrad",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "parent": "battle-of-stalingrad",
+  "wikidata": "Q543166",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-09-13",
+    "end": "1942-11-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q543166 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      44.48385278,
+      48.68721111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q543166 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q543166 description"
+      }
+    ]
+  }
+}

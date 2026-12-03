@@ -1,0 +1,47 @@
+{
+  "id": "bombing-of-the-railway-station-in-ko-o",
+  "name": "Bombing of the railway station in Koło",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q115856951",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q115856951 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      18.631805555,
+      52.211222222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q115856951 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 war crime.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q115856951 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "janowa-dolina-massacre",
+  "name": "Janowa Dolina massacre",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "wikidata": "Q2074247",
+  "wikipedia": "https://en.wikipedia.org/wiki/Janowa_Dolina_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-04-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2074247 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      26.23972222,
+      50.92638889
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2074247 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 massacre.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2074247 description"
+      }
+    ]
+  }
+}

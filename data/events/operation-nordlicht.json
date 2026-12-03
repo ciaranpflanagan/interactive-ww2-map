@@ -1,0 +1,49 @@
+{
+  "id": "operation-nordlicht",
+  "name": "Operation Nordlicht",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q19766211",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Nordlicht_(1942)",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-08-23",
+    "end": "1942-10-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q19766211 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      31.0836,
+      59.9075
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q19766211 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Proposed artillery bombardment of Leningrad in 1942.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q19766211 description"
+      }
+    ]
+  }
+}

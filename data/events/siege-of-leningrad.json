@@ -1,0 +1,49 @@
+{
+  "id": "siege-of-leningrad",
+  "name": "Siege of Leningrad",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q151860",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Leningrad",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-09-08",
+    "end": "1944-01-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q151860 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      30.319166666,
+      59.930277777
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q151860 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "8 September 1941 – 27 January 1944 blockade of Leningrad by the Axis.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q151860 description"
+      }
+    ]
+  }
+}

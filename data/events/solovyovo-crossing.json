@@ -1,0 +1,49 @@
+{
+  "id": "solovyovo-crossing",
+  "name": "Solovyovo crossing",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "parent": "battle-of-smolensk",
+  "wikidata": "Q4428126",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-07-01",
+    "end": "1941-08-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4428126 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      32.718705,
+      54.923051
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4428126 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Ford on the Dnieper River, site of heavy fighting in July-August 1941.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4428126 description"
+      }
+    ]
+  }
+}

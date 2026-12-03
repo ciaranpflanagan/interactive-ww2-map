@@ -1,0 +1,49 @@
+{
+  "id": "warsaw-uprising",
+  "name": "Warsaw Uprising",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q1402078",
+  "wikipedia": "https://en.wikipedia.org/wiki/Warsaw_Uprising",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-08-01",
+    "end": "1944-10-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1402078 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      21.010833333,
+      52.23
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1402078 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Major World War II operation by the Polish resistance Home Army.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1402078 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-nerva-island",
+  "name": "Battle of Nerva Island",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q16398194",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nerva_Island",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-06-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16398194 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.283,
+      60.267
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16398194 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16398194 description"
+      }
+    ]
+  }
+}

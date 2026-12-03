@@ -1,0 +1,48 @@
+{
+  "id": "20-july-plot",
+  "name": "20 July plot",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q105570",
+  "wikipedia": "https://en.wikipedia.org/wiki/20_July_plot",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-07-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q105570 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      21.496388888,
+      54.080555555
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q105570 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Attempt to assassinate Adolf Hitler, 1944.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q105570 description"
+      }
+    ]
+  }
+}

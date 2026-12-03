@@ -1,0 +1,49 @@
+{
+  "id": "siege-of-budapest",
+  "name": "Siege of Budapest",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q155103",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Budapest",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-12-29",
+    "end": "1945-02-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q155103 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      19.040833333,
+      47.498333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q155103 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Soviet siege of Budapest 1944-1945.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q155103 description"
+      }
+    ]
+  }
+}

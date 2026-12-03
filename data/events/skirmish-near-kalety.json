@@ -1,0 +1,47 @@
+{
+  "id": "skirmish-near-kalety",
+  "name": "Skirmish near Kalety",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q135278591",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q135278591 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.566667,
+      53.916667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q135278591 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Skirmish near Kalety.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q135278591 description"
+      }
+    ]
+  }
+}

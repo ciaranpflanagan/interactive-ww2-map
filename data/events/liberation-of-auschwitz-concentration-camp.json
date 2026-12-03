@@ -1,0 +1,48 @@
+{
+  "id": "liberation-of-auschwitz-concentration-camp",
+  "name": "Liberation of Auschwitz concentration camp",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q83780345",
+  "wikipedia": "https://en.wikipedia.org/wiki/Liberation_of_Auschwitz_concentration_camp",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-01-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q83780345 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      19.2041,
+      50.0262
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q83780345 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II action.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q83780345 description"
+      }
+    ]
+  }
+}

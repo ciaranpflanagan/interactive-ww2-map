@@ -1,0 +1,47 @@
+{
+  "id": "second-battle-of-summa",
+  "name": "Second Battle of Summa",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q11965395",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-01-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11965395 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      29.32638889,
+      64.84805556
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11965395 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11965395 description"
+      }
+    ]
+  }
+}

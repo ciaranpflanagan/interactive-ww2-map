@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-the-korsun-cherkassy-pocket",
+  "name": "Battle of the Korsun–Cherkassy Pocket",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q509417",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Korsun%E2%80%93Cherkassy",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-01-24",
+    "end": "1944-02-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q509417 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      31.2772,
+      49.4194
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q509417 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle of the Dnieper–Carpathian Offensive in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q509417 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "siauliai-offensive",
+  "name": "Šiauliai Offensive",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q3077958",
+  "wikipedia": "https://en.wikipedia.org/wiki/%C5%A0iauliai_offensive",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-07-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3077958 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24,
+      56
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3077958 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Summer 1944 battle on Eastern Front of WW2.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3077958 description"
+      }
+    ]
+  }
+}

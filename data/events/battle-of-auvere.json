@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-auvere",
+  "name": "Battle of Auvere",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "parent": "battle-for-narva",
+  "wikidata": "Q4870367",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Auvere",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-07-20",
+    "end": "1944-07-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870367 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.93055556,
+      59.35055556
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870367 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870367 description"
+      }
+    ]
+  }
+}

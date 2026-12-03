@@ -1,0 +1,49 @@
+{
+  "id": "operation-beowulf",
+  "name": "Operation Beowulf",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q319581",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Beowulf",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-09-06",
+    "end": "1941-10-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q319581 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23,
+      58.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q319581 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Two German plans to occupy the islands of Saaremaa, Hiiumaa and Muhu.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q319581 description"
+      }
+    ]
+  }
+}

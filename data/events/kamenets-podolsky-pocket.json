@@ -1,0 +1,49 @@
+{
+  "id": "kamenets-podolsky-pocket",
+  "name": "Kamenets-Podolsky Pocket",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q691968",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kamenets%E2%80%93Podolsky_pocket",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-03-25",
+    "end": "1944-04-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q691968 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      26.5,
+      49
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q691968 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 World War II battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q691968 description"
+      }
+    ]
+  }
+}

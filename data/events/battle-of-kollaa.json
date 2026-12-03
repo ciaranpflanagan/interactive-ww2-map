@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-kollaa",
+  "name": "Battle of Kollaa",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q934266",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kollaa",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-12-07",
+    "end": "1940-03-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q934266 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      32.25555556,
+      62.02777778
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q934266 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle of the Winter War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q934266 description"
+      }
+    ]
+  }
+}

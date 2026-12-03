@@ -1,0 +1,48 @@
+{
+  "id": "lunca-massacre",
+  "name": "Lunca massacre",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "wikidata": "Q110855140",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lunca_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-02-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q110855140 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      26.288888888,
+      48.166666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q110855140 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 mass killing of ethnic Romanians by Soviet troops at the Romanian–Soviet border.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q110855140 description"
+      }
+    ]
+  }
+}

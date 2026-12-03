@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-ceber",
+  "name": "Battle of Ceber",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q4870681",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ceber",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-08-04",
+    "end": "1944-08-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870681 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      21.2206,
+      50.683
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870681 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle in Ceber, Świętokrzyskie Voivodeship, Poland.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870681 description"
+      }
+    ]
+  }
+}

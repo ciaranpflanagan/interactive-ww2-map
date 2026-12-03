@@ -1,0 +1,49 @@
+{
+  "id": "first-battle-of-targu-frumos",
+  "name": "First Battle of Târgu Frumos",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q4382262",
+  "wikipedia": "https://en.wikipedia.org/wiki/First_Battle_of_T%C3%A2rgu_Frumos",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-04-09",
+    "end": "1944-04-12",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4382262 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.000555555,
+      47.231111111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4382262 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4382262 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-kepa-oksywska",
+  "name": "Battle of Kępa Oksywska",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q4087314",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_K%C4%99pa_Oksywska",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-10",
+    "end": "1939-09-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4087314 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      18.5461,
+      54.5486
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4087314 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle during the German invasion of Poland in WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4087314 description"
+      }
+    ]
+  }
+}

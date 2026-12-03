@@ -1,0 +1,48 @@
+{
+  "id": "wierzchowiny-massacre",
+  "name": "Wierzchowiny massacre",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "wikidata": "Q9388694",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wierzchowiny_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-06-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9388694 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.413611,
+      51.031111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9388694 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Massacre by Polish nationalists.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9388694 description"
+      }
+    ]
+  }
+}

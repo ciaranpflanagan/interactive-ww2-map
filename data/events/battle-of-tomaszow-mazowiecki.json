@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-tomaszow-mazowiecki",
+  "name": "Battle of Tomaszów Mazowiecki",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q3180547",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tomasz%C3%B3w_Mazowiecki",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3180547 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      20.0167,
+      51.5333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3180547 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3180547 description"
+      }
+    ]
+  }
+}

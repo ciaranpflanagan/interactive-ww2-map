@@ -1,0 +1,49 @@
+{
+  "id": "liepaja-massacres",
+  "name": "Liepāja Massacres",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "wikidata": "Q2915791",
+  "wikipedia": "https://en.wikipedia.org/wiki/Liep%C4%81ja_massacres",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-06-29",
+    "end": "1942-04-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2915791 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      21.009722222,
+      56.482777777
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2915791 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Series of mass executions in Latvia.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2915791 description"
+      }
+    ]
+  }
+}

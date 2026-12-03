@@ -1,0 +1,50 @@
+{
+  "id": "narva-offensive-q15612126",
+  "name": "Narva Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "battle-for-narva",
+  "wikidata": "Q15612126",
+  "wikipedia": "https://en.wikipedia.org/wiki/Narva_offensive_(July_1944)",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-07-24",
+    "end": "1944-07-30",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15612126 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.2,
+      59.38333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15612126 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "July 1944 campaign fought between the German army detachment \"Narwa\" and the Soviet Leningrad Front.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15612126 description"
+      }
+    ]
+  }
+}

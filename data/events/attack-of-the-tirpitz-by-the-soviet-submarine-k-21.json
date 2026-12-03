@@ -1,0 +1,48 @@
+{
+  "id": "attack-of-the-tirpitz-by-the-soviet-submarine-k-21",
+  "name": "attack of the Tirpitz by the Soviet submarine K-21",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q105064210",
+  "wikipedia": "https://en.wikipedia.org/wiki/Attack_on_the_battleship_Tirpitz_by_submarine_K-21",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-07-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q105064210 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.883333333,
+      71.583333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q105064210 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Unsuccessful torpedo attack on 05 July 1942 during the PQ-17 convoy movement.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q105064210 description"
+      }
+    ]
+  }
+}

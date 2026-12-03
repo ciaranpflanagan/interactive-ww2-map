@@ -1,0 +1,48 @@
+{
+  "id": "rovno-lutsk-offensive",
+  "name": "Rovno–Lutsk Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q4395266",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rovno%E2%80%93Lutsk_offensive",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-02-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4395266 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      26.25,
+      50.616667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4395266 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4395266 description"
+      }
+    ]
+  }
+}

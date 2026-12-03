@@ -1,0 +1,48 @@
+{
+  "id": "paw-okoma-massacre",
+  "name": "Pawłokoma massacre",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "wikidata": "Q1966827",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paw%C5%82okoma_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-03-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1966827 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      22.288333333,
+      49.815
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1966827 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II massacre.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1966827 description"
+      }
+    ]
+  }
+}

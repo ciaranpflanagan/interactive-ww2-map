@@ -1,0 +1,49 @@
+{
+  "id": "siege-of-odesa-1941",
+  "name": "Siege of Odesa 1941",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q682409",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Odessa",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-08-08",
+    "end": "1941-10-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q682409 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      30.73262,
+      46.47747
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q682409 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 siege.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q682409 description"
+      }
+    ]
+  }
+}

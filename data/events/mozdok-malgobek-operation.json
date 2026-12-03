@@ -1,0 +1,48 @@
+{
+  "id": "mozdok-malgobek-operation",
+  "name": "Mozdok-Malgobek Operation",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q4299617",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-09-01",
+    "end": "1942-09-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4299617 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      44.65,
+      43.75
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4299617 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 military operation.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4299617 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-kock",
+  "name": "Battle of Kock",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q641183",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kock_(1939)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-10-02",
+    "end": "1939-10-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q641183 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      22.43333333,
+      51.63333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q641183 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Final battle in the Invasion of Poland (1939).",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q641183 description"
+      }
+    ]
+  }
+}

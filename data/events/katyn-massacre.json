@@ -1,0 +1,50 @@
+{
+  "id": "katyn-massacre",
+  "name": "Katyn massacre",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "parent": "soviet-invasion-of-poland",
+  "wikidata": "Q134301",
+  "wikipedia": "https://en.wikipedia.org/wiki/Katyn_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-04-01",
+    "end": "1940-05-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q134301 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      31.788889,
+      54.773333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q134301 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Soviet massacre of Polish military officers and intelligentsia in 1940.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q134301 description"
+      }
+    ]
+  }
+}

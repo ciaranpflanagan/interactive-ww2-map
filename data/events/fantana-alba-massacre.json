@@ -1,0 +1,48 @@
+{
+  "id": "fantana-alba-massacre",
+  "name": "Fântâna Albă massacre",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "wikidata": "Q3850904",
+  "wikipedia": "https://en.wikipedia.org/wiki/F%C3%A2nt%C3%A2na_Alb%C4%83_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-04-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3850904 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      25.883333333,
+      47.976944444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3850904 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Massacre on 1 April 1941, in Northern Bukovina.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3850904 description"
+      }
+    ]
+  }
+}

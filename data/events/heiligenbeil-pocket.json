@@ -1,0 +1,49 @@
+{
+  "id": "heiligenbeil-pocket",
+  "name": "Heiligenbeil Pocket",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q508062",
+  "wikipedia": "https://en.wikipedia.org/wiki/Heiligenbeil_Pocket",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-01-26",
+    "end": "1945-03-29",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q508062 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      19.941389,
+      54.463889
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q508062 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 part of the Eastern Front of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q508062 description"
+      }
+    ]
+  }
+}
