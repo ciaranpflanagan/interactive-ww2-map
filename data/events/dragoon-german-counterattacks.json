@@ -1,0 +1,113 @@
+{
+  "id": "dragoon-german-counterattacks",
+  "name": "German counter-attacks at Les Arcs and Saint-Raphaël",
+  "kind": "battle",
+  "parent": "operation-dragoon",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #112. Network: this session could reach en.wikipedia.org and commons.wikimedia.org only (frequent HTTP 429, retried with back-off); history.army.mil, www.ibiblio.org and api.openstreetmap.org were refused by the proxy (HTTP 403), so no official history was read and no OSM id could be looked up. Every cite is therefore English Wikipedia at a pinned revision, mostly the Operation Dragoon article (revision 1385155615); the article's own references (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Gaujac 1985 etc.) were not read. These claims should be upgraded to 'Riviera to the Rhine' or another official history once it can be fetched. The `theatre` field (#102) had not merged when this was drafted (it is not in schema/event.schema.json), so it is not set. Geometry: one `representative` point, the Wikipedia page coordinate of Les Arcs, the town the article names as the centre of the 16 August fighting; the action also covered Saint-Raphaël, Le Muy and Draguignan and no shape is drawn. Dates: 16–17 August from the article text; the 15 August fact that the Germans could not counter-attack the beaches is in the Dragoon record. No casualties or strengths are given in the sources read, so none are recorded; 'about the size of four infantry battalions' is the article's wording and is given only in the summary. Checked by check-sources (PR #115): every quote and page coordinate confirmed against the pinned revisions. Corrected the US 3rd Division's role: the source says it was trying to take Saint-Raphaël, not holding it."
+  },
+  "time": {
+    "start": "1944-08-16",
+    "end": "1944-08-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+        "quote": "by the morning of 16 August, von Schwerin had finally assembled a force about the size of four infantry battalions"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+        "quote": "By 17 August, the German counter-attacks had been largely defeated"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.4788,
+      43.4634
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Les Arcs, Var (revision 1381998360) § page coordinates (MediaWiki API prop=coordinates; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+        "quote": "The division surrounded the town of Les Arcs"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The German attempt to throw the Dragoon beachhead back into the sea. With communications cut by the FFI and Allied bombing, the 19th Army commander ordered an ad hoc battle group to be formed from nearby units under the commander of the 189th Infantry Division. On 16 August it attacked towards Le Muy and the beachhead and towards Draguignan, about the size of four infantry battalions. The US 45th Division surrounded Les Arcs, and the Germans withdrew under cover of night; at Saint-Raphaël the 148th Infantry Division's mobile units met the US 3rd Division and failed to make progress. By 17 August the counter-attacks had largely been defeated and the airborne troops at Le Muy had been joined by mobile forces.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "German battle group, 189th Infantry Division (Richard von Schwerin)",
+      "side": "axis",
+      "role": "Ad hoc Kampfgruppe that attacked towards Le Muy and Draguignan",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+          "quote": "he ordered the commander of the 189th Infantry Division, Richard von Schwerin, to establish an ad hoc battle group"
+        }
+      ]
+    },
+    {
+      "name": "German 148th Infantry Division",
+      "side": "axis",
+      "role": "Mobile units attacked at Saint-Raphaël",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+          "quote": "Mobile units of the 148th Infantry Division finally had arrived there"
+        }
+      ]
+    },
+    {
+      "name": "US 45th Infantry Division",
+      "side": "allied",
+      "role": "Surrounded Les Arcs",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+          "quote": "The Allied mobile forces of the 45th Division went out against the German forces themselves."
+        }
+      ]
+    },
+    {
+      "name": "US 3rd Infantry Division",
+      "side": "allied",
+      "role": "Was trying to take Saint-Raphaël when the 148th Division's mobile units attacked; the town was secured by 17 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+          "quote": "encountered the U.S. 3rd Division, which was trying to take Saint-Raphaël"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+          "quote": "Saint-Raphaël was secured together with a large beachhead along the coastline"
+        }
+      ]
+    }
+  ]
+}
