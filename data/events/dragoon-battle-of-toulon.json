@@ -2,6 +2,7 @@
   "id": "dragoon-battle-of-toulon",
   "name": "Battle of Toulon (1944)",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-dragoon",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Toulon_(1944)",
   "zoom": {

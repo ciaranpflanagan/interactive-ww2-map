@@ -2,6 +2,7 @@
   "id": "dragoon-battle-of-montelimar",
   "name": "Battle of Montélimar (Task Force Butler)",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-dragoon",
   "zoom": {
     "min": 8

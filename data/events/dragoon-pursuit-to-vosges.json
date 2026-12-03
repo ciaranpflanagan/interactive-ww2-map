@@ -2,6 +2,7 @@
   "id": "dragoon-pursuit-to-vosges",
   "name": "Pursuit up the Rhône to Lyon and the Vosges",
   "kind": "action",
+  "theatre": "western-europe",
   "parent": "operation-dragoon",
   "zoom": {
     "min": 7
