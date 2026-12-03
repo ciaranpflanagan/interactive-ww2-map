@@ -1,0 +1,138 @@
+{
+  "id": "dragoon-pursuit-to-vosges",
+  "name": "Pursuit up the Rhône to Lyon and the Vosges",
+  "kind": "action",
+  "parent": "operation-dragoon",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #112. Network: this session could reach en.wikipedia.org and commons.wikimedia.org only (frequent HTTP 429, retried with back-off); history.army.mil, www.ibiblio.org and api.openstreetmap.org were refused by the proxy (HTTP 403), so no official history was read and no OSM id could be looked up. Every cite is therefore English Wikipedia at a pinned revision, mostly the Operation Dragoon article (revision 1385155615); the article's own references (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Gaujac 1985 etc.) were not read. These claims should be upgraded to 'Riviera to the Rhine' or another official history once it can be fetched. The `theatre` field (#102) had not merged when this was drafted (it is not in schema/event.schema.json), so it is not set. Geometry: one `representative` point, the Wikipedia page coordinate of Meximieux, the first dated action of the phase; the pursuit ran over hundreds of kilometres from Montélimar to the Vosges and no line is drawn. Dates: the article gives no date for the start of the pursuit after Montélimar, so the start is the first dated event in the section (Meximieux, 1 September); the end is the halt order of 14 September. The article's Montréval is not located: the article does not say which place it means and no coordinate was fetched. The article mentions 3 September as the date by which Montréval was secure; the squadron was then surrounded. Lyon coordinates were not fetched, so the city has no record of its own. Checked by check-sources (PR #115): every quote and page coordinate confirmed against the pinned revisions."
+  },
+  "time": {
+    "start": "1944-09-01",
+    "end": "1944-09-14",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat",
+        "quote": "taking the town of Meximieux on 1 September"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat",
+        "quote": "on 14 September, he received orders from the Allied high command to halt the offensive"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.1953,
+      45.9053
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Meximieux (revision 1381870532) § page coordinates (MediaWiki API prop=coordinates; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat",
+        "quote": "taking the town of Meximieux on 1 September"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The last phase of Dragoon, in which VI Corps and French II Corps pursued Army Group G north of Montélimar. The US 45th Division bypassed German forces to take Meximieux on 1 September, where the 11th Panzer Division counter-attacked and inflicted 215 American casualties. The 36th Division reached Lyon on 2 September and the city was liberated the next day, with 2,000 Germans captured. An attempt to cut the retreat at Bourg-en-Bresse failed; the 117th Cavalry Squadron took Montréval and Marboz but was surrounded and nearly destroyed. On 10 September VI Corps made contact with Third Army. Truscott was ordered to halt on 14 September, and Army Group G held a stable line at the Vosges.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "US casualties at Meximieux",
+      "value": "215",
+      "low": 215,
+      "high": 215,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat",
+          "quote": "causing 215 American casualties"
+        }
+      ]
+    },
+    {
+      "label": "Germans captured at Lyon",
+      "value": "2,000",
+      "low": 2000,
+      "high": 2000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat",
+          "quote": "Lyon was liberated and 2,000 Germans were captured"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US VI Corps (Maj Gen Lucian Truscott)",
+      "side": "allied",
+      "role": "Pursued Army Group G; halted 14 September",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat",
+          "quote": "The VI Corps, together with units from the French II Corps at its flank, pursued"
+        }
+      ]
+    },
+    {
+      "name": "US 45th Infantry Division",
+      "side": "allied",
+      "role": "Took Meximieux on 1 September",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat",
+          "quote": "the 45th Division was able to bypass the German forces, taking the town of Meximieux on 1 September"
+        }
+      ]
+    },
+    {
+      "name": "US 117th Cavalry Squadron",
+      "side": "allied",
+      "role": "Took Montréval and Marboz; surrounded at Montréval",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat",
+          "quote": "The 117th Cavalry Squadron had more success, bypassing Bourg-en-Bresse"
+        }
+      ]
+    },
+    {
+      "name": "German 11th Panzer Division",
+      "side": "axis",
+      "role": "Rearguard; attacked Meximieux and surrounded Montréval",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat",
+          "quote": "the 11th Panzer Division launched a heavy attack into the city"
+        }
+      ]
+    }
+  ]
+}
