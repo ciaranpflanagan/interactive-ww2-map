@@ -1,0 +1,537 @@
+{
+  "id": "operation-dragoon",
+  "name": "Operation Dragoon",
+  "kind": "operation",
+  "wikidata": "Q221111",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Dragoon",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #110 (M6, first item). Network: this session could reach en.wikipedia.org and commons.wikimedia.org (with HTTP 429 back-offs); history.army.mil returned 403 and www.ibiblio.org, www.openstreetmap.org and archive.org were not reachable. No official history or named historian was read directly, so every historical cite is to English Wikipedia at a pinned revision; each locator names the section, and the page numbers of the works the article cites (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Tucker-Jones 2010, Warren 1955) are recorded in the notes only where the article attaches them to the claim. Those claims should be upgraded to the books or the US Army 'Riviera to the Rhine' volume once they can be read. The `theatre` field (#102) had not merged when this was drafted, so it is not set. Geometry: a single representative point, the coordinate the English Wikipedia article carries for the whole operation (infobox, scale 1:50,000, event region); it marks the Var coast where the landings took place, not a place of fighting. The operation ran on well beyond the Var (Montélimar, Lyon, Dijon, the Vosges); those later actions are not yet separate records (follow-up issue). Dates: the article's infobox gives 15 August – 14 September 1944; the end date is the halt order of 14 September, not a battle end. Casualties: all figures come from the one article's infobox, each attached there to named books; no second source for the same figure was readable, so no disagreement could be shown and none is marked disputed. Open questions: (1) US casualties 15,574 are cited in the article to a Statistical and Accounting Branch, Adjutant General volume, p. 93, not to the books used for the other figures; (2) the French casualty figure is only 'more than 10,000'; (3) the German figures mix killed, wounded and captured and no total is recorded here; (4) the infobox lists Allied 'Entire invasion force' 576,833 which includes follow-up forces, not the initial landing; (5) Monument and museum places on the Var coast (e.g. the Saint-Tropez monument seen in the article's photo) were not given coordinates by a source read and are left out."
+  },
+  "time": {
+    "start": "1944-08-15",
+    "end": "1944-09-14",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § infobox (date)",
+        "quote": "15 August – 14 September 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § lead",
+        "quote": "on 15 August 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat",
+        "quote": "Truscott hoped to be able to push through the Belfort Gap, but on 14 September, he received orders from the Allied high command to halt the offensive."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6625,
+      43.2275
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § page coordinates (MediaWiki API prop=coordinates; primary)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Allied invasion of Provence, in Southern France, which began on 15 August 1944 after paratroops and gliders landed inland in the early hours. It was planned as Anvil, to accompany the Normandy landings, but shortage of landing ships meant it was postponed; the Combined Chiefs of Staff authorised it on 14 July and it was renamed Dragoon on 1 August. The aim was to take the ports of Marseille and Toulon, which the Allies needed for supply, and to push north up the Rhône valley to meet the forces from Normandy. Three divisions of the US VI Corps (3rd, 45th and 36th) landed on the Var coast after naval and air bombardment, against thin German forces of Army Group G, many of them second-rate or eastern volunteer units; French Army B followed and took Toulon and Marseille by the end of August. The Germans withdrew up the Rhône; the Allies cut the road at Montélimar but could not stop most of the German force, which reached the Vosges. Allied pursuit was halted on 14 September, after contact with Third Army on 10 September. Assessments differed: the Americans considered it a success, while the British disagreed, citing its weak political impact and the lack of movement in Italy.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § lead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Background › Planning",
+        "quote": "The chief objectives of Operation Dragoon were the important French ports of Marseille and Toulon"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
+        "quote": "Generally, the troops of the German divisions were only second- and third-rate."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+        "quote": "The main landing force consisted of three divisions of the VI Corps."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Background › Prelude",
+        "quote": "Operation Dragoon was controversial from the time it was proposed."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Dragoon (revision 1385155615) § Aftermath"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Authorised and renamed",
+      "value": "Authorised by the Combined Chiefs of Staff on 14 July 1944; renamed Dragoon (from Anvil) on 1 August 1944",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Background › Prelude",
+          "quote": "authorized by the Allied Combined Chiefs of Staff on 14 July, then renamed Dragoon on 1 August"
+        }
+      ]
+    },
+    {
+      "label": "Allied forces in the initial landing",
+      "value": "151,000 personnel",
+      "low": 151000,
+      "high": 151000,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § infobox (strength1); article cites Clarke & Smith (1993) p. 92",
+          "quote": "151,000 personnel"
+        }
+      ]
+    },
+    {
+      "label": "Allied forces, entire invasion force",
+      "value": "576,833 personnel",
+      "low": 576833,
+      "high": 576833,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § infobox (strength1); article cites Tucker-Jones (2010) p. 92",
+          "quote": "576,833 personnel"
+        }
+      ]
+    },
+    {
+      "label": "French Resistance",
+      "value": "75,000 personnel",
+      "low": 75000,
+      "high": 75000,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § infobox (strength1); article cites Clarke & Smith (1993) p. 42",
+          "quote": "75,000 personnel"
+        }
+      ]
+    },
+    {
+      "label": "Allied aircraft",
+      "value": "3,470 aircraft, mostly based on Corsica and Sardinia",
+      "low": 3470,
+      "high": 3470,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
+          "quote": "supported by a large aerial fleet of 3,470 planes"
+        }
+      ]
+    },
+    {
+      "label": "German forces in the initial landing area",
+      "value": "85,000–100,000 personnel",
+      "low": 85000,
+      "high": 100000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § infobox (strength2); article cites Clarke & Smith (1993) p. 70",
+          "quote": "85,000–100,000 personnel"
+        }
+      ]
+    },
+    {
+      "label": "German forces in Southern France",
+      "value": "285,000–300,000 personnel",
+      "low": 285000,
+      "high": 300000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § infobox (strength2); article cites Clarke & Smith (1993) p. 70",
+          "quote": "285,000–300,000 personnel"
+        }
+      ]
+    },
+    {
+      "label": "German divisions in Army Group G at the landing",
+      "value": "11 divisions, understrength, one of them panzer (11th Panzer Division)",
+      "low": 11,
+      "high": 11,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
+          "quote": "The remaining 11 divisions were understrength and only one panzer division was left, the 11th."
+        }
+      ]
+    },
+    {
+      "label": "Naval and air bombardment on 15 August",
+      "value": "Bombing from shortly before 06:00 by 1,300 Allied bombers from Italy, Sardinia and Corsica; naval gunfire ceased at 08:00 as landing craft headed ashore",
+      "low": 1300,
+      "high": 1300,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+          "quote": "The first of 1,300 Allied bombers from Italy, Sardinia, and Corsica began aerial bombardment shortly before 06:00."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings",
+          "quote": "Naval gunfire ceased as the landing craft headed ashore at 08:00."
+        }
+      ]
+    },
+    {
+      "label": "Allied casualties in the landings of 15 August",
+      "value": "95 killed and 385 wounded (40 of these from a guided glide-bomb that sank LST-282)",
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Main invasion force landings; article cites Zaloga (2009) pp. 41–50",
+          "quote": "95 killed and 385 wounded; 40 of those casualties were caused by a rocket-boosted Henschel Hs 293"
+        }
+      ]
+    },
+    {
+      "label": "US casualties, whole operation",
+      "value": "15,574 casualties, of which 7,301 killed",
+      "low": 15574,
+      "high": 15574,
+      "side": "US",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § infobox (casualties1)",
+          "quote": "15,574 casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § infobox (casualties1)",
+          "quote": "7,301 killed"
+        }
+      ]
+    },
+    {
+      "label": "French casualties, whole operation",
+      "value": "More than 10,000 casualties",
+      "low": 10000,
+      "side": "French",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § infobox (casualties1); article cites Clarke & Smith (1993) p. 195 and Vogel (1983) pp. 604–605",
+          "quote": "more than 10,000 casualties"
+        }
+      ]
+    },
+    {
+      "label": "German casualties, whole operation",
+      "value": "7,000 killed, about 21,000 wounded and 131,250 captured",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § infobox (casualties2); article cites Vogel (1983) pp. 604–605, Zaloga (2009) p. 88, Clarke & Smith (1993) p. 197",
+          "quote": "7,000 killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § infobox (casualties2)",
+          "quote": "21,000 wounded"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § infobox (casualties2)",
+          "quote": "131,250 captured"
+        }
+      ]
+    },
+    {
+      "label": "Supplies unloaded in October 1944",
+      "value": "524,894 tons, more than one-third of Allied cargo shipped to the Western Front",
+      "low": 524894,
+      "high": 524894,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Aftermath",
+          "quote": "In October, 524,894 tons of supplies were unloaded"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Operation_Dragoon_invasion_fleet_1944.jpg",
+      "alt": "Black-and-white photograph taken from a wooded hillside, with a chapel and a damaged building in the foreground, looking over a wide bay filled with anchored warships and transports under a hazy sky.",
+      "caption": "Part of the Allied invasion fleet of Operation Dragoon off the French Mediterranean coast, circa August 1944.",
+      "credit": "USN",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Operation_Dragoon_invasion_fleet_1944.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Operation Dragoon invasion fleet 1944.jpg, file description (revision 920510154)",
+          "quote": "off the French Mediterranean coast, circa in August 1944"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US Seventh Army (Lt Gen Alexander Patch)",
+      "side": "allied",
+      "role": "Main ground force",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
+          "quote": "The main ground force for the operation was the US Seventh Army commanded by Alexander Patch."
+        }
+      ]
+    },
+    {
+      "name": "US VI Corps (Maj Gen Lucian Truscott)",
+      "side": "allied",
+      "role": "Made the initial landing and pursued up the Rhône",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
+          "quote": "VI Corps, commanded by Major General Lucian Truscott, would carry out the initial landing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Battle at Montélimar",
+          "quote": "while pursuing them with his three divisions from VI Corps"
+        }
+      ]
+    },
+    {
+      "name": "French Army B (Gen Jean de Lattre de Tassigny)",
+      "side": "allied",
+      "role": "Landed after the first assault; took Toulon and Marseille",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
+          "quote": "followed by the French Army B under command of Général Jean de Lattre de Tassigny"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Liberation of Marseille and Toulon"
+        }
+      ]
+    },
+    {
+      "name": "Western Naval Task Force (Vice Adm Henry Kent Hewitt)",
+      "side": "allied",
+      "role": "Carried the landing force and gave gunfire support",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
+          "quote": "The Western Naval Task Force was formed under the command of Vice Admiral Henry Kent Hewitt"
+        }
+      ]
+    },
+    {
+      "name": "1st Airborne Task Force (Maj Gen Robert T. Frederick)",
+      "side": "allied",
+      "role": "Airborne landings around Le Muy from the early hours of 15 August",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Airborne landings",
+          "quote": "The 1st Airborne Task Force landed in the River Argens valley around the area of Le Muy"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "1st Airborne Task Force (revision 1339047106) § lead",
+          "quote": "Created in July 1944 under the command of Major General Robert T. Frederick"
+        }
+      ]
+    },
+    {
+      "name": "French Forces of the Interior (FFI)",
+      "side": "allied",
+      "role": "Resistance sabotage and fighting alongside the Allies",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
+          "quote": "The FFI tied down German troops by sabotaging bridges and communication lines"
+        }
+      ]
+    },
+    {
+      "name": "German Army Group G (Gen Johannes Blaskowitz)",
+      "side": "axis",
+      "role": "Defended Southern France; withdrew north up the Rhône",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
+          "quote": "Opposing the Allies was the German Army Group G"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Background › Planning",
+          "quote": "Johannes Blaskowitz's Army Group G headquarters"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § lead",
+          "quote": "The Germans withdrew to the north through the Rhône valley"
+        }
+      ]
+    },
+    {
+      "name": "German 19th Army (Gen Friedrich Wiese)",
+      "side": "axis",
+      "role": "The only army under Army Group G at the invasion",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
+          "quote": "the 19th Army, led by Friedrich Wiese"
+        }
+      ]
+    },
+    {
+      "name": "German 11th Panzer Division (Gen Wend von Wietersheim)",
+      "side": "axis",
+      "role": "The only panzer division left in Army Group G; covered the withdrawal",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Background › Opposing forces",
+          "quote": "The only potent unit inside Army Group G was the 11th Panzer Division, which was commanded by Wend von Wietersheim."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › Final German retreat",
+          "quote": "a defensive shield by the 11th Panzer Division"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Rhone American Cemetery and Memorial",
+      "kind": "cemetery",
+      "coordinates": [
+        6.47333333,
+        43.53666667
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Rhone American Cemetery and Memorial (revision 1385599588) § page coordinates (MediaWiki API prop=coordinates; primary) and infobox",
+          "quote": "43|32|12|N|6|28|24|E"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Rhone American Cemetery and Memorial (revision 1385599588) § lead",
+          "quote": "located within the city of Draguignan"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Burials",
+          "value": "858–861 American war dead (the article gives 858 in its lead and 861 in its infobox)",
+          "low": 858,
+          "high": 861,
+          "disputed": true,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Rhone American Cemetery and Memorial (revision 1385599588) § lead",
+              "quote": "contains 858 American war dead"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Rhone American Cemetery and Memorial (revision 1385599588) § infobox",
+              "quote": "total= 861"
+            }
+          ]
+        },
+        {
+          "label": "Unknown burials",
+          "value": "62",
+          "low": 62,
+          "high": 62,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Rhone American Cemetery and Memorial (revision 1385599588) § infobox",
+              "quote": "unknowns= 62"
+            }
+          ]
+        },
+        {
+          "label": "Names of the missing",
+          "value": "294 names inscribed on the terrace wall",
+          "low": 294,
+          "high": 294,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Rhone American Cemetery and Memorial (revision 1385599588) § Layout",
+              "quote": "294 names of those missing in action are inscribed"
+            }
+          ]
+        },
+        {
+          "label": "Created",
+          "value": "19 August 1944; dedicated in 1956",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Rhone American Cemetery and Memorial (revision 1385599588) § Layout",
+              "quote": "The cemetery, created 19 August 1944"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Rhone American Cemetery and Memorial (revision 1385599588) § lead",
+              "quote": "was dedicated in 1956"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
