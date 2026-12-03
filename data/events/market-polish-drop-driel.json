@@ -8,7 +8,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Geometry: one point, the Wikipedia coordinate of Driel; the article places the drop zone south of the Rhine near Driel but no source read locates it, so no area is drawn. The third Polish battalion dropped later near Grave and is not part of this point. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
   },
   "time": {
@@ -58,6 +58,21 @@
         "source": "wikipedia",
         "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
         "quote": "the Polish withdrew to Driel for the night and organised defence there"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
+        "quote": "After two days of delay due to the weather"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
+        "quote": "Two of the brigade's three battalions were dropped amidst heavy German fire"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
+        "quote": "the opposite bank was dominated by the enemy"
       }
     ]
   },

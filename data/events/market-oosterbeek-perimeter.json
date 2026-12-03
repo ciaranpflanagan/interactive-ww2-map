@@ -8,8 +8,8 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Geometry: one point, the Wikipedia coordinate of Oosterbeek. The perimeter is described only in words; no map was read, so no outline is drawn. Start 19 September: the article's Day 3 section says the 1st Airborne's remaining soldiers attempted to withdraw into a defensive pocket at Oosterbeek; Day 4 gives the survivor count. The 3,584 (Market Garden article, Day 4) and about 3,600 (Battle of Arnhem article) are two statements of the same strength, not a dispute. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
+    "status": "agent-checked",
+    "notes": "Geometry: one point, the Wikipedia coordinate of Oosterbeek. The perimeter is described only in words; no map was read, so no outline is drawn. Start 19 September: the article's Day 3 section says the 1st Airborne's remaining soldiers attempted to withdraw into a defensive pocket at Oosterbeek; Day 5 (Thursday 21 September) gives the survivor count. The 3,584 (Market Garden article, Day 5) and about 3,600 (Battle of Arnhem article) are two statements of the same strength, not a dispute. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
   },
   "time": {
     "start": "1944-09-19",
@@ -43,7 +43,7 @@
     ]
   },
   "summary": {
-    "text": "After attempts to reach Frost at the bridge failed, the survivors of the British 1st Airborne Division withdrew into a defensive pocket around Oosterbeek, with divisional headquarters at the Hotel Hartenstein. About 3,600 men held a perimeter of roughly three miles, attacked on all sides, until XXX Corps could arrive; the division withdrew across the river on the night of 25 September.",
+    "text": "After attempts to reach Frost at the bridge failed, the survivors of the British 1st Airborne Division withdrew into a defensive pocket around Oosterbeek, with divisional headquarters at the Hotel Hartenstein. About 3,600 men held a perimeter of roughly three miles, attacked on all sides, intending to hold a bridgehead north of the Rhine until XXX Corps could arrive; the division withdrew across the river on the night of 25 September.",
     "cite": [
       {
         "source": "wikipedia",
@@ -57,19 +57,29 @@
       },
       {
         "source": "wikipedia",
-        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Oosterbeek",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Oosterbeek",
         "quote": "Throughout the day their position was heavily attacked on all sides"
       },
       {
         "source": "wikipedia",
         "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 9: Monday 25 September",
         "quote": "the 1st Airborne Division began its withdrawal at 22:00"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Oosterbeek",
+        "quote": "with the intention of holding a bridgehead on the north side of the Rhine until XXX Corps could arrive"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 9: Monday 25 September",
+        "quote": "British and Canadian engineer units ferried the troops across the Rhine"
       }
     ]
   },
   "facts": [
     {
-      "label": "Survivors holding the perimeter, 20 September",
+      "label": "Survivors holding the perimeter, 21 September",
       "value": "About 3,584",
       "low": 3584,
       "high": 3584,
@@ -77,7 +87,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Oosterbeek",
+          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Oosterbeek",
           "quote": "Approximately 3,584 survivors of the 1st Airborne Division"
         }
       ]

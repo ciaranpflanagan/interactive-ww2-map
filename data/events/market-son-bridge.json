@@ -8,7 +8,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Geometry: one point, the Wikipedia coordinate of Son en Breugel (the village the article names), accuracy approximate for the bridge itself. Only 17 September and the Bailey-bridge incident of 19 September are described; the Bailey bridge attack is dated by the article's Day 3 section. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
   },
   "time": {
@@ -58,6 +58,16 @@
         "source": "wikipedia",
         "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
         "quote": "the bridge was saved"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 1: Sunday, 17 September 1944 › Early successes",
+        "quote": "the 101st met little resistance and captured four of five bridges assigned to them"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 2: Monday 18 September › 101st Airborne zone",
+        "quote": "constructed a class 40 Bailey bridge within 10 hours across the Wilhelmina Canal"
       }
     ]
   }

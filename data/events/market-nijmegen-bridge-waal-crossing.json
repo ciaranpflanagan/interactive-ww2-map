@@ -8,7 +8,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Geometry: one point, the Wikipedia coordinate of the Waalbrug (the Nijmegen road bridge). The river crossing began upstream of the bridge; no source read gives its site, so no line or area is drawn. The article's casualty figures for the crossing are single figures and are not marked disputed; 'exceeded 267' is a lower bound. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
   },
   "time": {
@@ -58,6 +58,21 @@
         "source": "wikipedia",
         "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
         "quote": "the charges failed to activate"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+        "quote": "Despite heavy fire from the German side"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+        "quote": "toward the north end of the bridge"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+        "quote": "tanks of the Grenadier Guards began to cross the bridge from the south"
       }
     ]
   },

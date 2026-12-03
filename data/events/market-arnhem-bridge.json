@@ -8,7 +8,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Geometry: one point, the Wikipedia coordinate of the John Frost Bridge, which replaced the wartime Rijnbrug at the same location (per the John Frost Bridge article). End date 21 September: the article says almost all had been taken prisoner by early Thursday morning (21 September 1944 was a Thursday; the article's own Day 5 heading gives Thursday 21 September). The 81 dead is the article's figure for British dead defending the bridge only. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
   },
   "time": {
@@ -48,7 +48,7 @@
     ]
   },
   "summary": {
-    "text": "Lt Col John Frost's 2nd Parachute Battalion, with brigade headquarters under Major Tony Hibbert, reached the north end of the Arnhem road bridge on the evening of 17 September and held it against growing German attacks. Units of the division could not break through to them. By the afternoon of 20 September the position was untenable; a two-hour truce was arranged to evacuate wounded and, by early on 21 September, almost all of the remaining men had been taken prisoner. The Germans then used the bridge to move reinforcements south.",
+    "text": "Lt Col John Frost's 2nd Parachute Battalion, with brigade headquarters under Major Tony Hibbert, reached the north end of the Arnhem road bridge on the evening of 17 September and held it against growing German attacks. The rest of the division could not relieve them. By the afternoon of 20 September their positions had weakened considerably under constant shelling; a two-hour truce was arranged to evacuate wounded and, by early on 21 September, almost all of the remaining men had been taken prisoner. The Germans then used the bridge to move reinforcements south.",
     "cite": [
       {
         "source": "wikipedia",
@@ -69,6 +69,21 @@
         "source": "wikipedia",
         "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Arnhem bridge",
         "quote": "by early Thursday morning almost all had been taken prisoner"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 1: Sunday, 17 September 1944 › British landings",
+        "quote": "They were joined by Brigade HQ, led by Major Tony Hibbert"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Arnhem bridge",
+        "quote": "learning that the division had no hope of relieving them"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Arnhem bridge",
+        "quote": "the British positions around the north end of Arnhem bridge had weakened considerably"
       }
     ]
   },
