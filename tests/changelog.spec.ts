@@ -1,4 +1,4 @@
-import { test, expect, type Page } from '@playwright/test';
+import { test, expect, type Page } from './helpers/base';
 
 // A fixture change log, so the test never depends on the real git history.
 const FIXTURE = { timezone: 'UTC', days: [

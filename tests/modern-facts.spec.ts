@@ -1,4 +1,4 @@
-import { test, expect, type Page } from '@playwright/test';
+import { test, expect, type Page } from './helpers/base';
 import { routeEvents } from './helpers/data-route';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
