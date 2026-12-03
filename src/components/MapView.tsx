@@ -269,5 +269,5 @@ export default function MapView({ initialView, onViewChange, theme, basemap, eve
     map.current.easeTo({ center: first, zoom: Math.max(map.current.getZoom(), e.zoom.min), offset, duration: reducedMotion() ? 0 : 600 });
   }, [selectedId, events]);
 
-  return <div ref={container} className="map" data-testid="map" data-map-theme={mapTheme ?? undefined} data-basemap={basemap} aria-label="Map of events" />;
+  return <div ref={container} className="map" data-testid="map" data-map-theme={mapTheme ?? undefined} data-basemap={basemap} role="region" aria-label="Map of events. Events cannot be selected from the map by keyboard: use the search box or filters above." />;
 }

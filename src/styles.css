@@ -116,7 +116,7 @@ button.link { background: none; border: 0; padding: var(--space-1) var(--space-2
 button.link:hover { background: var(--accent-soft); color: var(--accent-strong); }
 .topbar button.link { font-size: var(--text-sm); font-weight: 550; margin: 0; padding: var(--space-2) var(--space-3);
   background: var(--accent-soft); border-radius: var(--radius-pill); }
-.topbar button.link:hover { background: var(--accent-ring); }
+.topbar button.link:hover { background: var(--accent-ring); color: var(--fg); }
 
 .stage { position: relative; min-height: 0; }
 .map, .map.maplibregl-map { position: absolute; inset: 0; } /* MapLibre's own CSS (now a lazy chunk, loaded later) sets position: relative on .maplibregl-map */
