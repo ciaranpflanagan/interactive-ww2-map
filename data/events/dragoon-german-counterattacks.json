@@ -7,8 +7,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #112. Network: this session could reach en.wikipedia.org and commons.wikimedia.org only (frequent HTTP 429, retried with back-off); history.army.mil, www.ibiblio.org and api.openstreetmap.org were refused by the proxy (HTTP 403), so no official history was read and no OSM id could be looked up. Every cite is therefore English Wikipedia at a pinned revision, mostly the Operation Dragoon article (revision 1385155615); the article's own references (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Gaujac 1985 etc.) were not read. These claims should be upgraded to 'Riviera to the Rhine' or another official history once it can be fetched. The `theatre` field (#102) had not merged when this was drafted (it is not in schema/event.schema.json), so it is not set. Geometry: one `representative` point, the Wikipedia page coordinate of Les Arcs, the town the article names as the centre of the 16 August fighting; the action also covered Saint-Raphaël, Le Muy and Draguignan and no shape is drawn. Dates: 16–17 August from the article text; the 15 August fact that the Germans could not counter-attack the beaches is in the Dragoon record. No casualties or strengths are given in the sources read, so none are recorded; 'about the size of four infantry battalions' is the article's wording and is given only in the summary."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #112. Network: this session could reach en.wikipedia.org and commons.wikimedia.org only (frequent HTTP 429, retried with back-off); history.army.mil, www.ibiblio.org and api.openstreetmap.org were refused by the proxy (HTTP 403), so no official history was read and no OSM id could be looked up. Every cite is therefore English Wikipedia at a pinned revision, mostly the Operation Dragoon article (revision 1385155615); the article's own references (Clarke & Smith 1993, Vogel 1983, Zaloga 2009, Gaujac 1985 etc.) were not read. These claims should be upgraded to 'Riviera to the Rhine' or another official history once it can be fetched. The `theatre` field (#102) had not merged when this was drafted (it is not in schema/event.schema.json), so it is not set. Geometry: one `representative` point, the Wikipedia page coordinate of Les Arcs, the town the article names as the centre of the 16 August fighting; the action also covered Saint-Raphaël, Le Muy and Draguignan and no shape is drawn. Dates: 16–17 August from the article text; the 15 August fact that the Germans could not counter-attack the beaches is in the Dragoon record. No casualties or strengths are given in the sources read, so none are recorded; 'about the size of four infantry battalions' is the article's wording and is given only in the summary. Checked by check-sources (PR #115): every quote and page coordinate confirmed against the pinned revisions. Corrected the US 3rd Division's role: the source says it was trying to take Saint-Raphaël, not holding it."
   },
   "time": {
     "start": "1944-08-16",
@@ -95,12 +95,17 @@
     {
       "name": "US 3rd Infantry Division",
       "side": "allied",
-      "role": "Held Saint-Raphaël against the 148th Division",
+      "role": "Was trying to take Saint-Raphaël when the 148th Division's mobile units attacked; the town was secured by 17 August",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
           "quote": "encountered the U.S. 3rd Division, which was trying to take Saint-Raphaël"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Dragoon (revision 1385155615) § Operation › German counterattacks",
+          "quote": "Saint-Raphaël was secured together with a large beachhead along the coastline"
         }
       ]
     }
