@@ -1,4 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
+import { routeEvents } from './helpers/data-route';
 import { scopeLabel, yearsLabel } from '../src/theatres';
 import { windowFor, WAR_END, WAR_START } from '../src/time';
 import { THEATRES as IMPORTER_THEATRES } from '../scripts/wikidata-lib';
@@ -20,7 +21,7 @@ const defs = [
   { id: 'fx-none', name: 'Unplaced Event', theatre: undefined, at: [10, 45] },
 ];
 async function fixture(page: Page) {
-  await page.route('**/data/events.json', async (route) => {
+  await routeEvents(page, async (route) => {
     const real = (await (await route.fetch()).json()) as Record<string, any>[];
     const tpl = real.find((e) => e.geometry.type === 'Point')!;
     await route.fulfill({

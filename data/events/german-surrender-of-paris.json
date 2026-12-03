@@ -2,6 +2,7 @@
   "id": "german-surrender-of-paris",
   "name": "German surrender of Paris",
   "kind": "action",
+  "theatre": "western-europe",
   "parent": "liberation-of-paris",
   "zoom": {
     "min": 12

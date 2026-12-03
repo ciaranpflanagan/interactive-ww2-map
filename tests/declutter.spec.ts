@@ -1,4 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
+import { routeEvents } from './helpers/data-route';
 
 type W = { __mapReady?: boolean; __map: import('maplibre-gl').Map; __selectEvent: (id: string) => void };
 const ready = (page: Page) => page.waitForFunction(() => (window as unknown as W).__mapReady === true, null, { timeout: 20_000 });
@@ -12,7 +13,7 @@ const idle = (page: Page) => page.evaluate(() => new Promise<void>((res) => {
 const DATE = '1944-06-10';
 const CENTRE: [number, number] = [-1.0, 49.2];
 async function fixture(page: Page) {
-  await page.route('**/data/events.json', async (route) => {
+  await routeEvents(page, async (route) => {
     const real = (await (await route.fetch()).json()) as Record<string, any>[];
     const tpl = real.find((e) => e.geometry.type === 'Point')!;
     const make = (id: string, i: number, start: string, end: string) => ({

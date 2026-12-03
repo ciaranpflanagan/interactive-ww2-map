@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { routeEvents } from './helpers/data-route';
 import { THUMB_WIDTHS, snapWidth, thumbUrl } from '../src/components/Images';
 import { commonsFileUrl } from '../src/wikipedia';
 import { sourceUrl } from '../src/components/Citations';
@@ -43,7 +44,7 @@ test.describe('Commons helpers', () => {
 
 // Live check against real Commons. Skips (rather than flakes) when Commons is unreachable or rate-limiting.
 test('hero image loads from real Commons', async ({ page }) => {
-  await page.route('**/data/events.json', async (route) => {
+  await routeEvents(page, async (route) => {
     const res = await route.fetch();
     const events = await res.json();
     events.find((e: { id: string }) => e.id === 'omaha-beach').images = [{

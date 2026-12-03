@@ -1,0 +1,197 @@
+{
+  "id": "battle-for-brittany",
+  "name": "Battle for Brittany",
+  "kind": "campaign",
+  "theatre": "western-europe",
+  "parent": "operation-overlord",
+  "wikidata": "Q110723000",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_for_Brittany",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "New record for issue #119 (the Brittany breakout context), from English Wikipedia 'Battle for Brittany' revision 1370430599 (fetched in this session; plain text and wikitext infobox read). All cites are to that tertiary source; the official history (Blumenson, Breakout and Pursuit) and the other works in its further-reading list were not fetched (history.army.mil HTTP 403, ibiblio.org unreachable), so the account stays at tertiary level and should be upgraded. The article is short; only claims it states plainly are used. DATES: the infobox says August - September 1944 while the lead says 'between August and October 1944'; the record uses August-September (month precision, 1 August to 30 September as placeholder days) and the summary mentions the lead's October. The article does not give a date for the campaign's start or end. It also states that Brest fell on 18 September and that the Americans reached its outskirts on 6 August, whereas the existing battle-for-brest record (English Wikipedia 'Battle for Brest') has 19 September and 7 August; the two articles disagree and the existing record is not changed here. FIGURES: only the FFI strength (an estimated 20,000) is recorded; it is the article's estimate with no source attached. The article's Brest and Saint-Malo casualty and strength numbers are left to those events. GEOMETRY: neither the article nor Wikidata Q110723000 gives a coordinate; the point is Wikidata's coordinate for Brittany itself (Q12130 P625, 48°N 3°W, one-degree precision), a representative point for the whole region. No modern places added: OpenStreetMap was unreachable. No image added. Wikidata Q110723000 has no dates or coordinate. Child events: only battle-for-brest exists; Saint-Malo, Lorient, Saint-Nazaire and Rennes have no record yet and are candidates for follow-up issues; battle-for-brest keeps its parent operation-overlord because this PR does not change it."
+  },
+  "time": {
+    "start": "1944-08-01",
+    "end": "1944-09-30",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § infobox (revision 1370430599)",
+        "quote": "August – September 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § lead (revision 1370430599)",
+        "quote": "took place between August and October 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -3,
+      48
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q12130 P625 (Brittany)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Allied campaign in Brittany, in north-western France, after the Normandy breakout in the late summer of 1944 (the infobox gives August–September; the lead says August to October). The Allies attacked Brittany for its well-developed ports, which they hoped to use to land more supplies, and to end their use by German U-boats. The US VIII Corps was sent east to west across the north of the peninsula with Brest as its first target, while XX Corps moved south towards Nantes, both intending to meet at Lorient. French Forces of the Interior (FFI) fighters, estimated at 20,000 and led by an officer flown in from London, Albert Eon, took Vannes airfield and the rail bridges near Morlaix. Most German forces had fallen back into fortified ports. Saint-Malo and Brest were fought for; rather than repeat that cost at Lorient and Saint-Nazaire, the Americans surrounded those ports and left the German garrisons isolated until the end of the war. German sabotage left the liberated Breton ports unusable for the rest of the war, and the capture of Antwerp had in any case made them redundant.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § lead (revision 1370430599)",
+        "quote": "The Battle for Brittany took place between August and October 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § infobox (revision 1370430599)",
+        "quote": "August – September 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § Campaign rationale (revision 1370430599)",
+        "quote": "to secure Breton ports which could prove useful to the Allies to land more supplies"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § Campaign rationale (revision 1370430599)",
+        "quote": "to end the use of Breton ports for U-boat operations"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § Allied campaign strength (revision 1370430599)",
+        "quote": "The US VIII Corps, was tasked to move east to west across the north of Brittany with Brest as their first target"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § Allied campaign strength (revision 1370430599)",
+        "quote": "XX Corps, moved south to the city of Nantes, with both intending to meet at Lorient"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § Allied campaign strength, Resistance involvement (revision 1370430599)",
+        "quote": "A French Forces of the Interior (FFI) officer based in London, Albert Eon, was flown in to lead an estimated 20,000 local fighters"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § Allied campaign strength, Resistance involvement (revision 1370430599)",
+        "quote": "The FFI captured Vannes airfield using armoured jeeps brought in by gliders and took the rail bridges near Morlaix"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § Allied campaign strength, Pockets attacked (revision 1370430599)",
+        "quote": "the Germans had moved most of their forces back to the fortified ports"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § Allied campaign strength, Pockets attacked (revision 1370430599)",
+        "quote": "Similar problems were experienced at the pocket of St. Malo"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § Allied campaign strength, Stalemate (revision 1370430599)",
+        "quote": "the Americans surrounded these ports for the rest of the war, keeping the Germans isolated"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § Analysis (revision 1370430599)",
+        "quote": "German sabotage proved so effective that the liberated Breton ports were unusable for the remainder of the war"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle for Brittany § Allied campaign strength, Stalemate (revision 1370430599)",
+        "quote": "the need for these port facilities in Brittany had become redundant when the Port of Antwerp was captured"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "French Forces of the Interior fighters in Brittany (estimate)",
+      "value": "about 20,000",
+      "low": 20000,
+      "high": 20000,
+      "side": "French",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brittany § Allied campaign strength, Resistance involvement (revision 1370430599)",
+          "quote": "an estimated 20,000 local fighters"
+        }
+      ]
+    },
+    {
+      "label": "German force in the Saint-Malo pocket (estimate from Resistance intelligence)",
+      "value": "about 10,000",
+      "low": 10000,
+      "high": 10000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brittany § Allied campaign strength, Pockets attacked (revision 1370430599)",
+          "quote": "intelligence from the Resistance indicated a force of 10,000 Germans"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US VIII Corps",
+      "side": "allied",
+      "role": "Moved west across northern Brittany towards Brest",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brittany § Allied campaign strength (revision 1370430599)",
+          "quote": "The US VIII Corps, was tasked to move east to west across the north of Brittany with Brest as their first target"
+        }
+      ]
+    },
+    {
+      "name": "US XX Corps",
+      "side": "allied",
+      "role": "Moved south to Nantes, intending to meet VIII Corps at Lorient",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brittany § Allied campaign strength (revision 1370430599)",
+          "quote": "XX Corps, moved south to the city of Nantes, with both intending to meet at Lorient"
+        }
+      ]
+    },
+    {
+      "name": "French Forces of the Interior (FFI) in Brittany",
+      "side": "allied",
+      "role": "Resistance fighters; took Vannes airfield and rail bridges near Morlaix",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brittany § Allied campaign strength, Resistance involvement (revision 1370430599)",
+          "quote": "The FFI captured Vannes airfield using armoured jeeps brought in by gliders and took the rail bridges near Morlaix"
+        }
+      ]
+    },
+    {
+      "name": "German garrisons in the fortified Breton ports",
+      "side": "axis",
+      "role": "Withdrew into fortified ports and held them as fortresses",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle for Brittany § Allied campaign strength, Pockets attacked (revision 1370430599)",
+          "quote": "the Germans had moved most of their forces back to the fortified ports"
+        }
+      ]
+    }
+  ]
+}

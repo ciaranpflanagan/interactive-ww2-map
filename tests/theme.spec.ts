@@ -1,4 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
+import { routeEvents } from './helpers/data-route';
 
 const ready = (page: Page) => page.waitForFunction(() => (window as unknown as { __mapReady?: boolean }).__mapReady === true, null, { timeout: 20_000 });
 const dataTheme = (page: Page) => page.evaluate(() => document.documentElement.getAttribute('data-theme'));
@@ -68,7 +69,7 @@ test('theme control is keyboard operable', async ({ page }) => {
 
 test('theme switch still works when an open event shows an image whose alt mentions dark, light and system', async ({ page }) => {
   const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==', 'base64');
-  await page.route('**/data/events.json', async (route) => {
+  await routeEvents(page, async (route) => {
     const res = await route.fetch();
     const events = await res.json();
     events.find((e: { id: string }) => e.id === 'omaha-beach').images = [{

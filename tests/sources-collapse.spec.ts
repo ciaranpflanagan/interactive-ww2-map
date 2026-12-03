@@ -1,13 +1,14 @@
 import { test, expect, type Page } from '@playwright/test';
+import { routeEvents } from './helpers/data-route';
 
-// Fixture events injected over data/events.json, so these tests never depend on how many
+// Fixture events injected over the event data, so these tests never depend on how many
 // citations a real record happens to have. Ids can't clash with real ones.
 const SHORT = 'fx-short-sources'; // 3 distinct cites: at the threshold, stays open
 const LONG = 'fx-long-sources'; // 6 distinct cites: collapses
 const c = (n: number) => [{ source: 'wikidata', locator: `Q1 P${n}` }];
 
 async function open(page: Page, id: string) {
-  await page.route('**/data/events.json', async (route) => {
+  await routeEvents(page, async (route) => {
     const res = await route.fetch();
     const events = await res.json();
     const tpl = events.find((e: { id: string }) => e.id === 'omaha-beach');

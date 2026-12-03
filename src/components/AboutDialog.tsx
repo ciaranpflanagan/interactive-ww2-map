@@ -1,13 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import Collapsible from './Collapsible';
-import type { Source, WW2Event } from '../types';
+import type { Source } from '../types';
 
-export default function AboutDialog({ sources, events, onClose }: { sources: Record<string, Source>; events: WW2Event[]; onClose: () => void }) {
+export default function AboutDialog({ sources, counts, onClose }: { sources: Record<string, Source>; counts: Record<string, number>; onClose: () => void }) {
   const ref = useRef<HTMLDialogElement>(null);
   useEffect(() => { ref.current?.showModal(); }, []);
   const [registerOpen, setRegisterOpen] = useState(false);
   const register = Object.values(sources).sort((a, b) => a.title.localeCompare(b.title));
-  const counts = events.reduce<Record<string, number>>((a, e) => ((a[e.review.status] = (a[e.review.status] ?? 0) + 1), a), {});
   return (
     <dialog ref={ref} className="about" onClose={onClose} aria-label="Sources and method">
       <button className="close" onClick={() => ref.current?.close()} aria-label="Close">×</button>

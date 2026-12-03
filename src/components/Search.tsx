@@ -5,7 +5,7 @@ import { searchEvents } from '../filters';
 const MAX = 50;
 
 /** ARIA 1.2 combobox with a listbox popup. Focus stays in the input; the highlighted option is named by aria-activedescendant. */
-export default function Search({ events, onSelect }: { events: WW2Event[]; onSelect: (id: string) => void }) {
+export default function Search({ events, onSelect, onUse, loading = false }: { events: WW2Event[]; onSelect: (id: string) => void; onUse?: () => void; loading?: boolean }) {
   const uid = useId();
   const listId = `${uid}-list`, optId = (i: number) => `${uid}-opt-${i}`;
   const [value, setValue] = useState('');
@@ -36,7 +36,7 @@ export default function Search({ events, onSelect }: { events: WW2Event[]; onSel
     }
   };
 
-  const message = value.trim() === '' ? '' : total === 0 ? 'No matching events' : `${total} matching event${total === 1 ? '' : 's'}${total > MAX ? `, showing the first ${MAX}` : ''}`;
+  const message = value.trim() === '' ? '' : total === 0 && loading ? 'Searching all theatres…' : total === 0 ? 'No matching events' : `${total} matching event${total === 1 ? '' : 's'}${total > MAX ? `, showing the first ${MAX}` : ''}${loading ? ' so far, still loading other theatres' : ''}`;
 
   return (
     <div className="search" ref={root}>
@@ -45,7 +45,7 @@ export default function Search({ events, onSelect }: { events: WW2Event[]; onSel
         id={`${uid}-input`} className="search-input" type="text" role="combobox" autoComplete="off" spellCheck={false}
         placeholder="Search events" aria-autocomplete="list" aria-expanded={showList} aria-controls={listId}
         aria-activedescendant={showList && results[active] ? optId(active) : undefined}
-        value={value} onChange={(e) => { setValue(e.target.value); setOpen(true); }} onFocus={() => setOpen(true)} onKeyDown={onKey}
+        value={value} onChange={(e) => { setValue(e.target.value); setOpen(true); onUse?.(); }} onFocus={() => { setOpen(true); onUse?.(); }} onKeyDown={onKey}
       />
       <div role="status" className="search-label" data-testid="search-status">{message}</div>
       <ul id={listId} role="listbox" aria-label="Matching events" className="search-list" hidden={!showList}>
