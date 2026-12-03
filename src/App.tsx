@@ -175,7 +175,7 @@ export default function App() {
         <BasemapToggle basemap={basemap} onChange={setBasemap} />
         <Legend shifted={!!selected} />
         {selected && (
-          <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => setSelectedId(null)} onOpenMethod={() => setAboutOpen(true)} onCopyLink={copyLink} />
+          <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => { setSelectedId(null); document.querySelector<HTMLElement>('.search-input')?.focus(); }} onOpenMethod={() => setAboutOpen(true)} onCopyLink={copyLink} />
         )}
       </main>
       <Timeline events={mapEvents} range={range} day={day} onChange={changeDay} />
