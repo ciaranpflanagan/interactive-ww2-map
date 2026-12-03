@@ -1,0 +1,64 @@
+{
+  "id": "market-son-bridge",
+  "name": "Son bridge: 101st Airborne reaches the canal, 17 September 1944",
+  "kind": "action",
+  "theatre": "western-europe",
+  "parent": "operation-market-garden",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Geometry: one point, the Wikipedia coordinate of Son en Breugel (the village the article names), accuracy approximate for the bridge itself. Only 17 September and the Bailey-bridge incident of 19 September are described; the Bailey bridge attack is dated by the article's Day 3 section. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
+  },
+  "time": {
+    "start": "1944-09-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 1: Sunday, 17 September 1944 › Early successes",
+        "quote": "the bridge at Son was blown up by the Germans on approach"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.5,
+      51.51666667
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Son en Breugel (revision 1376879784) § page coordinates (action API prop=coordinates; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 1: Sunday, 17 September 1944 › Early successes",
+        "quote": "the bridge at Son was blown up by the Germans on approach"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On the first day the US 101st Airborne Division found little resistance and took four of its five assigned bridges, but the Germans blew the bridge at Son as the Americans approached, after a short delay caused by 88 mm guns and a machine-gun post. A temporary Bailey bridge was later put in place there, and on 19 September an attack by six German Panthers along the canal towpath was beaten back and the bridge saved.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 1: Sunday, 17 September 1944 › Early successes",
+        "quote": "After a brief delay caused by four 88 mm guns and a machine gun post, the bridge at Son was blown up by the Germans on approach"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+        "quote": "the Son Bailey bridge from the east along the narrow canal towpath"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+        "quote": "the bridge was saved"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "market-eindhoven-air-raid",
+  "name": "German air raid on Eindhoven, night of 19–20 September 1944",
+  "kind": "air",
+  "theatre": "western-europe",
+  "parent": "operation-market-garden",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Geometry: one point, the Wikipedia coordinate of Eindhoven city. This record covers only the air raid; the article passages on the advance of XXX Corps into Eindhoven were not read closely enough to cite, so the liberation of the city is not recorded here. A separate record, bombing-of-eindhoven-gas-holder-in-world-war-ii, exists from the Wikidata import and has not been compared. 'Over 1,000 civilian casualties, including 227 dead' is the article's figure. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
+  },
+  "time": {
+    "start": "1944-09-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+        "quote": "On the night of 19/20 September, 78 German bombers took off to attack Eindhoven"
+      }
+    ],
+    "end": "1944-09-20"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.48333333,
+      51.43333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Eindhoven (revision 1389312148) § page coordinates (action API prop=coordinates; primary)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On the night of 19–20 September, 78 German bombers attacked Eindhoven, which had no Allied anti-aircraft guns in the city. The centre was badly damaged and there were over 1,000 civilian casualties, 227 of them dead. Men of the 101st Airborne Division in and around the city helped rescue civilians.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+        "quote": "On the night of 19/20 September, 78 German bombers took off to attack Eindhoven"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+        "quote": "with over 1,000 civilian casualties, including 227 dead"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+        "quote": "rushed into the burning city and rescued civilians"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+        "quote": "The Allies had no anti-aircraft guns in the city"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "German bombers",
+      "value": "78",
+      "low": 78,
+      "high": 78,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+          "quote": "78 German bombers took off to attack Eindhoven"
+        }
+      ]
+    },
+    {
+      "label": "Civilian casualties",
+      "value": "Over 1,000, including 227 dead",
+      "low": 1000,
+      "high": 1000,
+      "side": "Dutch civilians",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+          "quote": "with over 1,000 civilian casualties, including 227 dead"
+        }
+      ]
+    }
+  ]
+}
