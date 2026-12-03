@@ -31,7 +31,7 @@ The maintainer edits this file to steer the factory.
 - [x] Selecting an event moves the timeline into its date range; keyboard navigation on the timeline (#74)
 - [ ] Then and now: a swipe comparison of historical aerial photography against the modern map. Partly done: the basemap selector offers IGN 1950–65, 1965–80 and 1980–95 aerial mosaics (#39); the side-by-side swipe is still open
 - [x] Clustering and declutter at low zoom; panel must not cover the selected marker (#76)
-- [ ] Accessibility pass (keyboard, screen reader labels, contrast) (PR #93 awaiting the maintainer's merge); dark-mode map style done (#24, #28)
+- [x] Accessibility pass (keyboard, screen reader labels, contrast) (#93); dark-mode map style done (#24, #28)
 - [x] Code-split MapLibre (bundle > 500 kB; initial JS 374 → 80 kB gzipped, #92)
 - [x] Let `modern` entries carry cited `facts` (e.g. the Normandy American Cemetery's burials and Wall of the Missing). Schema #90, first data #96
 - [x] Upgrade GitHub Actions off Node 20 (#89) (`actions/checkout`, `actions/setup-node`, `azure/login`, `actions/upload-artifact`); GitHub warns they are deprecated
