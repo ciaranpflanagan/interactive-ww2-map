@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New record for issue #119, from English Wikipedia 'Operation Wellhit' revision 1370700848 (fetched in this session; plain text and wikitext infobox read). All cites are to that tertiary source: the official histories it leans on (Stacey, The Victory Campaign; Monahan 1947, which the article cites for the Canadian casualty figure) could not be fetched from this environment (history.army.mil returned HTTP 403; ibiblio.org, canada.ca and forces.gc.ca were unreachable), so they should be used to upgrade these cites. DATES: 17-22 September 1944 per the article infobox and lead and Wikidata Q7097710 P580/P582. FIGURES: the infobox gives Canadian casualties as 600 killed or wounded (citing Monahan 1947 para 84), German garrison 10,000 and 9,500 captured; the infobox also gives c. 500 German killed or wounded, which is left out because its rendered form was not checked against a quote. No source disagreement appears within the article. GEOMETRY: Wikidata Q7097710 has no coordinate; the point is the article infobox coordinate (50°43'35\"N 1°36'53\"E), a representative point for the whole battle; no map of the lines was read, so no shape is drawn. No modern places added: OpenStreetMap (api.openstreetmap.org, overpass-api.de, nominatim) was refused or unreachable from this environment and the skill requires OSM coordinates. No image added: none could be viewed. The article's phrase 'Their commander, Ferdinand Heim' is cited for his name; the infobox also names Daniel Spry as the Canadian commander."
   },
   "time": {
@@ -125,11 +125,11 @@
   },
   "facts": [
     {
-      "label": "Canadian casualties (killed or wounded; infobox, citing Monahan 1947 para 84)",
+      "label": "Allied (Canadian and British) casualties, killed or wounded (infobox, citing Monahan 1947 para 84)",
       "value": "600",
       "low": 600,
       "high": 600,
-      "side": "Canadian",
+      "side": "Allied",
       "cite": [
         {
           "source": "wikipedia",

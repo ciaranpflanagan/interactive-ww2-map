@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New record for issue #119, from English Wikipedia 'Operation Undergo' revision 1370700548 (fetched in this session; the previous session had been rate-limited on it). All cites are to that tertiary source; the official histories it leans on (Stacey; Monahan 1947) could not be fetched (history.army.mil HTTP 403; ibiblio.org, canada.ca, forces.gc.ca unreachable) and should be used to upgrade these cites. DATES: the infobox and Wikidata Q7097674 P580/P582 give 22 September - 1 October 1944, which is kept for the event. The article body dates the main assault on Calais to 25-30 September (attack opened 25 September; truce 29 September; surrender 30 September) and the Cap Gris Nez attack to 29 September, with an earlier failed Cap Gris Nez attempt on 16-17 September; the summary uses those body dates. The article gives no reason for the 22 September start or 1 October end, so the field is a record of the infobox/Wikidata range, not an independent finding. FIGURES: Canadian casualties 260 killed or wounded and 9,128 German prisoners (including 1,600 from Cap Gris Nez) are infobox figures with no source attached in the infobox; the garrison figure of 7,500 is the article's account of the commander's own statement. German shelling of Dover killed 5 service personnel and 16 civilians, from the article body (the infobox cites the Dover War Memorial Project, not fetched). No disagreement within the article was found. GEOMETRY: Wikidata has no coordinate; the point is the article infobox coordinate (50°57'22.12\"N 1°50'28.90\"E), a representative point for Calais; the Cap Gris Nez batteries lie to the west and no shape is drawn. No modern places added: OpenStreetMap was refused or unreachable from this environment and the skill requires OSM coordinates (Batterie Todt, Fort Nieulay and the Sangatte/Noires Mottes sites are candidates for a follow-up). No image added: none could be viewed."
   },
   "time": {
@@ -110,11 +110,11 @@
   },
   "facts": [
     {
-      "label": "Canadian casualties (killed or wounded; infobox, no source attached)",
+      "label": "Allied (Canadian and British) casualties, killed or wounded (infobox, no source attached)",
       "value": "260",
       "low": 260,
       "high": 260,
-      "side": "Canadian",
+      "side": "Allied",
       "cite": [
         {
           "source": "wikipedia",
