@@ -1,0 +1,113 @@
+{
+  "id": "market-1st-airborne-arnhem",
+  "name": "Market: British 1st Airborne Division at Arnhem and Oosterbeek",
+  "kind": "airborne",
+  "theatre": "western-europe",
+  "parent": "operation-market-garden",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia coordinate of Oosterbeek, beside the landing area the article places west of the village; the Arnhem bridge is about 8-13 km east (the article says 13 km separated the bridge from divisional HQ in a drop zone). No source read locates the zones, so no area is drawn. The 1,485 dead is the only figure in the article for deaths; the 8,000 'casualties' figure is a different measure and is recorded separately. Rank given for Sosabowski by the article is 'Major General'. Landing time of 13:30 is from the article."
+  },
+  "time": {
+    "start": "1944-09-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § infobox (Date)",
+        "quote": "17–25 September 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944"
+      }
+    ],
+    "end": "1944-09-25"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.85,
+      51.98333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Oosterbeek (revision 1376958755) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944 › German reactions",
+        "quote": "when the British began to land in the countryside to the west of Oosterbeek"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The British 1st Airborne Division under Maj Gen Roy Urquhart, with the Polish 1st Independent Parachute Brigade attached, was to drop at the far north end of the route and take the Arnhem road bridge and the rail bridge at Oosterbeek. It landed west of Oosterbeek at 13:30 on 17 September, but only half the division arrived in the first lift and only the 1st Parachute Brigade could advance on the bridge. Lt Col John Frost's 2nd Parachute Battalion reached the north end of the bridge that evening; other units were held up, and poor radio communication hampered the division. The Germans quickly organised a defence. The division fought on at Arnhem and in a perimeter at Oosterbeek and, on the night of 25 September, withdrew across the Rhine. Of about 10,600 men who fought north of the river, 1,485 died and 6,414 were taken prisoner.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Background › The plan › Market",
+        "quote": "would drop at the extreme north end of the route, capturing the road bridge at Arnhem and the rail bridge at Oosterbeek"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944 › British landings",
+        "quote": "The 1st Airborne Division landed at 13:30"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 9: Monday 25 September",
+        "quote": "the 1st Airborne Division began its withdrawal at 22:00"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "1st Airborne and attached units north of the Rhine",
+      "value": "About 10,600 men fought; 1,485 died, 6,414 were taken prisoner (a third wounded), 2,398 withdrew",
+      "low": 1485,
+      "high": 1485,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 9: Monday 25 September",
+          "quote": "Of approximately 10,600 men of the 1st Airborne Division and other units who fought north of the Rhine, 1,485 had died and 6,414 were taken prisoner"
+        }
+      ]
+    },
+    {
+      "label": "Division casualties, general figure",
+      "value": "8,000",
+      "low": 8000,
+      "high": 8000,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Casualties",
+          "quote": "the 8,000 casualties suffered by the 1st Airborne Division"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "British 1st Airborne Division (Maj Gen Roy Urquhart) with the Polish 1st Independent Parachute Brigade (Maj Gen Stanisław Sosabowski)",
+      "side": "allied",
+      "role": "Seize Arnhem road bridge and Oosterbeek rail bridge",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Background › The plan › Market",
+          "quote": "The British 1st Airborne Division, under Major-General Roy Urquhart, with the Polish 1st Independent Parachute Brigade, under Major General Stanisław Sosabowski"
+        }
+      ]
+    }
+  ]
+}

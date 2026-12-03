@@ -1,0 +1,172 @@
+{
+  "id": "garden-xxx-corps-advance",
+  "name": "Garden: XXX Corps advance up Highway 69",
+  "kind": "action",
+  "theatre": "western-europe",
+  "parent": "operation-market-garden",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: LineString through the Wikipedia page coordinates of Valkenswaard, Eindhoven, Son en Breugel, Veghel, Grave, Nijmegen and Arnhem (north-bound order), accuracy approximate: straight segments between towns, not the road's path. The start is Valkenswaard, the first town reached on 17 September; the article's start line was in Belgium and is not drawn. The Irish Guards' 7 miles and the 13 planned come from the article. Locator '§ Background › Garden' is the heading '#### Garden' under Background › The plan."
+  },
+  "time": {
+    "start": "1944-09-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § infobox (Date)",
+        "quote": "17–25 September 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        5.46666667,
+        51.35
+      ],
+      [
+        5.48333333,
+        51.43333333
+      ],
+      [
+        5.5,
+        51.51666667
+      ],
+      [
+        5.55,
+        51.61666667
+      ],
+      [
+        5.74083333,
+        51.75972222
+      ],
+      [
+        5.8625,
+        51.8475
+      ],
+      [
+        5.91666667,
+        51.98333333
+      ]
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Valkenswaard (revision 1376957579) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Eindhoven (revision 1389312148) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Son en Breugel (revision 1376879784) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Veghel (revision 1377155356) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Grave, Netherlands (revision 1375954517) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Nijmegen (revision 1386105435) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Arnhem (revision 1384737846) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Geography",
+        "quote": "Highway 69 (later nicknamed \"Hell's Highway\") leading through the planned route"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The ground half of the operation: the British XXX Corps (Lt Gen Brian Horrocks), led by the Guards Armoured Division with the 43rd and 50th Divisions behind, was to advance up the single main road (Highway 69) and link up with each airborne division in turn, reaching Arnhem by the third day. The advance began at 14:35 on 17 September after a barrage by about 300 guns and attacks by Typhoons, led by the Irish Guards; it took Valkenswaard that evening but covered about 7 of the 13 miles planned to Eindhoven, and the Son bridge had been blown. The plan's targets were Eindhoven on 17 September, Grave and Nijmegen on 18 September and Arnhem on 19 September. Contact with the 82nd Airborne was made at Grave on 19 September. XXX Corps itself lost fewer than 1,500 men. The line drawn is a schematic axis between the named towns, not the surveyed road.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Background › The plan › Garden",
+        "quote": "The precise targets were 17 September: 17:00 Eindhoven and midnight Veghel; 18 September: noon Grave and 18:00 Nijmegen; and 19 September: 15:00 Arnhem"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944 › XXX Corps advance",
+        "quote": "set the time for the ground attack to start at 14:35 hours"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944 › XXX Corps advance",
+        "quote": "they had only covered 7 miles (11 km)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 3: Tuesday 19 September › Nijmegen",
+        "quote": "the 504th Parachute Infantry Regiment made contact with the Grenadier Guards of XXX Corps advancing north at Grave"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Casualties",
+        "quote": "XXX Corps suffered fewer than 1,500 casualties"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "XXX Corps casualties",
+      "value": "Fewer than 1,500",
+      "low": 0,
+      "high": 1500,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Casualties",
+          "quote": "XXX Corps suffered fewer than 1,500 casualties"
+        }
+      ]
+    },
+    {
+      "label": "Opening barrage",
+      "value": "About 300 guns; creeping barrage 1 mile wide and 5 miles deep",
+      "low": 300,
+      "high": 300,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 1: Sunday, 17 September 1944 › XXX Corps advance",
+          "quote": "300 guns of the Corps artillery opened fire"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "British XXX Corps (Lt Gen Brian Horrocks), spearheaded by the Guards Armoured Division",
+      "side": "allied",
+      "role": "Ground advance to Arnhem",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Background › Garden",
+          "quote": "initially spearheaded by the Guards Armoured Division"
+        }
+      ]
+    }
+  ]
+}

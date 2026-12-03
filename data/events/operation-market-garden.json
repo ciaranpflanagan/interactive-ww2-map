@@ -1,0 +1,261 @@
+{
+  "id": "operation-market-garden",
+  "name": "Operation Market Garden",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Market_Garden",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia page coordinate of Nijmegen, roughly central to the corridor; it is not a place of any one action (the corridor ran from the Belgian border to Arnhem; see the Garden axis record). No Wikidata id was added because none was read this session. Dates: the infobox gives 17-25 September 1944; the withdrawal from Arnhem began on the night of 25-26 September. Casualties: the article's infobox ranges are recorded as disputed; the German range spans an official figure (3,300, challenged) and later estimates, see the facts. Not done (follow-up issue): key actions as child events (Son, Nijmegen bridge and Waal crossing, Arnhem bridge, Oosterbeek perimeter, Polish drop at Driel), drop and landing zones as polygons (no fetched map or source locates them), the Freedom Museum (Groesbeek), Wings of Liberation Museum and Airborne Museum Hartenstein (no coordinate read from a source)."
+  },
+  "time": {
+    "start": "1944-09-17",
+    "end": "1944-09-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § infobox (Date)",
+        "quote": "17–25 September 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 9: Monday 25 September",
+        "quote": "At dawn the 1st Airborne Division received their orders to withdraw across the Rhine"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.8625,
+      51.8475
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Nijmegen (revision 1386105435) § page coordinates (REST page summary; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § infobox (Location)",
+        "quote": "Eindhoven‑Nijmegen‑Arnhem corridor, Netherlands"
+      }
+    ]
+  },
+  "summary": {
+    "text": "A combined airborne and ground operation by the Allies in the Netherlands, 17–25 September 1944, planned by Montgomery to bypass the German Siegfried Line by hooking round its northern end and to gain a Rhine crossing and a path to the Ruhr. It replaced the cancelled Operation Comet. In 'Market', three airborne divisions (US 101st and 82nd, British 1st with the Polish 1st Independent Parachute Brigade attached) were dropped in daylight along a corridor to seize bridges over a chain of canals and rivers; in 'Garden', the British XXX Corps was to drive up the single main road to link them in turn. The airborne forces took most of the bridges, but delays on the road, the capture of the Nijmegen bridge only on 20 September and unexpectedly strong German armoured opposition near Arnhem meant that the 1st Airborne Division at Arnhem was cut off and withdrawn across the Rhine on the night of 25 September. The Allies gained Eindhoven and Nijmegen and about 60 miles of ground, but not a bridgehead over the Lower Rhine. Historians still debate how far the operation succeeded.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § lead / infobox (Result, Territorial changes)",
+        "quote": "Allies fail to capture bridge across the Nederrijn"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Background › Strategy",
+        "quote": "Montgomery replaced Comet with Market Garden"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Background › The plan",
+        "quote": "Garden: ground forces of the Second Army to move north spearheaded by XXX Corps"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389347488) § Battle › Day 9: Monday 25 September"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Airborne troops landed",
+      "value": "Over 34,600 men: 14,589 by glider and 20,011 by parachute",
+      "low": 34600,
+      "high": 34600,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Background › The plan › Market",
+          "quote": "delivering over 34,600 men of the 101st, 82nd and 1st Airborne Divisions and the Polish Brigade. 14,589 troops were landed by glider and 20,011 by parachute"
+        }
+      ]
+    },
+    {
+      "label": "Allied casualties, all forces",
+      "value": "15,326–17,200 killed, wounded and captured (infobox total); the article tabulates 11,784–13,226 for Second Army and I Airborne Corps and 3,542–3,974 for XVIII Airborne Corps",
+      "low": 15326,
+      "high": 17200,
+      "side": "Allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § infobox (Casualties and losses)",
+          "quote": "15,326–17,200 killed, wounded, and captured"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Casualties",
+          "quote": "11,784–13,226"
+        }
+      ]
+    },
+    {
+      "label": "Dutch civilian casualties",
+      "value": "500",
+      "low": 500,
+      "high": 500,
+      "side": "Dutch civilians",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Casualties",
+          "quote": "Dutch civilians"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "6,315–13,300 killed and wounded in the infobox; prisoners unknown. Sources in the article range from the official 3,300 (challenged) through 6,400–8,000 to 10,800–13,300; records are incomplete",
+      "low": 6315,
+      "high": 13300,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § infobox (Casualties and losses)",
+          "quote": "6,315–13,300 killed and wounded"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Casualties",
+          "quote": "Conservative estimates range from 6,400 to 8,000 killed and wounded"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Casualties",
+          "quote": "for a final total of 10,800–13,300 losses"
+        }
+      ]
+    },
+    {
+      "label": "Allied aircraft",
+      "value": "3,600 combined Allied aircraft (infobox), including 1,534–1,550 C-47s and 500 gliders",
+      "low": 3600,
+      "high": 3600,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § infobox (Strength)",
+          "quote": "3,600 combined allied aircraft (including 1,534–1,550 C-47s and 500 gliders)"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Allied Airborne Army (Lt Gen Lewis H. Brereton)",
+      "side": "allied",
+      "role": "Market: airborne forces",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Background › The plan",
+          "quote": "Market: airborne forces of Lieutenant General Lewis H. Brereton"
+        }
+      ]
+    },
+    {
+      "name": "British XXX Corps (Lt Gen Brian Horrocks)",
+      "side": "allied",
+      "role": "Garden: ground advance up Highway 69",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Background › The plan",
+          "quote": "spearheaded by XXX Corps under Lieutenant-General Brian Horrocks"
+        }
+      ]
+    },
+    {
+      "name": "II SS Panzer Corps (Lt Gen Wilhelm Bittrich) and Army Group B (Field Marshal Walter Model)",
+      "side": "axis",
+      "role": "German defence at Arnhem and the corridor",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389347488) § Background › German preparation",
+          "quote": "On 5 September, Model's forces were bolstered by the arrival of the II SS Panzer Corps"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Waves_of_paratroops_land_in_Holland.jpg",
+      "alt": "Many parachutes open in the sky as paratroopers descend over the Netherlands.",
+      "caption": "Waves of paratroops landing in Holland during operations by the 1st Allied Airborne Army, September 1944.",
+      "credit": "U.S. Army",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Waves_of_paratroops_land_in_Holland.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Waves of paratroops land in Holland.jpg, file description (revision 1198942170)",
+          "quote": "waves of paratroops land in Holland during operations by the 1st Allied Airborne Army"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Arnhem Oosterbeek War Cemetery (the Airborne Cemetery)",
+      "kind": "cemetery",
+      "coordinates": [
+        5.84833,
+        51.99306
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Arnhem Oosterbeek War Cemetery (revision 1339850617) § page coordinates (REST page summary; primary)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Arnhem Oosterbeek War Cemetery (revision 1339850617) § lead",
+          "quote": "The Arnhem Oosterbeek War Cemetery, more commonly known as the Airborne Cemetery, is a Commonwealth War Graves Commission cemetery in Oosterbeek"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Burials",
+          "value": "1,764–1,770 (the article gives 1,764 Second World War graves in its lead and 1770 total burials in its infobox)",
+          "low": 1764,
+          "high": 1770,
+          "disputed": true,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Arnhem Oosterbeek War Cemetery (revision 1339850617) § lead",
+              "quote": "home to 1,764 graves from the Second World War"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Arnhem Oosterbeek War Cemetery (revision 1339850617) § infobox",
+              "quote": "Total burials 1770"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
