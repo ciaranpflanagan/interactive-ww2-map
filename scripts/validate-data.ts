@@ -83,6 +83,9 @@ for (const e of byId.values()) {
   }
 }
 
+const noTheatre = [...byId.values()].filter((e) => !e.theatre).map((e) => e.id);
+if (noTheatre.length) console.warn(`! ${noTheatre.length} event(s) have no theatre, so they show only under "All theatres": ${noTheatre.slice(0, 10).join(', ')}${noTheatre.length > 10 ? ', …' : ''}`);
+
 const counts = { unreviewed: 0, 'agent-checked': 0, approved: 0 } as Record<string, number>;
 byId.forEach((e) => counts[e.review.status]++);
 if (errors.length) {

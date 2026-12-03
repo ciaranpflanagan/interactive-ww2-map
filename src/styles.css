@@ -268,7 +268,8 @@ button.link:hover { background: var(--accent-soft); color: var(--accent-strong);
   .finder { order: 3; flex-basis: 100%; justify-content: stretch; flex-wrap: wrap; }
   .theatre-picker { flex: 1 1 100%; }
   .theatre-picker select { width: 100%; }
-  .search { flex: 1 1 8rem; }
+  .search { flex: 1 1 6rem; }
+  .filters-count { white-space: normal; max-width: 5.5rem; line-height: 1.2; }
   .window { display: none; }
   .levels button { padding: 0 var(--space-2); }
   .timeline { grid-template-columns: auto 1fr auto; }
