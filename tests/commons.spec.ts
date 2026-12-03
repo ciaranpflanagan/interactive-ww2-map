@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from './helpers/base';
 import { routeEvents } from './helpers/data-route';
 import { THUMB_WIDTHS, snapWidth, thumbUrl } from '../src/components/Images';
 import { commonsFileUrl } from '../src/wikipedia';

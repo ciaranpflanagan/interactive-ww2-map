@@ -1,4 +1,4 @@
-import { test, expect, type Page } from '@playwright/test';
+import { test, expect, type Page } from './helpers/base';
 import { routeEvents } from './helpers/data-route';
 
 // Fixture events injected over the event data, so these tests never depend on how many

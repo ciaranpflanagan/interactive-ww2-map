@@ -1,4 +1,4 @@
-import { test, expect, type Page } from '@playwright/test';
+import { test, expect, type Page } from './helpers/base';
 import { routeEvents } from './helpers/data-route';
 import { scopeLabel, yearsLabel } from '../src/theatres';
 import { windowFor, WAR_END, WAR_START } from '../src/time';

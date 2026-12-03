@@ -1,4 +1,4 @@
-import { test, expect, type Page } from '@playwright/test';
+import { test, expect, type Page } from './helpers/base';
 import { serveEvents } from './helpers/data-route';
 import { generateEvents } from './helpers/fixture-events';
 
