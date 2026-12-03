@@ -182,18 +182,16 @@ export function plan(entities: Map<string, Entity>, parts: PartGraph, existing: 
     const endOk = r.end && PREC[r.endPrec!.value] && day(r.end.value) >= day(startT.value) && day(r.end.value) <= WINDOW.end;
     const kind = KIND.find(([t]) => e.types.has(t))?.[1] ?? 'other';
     const { theatre, via } = assignTheatre(q, parts, [lon, lat]);
-    const viaLabel = via ? THEATRE_ROOTS.find((t) => t.qid === via)!.label : undefined;
     const parent = parentQ.get(q);
     const rec: EventRecord = {
-      id, name: r.eLabel!.value, kind,
+      id, name: r.eLabel!.value, kind, theatre,
       ...(parent ? { parent: idByQ.get(parent)! } : {}),
       wikidata: q,
       ...(r.article ? { wikipedia: r.article.value } : {}),
       zoom: { min: ZOOM[kind] },
       review: {
         status: 'unreviewed',
-        // The schema has no theatre field (see #102), so the importer's theatre call is kept here, where #105 can read it.
-        notes: `Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. Theatre: ${theatre} (${via ? `part-of chain reaches ${via} ${viaLabel}` : 'region fallback from coordinates'}).`,
+        notes: 'Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source.',
       },
       time: {
         start: day(startT.value), ...(endOk ? { end: day(r.end!.value) } : {}),

@@ -18,9 +18,8 @@ const STYLE_LIGHT = import.meta.env.VITE_MAP_STYLE ?? 'https://tiles.openfreemap
 const STYLE_DARK = import.meta.env.VITE_MAP_STYLE ?? 'https://tiles.openfreemap.org/styles/dark';
 const styleFor = (t: Theme) => (t === 'dark' ? STYLE_DARK : STYLE_LIGHT);
 const token = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
-const NORMANDY: [number, number] = [-0.7, 49.2];
 
-interface Props { initialView?: LinkState; onViewChange?: (v: { z: number; lat: number; lon: number }) => void; theme: Theme; basemap: Basemap; events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
+interface Props { initialView?: LinkState; home: { center: [number, number]; zoom: number; key: number }; onViewChange?: (v: { z: number; lat: number; lon: number }) => void; theme: Theme; basemap: Basemap; events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
 
 /** Bearing (degrees clockwise from north) of the last segment of a line, with longitude scaled by latitude so it reads right on the map. */
 function endBearing(coords: [number, number][]): number {
@@ -102,12 +101,13 @@ function applyBasemap(m: MLMap, basemap: Basemap) {
   }
 }
 
-export default function MapView({ initialView, onViewChange, theme, basemap, events, day, selectedId, onSelect }: Props) {
+export default function MapView({ initialView, home, onViewChange, theme, basemap, events, day, selectedId, onSelect }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const map = useRef<MLMap | null>(null);
   const [styleVersion, setStyleVersion] = useState(0); // bumps each time the layers are (re)added
   const ready = styleVersion > 0;
-  const [zoom, setZoom] = useState(7);
+  const [zoom, setZoom] = useState(home.zoom);
+  const homeRef = useRef(home);
   const onViewRef = useRef(onViewChange);
   onViewRef.current = onViewChange;
   // A deep link that sets the view wins over the fly-to of the event it names (first selection only).
@@ -121,7 +121,7 @@ export default function MapView({ initialView, onViewChange, theme, basemap, eve
   const [mapTheme, setMapTheme] = useState<Theme | null>(null); // theme of the style currently loaded
 
   useEffect(() => {
-    const m = new maplibregl.Map({ container: container.current!, style: styleFor(themeRef.current), center: initialView?.lat !== undefined && initialView.lon !== undefined ? [initialView.lon, initialView.lat] : NORMANDY, zoom: initialView?.z ?? 7, attributionControl: { compact: true } });
+    const m = new maplibregl.Map({ container: container.current!, style: styleFor(themeRef.current), center: initialView?.lat !== undefined && initialView.lon !== undefined ? [initialView.lon, initialView.lat] : home.center, zoom: initialView?.z ?? home.zoom, attributionControl: { compact: true } });
     map.current = m;
     (window as unknown as { __map: MLMap }).__map = m; // e2e hook
     m.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
@@ -221,6 +221,13 @@ export default function MapView({ initialView, onViewChange, theme, basemap, eve
     });
     return () => { m.remove(); };
   }, []);
+
+  // Choosing a theatre flies to its default view. The first render (key 0) keeps the linked or default view.
+  useEffect(() => {
+    if (home.key === homeRef.current.key) return;
+    homeRef.current = home;
+    map.current?.easeTo({ center: home.center, zoom: home.zoom, duration: reducedMotion() ? 0 : 800 });
+  }, [home]);
 
   // Swap the basemap when the effective theme changes. The style.load handler re-adds the event layers.
   useEffect(() => {

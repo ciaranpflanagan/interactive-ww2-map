@@ -1,6 +1,8 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Source, WW2Event } from './types';
-import { DAY, span, toDay } from './time';
+import { DAY, inWar, span, toDay, WAR_END, WAR_START, type Level } from './time';
+import { DEFAULT_THEATRE, inTheatre, isTheatreChoice, scopeLabel, theatreView, type TheatreChoice } from './theatres';
+import TheatrePicker from './components/TheatrePicker';
 import { buildSearch, parseLink, type LinkState } from './deeplink';
 import MapLoading from './components/MapLoading';
 import Timeline from './components/Timeline';
@@ -30,6 +32,10 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
   const [day, setDay] = useState(toDay(initial.date ?? DEFAULT_DATE));
   const [selectedId, setSelectedId] = useState<string | null>(initial.event ?? null);
+  const [theatre, setTheatre] = useState<TheatreChoice>(initial.theatre ?? DEFAULT_THEATRE);
+  const [level, setLevel] = useState<Level>('month'); // day-by-day scrubbing, as in a single campaign
+  // Bumps when the user picks a theatre, so the map flies to that theatre's default view (not on first load).
+  const [home, setHome] = useState(() => ({ ...theatreView(initial.theatre ?? DEFAULT_THEATRE), key: 0 }));
   const [filters, setFilters] = useState<Filters>({ kind: initial.kind ?? [], side: initial.side ?? [], status: initial.status ?? [] });
   const [aboutOpen, setAboutOpen] = useState(false);
   const { pref, setPref, theme } = useTheme();
@@ -44,18 +50,15 @@ export default function App() {
   // Test/automation hook: lets e2e tests open an event without clicking a canvas pixel.
   useEffect(() => { (window as unknown as { __selectEvent: typeof setSelectedId }).__selectEvent = setSelectedId; }, []);
 
-  const range = useMemo<[number, number]>(() => {
-    if (!events?.length) return [toDay('1944-06-01'), toDay('1944-09-30')];
-    const spans = events.map(span);
-    return [Math.min(...spans.map((s) => s[0])) - DAY, Math.max(...spans.map((s) => s[1])) + DAY];
-  }, [events]);
-
   const lastEvent = useRef<string | null>(initial.event ?? null);
   // A deep link may name an event or date the data doesn't have: fall back to defaults rather than showing nothing.
   useEffect(() => {
     if (!events) return;
     if (selectedId && !events.some((e) => e.id === selectedId)) { lastEvent.current = null; setSelectedId(null); } // replace, not push
-    if (initial.date && (day < range[0] || day > range[1])) setDay(toDay(DEFAULT_DATE));
+    if (initial.date && !inWar(day)) setDay(toDay(DEFAULT_DATE));
+    // A linked event names its own theatre unless the link also chose one.
+    const linked = initial.event ? events.find((e) => e.id === initial.event) : undefined;
+    if (linked && !initial.theatre && linked.theatre && linked.theatre !== theatre && isTheatreChoice(linked.theatre)) { setTheatre(linked.theatre); setHome((h) => ({ ...theatreView(linked.theatre as TheatreChoice), key: h.key })); }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [events]);
 
@@ -76,7 +79,7 @@ export default function App() {
     const from = dayRef.current;
     if (from >= s && from <= en) return;
     stopTween();
-    const to = Math.min(Math.max(s, range[0]), range[1]);
+    const to = Math.min(Math.max(s, WAR_START), WAR_END);
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setDay(to); return; }
     const t0 = performance.now();
     const dur = 500;
@@ -92,8 +95,8 @@ export default function App() {
   useEffect(() => stopTween, [stopTween]);
 
   const currentSearch = useCallback(
-    () => buildSearch({ event: selectedId ?? undefined, date: fmtIso(day), basemap, ...filters, ...(view.current ?? {}) }),
-    [selectedId, day, basemap, filters],
+    () => buildSearch({ event: selectedId ?? undefined, theatre, date: fmtIso(day), basemap, ...filters, ...(view.current ?? {}) }),
+    [selectedId, theatre, day, basemap, filters],
   );
   const searchRef = useRef(currentSearch);
   searchRef.current = currentSearch;
@@ -111,7 +114,7 @@ export default function App() {
     const changed = lastEvent.current !== selectedId;
     lastEvent.current = selectedId;
     writeUrl(changed);
-  }, [urlReady, selectedId, day, basemap, filters, writeUrl]);
+  }, [urlReady, selectedId, theatre, day, basemap, filters, writeUrl]);
 
   // Debounced so panning doesn't flood the history API.
   const viewTimer = useRef<number>(0);
@@ -128,6 +131,7 @@ export default function App() {
       const l = parseLink(window.location.search);
       lastEvent.current = l.event ?? null;
       setSelectedId(l.event ?? null);
+      setTheatre(l.theatre ?? DEFAULT_THEATRE);
       setFilters({ kind: l.kind ?? [], side: l.side ?? [], status: l.status ?? [] });
     };
     window.addEventListener('popstate', onPop);
@@ -147,20 +151,30 @@ export default function App() {
   }, []);
 
   const selected = events?.find((e) => e.id === selectedId) ?? null;
-  const filtered = useMemo(() => (events ?? []).filter((e) => matches(e, filters)), [events, filters]);
+  // Theatre first (it scopes the whole view), then the filters. Loading per theatre (#103) slots in here: `events` becomes the loaded set.
+  const scoped = useMemo(() => (events ?? []).filter((e) => inTheatre(e, theatre)), [events, theatre]);
+  const filtered = useMemo(() => scoped.filter((e) => matches(e, filters)), [scoped, filters]);
   // The selected event stays on the map even if a filter would hide it, so the open panel never points at nothing.
   const mapEvents = useMemo(() => (selected && !filtered.includes(selected) ? [...filtered, selected] : filtered), [filtered, selected]);
-  const kinds = useMemo(() => [...new Set([...(events ?? []).map((e) => e.kind), ...filters.kind])].sort(), [events, filters.kind]);
-  const noSide = useMemo(() => (events ?? []).filter((e) => !hasSide(e)).length, [events]);
+  const kinds = useMemo(() => [...new Set([...scoped.map((e) => e.kind), ...filters.kind])].sort(), [scoped, filters.kind]);
+  const noSide = useMemo(() => scoped.filter((e) => !hasSide(e)).length, [scoped]);
+  const pickTheatre = useCallback((t: TheatreChoice) => {
+    setTheatre(t);
+    setHome((h) => ({ ...theatreView(t), key: h.key + 1 }));
+    // The panel never points at an event the chosen theatre doesn't hold.
+    const sel = events?.find((e) => e.id === selectedId);
+    if (sel && !inTheatre(sel, t)) setSelectedId(null);
+  }, [events, selectedId]);
   const byId = useMemo(() => new Map(events?.map((e) => [e.id, e]) ?? []), [events]);
 
   return (
     <div className="app">
       <header className="topbar">
-        <h1>Interactive WW2 Map <span className="scope">Normandy, 1944</span></h1>
+        <h1>Interactive WW2 Map <span className="scope" data-testid="scope">{scopeLabel(theatre, events ?? [])}</span></h1>
         <div className="finder">
+          <TheatrePicker theatre={theatre} onChange={pickTheatre} />
           <Search events={filtered} onSelect={setSelectedId} />
-          <FilterPanel filters={filters} onChange={setFilters} kinds={kinds} shown={filtered.length} total={events?.length ?? 0} noSide={noSide} />
+          <FilterPanel filters={filters} onChange={setFilters} kinds={kinds} shown={filtered.length} total={scoped.length} noSide={noSide} />
         </div>
         <div className="topbar-actions">
           <button className="link" onClick={() => setAboutOpen(true)}>Sources &amp; method</button>
@@ -170,7 +184,7 @@ export default function App() {
       {error && <div className="error" role="alert">Could not load data: {error}</div>}
       <main className="stage">
         <Suspense fallback={<MapLoading />}>
-          <MapView initialView={initial} onViewChange={onViewChange} theme={theme} basemap={basemap} events={mapEvents} day={day} selectedId={selectedId} onSelect={setSelectedId} />
+          <MapView initialView={initial} home={home} onViewChange={onViewChange} theme={theme} basemap={basemap} events={mapEvents} day={day} selectedId={selectedId} onSelect={setSelectedId} />
         </Suspense>
         <BasemapToggle basemap={basemap} onChange={setBasemap} />
         <Legend shifted={!!selected} />
@@ -178,7 +192,7 @@ export default function App() {
           <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => { setSelectedId(null); document.querySelector<HTMLElement>('.search-input')?.focus(); }} onOpenMethod={() => setAboutOpen(true)} onCopyLink={copyLink} />
         )}
       </main>
-      <Timeline events={mapEvents} range={range} day={day} onChange={changeDay} />
+      <Timeline events={mapEvents} day={day} onChange={changeDay} level={level} onLevel={setLevel} />
       {aboutOpen && <AboutDialog sources={sources} events={events ?? []} onClose={() => setAboutOpen(false)} />}
     </div>
   );

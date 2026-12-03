@@ -110,13 +110,14 @@ test.describe('plan: records', () => {
     expect(r.geometry.cite[0].locator).toBe('Q80 P625');
     expect(r.geometry.accuracy).toBe('representative');
     expect(pointErrors(r.geometry.coordinates)).toEqual([]);
-    expect(r.review.notes).toContain('Theatre: eastern-front (part-of chain reaches Q189266');
+    expect(r.theatre).toBe('eastern-front');
+    expect(r.review.notes).not.toContain('Theatre');
     expect(planned[0]).toMatchObject({ theatre: 'eastern-front', fellBack: false });
   });
   test('region fallback is recorded as such', () => {
     const { planned } = plan(collapse([row('Q90', 'Somewhere', { coord: 'Point(-1 49)' })]), new Map(), none);
     expect(planned[0]).toMatchObject({ theatre: 'western-europe', fellBack: true });
-    expect(planned[0].record.review.notes).toContain('region fallback');
+    expect(planned[0].record.theatre).toBe('western-europe');
   });
   test('pointErrors rejects swapped or non-finite coordinates', () => {
     expect(pointErrors([49, 200])).not.toEqual([]);
