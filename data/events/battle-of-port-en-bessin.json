@@ -2,6 +2,7 @@
   "id": "battle-of-port-en-bessin",
   "name": "Battle of Port-en-Bessin",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "normandy-landings",
   "wikidata": "Q16208804",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Port-en-Bessin",

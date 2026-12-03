@@ -43,6 +43,7 @@ test.describe('logic', () => {
     expect(windowFor('war', d)).toEqual([WAR_START, WAR_END]);
     expect(windowFor('year', d)).toEqual([Date.UTC(1944, 0, 1), Date.UTC(1944, 11, 31)]);
     expect(windowFor('month', d)).toEqual([Date.UTC(1944, 5, 1), Date.UTC(1944, 5, 30)]);
+    expect(windowFor('month', Date.UTC(2030, 0, 1))[0]).toBeLessThanOrEqual(windowFor('month', Date.UTC(2030, 0, 1))[1]); // out-of-war dates never invert the window
     expect(windowFor('year', Date.UTC(1939, 9, 1))[0]).toBe(WAR_START);
     expect(windowFor('month', Date.UTC(1945, 8, 2))[1]).toBe(WAR_END);
   });

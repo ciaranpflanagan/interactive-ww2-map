@@ -2,6 +2,7 @@
   "id": "dragoon-delta-beach",
   "name": "Delta Beach (Operation Dragoon)",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "operation-dragoon",
   "zoom": {
     "min": 8

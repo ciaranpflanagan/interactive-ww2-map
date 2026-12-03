@@ -2,6 +2,7 @@
   "id": "operation-totalize",
   "name": "Operation Totalize",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q714280",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Totalize",

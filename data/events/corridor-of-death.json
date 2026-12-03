@@ -2,6 +2,7 @@
   "id": "corridor-of-death",
   "name": "Corridor of Death",
   "kind": "other",
+  "theatre": "western-europe",
   "parent": "falaise-pocket",
   "wikidata": "Q16544085",
   "zoom": {

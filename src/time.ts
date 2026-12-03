@@ -40,7 +40,7 @@ export const LEVELS: { id: Level; label: string }[] = [{ id: 'war', label: 'War'
 /** The slice of the war the slider covers: all of it, the calendar year or the calendar month containing `day`, clipped to the war. */
 export function windowFor(level: Level, day: number): [number, number] {
   if (level === 'war') return [WAR_START, WAR_END];
-  const d = new Date(day);
+  const d = new Date(Math.min(WAR_END, Math.max(WAR_START, day))); // a not-yet-corrected out-of-war date still gets a valid window
   const y = d.getUTCFullYear(), m = d.getUTCMonth();
   const [lo, hi] = level === 'year' ? [Date.UTC(y, 0, 1), Date.UTC(y, 11, 31)] : [Date.UTC(y, m, 1), Date.UTC(y, m + 1, 0)];
   return [Math.max(lo, WAR_START), Math.min(hi, WAR_END)];

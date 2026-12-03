@@ -2,6 +2,7 @@
   "id": "operation-atlantic",
   "name": "Operation Atlantic",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "battle-for-caen",
   "wikidata": "Q2165196",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Atlantic",

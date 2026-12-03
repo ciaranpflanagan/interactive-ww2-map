@@ -2,6 +2,7 @@
   "id": "juno-beach-mike",
   "name": "Mike sector, Juno Beach",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "juno-beach",
   "zoom": {
     "min": 12

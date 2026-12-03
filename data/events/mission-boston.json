@@ -2,6 +2,7 @@
   "id": "mission-boston",
   "name": "Mission Boston (82nd Airborne parachute drop)",
   "kind": "airborne",
+  "theatre": "western-europe",
   "parent": "american-airborne-landings-in-normandy",
   "wikipedia": "https://en.wikipedia.org/wiki/Mission_Boston",
   "zoom": {

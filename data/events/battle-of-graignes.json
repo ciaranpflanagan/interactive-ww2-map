@@ -2,6 +2,7 @@
   "id": "battle-of-graignes",
   "name": "Battle of Graignes",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "mission-boston",
   "wikidata": "Q4871133",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Graignes",

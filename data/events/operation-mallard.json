@@ -2,6 +2,7 @@
   "id": "operation-mallard",
   "name": "Operation Mallard",
   "kind": "airborne",
+  "theatre": "western-europe",
   "parent": "d-day-landings",
   "wikidata": "Q7097261",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Mallard",

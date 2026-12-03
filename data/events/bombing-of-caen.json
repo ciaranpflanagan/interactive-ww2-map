@@ -2,6 +2,7 @@
   "id": "bombing-of-caen",
   "name": "Allied bombing of Caen",
   "kind": "air",
+  "theatre": "western-europe",
   "parent": "battle-for-caen",
   "zoom": {
     "min": 9

@@ -2,6 +2,7 @@
   "id": "ardenne-abbey-massacre",
   "name": "Ardenne Abbey massacre",
   "kind": "atrocity",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q22947455",
   "wikipedia": "https://en.wikipedia.org/wiki/Ardenne_Abbey_massacre",

@@ -2,6 +2,7 @@
   "id": "operation-overlord",
   "name": "Operation Overlord",
   "kind": "operation",
+  "theatre": "western-europe",
   "wikidata": "Q8641370",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Overlord",
   "zoom": {

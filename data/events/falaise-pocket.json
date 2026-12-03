@@ -2,6 +2,7 @@
   "id": "falaise-pocket",
   "name": "Falaise Pocket",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q602744",
   "wikipedia": "https://en.wikipedia.org/wiki/Falaise_pocket",

@@ -2,6 +2,7 @@
   "id": "battle-of-la-haye-du-puits",
   "name": "Battle of La Haye-du-Puits",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q124818173",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_La_Haye-du-Puits",

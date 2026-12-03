@@ -2,6 +2,7 @@
   "id": "battle-of-breville",
   "name": "Battle of Bréville",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-overlord",
   "wikidata": "Q4870580",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Br%C3%A9ville",

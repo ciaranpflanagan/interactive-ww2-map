@@ -2,6 +2,7 @@
   "id": "omaha-beach",
   "name": "Omaha Beach",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "d-day-landings",
   "wikidata": "Q464257",
   "wikipedia": "https://en.wikipedia.org/wiki/Omaha_Beach",

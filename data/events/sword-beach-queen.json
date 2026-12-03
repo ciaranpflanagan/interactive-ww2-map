@@ -2,6 +2,7 @@
   "id": "sword-beach-queen",
   "name": "Queen sector, Sword Beach",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "sword-beach",
   "zoom": {
     "min": 12

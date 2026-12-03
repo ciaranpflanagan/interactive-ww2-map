@@ -2,6 +2,7 @@
   "id": "operation-spring",
   "name": "Operation Spring",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "battle-for-caen",
   "wikidata": "Q2706523",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Spring",

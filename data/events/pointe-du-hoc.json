@@ -2,6 +2,7 @@
   "id": "pointe-du-hoc",
   "name": "Pointe du Hoc",
   "kind": "action",
+  "theatre": "western-europe",
   "parent": "omaha-beach",
   "wikipedia": "https://en.wikipedia.org/wiki/Pointe_du_Hoc",
   "zoom": {

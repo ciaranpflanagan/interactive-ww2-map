@@ -2,6 +2,7 @@
   "id": "juno-beach",
   "name": "Juno Beach",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "d-day-landings",
   "wikidata": "Q832409",
   "wikipedia": "https://en.wikipedia.org/wiki/Juno_Beach",

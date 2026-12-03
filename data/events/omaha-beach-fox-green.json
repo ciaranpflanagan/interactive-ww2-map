@@ -2,6 +2,7 @@
   "id": "omaha-beach-fox-green",
   "name": "Fox Green sector, Omaha Beach",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "omaha-beach",
   "zoom": {
     "min": 12

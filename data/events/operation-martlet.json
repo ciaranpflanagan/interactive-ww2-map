@@ -2,6 +2,7 @@
   "id": "operation-martlet",
   "name": "Operation Martlet",
   "kind": "operation",
+  "theatre": "western-europe",
   "parent": "battle-for-caen",
   "wikidata": "Q3139030",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Martlet",

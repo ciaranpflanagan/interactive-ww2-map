@@ -2,6 +2,7 @@
   "id": "gold-beach-jig",
   "name": "Jig sector, Gold Beach",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "gold-beach",
   "zoom": {
     "min": 12

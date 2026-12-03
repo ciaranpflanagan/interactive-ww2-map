@@ -2,6 +2,7 @@
   "id": "second-battle-of-the-odon",
   "name": "Second Battle of the Odon",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "battle-for-caen",
   "wikidata": "Q7443128",
   "wikipedia": "https://en.wikipedia.org/wiki/Second_Battle_of_the_Odon",

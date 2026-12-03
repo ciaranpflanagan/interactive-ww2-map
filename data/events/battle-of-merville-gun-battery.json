@@ -2,6 +2,7 @@
   "id": "battle-of-merville-gun-battery",
   "name": "Battle of Merville Gun Battery",
   "kind": "battle",
+  "theatre": "western-europe",
   "parent": "operation-tonga",
   "wikidata": "Q4871715",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Merville_Gun_Battery",

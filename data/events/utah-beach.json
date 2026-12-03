@@ -2,6 +2,7 @@
   "id": "utah-beach",
   "name": "Utah Beach",
   "kind": "landing",
+  "theatre": "western-europe",
   "parent": "d-day-landings",
   "wikidata": "Q757273",
   "wikipedia": "https://en.wikipedia.org/wiki/Utah_Beach",
