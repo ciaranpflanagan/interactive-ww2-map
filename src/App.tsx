@@ -10,6 +10,7 @@ import MapLoading from './components/MapLoading';
 import Timeline from './components/Timeline';
 import EventPanel from './components/EventPanel';
 import AboutDialog from './components/AboutDialog';
+import ChangelogDialog from './components/ChangelogDialog';
 import ThemeSwitch from './components/ThemeSwitch';
 import { useTheme } from './theme';
 import { useBasemap } from './basemap';
@@ -44,6 +45,7 @@ export default function App() {
   const [home, setHome] = useState(() => ({ ...theatreView(initial.theatre ?? DEFAULT_THEATRE), key: 0 }));
   const [filters, setFilters] = useState<Filters>({ kind: initial.kind ?? [], side: initial.side ?? [], status: initial.status ?? [] });
   const [aboutOpen, setAboutOpen] = useState(false);
+  const [changelogOpen, setChangelogOpen] = useState(initial.panel === 'changelog');
   const { pref, setPref, theme } = useTheme();
   const [basemap, setBasemap] = useBasemap(initial.basemap);
 
@@ -135,8 +137,8 @@ export default function App() {
   useEffect(() => stopTween, [stopTween]);
 
   const currentSearch = useCallback(
-    () => buildSearch({ event: selectedId ?? undefined, theatre, date: fmtIso(day), basemap, ...filters, ...(view.current ?? {}) }),
-    [selectedId, theatre, day, basemap, filters],
+    () => buildSearch({ event: selectedId ?? undefined, theatre, date: fmtIso(day), basemap, ...filters, ...(changelogOpen ? { panel: 'changelog' as const } : {}), ...(view.current ?? {}) }),
+    [selectedId, theatre, day, basemap, filters, changelogOpen],
   );
   const searchRef = useRef(currentSearch);
   searchRef.current = currentSearch;
@@ -154,7 +156,7 @@ export default function App() {
     const changed = lastEvent.current !== selectedId;
     lastEvent.current = selectedId;
     writeUrl(changed);
-  }, [urlReady, selectedId, theatre, day, basemap, filters, writeUrl]);
+  }, [urlReady, selectedId, theatre, day, basemap, filters, changelogOpen, writeUrl]);
 
   // Debounced so panning doesn't flood the history API.
   const viewTimer = useRef<number>(0);
@@ -173,6 +175,7 @@ export default function App() {
       setSelectedId(l.event ?? null);
       setTheatre(l.theatre ?? DEFAULT_THEATRE);
       setFilters({ kind: l.kind ?? [], side: l.side ?? [], status: l.status ?? [] });
+      setChangelogOpen(l.panel === 'changelog');
     };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
@@ -227,6 +230,7 @@ export default function App() {
           <FilterPanel filters={filters} onChange={setFilters} kinds={kinds} shown={filtered.length} total={scoped.length} noSide={noSide} />
         </div>
         <div className="topbar-actions">
+          <button className="link" onClick={() => setChangelogOpen(true)}>What&rsquo;s new</button>
           <button className="link" onClick={() => setAboutOpen(true)}>Sources &amp; method</button>
           <ThemeSwitch pref={pref} onChange={setPref} />
         </div>
@@ -244,6 +248,7 @@ export default function App() {
         )}
       </main>
       <Timeline events={mapEvents} day={day} onChange={changeDay} level={level} onLevel={setLevel} />
+      {changelogOpen && <ChangelogDialog onClose={() => { setChangelogOpen(false); document.querySelector<HTMLElement>('.topbar-actions .link')?.focus(); }} />}
       {aboutOpen && <AboutDialog sources={sources} counts={index?.review ?? {}} onClose={() => setAboutOpen(false)} />}
     </div>
   );

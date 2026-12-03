@@ -16,3 +16,7 @@ const getJson = <T,>(url: string): Promise<T> =>
 export const fetchIndex = () => getJson<DataIndex>('data/index.json');
 export const fetchSources = () => getJson<Record<string, Source>>('data/sources.json');
 export const fetchTheatre = (file: string) => getJson<WW2Event[]>(`data/${file}`);
+
+/** `public/data/changelog.json`, written by scripts/build-changelog.ts. */
+export interface Changelog { timezone: string; days: { date: string; items: { sha: string; pr?: number; summary: string }[] }[] }
+export const fetchChangelog = () => getJson<Changelog>('data/changelog.json');

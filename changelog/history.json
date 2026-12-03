@@ -1,0 +1,252 @@
+{
+  "92cca485ac611c2ec69786bec60f385377d88d56": {
+    "date": "2026-12-03",
+    "pr": 122,
+    "summary": "Added Operation Wellhit (Boulogne), Operation Undergo (Calais and Cap Gris Nez) and the Battle for Brittany."
+  },
+  "93e2c6ce9876d406ec8c363259c7b625edd779c7": {
+    "date": "2026-12-03",
+    "pr": 123,
+    "summary": "The map now loads events one theatre at a time, so the first page load is smaller; a loading message shows when you switch theatre."
+  },
+  "04eccf11c12c8fcbaaccf024ec95f7df7ef75c00": {
+    "date": "2026-12-03",
+    "pr": 114,
+    "summary": "The timeline now spans the whole war (1939–45) with War, Year and Month zoom, and a theatre picker lets you choose where to look."
+  },
+  "1442af68773959206ad692828389e5218d9ad4bd": {
+    "date": "2026-12-03",
+    "pr": 120,
+    "summary": "Expanded the Battle for Brest with forces, figures and sources, and added Le Havre (Operation Astonia)."
+  },
+  "d8b44d4592b87441f023bb62c3ad149c548941c7": {
+    "date": "2026-12-03",
+    "pr": 118,
+    "summary": "Expanded the liberation of Paris and added three events within it."
+  },
+  "775fc81dc9e85882646be3c3e3d237c6d55751bd": {
+    "date": "2026-12-03",
+    "pr": 115,
+    "summary": "Added seven follow-on actions of Operation Dragoon, the August 1944 landings in southern France."
+  },
+  "5409ec93ea35aae4b8a03c036b837b638fd09474": {
+    "date": "2026-12-03",
+    "pr": 113,
+    "summary": null
+  },
+  "669d9cf9486d69b91307af9341d175f77dd912b5": {
+    "date": "2026-12-03",
+    "pr": 111,
+    "summary": "Added Operation Dragoon: the operation itself, its landing beaches and the airborne landings."
+  },
+  "63d0632d383c08ee3d8b875798090b9f1745bc61": {
+    "date": "2026-12-03",
+    "pr": 98,
+    "summary": "Fixed the shapes of the Charnwood and Spring operations, which were drawn incorrectly."
+  },
+  "7b5082b4e4868b60d664b8b9dc90d0c842784b15": {
+    "date": "2026-12-03",
+    "pr": 109,
+    "summary": null
+  },
+  "9dc540aecb48fcebe2d7e60a8cdb55464779c6a5": {
+    "date": "2026-12-03",
+    "pr": 101,
+    "summary": null
+  },
+  "7eceac8e25f171676b59ea828718e81b46db4ec5": {
+    "date": "2026-12-03",
+    "pr": 108,
+    "summary": null
+  },
+  "2a1628c42753eee2951c53b62ee61039d50a7808": {
+    "date": "2026-12-03",
+    "pr": 107,
+    "summary": "The filter panel now closes when you click away, press Esc or tab out of it."
+  },
+  "8f944e0f8ed2b00437ef960c50054817e18efaff": {
+    "date": "2026-12-03",
+    "pr": 93,
+    "summary": "Accessibility improvements: better keyboard focus handling and a contrast fix."
+  },
+  "cd5ff63b773490ade0f5626cba35bfaaea1164e9": {
+    "date": "2026-12-02",
+    "pr": 94,
+    "summary": "Drew the planned drop zones for the US airborne landings behind Utah Beach."
+  },
+  "31c50e61bb1079ddb2ba3e942d411949943f3fac": {
+    "date": "2026-12-02",
+    "pr": 96,
+    "summary": "Added cited facts to the Normandy American Cemetery."
+  },
+  "38211da86534d01e5e3a42a7959c722b2cb2d482": {
+    "date": "2026-12-02",
+    "pr": 90,
+    "summary": "Present-day places, such as cemeteries, can now show cited facts."
+  },
+  "c818826ec13bc6c22bb8ffb4de646012cc404a44": {
+    "date": "2026-12-02",
+    "pr": 89,
+    "summary": null
+  },
+  "1f080b8a9898d32c23b1bccbf4fa28adb5c3aa28": {
+    "date": "2026-12-02",
+    "pr": 92,
+    "summary": "The map library now loads on demand, making the first page load faster."
+  },
+  "68cfb3e23805b65f2413a8c6a59d45e8f903ab2b": {
+    "date": "2026-12-02",
+    "pr": 85,
+    "summary": null
+  },
+  "98947cfc976daf888314f33e270904760764c6da": {
+    "date": "2026-12-01",
+    "pr": 87,
+    "summary": "Drew approximate areas for Operations Charnwood, Atlantic, Spring and the Second Odon."
+  },
+  "9cf21147627f1697abf4837ddf69423af80d6807": {
+    "date": "2026-12-01",
+    "pr": 86,
+    "summary": "Added search and filters (by kind, side and review status)."
+  },
+  "efc8e1f1bd7fd66d44160aca72795ec9a0e575a6": {
+    "date": "2026-12-01",
+    "pr": 83,
+    "summary": null
+  },
+  "072a6b7ceaabb270d9a0b6203b72c5e0ad2f7683": {
+    "date": "2026-12-01",
+    "pr": 76,
+    "summary": "Past events are now clustered at low zoom, and the selected marker stays visible."
+  },
+  "71ed92e31aae40b7c7d45a08b27248fb7a0f8435": {
+    "date": "2026-12-01",
+    "pr": 81,
+    "summary": "Drew approximate areas for Operations Perch, Jupiter and Martlet."
+  },
+  "fb14628e7f934f543d193ba2d1bdfd19b9b1a83b": {
+    "date": "2026-12-01",
+    "pr": 70,
+    "summary": "Checked the Wikidata-imported records against Wikipedia."
+  },
+  "ab513f3e55d93212d0234207c80bfd22d9cd4541": {
+    "date": "2026-12-01",
+    "pr": 74,
+    "summary": "The timeline now moves to the selected event and can be controlled with the keyboard."
+  },
+  "3a59d392b7326c1bb534b2d109fafcbb69348354": {
+    "date": "2026-12-01",
+    "pr": 75,
+    "summary": null
+  },
+  "a36519f6b416e66a4b319f2045967637dd5d68a6": {
+    "date": "2026-12-01",
+    "pr": 72,
+    "summary": "Added the bombing of Caen and of Saint-Lô."
+  },
+  "2661c7a3722c7230a28b1d104a4afb5317f28cf5": {
+    "date": "2026-12-01",
+    "pr": 69,
+    "summary": "Added shareable links that remember the selected event, date, view and basemap."
+  },
+  "6fae40c4f76673a804fd56d09d6d1cf40f087503": {
+    "date": "2026-12-01",
+    "pr": 63,
+    "summary": "Added the Falaise Pocket: Operations Totalize and Tractable and the Corridor of Death."
+  },
+  "23e0a352d81641aba1b06a0ac9bd15edd5fc3ce6": {
+    "date": "2026-12-01",
+    "pr": 61,
+    "summary": "Corrected the Normandy landings and invasion records."
+  },
+  "a0040c62ee34f814cb9d92fb8cd267b04608e948": {
+    "date": "2026-12-01",
+    "pr": 62,
+    "summary": "Event areas and lines now show their direction and how accurately they are drawn."
+  },
+  "ec6922af12960ae946dd1252a11c3633ab42cce8": {
+    "date": "2026-12-01",
+    "pr": 58,
+    "summary": "Added the Battle for Caen, part 2: Operations Charnwood, Goodwood, Atlantic and Spring."
+  },
+  "0198d0dc3d8e6757305bb8a8feba37bdf10120c4": {
+    "date": "2026-12-01",
+    "pr": 52,
+    "summary": "Added the Omaha Beach area and its sectors, Charlie to Fox Red."
+  },
+  "b08e6577ad393e0eccf3886f749dbff3656e56d5": {
+    "date": "2026-12-01",
+    "pr": 57,
+    "summary": "Added Operation Cobra and verified Operation Bluecoat."
+  },
+  "cb71f3f4d760ebbe8280b5e912e70428f85ce5ba": {
+    "date": "2026-12-01",
+    "pr": 53,
+    "summary": "Added the Battle for Caen, part 1: Perch, Martlet, Epsom, Windsor, Jupiter and the Second Odon."
+  },
+  "f2641f67b500b88d53752ba6f45bad382da5a2af": {
+    "date": "2026-12-01",
+    "pr": 51,
+    "summary": "Expanded the Battle of Cherbourg."
+  },
+  "efff0b9699e8794fd2d4b60fdd333103e88e217a": {
+    "date": "2026-12-01",
+    "pr": 50,
+    "summary": null
+  },
+  "23aa0f34fd4ce1bf5a2333bc6f2f10166bd3a9f9": {
+    "date": "2026-12-01",
+    "pr": 54,
+    "summary": null
+  },
+  "7c0e1669403344aca4b334c3106dcb96cb96557f": {
+    "date": "2026-12-01",
+    "pr": 44,
+    "summary": "Added the US airborne landings behind Utah: Albany, Boston, Sainte-Mère-Église and drop zones C and O."
+  },
+  "c5ed5e46acaa0791fd133749b2dbecd2a1c32cc1": {
+    "date": "2026-12-01",
+    "pr": 43,
+    "summary": "Added Operation Tonga and improved the Coup de Main, Merville, Mallard and Bréville records."
+  },
+  "9dca254eb39a9685ca1e1eebad9885d2a2b26346": {
+    "date": "2026-12-01",
+    "pr": 37,
+    "summary": "Added photographs to Utah, Omaha, Gold Beach and Pointe du Hoc."
+  },
+  "f86a9462ebb2f06164fda4549a4482dc69706407": {
+    "date": "2026-12-01",
+    "pr": 40,
+    "summary": "Expanded Sword Beach: its area, the Queen sector, units, landing times and casualties."
+  },
+  "fce8c36132a4d596cc5a554a911bad00ec06ed76": {
+    "date": "2026-12-01",
+    "pr": 42,
+    "summary": null
+  },
+  "45113686c8edc5d17f29a1d06e0c61752ea9822b": {
+    "date": "2026-12-01",
+    "pr": 39,
+    "summary": "Added a satellite imagery option for the basemap."
+  },
+  "2dafdcfadc5a270382b6da61f6f3a1d7e489efcb": {
+    "date": "2026-12-01",
+    "pr": 34,
+    "summary": "Expanded Juno Beach: its area, the Mike and Nan sectors, units and casualties; added a photograph of Sword Beach."
+  },
+  "3780412d9491df1e8b26d294e6f39e1ec7996d91": {
+    "date": "2026-12-01",
+    "pr": 36,
+    "summary": "Fixed photographs that failed to load, and citations to Wikimedia Commons now link to the file page."
+  },
+  "5a6a78b342cc673dacaaaf255854603bed3a568c": {
+    "date": "2026-11-30",
+    "pr": 32,
+    "summary": "Events can now show photographs in their panel."
+  },
+  "ff490e86da7f9ce81830b43c8b9d13cf2844a60f": {
+    "date": "2026-11-30",
+    "pr": 31,
+    "summary": null
+  }
+}

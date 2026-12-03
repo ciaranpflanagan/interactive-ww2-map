@@ -71,7 +71,9 @@ HTTP 429 wait and retry a few times instead of switching to memory.
 
 ## Workflow
 
-- Work arrives as GitHub issues. Branch `agent/<issue>-<slug>`, one issue per PR, PR body says `Closes #<n>`.
+- Work arrives as GitHub issues. Branch `agent/<issue>-<slug>`, one issue per PR, PR body says `Closes #<n>`
+  and has a `Changelog:` line: one reader-friendly sentence for the "What's new" page (`Changelog: none` for pure infra/test/docs
+  changes; with no line the PR title is used). The site's change log is built from git history plus `changelog/history.json`.
 - Small PRs. If an issue turns out big, finish a coherent slice and open follow-up issues.
 - Labels: `agent:ready`, `agent:in-progress`, `needs-human`, `review:passed`, `data`, `feature`, `bug`, `correction`, `infra`, `epic`.
 - `needs-human` is the maintainer's to-do list. Add it to anything only they can move forward (a decision, a data PR
