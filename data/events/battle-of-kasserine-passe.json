@@ -10,17 +10,23 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Re-sourced from Howe. Start 19 Feb is when Group Rommel began probing Sbiba and Kasserine passes; end 23 Feb is the completed Axis withdrawal northwest of Kasserine pass (Wikidata gave 19–25 Feb). Sidi Bou Zid (14 Feb) is a separate event. The prisoner range compares Axis claims (14–22 Feb) with a later Axis consolidated report (16–24 Feb), which cover different periods, so it is flagged disputed. Geometry is still the Wikidata point. Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
   },
   "time": {
     "start": "1943-02-19",
-    "end": "1943-02-25",
+    "end": "1943-02-23",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q327099 P580 / P582"
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXIII, p. 442",
+        "quote": "By the morning of 19 February, when Group Rommel began to probe at Sbiba and Kasserine passes"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXIV, p. 470",
+        "quote": "was completed by forenoon of 23 February"
       }
     ]
   },
@@ -39,12 +45,69 @@
     ]
   },
   "summary": {
-    "text": "1943 battle in Tunisia.",
+    "text": "The Axis counteroffensive in west-central Tunisia, in which Group Rommel pushed against the Allied positions on the Western Dorsal at Sbiba and Kasserine pass and toward Thala. Allied reinforcements held Thala and the Axis forces withdrew by 23 February. Howe judges the result a tactical success for the Axis rather than a major victory affecting the strategy of the campaign.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q327099 description"
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXIII, p. 442",
+        "quote": "By the morning of 19 February, when Group Rommel began to probe at Sbiba and Kasserine passes"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXIV, p. 470",
+        "quote": "was completed by forenoon of 23 February"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXIV, p. 464",
+        "quote": "Thala Narrowly Escapes Capture"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXIV, p. 466",
+        "quote": "General Irwin's arrival with the American artillery at Thala was highly encouraging"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXIV, p. 478",
+        "quote": "the Axis had achieved a tactical success rather than a major victory influencing the strategy of the campaign"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Allied prisoners claimed by the Axis (February 1943 battles, 14–24 Feb)",
+      "value": "3,721–4,026",
+      "low": 3721,
+      "high": 4026,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. XXIV, p. 477 (incomplete Axis claims, 14–22 Feb)",
+          "quote": "Prisoners 2,876 845 3,721"
+        },
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. XXIV, p. 477 (later Axis consolidated report, 16–24 Feb)",
+          "quote": "Prisoners: 4,026"
+        }
+      ]
+    },
+    {
+      "label": "German personnel losses, 16–24 Feb (as reported by the Axis)",
+      "value": "989 (201 killed, 536 wounded, 252 missing)",
+      "low": 989,
+      "high": 989,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. XXIV, p. 477 (as reported by the Axis)",
+          "quote": "Total 989 Individual weapons: 47 Killed 201 Light machine guns: 11 Wounded 536 20-mm. antiaircraft guns: 3 Missing 252"
+        }
+      ]
+    }
+  ]
 }

@@ -10,40 +10,57 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Re-sourced from Howe. Start 11 Nov is the first British landing at Bougie (the eastward move); Axis airlift into Tunisia began 9 Nov. End 24 Dec is the decision to defer the main attack indefinitely; fighting at Longstop Hill continued into 25 Dec. Wikidata gave 10 Nov–25 Dec. Geometry moved from the Tunisia-wide point to Tunis (representative), the objective. Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
   },
   "time": {
-    "start": "1942-11-10",
-    "end": "1942-12-25",
+    "start": "1942-11-11",
+    "end": "1942-12-24",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7379555 P580 / P582"
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XV, p. 278",
+        "quote": "The convoy arrived off Cap Carbon at 0430, 11 November"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XVII, p. 343",
+        "quote": "the weather dictated an indefinite deferment"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9,
-      34
+      10.18,
+      36.8008
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q7379555 P625"
+        "locator": "Q3572 P625"
       }
     ]
   },
   "summary": {
-    "text": "1942 battle in Tunisia.",
+    "text": "The Allied eastward advance from Algeria toward Tunis, beginning with landings at Bougie on 11 November 1942 while the Axis airlifted troops into Tunisia from 9 November. Tunis was not reached: on 24 December the main attack was deferred indefinitely because of the weather.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7379555 description"
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XV, p. 278",
+        "quote": "The convoy arrived off Cap Carbon at 0430, 11 November"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XIV, p. 258",
+        "quote": "The long and prodigious airlift begun on 9 November"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XVII, p. 343",
+        "quote": "the weather dictated an indefinite deferment"
       }
     ]
   }

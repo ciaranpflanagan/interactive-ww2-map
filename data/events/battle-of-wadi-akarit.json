@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Howe covers this British battle briefly as part of the Eighth Army's advance (Ch. XXVII); Playfair and the New Zealand official history were not reachable. Geometry unchanged from the #148 Wikidata import (single representative point). End date is the Axis withdrawal on the night of 6–7 April. Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
   },
   "time": {
     "start": "1943-04-06",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4872704 P580 / P582"
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXVII, p. 539",
+        "quote": "The assault began at 0500, 6 April"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXVII, p. 540",
+        "quote": "the orders to withdraw during the night were received"
       }
     ]
   },
@@ -39,11 +45,22 @@
     ]
   },
   "summary": {
-    "text": "1943 battle in Tunisia.",
+    "text": "The British Eighth Army's night assault on the Axis Chott Position at the Akarit wadi, which began at 0500 on 6 April 1943 with the 51st, 50th and 4th Indian Divisions. Axis counterattacks failed to restore the line, and orders to withdraw during the night of 6–7 April were received; the Eighth Army opened the pursuit at about 1000 on 7 April.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4872704 description"
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXVII, p. 539",
+        "quote": "The assault began at 0500, 6 April, with the British 51st Division advancing on the right, the British 50th Division in the center, and the 4th Indian Division on the left"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXVII, p. 540",
+        "quote": "the orders to withdraw during the night were received"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXVII, p. 540",
+        "quote": "Eighth Army opened the pursuit at about 1000, 7 April"
       }
     ]
   }

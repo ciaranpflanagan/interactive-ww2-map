@@ -1,0 +1,84 @@
+{
+  "id": "torch-center-task-force-landings",
+  "name": "Torch: Center Task Force landings and capture of Oran",
+  "kind": "landing",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-torch",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Point is Oran city (Wikidata), standing in for landings at Arzew and on beaches either side of Oran. End date is the Oran cease-fire (10 Nov). Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
+  },
+  "time": {
+    "start": "1942-11-08",
+    "end": "1942-11-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XI, p. 203",
+        "quote": "allowed to begin at 0245, 8 November"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XII, p. 223",
+        "quote": "The Final Attack on Oran, 10 November"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XII, p. 224",
+        "quote": "A cease-fire order was issued at 1215."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -0.6331,
+      35.6969
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q131818 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Center Task Force under Maj. Gen. Lloyd R. Fredendall landed at Arzew and near Oran on 8 November 1942. After two days of fighting with French forces, a provisional armistice was accepted and a cease-fire order issued at 1215 on 10 November as American troops entered Oran.",
+    "cite": [
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. III, p. 35",
+        "quote": "Maj. Gen. Lloyd R. Fredendall (U.S.) to command the Center Task Force."
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XI, p. 192",
+        "quote": "the main body of the 1st Infantry Division, landing at Arzew"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XII, p. 224",
+        "quote": "A cease-fire order was issued at 1215."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "French killed at Oran",
+      "value": "165 (as listed in a 1948 Paris publication; Howe notes reliable statistics are lacking)",
+      "side": "French",
+      "cite": [
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. XII, footnote 32 (citing Pétain et les Allemands, Paris, 1948, p. 185)",
+          "quote": "This lists French killed at Casablanca as 475, at Oran 165, and at Algiers, 11."
+        }
+      ]
+    }
+  ]
+}

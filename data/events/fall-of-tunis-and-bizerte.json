@@ -1,0 +1,94 @@
+{
+  "id": "fall-of-tunis-and-bizerte",
+  "name": "Fall of Tunis and Bizerte and the Axis surrender in Tunisia",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "tunisia-campaign",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Start 7 May: Howe gives 7 May for the U.S. entry into Bizerte (p. 653) and, for Tunis, only 'next morning' after the 6 May attack (p. 650), read here as 7 May. The date of von Arnim's capture is not stated unambiguously in the passage read, so it is omitted. Point is Tunis (Wikidata), representative of both cities. The Tunisia-wide prisoner dispute is recorded on the campaign record. Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
+  },
+  "time": {
+    "start": "1943-05-07",
+    "end": "1943-05-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXXIV, p. 653",
+        "quote": "their entry into Bizerte at 1615, 7 May"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXXIV, p. 665",
+        "quote": "surrendered on 13 May"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.18,
+      36.8008
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3572 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The final Allied offensive in Tunisia. British forces entered Tunis and U.S. forces entered Bizerte on 7 May 1943. On 9 May General von Vaerst's forces north of Tunis surrendered unconditionally, and on 13 May the commander of the First Italian Army, Messe, surrendered, ending hostilities in Tunisia.",
+    "cite": [
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXXIV, p. 653",
+        "quote": "their entry into Bizerte at 1615, 7 May"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXXIV, p. 650",
+        "quote": "were inside Tunis itself by midafternoon."
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXXIV, p. 649",
+        "quote": "the fall of Tunis next day became certain"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXXIV, p. 662",
+        "quote": "The terms of surrender are unconditional."
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXXIV, p. 665",
+        "quote": "surrendered on 13 May"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXXIV, p. 665",
+        "quote": "Thus ended hostilities in Tunisia."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Axis prisoners in the northern pocket",
+      "value": "almost 40,000",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. XXXIV, p. 662",
+          "quote": "the number of enemy prisoners reached the surprising total of almost 40,000."
+        }
+      ]
+    }
+  ]
+}
