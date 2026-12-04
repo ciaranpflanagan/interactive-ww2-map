@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. Parent set to operation-compass (issue #159); the Wikipedia Compass article describes both as phases of the operation."
+    "notes": "Issue #183: Wikidata-only record re-cited against Playfair vol. I ch. XV. The 3 Jan start is confirmed by the barrage at 5.30 a.m. on 3rd January (p. 284); resistance was ending on 5 Jan (p. 287), so 3–5 Jan stands; the Wikidata cite is retained for the dates. Single Wikidata representative coordinate. Parent is operation-compass."
   },
   "time": {
     "start": "1941-01-03",
@@ -20,6 +20,16 @@
       {
         "source": "wikidata",
         "locator": "Q2426368 P580 / P582"
+      },
+      {
+        "source": "playfair-med-i",
+        "locator": "ch. XV, p. 284",
+        "quote": "At 5.30 a.m. on 3rd January, when it was still dark, the artillery barrage opened"
+      },
+      {
+        "source": "playfair-med-i",
+        "locator": "ch. XV, p. 287",
+        "quote": "In the three days' fighting the 6th Australian Division had 456 casualties."
       }
     ]
   },
@@ -38,13 +48,48 @@
     ]
   },
   "summary": {
-    "text": "1941 battle of World War II.",
+    "text": "Assault on the Italian fortress of Bardia, 3–5 January 1941, carried out by the 6th Australian Division with tank and artillery support during Operation Compass; the garrison was destroyed or captured.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2426368 description"
+        "source": "playfair-med-i",
+        "locator": "ch. XV, p. 284",
+        "quote": "At 5.30 a.m. on 3rd January, when it was still dark, the artillery barrage opened"
+      },
+      {
+        "source": "playfair-med-i",
+        "locator": "ch. XV, p. 287",
+        "quote": "The Italians lost over 40,000 officers and men, killed and captured"
       }
     ]
   },
-  "parent": "operation-compass"
+  "parent": "operation-compass",
+  "facts": [
+    {
+      "label": "Italian killed and captured",
+      "value": "over 40,000",
+      "low": 40000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "playfair-med-i",
+          "locator": "ch. XV, p. 287",
+          "quote": "The Italians lost over 40,000 officers and men, killed and captured; more than 400 guns"
+        }
+      ]
+    },
+    {
+      "label": "6th Australian Division casualties",
+      "value": "456",
+      "low": 456,
+      "high": 456,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "playfair-med-i",
+          "locator": "ch. XV, p. 287",
+          "quote": "In the three days' fighting the 6th Australian Division had 456 casualties."
+        }
+      ]
+    }
+  ]
 }

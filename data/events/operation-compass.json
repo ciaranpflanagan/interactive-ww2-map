@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Prisoner and casualty figures deliberately left out pending official-history sources. Key actions are separate records: battle-of-sidi-barrani, battle-of-bardia, british-capture-of-tobruk, battle-of-beda-fomm. Independently checked by check-sources (PR #166) against the pinned revisions: every quote found verbatim and each paraphrase supported; Wikipedia remains a tertiary source, so an official-history check is still worthwhile."
+    "status": "unreviewed",
+    "notes": "Issue #183: re-cited against Playfair, The Mediterranean and Middle East vol. I (HyperWar). Start date (9 Dec 1940) confirmed by Playfair ch. XIV p. 265. Playfair's review of the campaign (ch. XIX p. 362) gives the whole-campaign result (ten Italian divisions destroyed, 130,000 prisoners, British losses 500 killed, 1,373 wounded, 55 missing) and is the source of the new facts. The 9 Feb 1941 end date is from Wikipedia and is not contradicted: Playfair says the campaign ended 'ten weeks later at Beda Fomm' (7 Feb) and that British troops occupied El Agheila on 8 Feb (ch. XIX p. 365), so the exact end date is a convention. Coordinate is still Wikidata's single representative point. Key actions are separate records: battle-of-sidi-barrani, battle-of-bardia, british-capture-of-tobruk, battle-of-beda-fomm. Earlier check-sources verification (PR #166) covered the Wikipedia cites; the new Playfair cites need a fresh independent check."
   },
   "time": {
     "start": "1940-12-09",
@@ -22,6 +22,11 @@
         "source": "wikipedia",
         "locator": "Siege of Tobruk § lead (revision 1388284936)",
         "quote": "Operation Compass (9 December 1940 – 9 February 1941)"
+      },
+      {
+        "source": "playfair-med-i",
+        "locator": "ch. XIV, p. 265",
+        "quote": "The assault would take place early on December 9th."
       }
     ]
   },
@@ -51,6 +56,11 @@
         "source": "wikipedia",
         "locator": "Operation Compass § lead (revision 1383443050)",
         "quote": "The Western Desert Force (WDF) (Lieutenant-General Richard O'Connor)"
+      },
+      {
+        "source": "playfair-med-i",
+        "locator": "ch. XIX, p. 362",
+        "quote": "totally destroyed an army of ten divisions"
       }
     ]
   },
@@ -76,6 +86,34 @@
           "source": "wikipedia",
           "locator": "Operation Compass § lead (revision 1383443050)",
           "quote": "10th Army (Marshal Rodolfo Graziani)"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "Italian and Libyan prisoners taken",
+      "value": "130,000",
+      "low": 130000,
+      "high": 130000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "playfair-med-i",
+          "locator": "ch. XIX, p. 362",
+          "quote": "The captures were 130,000 prisoners; 180 medium tanks and more than 200 light; and 845 guns of the size of field guns and above."
+        }
+      ]
+    },
+    {
+      "label": "British and Commonwealth casualties",
+      "value": "500 killed, 1,373 wounded, 55 missing",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "playfair-med-i",
+          "locator": "ch. XIX, p. 362",
+          "quote": "for a loss of 500 killed, 1,373 wounded, and 55 missing"
         }
       ]
     }

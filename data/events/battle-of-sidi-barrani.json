@@ -11,16 +11,21 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. Parent set to operation-compass (issue #159); the Wikipedia Compass article describes both as phases of the operation."
+    "notes": "Issue #183: Wikidata gave 10–11 Dec 1940; Playfair vol. I (ch. XIV pp. 265, 273) puts the assault early on 9 Dec and counts the battle as 9–11 Dec, so the start date is corrected and the Wikidata cite kept on the time as the source of the earlier value. Playfair's casualty sentence reads '64 killed, wounded, and missing' in the HyperWar transcription, which looks like an OCR truncation, so British casualties are left out. Coordinate is Wikidata's single representative point. Parent is operation-compass."
   },
   "time": {
-    "start": "1940-12-10",
+    "start": "1940-12-09",
     "end": "1940-12-11",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
         "locator": "Q7508662 P580 / P582"
+      },
+      {
+        "source": "playfair-med-i",
+        "locator": "ch. XIV, p. 273",
+        "quote": "In the three days from 9th to 11th December the Western Desert Force captured no fewer than 38,300 Italian and Libyan prisoners, 237 guns, and 783 light and medium tanks."
       }
     ]
   },
@@ -39,12 +44,28 @@
     ]
   },
   "summary": {
-    "text": "Battle in Egypt 10-11 December 1940 during World War II.",
+    "text": "Opening battle of Operation Compass, 9–11 December 1940: the Western Desert Force attacked the fortified Italian camps in Egypt around Nibeiwa and Sidi Barrani and took tens of thousands of prisoners.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7508662 description"
+        "source": "playfair-med-i",
+        "locator": "ch. XIV, p. 273",
+        "quote": "In the three days from 9th to 11th December the Western Desert Force captured no fewer than 38,300 Italian and Libyan prisoners"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Italian and Libyan prisoners taken (9–11 Dec)",
+      "value": "38,300 or more",
+      "low": 38300,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "playfair-med-i",
+          "locator": "ch. XIV, p. 273",
+          "quote": "captured no fewer than 38,300 Italian and Libyan prisoners"
+        }
+      ]
+    }
+  ]
 }
