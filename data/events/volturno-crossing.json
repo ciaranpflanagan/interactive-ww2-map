@@ -9,7 +9,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "The end date 14 Oct is the chapter's 12-14 October map caption span; not separately verified. The attack began in the night of 12 October (Blumenson gives no clock time). The marker is Caiazzo, a point near the VI Corps main effort, standing for a front of tens of kilometres. The X Corps figure is the German count as reported by Blumenson, not an Allied casualty return."
+    "notes": "The end date 14 Oct is the span of Blumenson's Map III caption (12-14 October 1943), now cited. The attack began in the night of 12 October (Blumenson gives no clock time). The marker is Caiazzo, a point near the VI Corps main effort, standing for a front of tens of kilometres. The X Corps figure is the 15th Panzer Grenadier Division's count for the whole crossing as reported by Blumenson, not an Allied casualty return and not limited to 13 Oct."
   },
   "time": {
     "start": "1943-10-12",
@@ -20,6 +20,11 @@
         "source": "cmh-salerno-to-cassino",
         "locator": "Ch. XII, p. 194",
         "quote": "On 9 October General Clark ordered the two corps to make a coordinated attack during the night of 12 October."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XII, Map III caption (after p. 195)",
+        "quote": "Fifth Army Crosses the Volturno 12-14 October 1943"
       }
     ]
   },
@@ -43,7 +48,7 @@
     ]
   },
   "summary": {
-    "text": "On 9 October 1943 General Clark ordered Fifth Army's two corps to attack across the Volturno during the night of 12 October. The US VI Corps planned to cross a 15-mile stretch between Triflisco and the Calore confluence, while the British X Corps attacked nearer the coast. The crossings opened the way into the Winter Line.",
+    "text": "On 9 October 1943 General Clark ordered Fifth Army's two corps to attack across the Volturno during the night of 12 October. The US VI Corps planned to cross a 15-mile stretch between Triflisco and the Calore confluence, while the British X Corps attacked nearer the coast. Once across, the troops were to continue toward the Winter Line.",
     "cite": [
       {
         "source": "cmh-salerno-to-cassino",
@@ -54,6 +59,16 @@
         "source": "cmh-salerno-to-cassino",
         "locator": "Ch. XII, p. 196",
         "quote": "called for two divisions to force crossings over a 15-mile stretch of the river between Triflisco on the left flank and the Calore confluence on the right"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XII, p. 194",
+        "quote": "Once across, the troops were to continue toward and into the Winter Line."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XII, p. 205",
+        "quote": "because of the extremely heavy British losses on 13 October"
       }
     ]
   },
@@ -73,10 +88,10 @@
       ]
     },
     {
-      "label": "British X Corps losses on 13 Oct (German count)",
+      "label": "British X Corps losses in the crossing, counted by the German 15th Panzer Grenadier Division",
       "value": "more than 400 dead and wounded, and more than 900 prisoners taken",
       "low": 400,
-      "side": "axis",
+      "side": "allied",
       "cite": [
         {
           "source": "cmh-salerno-to-cassino",

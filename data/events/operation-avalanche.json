@@ -9,7 +9,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Drafted from Blumenson (CMH). The end date 16 Sep is the German last major attack and start of their withdrawal; Blumenson says the battle 'seemed won' on 17 Sep (Ch. IX p. 136), so the end date is a judgement call for the checker. Casualty figures are Blumenson's own estimates for the battle of the beachhead ('probably'/'about'); the German figure sums Hermann Goering Division about 1,000, 16th Panzer Grenadier Division about 1,300 and others. Playfair and Nicholson were not read, so British figures rest on Blumenson alone and are not marked disputed. Marker is the Paestum town coordinate (Wikipedia). See child records for sector placement."
+    "notes": "Drafted from Blumenson (CMH). The end date 16 Sep is the German last major attack and start of their withdrawal; Blumenson says the battle 'seemed won' on 17 Sep (Ch. IX p. 136), so the end date is a judgement call. Checker: kept 16 Sep (last major German effort); the withdrawal and Kesselring's consent to break off fall on 17 Sep in Blumenson's narrative (Ch. IX pp. 135-136), so the withdrawal is dated 17 Sep in the summary and no longer cited for the end date. Casualty figures are Blumenson's own estimates for the battle of the beachhead ('probably'/'about'); the German figure sums Hermann Goering Division about 1,000, 16th Panzer Grenadier Division about 1,300 and others. Playfair and Nicholson were not read, so British figures rest on Blumenson alone and are not marked disputed. Marker is the Paestum town coordinate (Wikipedia). See child records for sector placement."
   },
   "time": {
     "start": "1943-09-09",
@@ -25,11 +25,6 @@
         "source": "cmh-salerno-to-cassino",
         "locator": "Ch. IX, p. 134",
         "quote": "the Germans on 16 September were launching what was to be their last major effort against the beachhead"
-      },
-      {
-        "source": "cmh-salerno-to-cassino",
-        "locator": "Ch. IX, p. 136",
-        "quote": "Instead of attacking, the Germans began withdrawing."
       }
     ]
   },
@@ -53,7 +48,7 @@
     ]
   },
   "summary": {
-    "text": "The Allied landing of the US Fifth Army in the Gulf of Salerno on 9 September 1943, with the British X Corps landing north of the Sele River and the US VI Corps south of it. The assault troops met more resistance than at the landings in North Africa and Sicily, and the two corps were separated by a gap at the Sele. The Germans counter-attacked the beachhead from 13 September; their last major effort came on 16 September, and they began to withdraw that day.",
+    "text": "The Allied landing of the US Fifth Army in the Gulf of Salerno on 9 September 1943, with the British X Corps landing north of the Sele River and the US VI Corps south of it. South of the Sele the American assault troops met more resistance than at the landings in North Africa and Sicily, and the two corps were separated by a gap at the Sele. The Germans counter-attacked the beachhead from 13 September; their last major effort came on 16 September, and on 17 September they began to withdraw.",
     "cite": [
       {
         "source": "cmh-salerno-to-cassino",
@@ -92,7 +87,7 @@
         },
         {
           "source": "cmh-salerno-to-cassino",
-          "locator": "Ch. IX, p. 153; note 42",
+          "locator": "Ch. IX, note 42 (to p. 144)",
           "quote": "American losses were approximately 500 killed, 1,800 wounded, 1,200 missing."
         }
       ]
