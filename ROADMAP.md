@@ -55,9 +55,9 @@ In chronological order; each campaign gets the Normandy treatment (sourced recor
 - [x] Operation Dragoon, southern France (Aug 1944): still in France, so IGN imagery applies
 - [x] Brittany and the Channel ports (Brest, Le Havre, Boulogne, Calais; Aug–Sep 1944) (#120, #119)
 - [x] Liberation of Paris (Aug 1944): in depth (#118)
-- [ ] Operation Market Garden (Sep 1944): main records and key actions done (#126, #138); museums and drop zones #141
+- [ ] Operation Market Garden (Sep 1944): main records, key actions, museums and the Eindhoven, Best and Veghel actions done (#126, #138, #149); drop and landing zones as areas still open (only if a cited map places them)
 - [ ] Battle of the Bulge (Dec 1944–Jan 1945): first slice done (#144); follow-ups: museums, Nordwind, Bodenplatte
-- [ ] Rhine crossings and the advance into Germany (1945): first slice #147; then the Ruhr Pocket and the advance to the Elbe
+- [ ] Rhine crossings and the advance into Germany (1945): first slice under way (#147, PR #150); then the Ruhr Pocket and the advance to the Elbe
 
 ## M7 North Africa and Italy (in depth), plus "Then and now"
 Chosen by the maintainer: option 3 of the M5 brainstorm (a second theatre in depth), with the M4 swipe finished alongside.
