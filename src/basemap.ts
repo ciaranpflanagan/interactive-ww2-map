@@ -1,6 +1,6 @@
 import { useCallback, useState } from 'react';
 
-export type Basemap = 'map' | 'satellite' | 'aerial-1950' | 'aerial-1965' | 'aerial-1980';
+export type Basemap = 'map' | 'ocean' | 'satellite' | 'aerial-1950' | 'aerial-1965' | 'aerial-1980';
 export const BASEMAP_KEY = 'ww2map-basemap';
 
 export interface BasemapOption {
@@ -25,8 +25,20 @@ const MODERN = link('https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_B
 const HISTO = link('https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO-HISTO', 'IGN – BD ORTHO® Historique');
 const histo = (period: string, extra = '') => `Aerial imagery ${period} © ${HISTO}, ${LICENCE} · a mosaic of photographs taken in different years within ${period}${extra}`;
 
+// GEBCO ocean bathymetry (shaded relief of the GEBCO Grid) via GEBCO's public WMS, no key.
+// Terms, read from https://www.gebco.net/data-products/gridded-bathymetry/terms-of-use in the build session: "The GEBCO Grid is placed in the
+// public domain and may be used free of charge"; users must acknowledge the source and must not suggest official status or endorsement
+// by GEBCO, the IHO or the IOC; the grid "should NOT be used for navigation or for any other purpose involving safety at sea".
+// The WMS page (https://www.gebco.net/data-products/gebco-web-services/web-map-service) and the service's GetCapabilities ask that web use
+// acknowledge it in the form "Imagery reproduced from the GEBCO_2026 Grid, GEBCO Compilation Group (2026) GEBCO 2026 Grid
+// (doi:10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa)". No rate limit is stated. The 'LATEST' layers move to a newer grid when GEBCO releases one.
+const GEBCO_DOI = 'https://doi.org/10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa';
+export const GEBCO_WMS = 'https://wms.gebco.net/mapserv?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=GEBCO_LATEST&STYLES=&FORMAT=image/png&TRANSPARENT=false&SRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}';
+const GEBCO_ATTRIBUTION = `Imagery reproduced from the GEBCO_2026 Grid, ${link('https://www.gebco.net/', 'GEBCO Compilation Group')} (2026) ${link(GEBCO_DOI, 'GEBCO 2026 Grid (doi:10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa)')} · not for navigation`;
+
 export const BASEMAPS: BasemapOption[] = [
   { id: 'map', label: 'Map' },
+  { id: 'ocean', label: 'Ocean (GEBCO)', hint: 'seabed relief', imagery: { tiles: GEBCO_WMS, minzoom: 0, maxzoom: 9, attribution: GEBCO_ATTRIBUTION } },
   {
     id: 'satellite', label: 'Satellite (today)',
     imagery: {
@@ -53,16 +65,20 @@ export const BASEMAPS: BasemapOption[] = [
 
 export const basemapOption = (id: Basemap): BasemapOption => BASEMAPS.find((b) => b.id === id) ?? BASEMAPS[0];
 
-function read(): Basemap {
+function read(): Basemap | null {
   try {
     const v = localStorage.getItem(BASEMAP_KEY);
-    return BASEMAPS.some((b) => b.id === v) ? (v as Basemap) : 'map';
-  } catch { return 'map'; }
+    return BASEMAPS.some((b) => b.id === v) ? (v as Basemap) : null;
+  } catch { return null; }
 }
 
-/** `override` (from a deep link) wins for this visit only: it is never written to the stored preference. */
-export function useBasemap(override?: Basemap): [Basemap, (b: Basemap) => void] {
-  const [basemap, setState] = useState<Basemap>(() => override ?? read());
+/** The basemap a theatre opens on when the reader has not chosen one: the ocean relief for the Atlantic, the plain map elsewhere. */
+export const defaultBasemap = (theatre: string): Basemap => (theatre === 'atlantic' ? 'ocean' : 'map');
+
+/** `override` (from a deep link) wins for this visit only: it is never written to the stored preference.
+ *  Returns null until the reader (or a link, or a stored preference) has chosen, so the caller can apply a per-theatre default. */
+export function useBasemap(override?: Basemap): [Basemap | null, (b: Basemap) => void] {
+  const [basemap, setState] = useState<Basemap | null>(() => override ?? read());
   const set = useCallback((b: Basemap) => {
     setState(b);
     try { localStorage.setItem(BASEMAP_KEY, b); } catch { /* private mode */ }
