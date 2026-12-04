@@ -1,0 +1,49 @@
+{
+  "id": "raid-on-sidi-haneish-airfield",
+  "name": "Raid on Sidi Haneish Airfield",
+  "kind": "other",
+  "theatre": "mediterranean-north-africa",
+  "parent": "western-desert-campaign",
+  "wikidata": "Q48734760",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raid_on_Sidi_Haneish_Airfield",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-07-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q48734760 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.627222222,
+      31.1625
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q48734760 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 military operation during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q48734760 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "operation-herring",
+  "name": "Operation Herring",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q3883973",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Herring",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-19",
+    "end": "1945-04-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3883973 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.1995,
+      44.9714
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3883973 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "WWII operation in Italy.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3883973 description"
+      }
+    ]
+  }
+}

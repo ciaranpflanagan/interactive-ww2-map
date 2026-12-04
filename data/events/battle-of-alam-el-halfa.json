@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-alam-el-halfa",
+  "name": "Battle of Alam el Halfa",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "western-desert-campaign",
+  "wikidata": "Q541997",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Alam_el_Halfa",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-08-30",
+    "end": "1942-09-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q541997 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      29.16666667,
+      30.66666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q541997 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle of the Western Desert Campaign of the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q541997 description"
+      }
+    ]
+  }
+}

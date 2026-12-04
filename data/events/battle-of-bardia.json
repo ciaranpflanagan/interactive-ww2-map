@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-bardia",
+  "name": "Battle of Bardia",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "wikidata": "Q2426368",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bardia",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-01-03",
+    "end": "1941-01-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2426368 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      25.095,
+      31.76
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2426368 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2426368 description"
+      }
+    ]
+  }
+}

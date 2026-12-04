@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-the-mareth-line",
+  "name": "Battle of the Mareth Line",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "tunisia-campaign",
+  "wikidata": "Q1154689",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Mareth_Line",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-03-16",
+    "end": "1943-03-31",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1154689 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.3,
+      33.6333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1154689 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle in Tunisia.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1154689 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "name": "Mediterranean and Middle East Theater of World War II",
+  "kind": "other",
+  "theatre": "mediterranean-north-africa",
+  "wikidata": "Q696817",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mediterranean_and_Middle_East_theatre_of_World_War_II",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-06-10",
+    "end": "1945-05-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696817 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      18,
+      35
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696817 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Major theatre of operations during the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696817 description"
+      }
+    ]
+  }
+}

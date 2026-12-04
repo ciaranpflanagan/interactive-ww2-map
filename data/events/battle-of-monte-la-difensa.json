@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-monte-la-difensa",
+  "name": "Battle of Monte la Difensa",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q3636532",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Monte_la_Difensa",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-12-03",
+    "end": "1943-12-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636532 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.93326944,
+      41.3833
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636532 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle during the Italian Campaign in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636532 description"
+      }
+    ]
+  }
+}

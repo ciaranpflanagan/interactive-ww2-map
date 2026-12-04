@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-gazala",
+  "name": "Battle of Gazala",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "western-desert-campaign",
+  "wikidata": "Q327035",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Gazala",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-05-26",
+    "end": "1942-06-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q327035 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.45,
+      31.95
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q327035 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle of the Western Desert Campaign of World War II, fought around the port of Tobruk in Libya.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q327035 description"
+      }
+    ]
+  }
+}

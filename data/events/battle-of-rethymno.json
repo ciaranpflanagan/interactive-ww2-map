@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-rethymno",
+  "name": "Battle of Rethymno",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "battle-of-crete",
+  "wikidata": "Q4872174",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rethymno",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-05-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872174 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.52,
+      35.37
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872174 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II battle on Crete in 1941.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872174 description"
+      }
+    ]
+  }
+}

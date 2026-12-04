@@ -1,0 +1,49 @@
+{
+  "id": "operation-bowler",
+  "name": "Operation Bowler",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q3883939",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Bowler",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-03-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3883939 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.288,
+      45.447
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3883939 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 Allied WWII aerial attack on Venice, Italy.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3883939 description"
+      }
+    ]
+  }
+}

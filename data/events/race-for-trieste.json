@@ -1,0 +1,50 @@
+{
+  "id": "race-for-trieste",
+  "name": "Race for Trieste",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q12804486",
+  "wikipedia": "https://en.wikipedia.org/wiki/Race_for_Trieste",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-30",
+    "end": "1945-05-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q12804486 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.770277777,
+      45.650277777
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q12804486 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 WWII battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q12804486 description"
+      }
+    ]
+  }
+}

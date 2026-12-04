@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-rapido-river",
+  "name": "Battle of Rapido River",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "battle-of-monte-cassino",
+  "wikidata": "Q15965708",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rapido_River",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-01-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15965708 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.8325,
+      41.444722222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15965708 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15965708 description"
+      }
+    ]
+  }
+}

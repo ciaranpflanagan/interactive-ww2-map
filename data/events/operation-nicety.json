@@ -1,0 +1,49 @@
+{
+  "id": "operation-nicety",
+  "name": "Operation Nicety",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q7097328",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Nicety",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-09-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7097328 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      21.533,
+      29.0166
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7097328 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "WW2 Allied operation in North Africa (Sep 1942).",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7097328 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "operation-brevity",
+  "name": "Operation Brevity",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "western-desert-campaign",
+  "wikidata": "Q764714",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Brevity",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-05-15",
+    "end": "1941-05-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q764714 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      25.052222222,
+      31.580833333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q764714 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II military offensive.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q764714 description"
+      }
+    ]
+  }
+}

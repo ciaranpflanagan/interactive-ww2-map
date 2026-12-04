@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-deir-ez-zor",
+  "name": "Battle of Deir ez-Zor",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q4671527",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Deir_ez-Zor_(1941)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-07-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4671527 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      40.15,
+      35.333333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4671527 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4671527 description"
+      }
+    ]
+  }
+}

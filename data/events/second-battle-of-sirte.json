@@ -1,0 +1,49 @@
+{
+  "id": "second-battle-of-sirte",
+  "name": "Second Battle of Sirte",
+  "kind": "naval",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q243709",
+  "wikipedia": "https://en.wikipedia.org/wiki/Second_Battle_of_Sirte",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-03-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q243709 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      17.5,
+      34
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q243709 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Fought on 22 March 1942.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q243709 description"
+      }
+    ]
+  }
+}

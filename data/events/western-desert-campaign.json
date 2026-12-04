@@ -1,0 +1,50 @@
+{
+  "id": "western-desert-campaign",
+  "name": "Western Desert campaign",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q625798",
+  "wikipedia": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-06-11",
+    "end": "1943-02-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q625798 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.95,
+      30.833333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q625798 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "One of two major stages of the North African Campaign during WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q625798 description"
+      }
+    ]
+  }
+}

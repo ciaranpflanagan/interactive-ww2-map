@@ -1,0 +1,49 @@
+{
+  "id": "raid-on-alexandria",
+  "name": "Raid on Alexandria",
+  "kind": "naval",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q2606324",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raid_on_Alexandria_(1941)",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2606324 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      29.86246944,
+      31.17880833
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2606324 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Italian frogman raid on British warships in Alexandria in 1941.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2606324 description"
+      }
+    ]
+  }
+}

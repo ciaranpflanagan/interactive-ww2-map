@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-collecchio",
+  "name": "Battle of Collecchio",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q3944397",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Collecchio",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-26",
+    "end": "1945-04-29",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3944397 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.215569,
+      44.749659
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3944397 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle between the Brazilian Expeditionary Force, together with Italian guerrillas and the American Infantry division units, against the German 148th division, Panzergrenadier, and the Italian Bersaglieri and Monterosa.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3944397 description"
+      }
+    ]
+  }
+}

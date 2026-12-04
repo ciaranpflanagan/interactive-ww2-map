@@ -1,0 +1,49 @@
+{
+  "id": "attack-on-convoy-bn-7",
+  "name": "Attack on Convoy BN 7",
+  "kind": "naval",
+  "theatre": "mediterranean-north-africa",
+  "wikidata": "Q17513965",
+  "wikipedia": "https://en.wikipedia.org/wiki/Attack_on_Convoy_BN_7",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-10-20",
+    "end": "1940-10-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q17513965 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      39.45,
+      15.609722222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q17513965 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Naval engagement in the Red Sea during WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q17513965 description"
+      }
+    ]
+  }
+}

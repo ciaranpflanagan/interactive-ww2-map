@@ -1,0 +1,49 @@
+{
+  "id": "raid-on-santorini",
+  "name": "Raid on Santorini",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q20981909",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raid_on_Santorini",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-04-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q20981909 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      25.43166667,
+      36.42
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q20981909 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q20981909 description"
+      }
+    ]
+  }
+}

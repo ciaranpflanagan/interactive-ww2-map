@@ -1,0 +1,49 @@
+{
+  "id": "operation-corkscrew",
+  "name": "Operation Corkscrew",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "allied-invasion-of-sicily",
+  "wikidata": "Q1558441",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Corkscrew",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-06-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1558441 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.9925,
+      36.7875
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1558441 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 military operation.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1558441 description"
+      }
+    ]
+  }
+}

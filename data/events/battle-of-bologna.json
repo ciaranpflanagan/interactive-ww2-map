@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-bologna",
+  "name": "Battle of Bologna",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q3403811",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bologna",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-09",
+    "end": "1945-04-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3403811 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.342778,
+      44.493889
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3403811 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3403811 description"
+      }
+    ]
+  }
+}

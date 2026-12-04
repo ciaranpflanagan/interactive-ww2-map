@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-el-agheila",
+  "name": "Battle of El Agheila",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "wikidata": "Q2371769",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-12-11",
+    "end": "1942-12-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2371769 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      19.2,
+      30.2667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2371769 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 brief engagement of the Western Desert Campaign of the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2371769 description"
+      }
+    ]
+  }
+}

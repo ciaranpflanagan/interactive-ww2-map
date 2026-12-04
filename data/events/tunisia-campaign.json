@@ -1,0 +1,50 @@
+{
+  "id": "tunisia-campaign",
+  "name": "Tunisia campaign",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q852365",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tunisian_campaign",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-11-17",
+    "end": "1943-05-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q852365 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9,
+      34
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q852365 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942–43 series of battles in Tunisia during the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q852365 description"
+      }
+    ]
+  }
+}

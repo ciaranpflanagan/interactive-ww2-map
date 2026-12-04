@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-kufra",
+  "name": "Battle of Kufra",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "western-desert-campaign",
+  "wikidata": "Q2616448",
+  "wikipedia": "https://en.wikipedia.org/wiki/Capture_of_Kufra",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-01-31",
+    "end": "1941-03-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2616448 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.2833,
+      24.1833
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2616448 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 World War II battle between an Anglo-French force and the Italians.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2616448 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-beda-fomm",
+  "name": "Battle of Beda Fomm",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-compass",
+  "wikidata": "Q15310269",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Beda_Fomm",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-02-06",
+    "end": "1941-02-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15310269 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      20.3086,
+      31.2411
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15310269 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle as part of Operation Compass during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15310269 description"
+      }
+    ]
+  }
+}

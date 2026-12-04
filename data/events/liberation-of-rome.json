@@ -1,0 +1,50 @@
+{
+  "id": "liberation-of-rome",
+  "name": "Liberation of Rome",
+  "kind": "other",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q3831648",
+  "wikipedia": "https://en.wikipedia.org/wiki/Liberation_of_Rome",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-06-04",
+    "end": "1944-06-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3831648 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.482777777,
+      41.893333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3831648 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Liberation of Rome from Nazi German occupation on 4 June 1944.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3831648 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-the-gulf-of-gabes",
+  "name": "Battle of the Gulf of Gabes",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q16207310",
+  "wikipedia": "https://en.wikipedia.org/wiki/Action_off_Zuwarah",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-01-19",
+    "end": "1943-01-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16207310 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.08,
+      32.93
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16207310 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle of the Gulf of Gabes.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16207310 description"
+      }
+    ]
+  }
+}

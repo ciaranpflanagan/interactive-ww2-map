@@ -1,0 +1,50 @@
+{
+  "id": "operation-skorpion",
+  "name": "Operation Skorpion",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "western-desert-campaign",
+  "wikidata": "Q2756836",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Skorpion",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-05-26",
+    "end": "1941-05-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2756836 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      25.19,
+      31.51
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2756836 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 military operation.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2756836 description"
+      }
+    ]
+  }
+}

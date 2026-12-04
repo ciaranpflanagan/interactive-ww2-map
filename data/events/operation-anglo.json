@@ -1,0 +1,50 @@
+{
+  "id": "operation-anglo",
+  "name": "Operation Anglo",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q7096748",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Anglo",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-08-31",
+    "end": "1942-09-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7096748 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.92,
+      36.17
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7096748 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 British Commando raid on Rhodes in WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7096748 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "siege-of-tobruk",
+  "name": "Siege of Tobruk",
+  "kind": "other",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q611089",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Tobruk",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-04-10",
+    "end": "1941-11-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q611089 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.9614,
+      32.0761
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q611089 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 military Confrontation in North Africa During the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q611089 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-troina",
+  "name": "Battle of Troina",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q4872596",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Troina",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-07-31",
+    "end": "1943-08-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872596 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.6,
+      37.78333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872596 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872596 description"
+      }
+    ]
+  }
+}

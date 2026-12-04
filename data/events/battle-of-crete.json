@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-crete",
+  "name": "Battle of Crete",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "wikidata": "Q153316",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-05-20",
+    "end": "1941-06-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q153316 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.061111111,
+      35.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q153316 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle during WWII on the Greek island of Crete.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q153316 description"
+      }
+    ]
+  }
+}
