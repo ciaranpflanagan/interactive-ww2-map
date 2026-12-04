@@ -1,6 +1,6 @@
 {
   "id": "allied-invasion-of-sicily",
-  "name": "Allied invasion of Sicily",
+  "name": "Allied invasion of Sicily (Operation Husky)",
   "kind": "operation",
   "theatre": "mediterranean-north-africa",
   "wikidata": "Q217981",
@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. End date: Wikidata has two P582 statements (1943-08-17 and 1944-08-17); the 1943 one is used because the Wikipedia infobox gives 9 July – 17 August 1943."
+    "status": "agent-checked",
+    "notes": "Corrected from the #148 Wikidata import using Garland and Smyth (read via HyperWar). Start date is the evening of 9 July, when the airborne forces took off; the beach assaults were on 10 July. Point is Wikidata coordinate (representative of the whole island campaign). Eighth Army casualty figure is the Green Book's own; other national histories (Playfair, Nicholson) were not read, so the figures are not cross-checked. Playfair vol. V could not be fetched."
   },
   "time": {
     "start": "1943-07-09",
@@ -18,12 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q217981 P580 / P582"
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 115",
+        "quote": "during the afternoon of 9 July"
       },
       {
-        "source": "wikipedia",
-        "locator": "Allied invasion of Sicily § infobox, date (revision 1389309041)"
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XXI, p. 416",
+        "quote": "Operation LEHRGANG completed."
       }
     ]
   },
@@ -42,12 +44,175 @@
     ]
   },
   "summary": {
-    "text": "1943 military campaign of World War II on the island of Sicily, Italy.",
+    "text": "Allied forces landed on the south-east coast of Sicily on 10 July 1943, with British and American airborne drops the night before. The US Army official history describes the invasion as the largest and most dispersed amphibious assault of the Second World War. Eighth Army landed around the Gulf of Noto and the Pachino peninsula and Seventh Army along the Gulf of Gela. The Axis forces held out in the north-east until they evacuated across the Strait of Messina; American troops entered Messina on 17 August.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q217981 description"
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. V, p. 88",
+        "quote": "the invasion of Sicily, the first crack at Europe's \"soft underbelly,\" was to be at once the largest and most dispersed amphibious assault of World War II"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. V, p. 89",
+        "quote": "Eisenhower designated H-hour as 0245, D-day as 10 July, for the beach assaults."
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XXI, p. 416",
+        "quote": "patrols from the other 7th Infantry battalions plus a platoon from the 1st Battalion, 157th Infantry, entered Messina"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XXI, p. 416",
+        "quote": "The last of the German defenders had crossed to the Italian mainland just about two hours earlier."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Planned assault force",
+      "value": "More than seven divisions on a front of about one hundred miles, preceded by airborne operations by parts of two airborne divisions",
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. V, p. 88",
+          "quote": "more than seven divisions, preceded by airborne operations involving parts of two airborne divisions, would come ashore simultaneously along a front of one hundred miles"
+        }
+      ]
+    },
+    {
+      "label": "Peak strength, US Seventh Army",
+      "value": "217,000",
+      "low": 217000,
+      "high": 217000,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. XXI, p. 417, n. 24",
+          "quote": "The Seventh Army had a peak strength on Sicily of 217,000 men"
+        }
+      ]
+    },
+    {
+      "label": "Peak strength, British Eighth Army",
+      "value": "250,000",
+      "low": 250000,
+      "high": 250000,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. XXI, p. 417, n. 24",
+          "quote": "the Eighth Army, a peak strength of 250,000 men"
+        }
+      ]
+    },
+    {
+      "label": "Allied casualties, US Seventh Army",
+      "value": "7,402",
+      "low": 7402,
+      "high": 7402,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. XXI, p. 417",
+          "quote": "7,402 in the Seventh Army"
+        }
+      ]
+    },
+    {
+      "label": "Allied casualties, British Eighth Army",
+      "value": "11,843",
+      "low": 11843,
+      "high": 11843,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. XXI, p. 417",
+          "quote": "11,843 in the British Eighth Army"
+        }
+      ]
+    },
+    {
+      "label": "Axis losses, German",
+      "value": "12,000 dead and captured",
+      "low": 12000,
+      "high": 12000,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. XXI, p. 417",
+          "quote": "12,000 German dead and captured"
+        }
+      ]
+    },
+    {
+      "label": "Axis losses, Italian",
+      "value": "147,000 dead, wounded and captured",
+      "low": 147000,
+      "high": 147000,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. XXI, p. 417",
+          "quote": "147,000 Italian dead, wounded, and captured"
+        }
+      ]
+    },
+    {
+      "label": "Prisoners handled by Seventh Army military police",
+      "value": "122,204",
+      "low": 122204,
+      "high": 122204,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. XXI, p. 419",
+          "quote": "122,204 prisoners of war"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US Seventh Army (Patton)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. V, p. 89",
+          "quote": "Patton's Seventh Army was to come ashore on seventy miles of beach along the Gulf of Gela"
+        }
+      ]
+    },
+    {
+      "name": "British Eighth Army (Montgomery)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. V, p. 89",
+          "quote": "Montgomery's Eighth Army was to land on the beaches fronting the Gulf of Noto"
+        }
+      ]
+    },
+    {
+      "name": "Italian Sixth Army (Guzzoni)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. VI, p. 119",
+          "quote": "General Guzzoni, the Sixth Army commander"
+        }
+      ]
+    }
+  ]
 }
