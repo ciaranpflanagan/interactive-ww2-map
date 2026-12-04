@@ -8,7 +8,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "No beach polygons: the four beaches (Red, Green, Yellow, Blue) are named in Blumenson's text, but no coordinates were read from Map I, so only a representative point at Paestum is given. Add polygons only from a cited map."
   },
   "time": {

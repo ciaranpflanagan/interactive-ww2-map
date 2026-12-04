@@ -8,7 +8,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Representative point is the Salerno town coordinate (Wikipedia), not a mapped beach. Blumenson's text on the Commandos and Rangers is Ch. VI pp. 91; Maiori coordinates (Wikipedia) were fetched but a separate Ranger record was not drafted. No beach polygons: none read from a map."
   },
   "time": {

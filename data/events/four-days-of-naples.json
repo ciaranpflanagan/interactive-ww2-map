@@ -10,7 +10,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Dates and summary re-sourced: Wikipedia (pinned revision, lead section) for the 27-30 September span, which replaces Wikidata's single date of 30 Sep; Blumenson (CMH) for the 1 Oct entry. Blumenson does not describe the uprising. The Wikipedia article is tagged 'no footnotes', so no casualty or civilian-loss figures are recorded: the infobox numbers there are unreferenced. Civilian and insurgent losses are left out until a fetchable reputable source is read; the Italian sources found (ANPI Napoli, Atlante delle stragi nazifasciste, MeteoWeb, Il Post) were blocked by the session's network policy. Geometry is still the single Wikidata point (representative)."
   },
   "time": {

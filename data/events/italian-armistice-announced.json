@@ -8,7 +8,7 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Context event for Avalanche. The marker is the broadcasting station's city, not the place the armistice was signed (not sourced here). The clock time has no stated time zone in the source, so it is stored without an offset."
   },
   "time": {
