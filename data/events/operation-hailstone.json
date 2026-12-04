@@ -1,0 +1,48 @@
+{
+  "id": "operation-hailstone",
+  "name": "Operation Hailstone",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q2026138",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Hailstone",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-02-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2026138 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      151.8846,
+      7.3393
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2026138 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 United States naval operation during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2026138 description"
+      }
+    ]
+  }
+}

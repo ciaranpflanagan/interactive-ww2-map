@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-isurava",
+  "name": "Battle of Isurava",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q27548777",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Isurava",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-08-31",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q27548777 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      147.735555555,
+      -8.986222222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q27548777 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 World War II battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q27548777 description"
+      }
+    ]
+  }
+}

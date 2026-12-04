@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-biak",
+  "name": "Battle of Biak",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q712181",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Biak",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-05-27",
+    "end": "1944-08-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q712181 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      136,
+      -1
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q712181 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle in the New Guinea campaign of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q712181 description"
+      }
+    ]
+  }
+}

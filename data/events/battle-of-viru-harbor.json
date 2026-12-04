@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-viru-harbor",
+  "name": "Battle of Viru Harbor",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q4872688",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Viru_Harbor",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-06-28",
+    "end": "1943-07-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872688 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      157.73,
+      -8.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872688 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle of the New Georgia campaign during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872688 description"
+      }
+    ]
+  }
+}

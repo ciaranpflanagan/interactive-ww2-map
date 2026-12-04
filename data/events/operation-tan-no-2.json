@@ -1,0 +1,48 @@
+{
+  "id": "operation-tan-no-2",
+  "name": "Operation Tan No. 2",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q2026439",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Tan_No._2",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-03-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2026439 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      139.7296,
+      10.0685
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2026439 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 Japanese military operation in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2026439 description"
+      }
+    ]
+  }
+}

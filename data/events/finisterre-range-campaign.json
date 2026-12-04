@@ -1,0 +1,49 @@
+{
+  "id": "finisterre-range-campaign",
+  "name": "Finisterre Range campaign",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q5450372",
+  "wikipedia": "https://en.wikipedia.org/wiki/Markham,_Ramu_and_Finisterre_campaigns",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-09-19",
+    "end": "1944-04-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5450372 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      146.342,
+      -6.17596
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5450372 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II military campaign.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5450372 description"
+      }
+    ]
+  }
+}

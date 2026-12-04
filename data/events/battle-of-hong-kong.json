@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-hong-kong",
+  "name": "Battle of Hong Kong",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q697059",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hong_Kong",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-08",
+    "end": "1941-12-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q697059 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      114.161111111,
+      22.2825
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q697059 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle, one of the first of the Pacific campaign of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q697059 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "carlson-s-patrol",
+  "name": "Carlson's patrol",
+  "kind": "operation",
+  "theatre": "pacific",
+  "parent": "guadalcanal-campaign",
+  "wikidata": "Q2604268",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carlson%27s_patrol",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-12-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2604268 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      159.951,
+      -9.43509
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2604268 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "WWII anti-Japanese operation in 1942.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2604268 description"
+      }
+    ]
+  }
+}

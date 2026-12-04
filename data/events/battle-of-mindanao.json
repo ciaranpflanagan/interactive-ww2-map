@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-mindanao",
+  "name": "Battle of Mindanao",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q710912",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mindanao",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-03-10",
+    "end": "1945-08-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q710912 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      125,
+      8
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q710912 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 World War II battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q710912 description"
+      }
+    ]
+  }
+}

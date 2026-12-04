@@ -1,0 +1,49 @@
+{
+  "id": "koli-point-action",
+  "name": "Koli Point action",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q2394303",
+  "wikipedia": "https://en.wikipedia.org/wiki/Koli_Point_action",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-11-03",
+    "end": "1942-11-12",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2394303 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      160.17,
+      -9.45
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2394303 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 Japan-US engagement.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2394303 description"
+      }
+    ]
+  }
+}

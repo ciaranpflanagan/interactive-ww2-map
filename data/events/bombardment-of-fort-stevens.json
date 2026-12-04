@@ -1,0 +1,48 @@
+{
+  "id": "bombardment-of-fort-stevens",
+  "name": "Bombardment of Fort Stevens",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q4940507",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bombardment_of_Fort_Stevens",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-06-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4940507 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.9625,
+      46.20194444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4940507 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 Japanese attack on mainland U.S during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4940507 description"
+      }
+    ]
+  }
+}

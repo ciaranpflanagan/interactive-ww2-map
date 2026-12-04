@@ -1,0 +1,48 @@
+{
+  "id": "marshalls-gilberts-raids",
+  "name": "Marshalls–Gilberts raids",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q543312",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marshalls%E2%80%93Gilberts_raids",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-02-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q543312 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      170,
+      10
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q543312 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 military operation.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q543312 description"
+      }
+    ]
+  }
+}

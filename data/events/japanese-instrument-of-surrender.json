@@ -1,0 +1,49 @@
+{
+  "id": "japanese-instrument-of-surrender",
+  "name": "Japanese Instrument of Surrender",
+  "kind": "other",
+  "theatre": "pacific",
+  "parent": "surrender-of-japan",
+  "wikidata": "Q665554",
+  "wikipedia": "https://en.wikipedia.org/wiki/Japanese_Instrument_of_Surrender",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-09-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q665554 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      139.76,
+      35.35472222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q665554 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 agreement ending hostilities in WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q665554 description"
+      }
+    ]
+  }
+}

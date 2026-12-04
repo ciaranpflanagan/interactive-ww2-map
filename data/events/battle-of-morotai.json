@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-morotai",
+  "name": "Battle of Morotai",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q2889417",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Morotai",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-09-15",
+    "end": "1944-10-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2889417 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      128.290555555,
+      2.031111111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2889417 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 Extended WWII battle of the Pacific War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2889417 description"
+      }
+    ]
+  }
+}

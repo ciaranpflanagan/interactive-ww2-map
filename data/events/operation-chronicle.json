@@ -1,0 +1,50 @@
+{
+  "id": "operation-chronicle",
+  "name": "Operation Chronicle",
+  "kind": "operation",
+  "theatre": "pacific",
+  "parent": "operation-cartwheel",
+  "wikidata": "Q7096900",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Chronicle",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-06-23",
+    "end": "1943-06-30",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7096900 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      151.10925,
+      -8.614416666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7096900 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 Allied landings in Woodlark and Kiriwina.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7096900 description"
+      }
+    ]
+  }
+}

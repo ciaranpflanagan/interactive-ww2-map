@@ -1,0 +1,48 @@
+{
+  "id": "german-attacks-on-nauru",
+  "name": "German attacks on Nauru",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q543099",
+  "wikipedia": "https://en.wikipedia.org/wiki/German_attacks_on_Nauru",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-12-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q543099 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      166.912258,
+      -0.534396
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q543099 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "German attacks on Nauru during the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q543099 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-the-treasury-islands",
+  "name": "Battle of the Treasury Islands",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q3376595",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Treasury_Islands",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-11-12",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3376595 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      155.558,
+      -7.3875
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3376595 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 WWII battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3376595 description"
+      }
+    ]
+  }
+}

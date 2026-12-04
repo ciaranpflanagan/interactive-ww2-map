@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-ramree-island",
+  "name": "Battle of Ramree Island",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "burma-campaign",
+  "wikidata": "Q710000",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ramree_Island",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-01-14",
+    "end": "1945-02-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q710000 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      93.545836111,
+      19.430472222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q710000 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q710000 description"
+      }
+    ]
+  }
+}

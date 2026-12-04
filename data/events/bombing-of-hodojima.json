@@ -1,0 +1,48 @@
+{
+  "id": "bombing-of-hodojima",
+  "name": "Bombing of Hodojima",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q11385816",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bombing_of_Hotojima",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-07-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11385816 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      132.009722,
+      33.105
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11385816 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 airstrike.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11385816 description"
+      }
+    ]
+  }
+}

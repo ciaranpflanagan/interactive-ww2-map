@@ -1,0 +1,49 @@
+{
+  "id": "invasion-of-tulagi",
+  "name": "Invasion of Tulagi",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q2673191",
+  "wikipedia": "https://en.wikipedia.org/wiki/Invasion_of_Tulagi_(May_1942)",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-05-03",
+    "end": "1942-05-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2673191 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      160.15,
+      -9.1
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2673191 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2673191 description"
+      }
+    ]
+  }
+}

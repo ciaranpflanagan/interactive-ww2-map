@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-kaiapit",
+  "name": "Battle of Kaiapit",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "finisterre-range-campaign",
+  "wikidata": "Q4871367",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kaiapit",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-09-19",
+    "end": "1943-09-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871367 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      146.247777777,
+      -6.266666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871367 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 engagement in New Guinea.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871367 description"
+      }
+    ]
+  }
+}

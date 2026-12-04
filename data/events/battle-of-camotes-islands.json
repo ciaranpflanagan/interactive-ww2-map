@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-camotes-islands",
+  "name": "Battle of Camotes Islands",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q23018858",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Camotes_Islands",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-01-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q23018858 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      124.45,
+      10.66666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q23018858 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q23018858 description"
+      }
+    ]
+  }
+}

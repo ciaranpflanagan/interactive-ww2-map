@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-john-s-knoll-trevor-s-ridge",
+  "name": "Battle of John's Knoll–Trevor's Ridge",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q22115567",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_John%27s_Knoll%E2%80%93Trevor%27s_Ridge",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-10-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q22115567 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      147,
+      -6
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q22115567 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q22115567 description"
+      }
+    ]
+  }
+}

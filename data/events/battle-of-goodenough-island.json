@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-goodenough-island",
+  "name": "Battle of Goodenough Island",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q4871126",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Goodenough_Island",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-10-22",
+    "end": "1942-10-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871126 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      150.26751667,
+      -9.34021944
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871126 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 Pacific battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871126 description"
+      }
+    ]
+  }
+}

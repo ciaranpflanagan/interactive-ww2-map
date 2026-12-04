@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-tinian",
+  "name": "Battle of Tinian",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q176915",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tinian",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-07-24",
+    "end": "1944-08-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q176915 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      145.63333333,
+      15
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q176915 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle of the Pacific campaign of World War II on the island of Tinian in the Mariana Islands.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q176915 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "wake-atoll-raid",
+  "name": "Wake Atoll raid",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q105871180",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-02-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q105871180 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      166.633333333,
+      19.3
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q105871180 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 airstrike.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q105871180 description"
+      }
+    ]
+  }
+}

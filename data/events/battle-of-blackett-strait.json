@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-blackett-strait",
+  "name": "Battle of Blackett Strait",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q2597051",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Blackett_Strait",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-03-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2597051 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      152.3,
+      -5.06666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2597051 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Naval battle of the Pacific campaign of World War II, in the Blackett Strait between Kolombangara islands and Arundel Island in the Solomon Islands.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2597051 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-christmas-island",
+  "name": "Battle of Christmas Island",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q1361210",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Christmas_Island",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-03-31",
+    "end": "1942-04-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1361210 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      105.63,
+      -10.49
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1361210 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1361210 description"
+      }
+    ]
+  }
+}

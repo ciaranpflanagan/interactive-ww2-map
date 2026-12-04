@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-rabaul",
+  "name": "Battle of Rabaul",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "south-east-asian-theater-of-world-war-ii",
+  "wikidata": "Q1572785",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rabaul_(1942)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-01-23",
+    "end": "1942-02-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1572785 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      152.168056,
+      -4.198056
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1572785 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1572785 description"
+      }
+    ]
+  }
+}

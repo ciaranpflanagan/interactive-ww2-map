@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-yenangyaung",
+  "name": "Battle of Yenangyaung",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "battle-of-yunnan-burma-road",
+  "wikidata": "Q2890419",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Yenangyaung",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-04-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890419 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      94.902527777,
+      20.494916666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890419 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2890419 description"
+      }
+    ]
+  }
+}

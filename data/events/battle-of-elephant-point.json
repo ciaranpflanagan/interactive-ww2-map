@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-elephant-point",
+  "name": "Battle of Elephant Point",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "operation-dracula",
+  "wikidata": "Q4870962",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Elephant_Point",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-05-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870962 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      96.32,
+      16.45
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870962 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Part of the Burma Campaign during World War 2.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870962 description"
+      }
+    ]
+  }
+}

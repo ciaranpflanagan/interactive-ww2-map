@@ -1,0 +1,47 @@
+{
+  "id": "action-of-10-november-1944",
+  "name": "Action of 10 November 1944",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q4677230",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-11-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4677230 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      115.28333333,
+      -7.21666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4677230 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Naval engagement of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4677230 description"
+      }
+    ]
+  }
+}

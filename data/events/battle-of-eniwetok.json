@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-eniwetok",
+  "name": "Battle of Eniwetok",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "gilbert-and-marshall-islands-campaign",
+  "wikidata": "Q1935947",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Eniwetok",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-02-17",
+    "end": "1944-02-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1935947 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      162.189,
+      11.465
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1935947 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 World War II battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1935947 description"
+      }
+    ]
+  }
+}

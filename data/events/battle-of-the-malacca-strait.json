@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-the-malacca-strait",
+  "name": "Battle of the Malacca Strait",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q552392",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Malacca_Strait",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-05-15",
+    "end": "1945-05-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q552392 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      100,
+      4
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q552392 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 naval battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q552392 description"
+      }
+    ]
+  }
+}

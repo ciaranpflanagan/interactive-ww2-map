@@ -1,0 +1,48 @@
+{
+  "id": "operation-copper",
+  "name": "Operation Copper",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q16960622",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Copper",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16960622 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      143.5830556,
+      -3.41666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16960622 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 military operation.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16960622 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-kula-gulf",
+  "name": "Battle of Kula Gulf",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q702096",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kula_Gulf",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-07-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q702096 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      157.066666666,
+      -7.966666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q702096 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle of the Pacific Theater of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q702096 description"
+      }
+    ]
+  }
+}

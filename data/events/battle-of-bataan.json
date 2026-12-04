@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-bataan",
+  "name": "Battle of Bataan",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "philippines-campaign",
+  "wikidata": "Q703482",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bataan",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-01-07",
+    "end": "1942-04-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q703482 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      120.417,
+      14.6667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q703482 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 intense phase of Imperial Japan's invasion of the Philippines during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q703482 description"
+      }
+    ]
+  }
+}

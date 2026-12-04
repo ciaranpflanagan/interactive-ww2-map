@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-sittang-bridge",
+  "name": "Battle of Sittang Bridge",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "burma-campaign",
+  "wikidata": "Q1749008",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sittang_Bridge",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-02-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1749008 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      96.883333,
+      17.366667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1749008 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 conflict.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1749008 description"
+      }
+    ]
+  }
+}

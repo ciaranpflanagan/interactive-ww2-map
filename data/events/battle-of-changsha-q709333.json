@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-changsha-q709333",
+  "name": "Battle of Changsha",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q709333",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Changsha_(1939)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-17",
+    "end": "1939-10-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709333 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      112.967,
+      28.2
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709333 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 first of four attempts by Japan to take the city of Changsha during the second Sino-Japanese War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709333 description"
+      }
+    ]
+  }
+}

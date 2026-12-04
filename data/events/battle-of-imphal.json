@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-imphal",
+  "name": "Battle of Imphal",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "burma-campaign",
+  "wikidata": "Q707238",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Imphal",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-03-08",
+    "end": "1944-07-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q707238 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      93.95,
+      24.816666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q707238 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle fought in 1944.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q707238 description"
+      }
+    ]
+  }
+}

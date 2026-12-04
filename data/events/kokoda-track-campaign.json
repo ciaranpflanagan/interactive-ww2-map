@@ -1,0 +1,49 @@
+{
+  "id": "kokoda-track-campaign",
+  "name": "Kokoda Track campaign",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q2299343",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-07-21",
+    "end": "1942-11-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2299343 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      147.73749722,
+      -8.87776389
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2299343 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Part of the Pacific War of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2299343 description"
+      }
+    ]
+  }
+}

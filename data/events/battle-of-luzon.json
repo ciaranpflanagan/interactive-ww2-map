@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-luzon",
+  "name": "Battle of Luzon",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q703962",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Luzon",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-01-09",
+    "end": "1945-08-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q703962 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      121,
+      16
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q703962 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Major battle in the Philippines Campaign (1944–1945) against Empire of Japan.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q703962 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-ormoc-bay",
+  "name": "Battle of Ormoc Bay",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q718805",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ormoc_Bay",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-11-11",
+    "end": "1944-12-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q718805 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      124.581,
+      10.982
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q718805 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle in the Philippines during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q718805 description"
+      }
+    ]
+  }
+}

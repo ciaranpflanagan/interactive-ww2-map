@@ -1,0 +1,48 @@
+{
+  "id": "operation-inmate",
+  "name": "Operation Inmate",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q4993248",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Inmate",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-06-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4993248 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      151.8846,
+      7.3393
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4993248 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 World War II attack against Japanese positions on Truk Atoll.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4993248 description"
+      }
+    ]
+  }
+}

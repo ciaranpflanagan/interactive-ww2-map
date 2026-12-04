@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-yunnan-burma-road",
+  "name": "Battle of Yunnan-Burma Road",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q10396694",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Yunnan%E2%80%93Burma_Road",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-03-01",
+    "end": "1942-06-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q10396694 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      97,
+      21
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q10396694 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle of World Ward II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q10396694 description"
+      }
+    ]
+  }
+}

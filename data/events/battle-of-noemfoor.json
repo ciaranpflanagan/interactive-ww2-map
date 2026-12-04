@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-noemfoor",
+  "name": "Battle of Noemfoor",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q4871905",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Noemfoor",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-07-02",
+    "end": "1944-08-31",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871905 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      134.892197,
+      -0.980482
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871905 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 World War II battle in Dutch New Guinea.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871905 description"
+      }
+    ]
+  }
+}

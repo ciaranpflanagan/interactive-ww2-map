@@ -1,0 +1,48 @@
+{
+  "id": "bombing-of-darwin",
+  "name": "Bombing of Darwin",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q696557",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bombing_of_Darwin",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-02-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696557 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      130.85,
+      -12.475
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696557 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Japanese attack on Darwin, Australia during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696557 description"
+      }
+    ]
+  }
+}

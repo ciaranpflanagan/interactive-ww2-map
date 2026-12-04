@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-tarawa",
+  "name": "Battle of Tarawa",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "gilbert-and-marshall-islands-campaign",
+  "wikidata": "Q250309",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tarawa",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-11-20",
+    "end": "1943-11-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q250309 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      172.975555555,
+      1.426944444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q250309 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle in the Pacific Theater of World War II, at the Tarawa Atoll in the Gilbert Islands.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q250309 description"
+      }
+    ]
+  }
+}

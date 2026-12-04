@@ -1,0 +1,48 @@
+{
+  "id": "naval-battle-of-vella-lavella",
+  "name": "Naval Battle of Vella Lavella",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q701908",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vella_Lavella_(naval)",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-10-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q701908 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      156.23333333,
+      -7.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q701908 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 naval battle of the Pacific campaign of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q701908 description"
+      }
+    ]
+  }
+}
