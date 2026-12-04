@@ -120,8 +120,10 @@ export default function App() {
   const handledEvent = useRef<string | null>(initial.event ?? null);
   useEffect(() => {
     if (!events || selectedId === handledEvent.current) return;
+    const ev = selectedId ? events.find((e) => e.id === selectedId) : undefined;
+    // An event from a theatre that has not loaded yet stays unhandled, so the date still jumps once its data arrives.
+    if (selectedId && !ev) return;
     handledEvent.current = selectedId;
-    const ev = events.find((e) => e.id === selectedId);
     if (!ev) return;
     const [s, en] = span(ev);
     const from = dayRef.current;
