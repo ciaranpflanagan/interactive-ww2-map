@@ -8,7 +8,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Geometry: one point, the Wikipedia coordinate of Veghel (representative); the article gives no coordinates for the highway cut or the fighting between Veghel and Uden. The article's heading for 22 September ('Black Friday') is the day of the attack; the later cutting of the road on 24 September and its recapture are not covered here. No casualty figures are given in the article for this action, so none are recorded. Sources: English Wikipedia only (plain-text extract read via the Action API at the pinned revision in each locator); no official history or named historian was read directly, so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
   },
   "time": {
@@ -37,7 +37,7 @@
     ]
   },
   "summary": {
-    "text": "On 22 September German forces attacked towards Veghel in an uncoordinated pincer to cut Highway 69, the corridor's supply road. Kampfgruppe Huber of the 59th Infantry Division attacked from the west and briefly cut the highway south of Veghel before being cut off and destroyed by US paratroop and glider infantry and British tanks. Kampfgruppe Walther, including the 107th Panzer Brigade, attacked from the east and clashed with US and British units between Veghel and Uden. The Germans suffered heavy losses and could not enter Veghel to destroy the bridge, but stayed close enough to halt traffic on the highway.",
+    "text": "On 22 September German forces attacked towards Veghel in an uncoordinated pincer to cut Highway 69. Kampfgruppe Huber of the 59th Infantry Division attacked from the west and briefly cut the highway south of Veghel before being cut off and destroyed by US paratroop and glider infantry and British tanks. Kampfgruppe Walther, including the 107th Panzer Brigade, attacked from the east and clashed with US and British units between Veghel and Uden. The Germans suffered heavy losses and could not enter Veghel to destroy the bridge, but stayed close enough to halt traffic on the highway.",
     "cite": [
       {
         "source": "wikipedia",

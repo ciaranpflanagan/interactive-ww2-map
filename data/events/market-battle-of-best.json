@@ -8,7 +8,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Geometry: one point, the Wikipedia coordinate of Best (village/municipality), standing in for the fighting around the Best bridge site and the Zonsche Forest (representative); no source read locates the bridge or the forest. The prisoner and German-dead figures are given by the article as ranges; they are recorded as ranges and flagged disputed pending a better source. End date: the article places the defeat of the German defenders in its 19 September section. Sources: English Wikipedia only (plain-text extract read via the Action API at the pinned revision in each locator); no official history or named historian was read directly, so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
   },
   "time": {
@@ -19,6 +19,11 @@
         "source": "wikipedia",
         "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 2: Monday 18 September › 101st Airborne zone",
         "quote": "a 101st attempt to capture a similar bridge a few kilometres away at Best found the approach blocked"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+        "quote": "defeated the Germans defending the Best bridge site and the Zonsche Forest"
       }
     ],
     "end": "1944-09-19"
@@ -38,12 +43,12 @@
     ]
   },
   "summary": {
-    "text": "After the bridge at Son was blown, a 101st Airborne attempt on 18 September to capture a similar bridge at Best found the approach blocked. The fighting there continued on 19 September and drew in the division's reserves. A squadron of Cromwell tanks of the 15th/19th Hussars and two battalions of the 327th Glider Infantry Regiment reinforced the 502nd Parachute Infantry Regiment and defeated the Germans defending the Best bridge site and the Zonsche Forest.",
+    "text": "After the loss of the bridge at Son, a 101st Airborne attempt on 18 September to capture a similar bridge at Best found the approach blocked. The fighting there continued on 19 September and drew in the division's reserves. A squadron of Cromwell tanks of the 15th/19th Hussars and two battalions of the 327th Glider Infantry Regiment reinforced the 502nd Parachute Infantry Regiment and defeated the Germans defending the Best bridge site and the Zonsche Forest.",
     "cite": [
       {
         "source": "wikipedia",
         "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 2: Monday 18 September › 101st Airborne zone",
-        "quote": "a 101st attempt to capture a similar bridge a few kilometres away at Best found the approach blocked"
+        "quote": "Faced with the loss of the bridge at Son, a 101st attempt to capture a similar bridge a few kilometres away at Best found the approach blocked"
       },
       {
         "source": "wikipedia",
