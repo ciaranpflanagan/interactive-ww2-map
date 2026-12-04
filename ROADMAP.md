@@ -74,3 +74,28 @@ volumes, the official histories of Australia, New Zealand, Canada and South Afri
 - [x] Anzio and Monte Cassino (Jan–May 1944) (#182)
 - [ ] Rome to the Gothic Line, and the final offensive in Italy (1944–45) (#180, open)
 - [x] Civilian toll and atrocities in the theatre, with the same care as battles (e.g. bombing of Naples, Marzabotto) (#181)
+
+## M8 The Battle of the Atlantic (and the war at sea), made visual
+Chosen by the maintainer. The sea war is the longest campaign of the war, but on a map it is "dots on blue". The goal is
+to make it readable *as a map*: movement over time, the areas that mattered, and the scale of losses, all cited.
+
+### Map features (build first; data slices use them)
+- [ ] **Timed tracks:** a route whose vertices carry times (a convoy's passage, the Bismarck chase, a raider's cruise), drawn
+  progressively as the timeline moves, with the current position marked. Schema change (`schema/` is protected: the maintainer merges)
+- [ ] **Areas that change over time:** e.g. the mid-Atlantic "air gap" shrinking as long-range aircraft and escort carriers arrive,
+  or the U-boat operating areas by phase. Polygons with cited validity dates, shown only while valid
+- [ ] **Losses over time:** a small chart beside the timeline (Allied merchant tonnage sunk and U-boats lost per month, from the
+  official histories), so the reader sees the Happy Times, Drumbeat and Black May as shapes, not just text
+- [ ] **A sea-friendly basemap option:** bathymetry or an ocean style, so the Atlantic is not a blank page. Licence decision for the maintainer
+
+### Data, in chronological order
+- [ ] 1939–41: Graf Spee and the River Plate, the first "Happy Time", the Bismarck chase (with tracks)
+- [ ] 1942: Operation Drumbeat off the US coast, the Channel Dash, the St Nazaire raid, Arctic convoy PQ 17
+- [ ] 1943: the convoy battles that turned the campaign (HX 229 / SC 122, ONS 5), "Black May", the closing of the air gap
+- [ ] 1943–45: the Battle of the North Cape, the Tirpitz raids, the last U-boat offensive
+- [ ] Present-day places: U-boat pens (Lorient, St Nazaire, Brest, La Rochelle), Western Approaches HQ in Liverpool, notable wrecks and memorials
+- [ ] Deepen the imported Atlantic skeleton (#161) rather than duplicating it
+
+Preferred sources: Roskill, *The War at Sea* (UK official history); Morison, *History of United States Naval Operations
+in World War II*; Hinsley for intelligence (Ultra); named historians by page (e.g. Blair, Hitler's U-boat War). Use
+HyperWar (www.ibiblio.org) copies where they exist; Wikidata for wreck positions only as `unreviewed` leads.
