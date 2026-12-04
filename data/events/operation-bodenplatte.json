@@ -1,0 +1,132 @@
+{
+  "id": "operation-bodenplatte",
+  "name": "Operation Bodenplatte",
+  "kind": "air",
+  "theatre": "western-europe",
+  "parent": "battle-of-the-bulge",
+  "wikidata": "Q835881",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Bodenplatte",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only (a Good Article), read in this session at the pinned revision in each locator; its sources (Manrho and Pütz 2004, Girbig 1975, Franks 1994 and others) were not read, and no official history was consulted, so every cite is tertiary. Geometry: the operation hit airfields across Belgium, the Netherlands and France and has no single location; the point is the Wikidata coordinate of the Brussels-Capital Region (Q240), used only as a representative stand-in (the Brussels-area airfields at Melsbroek and Evere were among the targets), not as a claim about where it took place. Casualties: the article gives 'almost 500' Allied aircraft destroyed; precise Allied and German aircraft totals are in a separate Wikipedia article that was not read. Aircraft counts are not recorded here. Not done: other airfields (Maldegem, Ursel, St Denijs Westrem, Volkel, Heesch, Eindhoven, Antwerp-Deurne, Asch, Metz-Frescaty, Gilze-Rijen and others). Source check (PR #157): an independent check-sources session re-fetched the pinned Wikipedia revisions and the cited Wikidata items and verified each cite and quote; see the PR comment for the verification table and fixes."
+  },
+  "time": {
+    "start": "1945-01-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § lead",
+        "quote": "launched on 1 January 1945"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.3525,
+      50.846666666666664
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q240 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § infobox (Location)",
+        "quote": "Belgium, the Netherlands and France"
+      }
+    ]
+  },
+  "summary": {
+    "text": "A large-scale Luftwaffe attack on Allied airfields in Belgium, the Netherlands and France on 1 January 1945, intended to cripple Allied air forces and win air superiority so that German ground forces in the Ardennes could resume their advance. It had been planned for 16 December 1944 and was delayed by bad weather. The operation gained some surprise and destroyed almost 500 Allied aircraft, most of them on the ground, but the losses were replaced within a week. The Luftwaffe lost many pilots it could not replace, and the attack did not achieve air superiority.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § lead",
+        "quote": "an attempt by the German"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § lead",
+        "quote": "The operation was planned for 16 December 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § lead",
+        "quote": "It resulted in the destruction of almost 500 Allied airplanes"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § lead",
+        "quote": "replaced within a week"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § lead",
+        "quote": "The operation failed to achieve air superiority, even temporarily"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Allied aircraft destroyed",
+      "value": "Almost 500",
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bodenplatte (revision 1386846375) § lead",
+          "quote": "almost 500 Allied airplanes"
+        }
+      ]
+    },
+    {
+      "label": "Luftwaffe pilots killed or missing",
+      "value": "143",
+      "low": 143,
+      "high": 143,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bodenplatte (revision 1386846375) § Aftermath and casualties",
+          "quote": "The Luftwaffe lost 143 pilots killed and missing"
+        }
+      ]
+    },
+    {
+      "label": "Luftwaffe pilots captured",
+      "value": "70",
+      "low": 70,
+      "high": 70,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bodenplatte (revision 1386846375) § Aftermath and casualties",
+          "quote": "while 70 were captured"
+        }
+      ]
+    },
+    {
+      "label": "Luftwaffe pilots wounded",
+      "value": "21",
+      "low": 21,
+      "high": 21,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bodenplatte (revision 1386846375) § Aftermath and casualties",
+          "quote": "21 wounded"
+        }
+      ]
+    }
+  ]
+}
