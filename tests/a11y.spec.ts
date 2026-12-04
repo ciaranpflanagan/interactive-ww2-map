@@ -28,7 +28,7 @@ for (const theme of ['Light', 'Dark'] as const) {
     await audit(page, 'search');
     await page.getByRole('combobox', { name: 'Search events by name' }).fill('');
 
-    await page.evaluate(() => (window as unknown as { __selectEvent: (id: string) => void }).__selectEvent('fx-reduced-motion'));
+    await page.evaluate(() => (window as unknown as { __selectEvent: (id: string) => void }).__selectEvent('omaha-beach'));
     await expect(page.getByTestId('event-panel')).toBeVisible();
     await audit(page, 'panel');
 
