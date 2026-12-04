@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. Re-sourced from the Wikidata import. Dates: the article's infobox gives 20-26 December 1944 (Wikidata had 20-27 December); the 26 December end is the day the relief corridor opened, per the article. The relief by 4th Armored Division is covered in this record rather than as a separate event. Geometry: kept the Wikidata point; the article's own coordinate is 50.0, 5.7214 (essentially the same). The perimeter is not drawn: no fetched source locates it. The article's strength and casualty figures are the infobox figures citing secondary books (Hatfield, Bando, Avery & Lloyd), not read; German losses are unknown in the article. Source check (PR #144): an independent check-sources session re-fetched every pinned Wikipedia revision, the cited Wikidata coordinates and the Commons file pages, and verified each cite and quote; see the PR comment for the verification table and fixes."
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. Re-sourced from the Wikidata import. Dates: the article's infobox gives 20-26 December 1944 (Wikidata had 20-27 December); the 26 December end is the day the relief corridor opened, per the article. The relief by 4th Armored Division is covered in this record rather than as a separate event. Geometry: kept the Wikidata point; the article's own coordinate is 50.0, 5.7214 (essentially the same). The perimeter is not drawn: no fetched source locates it. The article's strength and casualty figures are the infobox figures citing secondary books (Hatfield, Bando, Avery & Lloyd), not read; German losses are unknown in the article. Source check (PR #144): an independent check-sources session re-fetched every pinned Wikipedia revision, the cited Wikidata coordinates and the Commons file pages, and verified each cite and quote; see the PR comment for the verification table and fixes. Source check (PR #157): an independent check-sources session re-fetched the pinned Wikipedia revisions and the cited Wikidata items and verified each cite and quote of the 'modern' entries added in that PR; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-12-20",
@@ -170,6 +170,109 @@
           "source": "wikimedia-commons",
           "locator": "File:Bastogne resupply1944 sm.jpg, file description and date (1944-12-26) (revision 961263700)",
           "quote": "as troops of the 101st Airborne Division watch C-47s drop supplies to them"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Bastogne War Museum",
+      "kind": "museum",
+      "coordinates": [
+        5.739167,
+        50.010722
+      ],
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q2302321 P625"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Bastogne War Museum (revision 1386965270) § lead",
+          "quote": "north of the town of"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Opened to the public",
+          "value": "22 March 2014",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Bastogne War Museum (revision 1386965270) § History of the Museum",
+              "quote": "opened to the public on 22 March 2014"
+            }
+          ]
+        },
+        {
+          "label": "Visitors since opening",
+          "value": "Over 1.7 million",
+          "low": 1700000,
+          "high": 1700000,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Bastogne War Museum (revision 1386965270) § History of the Museum",
+              "quote": "welcomed over 1.7 million visitors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Battle of the Bulge Monument (Mardasson Memorial)",
+      "kind": "memorial",
+      "coordinates": [
+        5.738971,
+        50.00935
+      ],
+      "osm": "relation/3752294",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q1543425 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q1543425 P402",
+          "quote": "3752294"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge Monument (revision 1386158923) § lead",
+          "quote": "located near"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Dedicated",
+          "value": "16 July 1950",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Battle of the Bulge Monument (revision 1386158923) § lead",
+              "quote": "The dedication was on July 16, 1950."
+            }
+          ]
+        },
+        {
+          "label": "Americans killed, wounded or missing in the battle, as commemorated by the memorial",
+          "value": "76,890",
+          "low": 76890,
+          "high": 76890,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Battle of the Bulge Monument (revision 1386158923) § Design",
+              "quote": "representing the 76,890 killed and wounded"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Battle of the Bulge Monument (revision 1386158923) § Story of the Battle (inscription, panel 10)",
+              "quote": "76,890 AMERICANS WERE KILLED OR WOUNDED, OR WERE MARKED MISSING"
+            }
+          ]
         }
       ]
     }

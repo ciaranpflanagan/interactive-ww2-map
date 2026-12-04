@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. Dates: the article's lead gives 16 December 1944 to 25 January 1945 (citing the US Holocaust Memorial Museum) and its infobox gives 28 January 1945; the lead date is used as the end and the infobox date is recorded here. Geometry: the Wikidata coordinate (near Monschau/Elsenborn area on the northern shoulder) is kept as a single representative point; the article's own coordinate is Bastogne. Neither marks 'the' battle, which covered the Ardennes of Belgium, Luxembourg and Germany; no outline of the salient is drawn because no fetched source gives coordinates for one. Casualties are recorded as disputed ranges: sources differ in what they count (battle vs the wider Ardennes-Alsace campaign; divisions only vs all units). Not done (follow-ups): Wereth, Stavelot/Stoumont, Peiper's route, Operation Greif, Hürtgen, Wiltz/Clervaux and later phases, Operation Bodenplatte and Nordwind (out of scope), museums and memorials (e.g. Mardasson Memorial). Source check (PR #144): an independent check-sources session re-fetched every pinned Wikipedia revision, the cited Wikidata coordinates and the Commons file pages, and verified each cite and quote; see the PR comment for the verification table and fixes."
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. Dates: the article's lead gives 16 December 1944 to 25 January 1945 (citing the US Holocaust Memorial Museum) and its infobox gives 28 January 1945; the lead date is used as the end and the infobox date is recorded here. Geometry: the Wikidata coordinate (near Monschau/Elsenborn area on the northern shoulder) is kept as a single representative point; the article's own coordinate is Bastogne. Neither marks 'the' battle, which covered the Ardennes of Belgium, Luxembourg and Germany; no outline of the salient is drawn because no fetched source gives coordinates for one. Casualties are recorded as disputed ranges: sources differ in what they count (battle vs the wider Ardennes-Alsace campaign; divisions only vs all units). Not done (follow-ups): Wereth, Stavelot/Stoumont, Peiper's route, Operation Greif, Hürtgen, Wiltz/Clervaux and later phases, Operation Bodenplatte and Nordwind (out of scope), museums and memorials (e.g. Mardasson Memorial). Source check (PR #144): an independent check-sources session re-fetched every pinned Wikipedia revision, the cited Wikidata coordinates and the Commons file pages, and verified each cite and quote; see the PR comment for the verification table and fixes. Source check (PR #157): an independent check-sources session re-fetched the pinned Wikipedia revisions and the cited Wikidata items and verified each cite and quote of the 'modern' entries added in that PR; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-12-16",
@@ -232,6 +232,64 @@
           "source": "wikimedia-commons",
           "locator": "File:117th Infantry North Carolina NG at St. Vith 1945.jpg, file description and date (1945-01) (revision 1234188122)",
           "quote": "move past a destroyed American M5 \"Stuart\" tank on their march to capture the town of St. Vith"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Luxembourg American Cemetery and Memorial",
+      "kind": "cemetery",
+      "coordinates": [
+        6.1855555555556,
+        49.611666666667
+      ],
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q1552790 P625"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Luxembourg American Cemetery and Memorial (revision 1373102208) § lead",
+          "quote": "located in"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Established",
+          "value": "29 December 1944",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Luxembourg American Cemetery and Memorial (revision 1373102208) § History",
+              "quote": "The cemetery was established on 29 December 1944"
+            }
+          ]
+        },
+        {
+          "label": "American war dead / headstones",
+          "value": "5,074 to 5,076",
+          "low": 5074,
+          "high": 5076,
+          "disputed": true,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Luxembourg American Cemetery and Memorial (revision 1373102208) § lead",
+              "quote": "containing 5,074 American war dead"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Luxembourg American Cemetery and Memorial (revision 1373102208) § Layout",
+              "quote": "The 5,076 headstones"
+            },
+            {
+              "source": "wikidata",
+              "locator": "Q1552790 P2351",
+              "quote": "5076"
+            }
+          ]
         }
       ]
     }
