@@ -1,0 +1,88 @@
+{
+  "id": "salerno-landings-x-corps-sector",
+  "name": "Salerno landings: British X Corps sector (north of the Sele)",
+  "kind": "landing",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-avalanche",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Representative point is the Salerno town coordinate (Wikipedia), not a mapped beach. Blumenson's text on the Commandos and Rangers is Ch. VI pp. 91; Maiori coordinates (Wikipedia) were fetched but a separate Ranger record was not drafted. No beach polygons: none read from a map."
+  },
+  "time": {
+    "start": "1943-09-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 90",
+        "quote": "North of the Sele River the 10 Corps had had very little difficulty landing and had secured the beaches by 0445."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.7594,
+      40.6806
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Salerno (revision 1387274164), page coordinates 40.6806 N 14.7594 E"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 91",
+        "quote": "The Commandos had landed unopposed at Vietri sul Mare"
+      }
+    ]
+  },
+  "summary": {
+    "text": "North of the Sele River the British X Corps (46th and 56th Divisions) landed with little difficulty and held its beaches by 0445 on 9 September 1943, but met bitter resistance from German tanks and infantry once inland. British Commandos landed unopposed at Vietri sul Mare and the US 4th Ranger Battalion at Maiori on the Sorrento side.",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 90",
+        "quote": "North of the Sele River the 10 Corps had had very little difficulty landing and had secured the beaches by 0445."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 91",
+        "quote": "The Commandos had landed unopposed at Vietri sul Mare"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 91",
+        "quote": "the 4th Ranger Battalion had landed on the Maiori"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "British 46th Division",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. VI, p. 91",
+          "quote": "the 46th Division (Maj. Gen. J. L. T. Hawkesworth)"
+        }
+      ]
+    },
+    {
+      "name": "British 56th Division",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. VI, p. 90",
+          "quote": "the 56th Division (Maj. Gen. G. W. R. Templer)"
+        }
+      ]
+    }
+  ]
+}

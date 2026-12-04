@@ -1,0 +1,59 @@
+{
+  "id": "italian-armistice-announced",
+  "name": "Announcement of the Italian armistice",
+  "kind": "other",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Context event for Avalanche. The marker is the broadcasting station's city, not the place the armistice was signed (not sourced here). The clock time has no stated time zone in the source, so it is stored without an offset."
+  },
+  "time": {
+    "start": "1943-09-08T18:30",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. IV, p. 54",
+        "quote": "At 1830 on 8 September, General Eisenhower announced the surrender of Italy."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.0872,
+      36.7325
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. IV, p. 54",
+        "quote": "Ships' radios tuned to the Algiers"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Algiers (revision 1389323782), page coordinates 36.7325 N 3.0872 E"
+      }
+    ]
+  },
+  "summary": {
+    "text": "At 1830 on 8 September 1943 General Eisenhower announced Italy's surrender. Ships' radios tuned to the Algiers station carried it to the Salerno invasion convoys the evening before the landings. The marker stands at Algiers; the time is as given by Blumenson without a stated time zone.",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. IV, p. 54",
+        "quote": "At 1830 on 8 September, General Eisenhower announced the surrender of Italy."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. IV, p. 54",
+        "quote": "Ships' radios tuned to the Algiers"
+      }
+    ]
+  }
+}

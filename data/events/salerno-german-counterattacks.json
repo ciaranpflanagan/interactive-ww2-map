@@ -1,0 +1,93 @@
+{
+  "id": "salerno-german-counterattacks",
+  "name": "German counter-attacks at Salerno",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-avalanche",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Earlier German counter-attacks on 9-12 Sep (for example at Battipaglia on 9 Sep) are in Blumenson Ch. VI-VII but are not separately dated here; the start date 13 Sep is that of the corps-level attack Blumenson describes. 'Judged the battle won' paraphrases 'The battle seemed won' (Ch. IX p. 136), which is Blumenson's wording on Eisenhower's visit of 17 Sep, not Eisenhower's own judgement."
+  },
+  "time": {
+    "start": "1943-09-13",
+    "end": "1943-09-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VII, p. 113",
+        "quote": "Shortly after midday on 13 September, LXXVI Panzer Corps complied. Elements of the 29th Panzer Grenadier and 16th Panzer Divisions struck from Battipaglia, Eboli, and Altavilla."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. IX, p. 134",
+        "quote": "the Germans on 16 September were launching what was to be their last major effort against the beachhead"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.9833,
+      40.6167
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battipaglia (revision 1389240537), page coordinates 40.6167 N 14.9833 E"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VII, p. 113",
+        "quote": "Shortly after midday on 13 September, LXXVI Panzer Corps complied. Elements of the 29th Panzer Grenadier and 16th Panzer Divisions struck from Battipaglia, Eboli, and Altavilla."
+      }
+    ]
+  },
+  "summary": {
+    "text": "From midday on 13 September 1943 the German LXXVI Panzer Corps attacked the Salerno beachhead from Battipaglia, Eboli and Altavilla. The last major German effort came on 16 September. On 17 September, Kesselring having reluctantly consented to break off the battle, the Germans began to withdraw, and Blumenson describes the battle as apparently won by that afternoon.",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VII, p. 113",
+        "quote": "Shortly after midday on 13 September, LXXVI Panzer Corps complied. Elements of the 29th Panzer Grenadier and 16th Panzer Divisions struck from Battipaglia, Eboli, and Altavilla."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. IX, p. 134",
+        "quote": "the Germans on 16 September were launching what was to be their last major effort against the beachhead"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. IX, p. 136",
+        "quote": "Kesselring had just given his reluctant consent to break off the battle"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. IX, p. 136",
+        "quote": "Instead of attacking, the Germans began withdrawing."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. IX, p. 136",
+        "quote": "The battle seemed won."
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "German LXXVI Panzer Corps (29th Panzer Grenadier and 16th Panzer Divisions)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. VII, p. 113",
+          "quote": "Shortly after midday on 13 September, LXXVI Panzer Corps complied. Elements of the 29th Panzer Grenadier and 16th Panzer Divisions struck from Battipaglia, Eboli, and Altavilla."
+        }
+      ]
+    }
+  ]
+}
