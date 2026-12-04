@@ -173,5 +173,103 @@
         }
       ]
     }
+  ],
+  "modern": [
+    {
+      "name": "Bastogne War Museum",
+      "kind": "museum",
+      "coordinates": [
+        5.739167,
+        50.010722
+      ],
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q2302321 P625"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Bastogne War Museum (revision 1386965270) § lead",
+          "quote": "north of the town of"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Opened to the public",
+          "value": "22 March 2014",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Bastogne War Museum (revision 1386965270) § History of the Museum",
+              "quote": "opened to the public on 22 March 2014"
+            }
+          ]
+        },
+        {
+          "label": "Visitors since opening",
+          "value": "Over 1.7 million",
+          "low": 1700000,
+          "high": 1700000,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Bastogne War Museum (revision 1386965270) § History of the Museum",
+              "quote": "welcomed over 1.7 million visitors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Battle of the Bulge Monument (Mardasson Memorial)",
+      "kind": "memorial",
+      "coordinates": [
+        5.738971,
+        50.00935
+      ],
+      "osm": "relation/3752294",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q1543425 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q1543425 P402",
+          "quote": "3752294"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge Monument (revision 1386158923) § lead",
+          "quote": "located near"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Dedicated",
+          "value": "16 July 1950",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Battle of the Bulge Monument (revision 1386158923) § lead",
+              "quote": "The dedication was on July 16, 1950."
+            }
+          ]
+        },
+        {
+          "label": "Killed and wounded represented by unit insignia (as stated on the memorial's article)",
+          "value": "76,890",
+          "low": 76890,
+          "high": 76890,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Battle of the Bulge Monument (revision 1386158923) § Design",
+              "quote": "representing the 76,890 killed and wounded"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

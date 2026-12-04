@@ -1,0 +1,93 @@
+{
+  "id": "bodenplatte-sint-truiden",
+  "name": "Bodenplatte: Sint-Truiden attack",
+  "kind": "action",
+  "theatre": "western-europe",
+  "parent": "operation-bodenplatte",
+  "wikidata": "Q240119",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Bodenplatte",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Sources: English Wikipedia (Operation Bodenplatte § Sint-Truiden, revision 1386846375) only; the article's own sources were not read. The article's Wikipedia page for the airfield is 'Sint-Truiden Air Base' (Wikidata Q240119, labelled Sint-Truiden / Brustem Airfield). Geometry: Wikidata coordinate of the airfield, 'approximate' (no wartime map read). The article says JG 2 attacked Asch and Ophoven airfields by mistake and SG 4 largely failed to attack; the record therefore describes the planned target and what the article says happened, not damage at Sint-Truiden itself. Pilot loss figures for JG 2 differ between the sources the article cites and are recorded as a disputed range."
+  },
+  "time": {
+    "start": "1945-01-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § lead",
+        "quote": "launched on 1 January 1945"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.1945583333333,
+      50.788952777778
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q240119 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Luftwaffe units assigned to strike Sint-Truiden airfield were Schlachtgeschwader 4 and Jagdgeschwader 2. The article reports that JG 2 crossed the front near Malmedy and met heavy Allied anti-aircraft fire, that it attacked Asch and Ophoven airfields by mistake, and that its mission was a disaster. SG 4's formation was broken up in the assembly phase, only six of its Fw 190Fs made an attack, and its commander was reported missing.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § Sint-Truiden",
+        "quote": "were to strike at"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § Sint-Truiden",
+        "quote": "was greeted by an enormous volume of Allied ground fire"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § Sint-Truiden",
+        "quote": "mission was a disaster"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § Sint-Truiden",
+        "quote": "the formation was broken up"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § Sint-Truiden",
+        "quote": "Druschel himself was reported missing."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "JG 2 pilots killed or missing",
+      "value": "23 to 24",
+      "low": 23,
+      "high": 24,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bodenplatte (revision 1386846375) § Sint-Truiden",
+          "quote": "Pilot losses were 24 killed or posted missing, 10 captured and four wounded."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bodenplatte (revision 1386846375) § Sint-Truiden",
+          "quote": "Another source asserts that pilot losses stood at 23 killed or missing."
+        }
+      ]
+    }
+  ]
+}

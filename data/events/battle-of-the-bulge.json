@@ -235,5 +235,63 @@
         }
       ]
     }
+  ],
+  "modern": [
+    {
+      "name": "Luxembourg American Cemetery and Memorial",
+      "kind": "cemetery",
+      "coordinates": [
+        6.1855555555556,
+        49.611666666667
+      ],
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q1552790 P625"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Luxembourg American Cemetery and Memorial (revision 1373102208) § lead",
+          "quote": "located in"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Established",
+          "value": "29 December 1944",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Luxembourg American Cemetery and Memorial (revision 1373102208) § History",
+              "quote": "The cemetery was established on 29 December 1944"
+            }
+          ]
+        },
+        {
+          "label": "American war dead / headstones",
+          "value": "5,074 to 5,076",
+          "low": 5074,
+          "high": 5076,
+          "disputed": true,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Luxembourg American Cemetery and Memorial (revision 1373102208) § lead",
+              "quote": "containing 5,074 American war dead"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Luxembourg American Cemetery and Memorial (revision 1373102208) § Layout",
+              "quote": "The 5,076 headstones"
+            },
+            {
+              "source": "wikidata",
+              "locator": "Q1552790 P2351",
+              "quote": "5076"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,82 @@
+{
+  "id": "fighting-at-rittershoffen-and-hatten",
+  "name": "Fighting at Rittershoffen and Hatten",
+  "kind": "action",
+  "theatre": "western-europe",
+  "parent": "operation-nordwind",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Northwind_(1944)",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Wikipedia has no separate article on this action; the record rests on the paragraph in the Operation Northwind article (which cites Ambrose, 'Citizen Soldiers', pp. 318 and 386, not read here). Source: English Wikipedia only, read in this session via the MediaWiki API at the pinned revision in each locator. No official history was read (history.army.mil is not fetched here), so the cites are tertiary; upgrade to Clarke and Smith, 'Riviera to the Rhine' / Cole, 'The Ardennes' when readable. Dates: the article says the 125th Regiment approached on 7 January, reached the villages on 10 January, and that Seventh Army ordered the withdrawal on 21 January; start 10 January and end 21 January are taken from those sentences. Geometry: Wikidata coordinate of Rittershoffen as a representative point for the two neighbouring villages; Hatten (Q21554) is a few kilometres away. Not done: unit casualties, civilian losses (the article gives none)."
+  },
+  "time": {
+    "start": "1945-01-10",
+    "end": "1945-01-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "On January 10 Luck reached the villages"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "on 21 January with supplies and ammunition short"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.9513888888889,
+      48.903611111111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q21315 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "Luck approached the line south of Wissembourg"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Fighting in two Alsatian villages south of Wissembourg during Operation Nordwind. The 125th Regiment of the German 21st Panzer Division, aiming to cut the American supply line to Strasbourg, reached Rittershoffen and Hatten on 10 January 1945. The US 79th Infantry Division and 14th Armored Division, with elements of the 42nd Infantry Division, opposed it. About two weeks of heavy fighting followed, with each side holding parts of the villages while civilians sheltered in cellars. On 21 January Seventh Army ordered the depleted 79th and 14th Armored Divisions to fall back to the Moder River.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "aimed to sever the American supply line to Strasbourg"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "Heavy American fire came from the 79th Infantry Division"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "Two weeks of heavy fighting followed"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "while civilians sheltered in cellars"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "fall back to the south bank of the"
+      }
+    ]
+  },
+  "facts": []
+}

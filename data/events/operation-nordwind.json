@@ -1,0 +1,163 @@
+{
+  "id": "operation-nordwind",
+  "name": "Operation Nordwind (Northwind)",
+  "kind": "operation",
+  "theatre": "western-europe",
+  "wikidata": "Q327044",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Northwind_(1944)",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Wikipedia's article is titled 'Operation Northwind (1944)'; 'Operation Nordwind' redirects to it. Source: English Wikipedia only, read in this session via the MediaWiki API at the pinned revision in each locator. No official history was read (history.army.mil is not fetched here), so the cites are tertiary; upgrade to Clarke and Smith, 'Riviera to the Rhine' / Cole, 'The Ardennes' when readable. Parent: the article's infobox lists it as part of the Western Front and lists the Battle of the Bulge only in a campaign box, so no parent is asserted. Geometry: no coordinate exists for the operation; a single representative point is the Wikidata coordinate of Haguenau, near which the article says the offensive was halted. The area was Alsace and Lorraine and part of Rhineland-Palatinate. Casualty figures come from the infobox only (it attributes them to Clarke and Smith p. 527, Cirillo 2003 and a French history); they are not independently confirmed and may count different periods and units. Not done: other actions (Colmar Pocket and Strasbourg have their own unreviewed records and are not edited here)."
+  },
+  "time": {
+    "start": "1944-12-31",
+    "end": "1945-01-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § lead",
+        "quote": "It began on 31 December 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § lead",
+        "quote": "ended on 25 January 1945"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7877777777778,
+      48.816666666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q22730 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § lead",
+        "quote": "in southwestern Germany and northeastern France"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The last major German offensive on the Western Front, launched on 31 December 1944 against the US Seventh Army and the French First Army in Alsace, Lorraine and the adjoining part of Germany. It was meant to relieve pressure on German forces in the Ardennes and, according to the article, to seize Strasbourg. Seventh Army's line was thinly stretched after troops and supplies were sent north to the Ardennes. German units pushed forward until Seventh Army fell back to the Moder River on 21 January, and the offensive was halted near Haguenau on 25 January. It failed to reach its main objectives; the Colmar Pocket remained in German hands.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § lead",
+        "quote": "was the last major"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Objectives",
+        "quote": "relieve pressure on German forces in the Ardennes"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Objectives",
+        "quote": "seize the city of"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "had recently sent some of its troops, equipment, and supplies north to reinforce"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "fall back to the south bank of the"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "the German offensive was halted near"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "the Colmar Pocket was still in German hands"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Allied average strength",
+      "value": "680,000",
+      "low": 680000,
+      "high": 680000,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Northwind (1944) (revision 1376837722) § infobox (Strength)",
+          "quote": "680,000"
+        }
+      ]
+    },
+    {
+      "label": "German strength",
+      "value": "230,000",
+      "low": 230000,
+      "high": 230000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Northwind (1944) (revision 1376837722) § infobox (Strength)",
+          "quote": "230,000"
+        }
+      ]
+    },
+    {
+      "label": "American casualties",
+      "value": "11,609 killed, wounded, captured or missing",
+      "low": 11609,
+      "high": 11609,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Northwind (1944) (revision 1376837722) § infobox (Casualties)",
+          "quote": "11,609"
+        }
+      ]
+    },
+    {
+      "label": "French casualties",
+      "value": "7,000 killed and wounded",
+      "low": 7000,
+      "high": 7000,
+      "side": "French",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Northwind (1944) (revision 1376837722) § infobox (Casualties)",
+          "quote": "7,000"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "23,000 killed, wounded or captured",
+      "low": 23000,
+      "high": 23000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Northwind (1944) (revision 1376837722) § infobox (Casualties)",
+          "quote": "23,000 killed, wounded, or captured"
+        }
+      ]
+    }
+  ]
+}
