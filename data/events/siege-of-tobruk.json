@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Issue #183: re-cited against Playfair vol. II ch. II (HyperWar). Playfair says Rommel decided on 10 April to prevent a breakout from Tobruk and 'by 11th April the place was invested' (p. 35); the record's 10 April start (Wikipedia, 'between 10 April and 27 November 1941') is kept as the conventional start, and the one-day difference is noted rather than resolved. The 27 November end date, the Polish and Czechoslovak elements and the September relief of the Australians remain cited to Wikipedia only: Playfair vol. III covers them and could not be fetched (listed without a link on the HyperWar UK index). Coordinate is Wikidata's single representative point."
+    "notes": "Issue #183: re-cited against Playfair vol. II ch. II (HyperWar). Playfair says Rommel decided on 10 April to prevent a breakout from Tobruk and 'by 11th April the place was invested' (p. 35); the record's 10 April start (Wikipedia, 'between 10 April and 27 November 1941') is kept as the conventional start, and the one-day difference is noted rather than resolved. The 27 November end date, the Polish and Czechoslovak elements and the September relief of the Australians remain cited to Wikipedia only: Playfair vol. III covers them and could not be fetched (listed without a link on the HyperWar UK index). Coordinate is Wikidata's single representative point. Maughan (AWM) ch. 10 p. 462 now also cited for the link-up with the frontier forces at Ed Duda by dawn on 27 November, consistent with the 27 November end date."
   },
   "time": {
     "start": "1941-04-10",
@@ -22,6 +22,11 @@
         "source": "wikipedia",
         "locator": "Siege of Tobruk § lead (revision 1388284936)",
         "quote": "took place between 10 April and 27 November 1941"
+      },
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 10, p. 462",
+        "quote": "Thus by dawn on 27th November the junction at Ed Duda between the Tobruk garrison and the frontier-based forces"
       }
     ]
   },
