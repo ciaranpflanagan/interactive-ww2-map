@@ -1,0 +1,138 @@
+{
+  "id": "liberation-of-dachau",
+  "name": "Liberation of Dachau camp",
+  "kind": "action",
+  "theatre": "western-europe",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dachau_concentration_camp",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. A separate record, dachau-liberation-reprisals (imported, unreviewed), covers the killings of German guards on 29 April; this record neither repeats nor edits it. Counts: the deaths range spans 'murdered in the camp' (25,613), the memorial archive's documented deaths (32,000) and the website figure shown in the infobox (41,500); they measure related but not identical things, hence disputed. Location: page coordinate (Wikidata Q151198 P625); accuracy approximate."
+  },
+  "time": {
+    "start": "1945-04-29",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Dachau concentration camp (revision 1387513425) § lead",
+        "quote": "The main camp was liberated by U.S. forces on 29 April 1945."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.46861111,
+      48.26888889
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Dachau concentration camp (revision 1387513425) § page coordinates (MediaWiki API prop=coordinates; Wikidata Q151198 P625)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 29 April 1945 US troops entered Dachau. Units of the 45th Infantry Division (3rd Battalion, 157th Infantry Regiment, under Lieutenant Colonel Felix Sparks) entered the camp, and at about the same time Brigadier General Henning Linden of the 42nd Infantry Division accepted its formal surrender from a German officer. The camp held about 30,000 prisoners, of whom about 10,000 were sick. Adherents of the two divisions' accounts have argued since 1945 over which unit was first to liberate it. Reprisals against German personnel on that day have their own record.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Dachau concentration camp (revision 1387513425) § lead",
+        "quote": "The main camp was liberated by U.S. forces on 29 April 1945."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Dachau concentration camp (revision 1387513425) § Liberation",
+        "quote": "On 29 April Sparks led part of his battalion as they entered the camp over a side wall"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Dachau concentration camp (revision 1387513425) § Liberation",
+        "quote": "to accept the formal surrender of the camp from German Lieutenant Heinrich Wicker"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Prisoners at liberation",
+      "value": "about 30,000, of whom about 10,000 were sick",
+      "low": 30000,
+      "high": 30000,
+      "side": "Prisoners",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Dachau concentration camp (revision 1387513425) § lead",
+          "quote": "Approximately 10,000 of the 30,000 prisoners were sick at the time of liberation."
+        }
+      ]
+    },
+    {
+      "label": "Deaths at Dachau (whole history of the camp, not only the liberation)",
+      "value": "at least 25,613 believed murdered in the camp, 32,000 deaths documented by the memorial archive, 41,500 per the memorial website: sources differ",
+      "low": 25613,
+      "high": 41500,
+      "side": "Prisoners",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Dachau concentration camp (revision 1387513425) § lead",
+          "quote": "At least 25,613 prisoners are believed to have been murdered in the camp"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Dachau concentration camp (revision 1387513425) § lead",
+          "quote": "The Dachau Memorial Site archive has documented 32,000 deaths at the camp"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Dachau concentration camp (revision 1387513425) § infobox (killed)",
+          "quote": "41,500 (per Dachau website)"
+        }
+      ]
+    },
+    {
+      "label": "Which US unit liberated the camp first",
+      "value": "disputed between the 42nd and 45th Infantry Divisions",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Dachau concentration camp (revision 1387513425) § Liberation",
+          "quote": "adherents of the 42nd and 45th Division versions of events have argued over which unit was the first to liberate Dachau"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 45th Infantry Division (3rd Battalion, 157th Infantry Regiment)",
+      "side": "allied",
+      "role": "Entered the camp (Lt Col Felix Sparks)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Dachau concentration camp (revision 1387513425) § Liberation",
+          "quote": "3rd Battalion, 157th Infantry Regiment, 45th Infantry Division, commanded by Lieutenant Colonel Felix L. Sparks"
+        }
+      ]
+    },
+    {
+      "name": "US 42nd Infantry Division (222nd Infantry Regiment)",
+      "side": "allied",
+      "role": "Accepted the camp surrender (Brig. Gen. Henning Linden)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Dachau concentration camp (revision 1387513425) § Liberation",
+          "quote": "led the 222nd Infantry Regiment of the 42nd (Rainbow) Infantry Division"
+        }
+      ]
+    }
+  ]
+}

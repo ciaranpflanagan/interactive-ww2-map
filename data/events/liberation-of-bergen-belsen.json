@@ -1,0 +1,122 @@
+{
+  "id": "liberation-of-bergen-belsen",
+  "name": "Liberation of Bergen-Belsen camp",
+  "kind": "action",
+  "theatre": "western-europe",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bergen-Belsen_concentration_camp",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. The article gives 'approximately 60,000' prisoners and 'another 13,000 corpses' in the lead and 'over 13,000 unburied bodies' and 'around 60,000 inmates' in the body; both agree, so the figures are not marked disputed. Whether other histories give different counts of bodies was not checked and the figure is not marked as settled. Location: page coordinate (Wikidata Q7332 P625); accuracy approximate. Left out: Richard Dimbleby's broadcast (copyright), the later medical relief and the burning of the huts."
+  },
+  "time": {
+    "start": "1945-04-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Bergen-Belsen concentration camp (revision 1386175503) § Liberation",
+        "quote": "The camp was liberated on the afternoon of April 15, 1945"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.90777778,
+      52.75777778
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Bergen-Belsen concentration camp (revision 1386175503) § page coordinates (MediaWiki API prop=coordinates; Wikidata Q7332 P625)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The British 11th Armoured Division reached Bergen-Belsen on the afternoon of 15 April 1945, after a local truce around the camp had been agreed on 13 April to limit the spread of typhus. They found around 60,000 inmates, most of them seriously ill and starving, and over 13,000 unburied bodies. Prisoners were still dying at around 500 a day from typhus and other diseases.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Bergen-Belsen concentration camp (revision 1386175503) § Liberation",
+        "quote": "The camp was liberated on the afternoon of April 15, 1945"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Bergen-Belsen concentration camp (revision 1386175503) § lead",
+        "quote": "The camp was liberated on April 15, 1945, by the British 11th Armoured Division"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Bergen-Belsen concentration camp (revision 1386175503) § Liberation",
+        "quote": "a truce and exclusion zone around the camp to prevent the spread of typhus"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Inmates at liberation (including satellite camps)",
+      "value": "around 60,000, most acutely sick and starving",
+      "low": 60000,
+      "high": 60000,
+      "side": "Prisoners",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Bergen-Belsen concentration camp (revision 1386175503) § Liberation",
+          "quote": "around 60,000 inmates"
+        }
+      ]
+    },
+    {
+      "label": "Unburied bodies found at the camp",
+      "value": "over 13,000",
+      "low": 13000,
+      "high": 13000,
+      "side": "Prisoners",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Bergen-Belsen concentration camp (revision 1386175503) § Liberation",
+          "quote": "found over 13,000 unburied bodies"
+        }
+      ]
+    },
+    {
+      "label": "Deaths per day at about the time of liberation",
+      "value": "around 500, mostly from typhus",
+      "low": 500,
+      "high": 500,
+      "side": "Prisoners",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Bergen-Belsen concentration camp (revision 1386175503) § Liberation",
+          "quote": "prisoners were dying at around 500 per day, mostly from typhus"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "British 11th Armoured Division (US soldiers attached to British forces also helped)",
+      "side": "allied",
+      "role": "Liberating units",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Bergen-Belsen concentration camp (revision 1386175503) § lead",
+          "quote": "the British 11th Armoured Division"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Bergen-Belsen concentration camp (revision 1386175503) § Liberation",
+          "quote": "American soldiers attached to the British forces also helped liberate the camp"
+        }
+      ]
+    }
+  ]
+}

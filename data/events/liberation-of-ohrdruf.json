@@ -1,0 +1,99 @@
+{
+  "id": "liberation-of-ohrdruf",
+  "name": "Liberation of Ohrdruf camp",
+  "kind": "action",
+  "theatre": "western-europe",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ohrdruf_concentration_camp",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. Dates: the infobox and text give 4 April 1945. Location: Ohrdruf page coordinate (Wikidata Q131852 P625), accuracy approximate. The article lists the liberating units but the issue of exactly which unit entered first is not addressed in it. The count of prisoners killed on the death marches (an estimate in the article) is left out because the sentence was not read in full."
+  },
+  "time": {
+    "start": "1945-04-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Ohrdruf concentration camp (revision 1382791341) § Liberation",
+        "quote": "Ohrdruf was liberated on April 4, 1945"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.75472222,
+      50.83361111
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Ohrdruf concentration camp (revision 1382791341) § page coordinates (MediaWiki API prop=coordinates; Wikidata Q131852 P625)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 4 April 1945 the US 4th Armored Division and 89th Infantry Division reached Ohrdruf, a forced-labour camp and subcamp of Buchenwald near Gotha in Thuringia. It was the first Nazi concentration camp liberated by the US Army. The SS had begun moving almost all prisoners out on death marches on 1 April. The soldiers found piles of bodies, and on 12 April Eisenhower visited the camp with Generals Patton and Bradley.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Ohrdruf concentration camp (revision 1382791341) § Liberation",
+        "quote": "Ohrdruf was liberated on April 4, 1945"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ohrdruf concentration camp (revision 1382791341) § Liberation",
+        "quote": "It was the first Nazi concentration camp liberated by the U.S. Army."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ohrdruf concentration camp (revision 1382791341) § Liberation",
+        "quote": "they discovered piles of bodies"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ohrdruf concentration camp (revision 1382791341) § Liberation",
+        "quote": "to visit the camp on April 12, with Generals George S. Patton and Omar Bradley"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ohrdruf concentration camp (revision 1382791341) § Operation",
+        "quote": "the SS began evacuating almost all prisoners on death marches to Buchenwald on April 1"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Prisoners in the camp, late March 1945",
+      "value": "some 11,700 to 13,000 (before the evacuation began on 1 April)",
+      "low": 11700,
+      "high": 13000,
+      "side": "Prisoners",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ohrdruf concentration camp (revision 1382791341) § Operation",
+          "quote": "the camp had a prisoner population of some 11,700 to 13,000"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 4th Armored Division and 89th Infantry Division",
+      "side": "allied",
+      "role": "Liberating units",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ohrdruf concentration camp (revision 1382791341) § Liberation",
+          "quote": "by the 4th Armored Division, led by Brig. Gen. Joseph F. H. Cutrona, and the 89th Infantry Division"
+        }
+      ]
+    }
+  ]
+}

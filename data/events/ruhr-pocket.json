@@ -10,15 +10,22 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. Correction of the Wikidata import: Wikidata's P585 gave a single date, 18 April 1945, which the article gives as the end of organised resistance; the article's date range is 1-18 April 1945 (its infobox age template runs to 21 April, the date Model died). Geometry stays a single representative point for the whole Ruhr area (the article's infobox coordinate, 51 28 N 7 33 E, equals the imported Wikidata point); no extent is drawn because no cited map of the pocket's outline was read. Not done: per-city actions (Dortmund, Siegen, Duisburg, Essen, Wuppertal, Hamm), order of battle by division, the Dusseldorf resistance attempt, and the Rheinwiesenlager prisoner camps. The article's casualty figures cite MacDonald p. 372 and Zaloga & Dennis p. 87, which were not read here."
   },
   "time": {
-    "start": "1945-04-18",
+    "start": "1945-04-01",
+    "end": "1945-04-18",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q699093 P585"
+        "source": "wikipedia",
+        "locator": "Ruhr pocket (revision 1386835618) § infobox (date)",
+        "quote": "1–18 April 1945"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ruhr pocket (revision 1386835618) § lead",
+        "quote": "Organized resistance came to an end on 18 April."
       }
     ]
   },
@@ -26,23 +33,165 @@
     "type": "Point",
     "coordinates": [
       7.55,
-      51.466666666
+      51.46666667
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
         "locator": "Q699093 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ruhr pocket (revision 1386835618) § infobox (location, coordinates)",
+        "quote": "Ruhr area, North Rhine-Westphalia, Germany"
       }
     ]
   },
   "summary": {
-    "text": "Battle of encirclement that took place in April 1945, on the Western Front near the end of the second World War, in the Ruhr Area of Germany.",
+    "text": "The encirclement and reduction of German Army Group B in the Ruhr industrial region in April 1945. Lead elements of the US 12th Army Group (from the south) and the British 21st Army Group, which then included the US Ninth Army (from the north), met on 1 April near Lippstadt, and the encirclement was complete by 4 April. While the main advance went east towards the Elbe, 18 US divisions stayed behind to reduce the pocket. The First and Ninth Armies met on 14 April, splitting it in two. The bulk of the German forces surrendered in mass on 16 April, organised resistance ended on 18 April, and Field Marshal Model took his own life on 21 April.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q699093 description"
+        "source": "wikipedia",
+        "locator": "Ruhr pocket (revision 1386835618) § Encirclement",
+        "quote": "Lead elements of the two Allied pincers met on 1 April 1945, near Lippstadt"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ruhr pocket (revision 1386835618) § Encirclement",
+        "quote": "By 4 April the encirclement was completed"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ruhr pocket (revision 1386835618) § lead",
+        "quote": "18 U.S. divisions remained behind to destroy Army Group B"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ruhr pocket (revision 1386835618) § lead",
+        "quote": "On 14 April, the First and Ninth armies met, splitting the German pocket in half"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ruhr pocket (revision 1386835618) § lead",
+        "quote": "On 16 April the bulk of the German forces surrendered en masse to the U.S. divisions"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ruhr pocket (revision 1386835618) § lead",
+        "quote": "Model committed suicide on the afternoon of 21 April"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German soldiers captured",
+      "value": "317,000 (and 24 generals)",
+      "low": 317000,
+      "high": 317000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ruhr pocket (revision 1386835618) § lead",
+          "quote": "Some 317,000 German troops were taken prisoner along with 24 generals."
+        }
+      ]
+    },
+    {
+      "label": "German soldiers trapped in the pocket",
+      "value": "about 370,000 (the article also gives 317,000 captured; the two figures are not reconciled here)",
+      "low": 370000,
+      "high": 370000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ruhr pocket (revision 1386835618) § Encirclement",
+          "quote": "Within the Ruhr pocket some 370,000 German soldiers"
+        }
+      ]
+    },
+    {
+      "label": "US casualties",
+      "value": "about 10,000, including about 2,000 killed or missing",
+      "low": 10000,
+      "high": 10000,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ruhr pocket (revision 1386835618) § lead",
+          "quote": "The Americans suffered 10,000 casualties including 2,000 killed or missing."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Ruhr pocket (revision 1386835618) § Aftermath § Casualties",
+          "quote": "10,000 casualties while reducing the pocket"
+        }
+      ]
+    },
+    {
+      "label": "People killed in the pocket (infobox, other than soldiers captured)",
+      "value": "about 10,000 (including prisoners of war in German captivity, foreign forced labourers, Volkssturm militia and unarmed civilians; the infobox cites a local-history web page, not read here)",
+      "low": 10000,
+      "high": 10000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ruhr pocket (revision 1386835618) § infobox (casualties)",
+          "quote": "About 10,000 people killed"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 12th Army Group (Omar Bradley), with the First and Ninth Armies",
+      "side": "allied",
+      "role": "Southern pincer; the Ninth Army reverted to its command on 4 April",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ruhr pocket (revision 1386835618) § lead",
+          "quote": "the U.S. 12th Army Group (General Omar Bradley)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Ruhr pocket (revision 1386835618) § Encirclement",
+          "quote": "the Ninth Army reverted to the command of the 12th Army Group"
+        }
+      ]
+    },
+    {
+      "name": "British 21st Army Group (Bernard Montgomery)",
+      "side": "allied",
+      "role": "Northern pincer (with the US Ninth Army under command until 4 April)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ruhr pocket (revision 1386835618) § lead",
+          "quote": "the Allied 21st Army Group (Field Marshal Bernard Montgomery)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Ruhr pocket (revision 1386835618) § Encirclement",
+          "quote": "the Ninth Army, which since the Battle of the Bulge had been assigned to the 21st Army Group, headed southeast"
+        }
+      ]
+    },
+    {
+      "name": "German Army Group B (Walter Model)",
+      "side": "axis",
+      "role": "Encircled defenders",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ruhr pocket (revision 1386835618) § lead",
+          "quote": "Army Group B (Generalfeldmarschall (field marshal) Walter Model)"
+        }
+      ]
+    }
+  ]
 }
