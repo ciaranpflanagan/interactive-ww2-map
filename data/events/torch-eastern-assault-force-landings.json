@@ -1,0 +1,73 @@
+{
+  "id": "torch-eastern-assault-force-landings",
+  "name": "Torch: Eastern Assault Force landings and capture of Algiers",
+  "kind": "landing",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-torch",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Point is Algiers city (Wikidata) standing in for beaches either side of the city (the Apples and Beer sectors). Raid on Algiers (Dec 1942) is a separate existing record. Darlan had authorised General Juin to settle for Algiers only, not all North Africa (Howe p. 251)."
+  },
+  "time": {
+    "start": "1942-11-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XIII, p. 252",
+        "quote": "concluded a simple oral agreement to stop fighting at once and to transfer control of the city to the Americans at 2000."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.0586,
+      36.7764
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3561 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Eastern Assault Force, led by Maj. Gen. Charles W. Ryder with a high proportion of American troops, landed on beaches either side of Algiers on 8 November 1942. That evening Ryder and General Juin agreed to stop fighting in Algiers and to hand control of the city to the Americans.",
+    "cite": [
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. III, p. 35",
+        "quote": "Maj. Gen. Charles W. Ryder (U.S.), since June the Commanding General, 34th U. S. Infantry Division"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XIII, p. 230",
+        "quote": "Apples Sector lay west of Algiers between Castiglione and a point about five miles southwest of Cap Sidi Ferruch."
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XIII, p. 252",
+        "quote": "concluded a simple oral agreement to stop fighting at once and to transfer control of the city to the Americans at 2000."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "French killed at Algiers",
+      "value": "11 (cited from a 1948 publication; Howe notes reliable statistics are lacking)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. XII, footnote 32 (citing Pétain et les Allemands, Paris, 1948, p. 185)",
+          "quote": "This lists French killed at Casablanca as 475, at Oran 165, and at Algiers, 11."
+        }
+      ]
+    }
+  ]
+}

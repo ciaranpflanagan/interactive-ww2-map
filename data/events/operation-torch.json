@@ -10,16 +10,27 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Dates, summary and casualty facts re-sourced from Howe (US Army CMH, Northwest Africa). Coordinate is still the single Wikidata point (representative); the three landing areas are separate child events. End date 11 Nov is the cease-fire in Morocco; Wikidata gave 16 Nov and no official-history source for that date was read. Allied casualty figures differ between the preliminary 1945 table and the 1953 final report, both given by Howe, so they are recorded as a disputed range."
   },
   "time": {
     "start": "1942-11-08",
-    "end": "1942-11-16",
+    "end": "1942-11-11",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q194132 P580 / P582"
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XI, p. 203",
+        "quote": "allowed to begin at 0245, 8 November"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. IX, p. 171",
+        "quote": "At about 0200 on 11 November"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. IX, p. 174",
+        "quote": "Hostilities between the French and the Americans in the Casablanca area ceased"
       }
     ]
   },
@@ -38,12 +49,62 @@
     ]
   },
   "summary": {
-    "text": "1942 Allied landing operations in French North Africa during World War II.",
+    "text": "Anglo-American amphibious landings in French Morocco and Algeria, launched on 8 November 1942 by three task forces (Western, Center and Eastern). They met Vichy French resistance at Casablanca, Oran and Algiers; local armistices and a cease-fire order from Admiral Darlan ended the fighting by 11 November.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q194132 description"
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. III, p. 35",
+        "quote": "Maj. Gen. Lloyd R. Fredendall (U.S.) to command the Center Task Force."
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XIV, p. 263",
+        "quote": "Admiral Darlan must act at once, issuing a cease-fire order for all French North Africa"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. IX, p. 174",
+        "quote": "Hostilities between the French and the Americans in the Casablanca area ceased"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Allied ground battle deaths",
+      "value": "449–530 killed",
+      "low": 449,
+      "high": 530,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. IX, p. 173, Table 4 (preliminary data, April 1945)",
+          "quote": "Total 1,469 530 887 52"
+        },
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. IX, p. 173, Table 4 note a (Final Report, June 1953)",
+          "quote": "totaling 449 killed in action, 720 wounded, and 85 captured or missing"
+        }
+      ]
+    },
+    {
+      "label": "French killed (Casablanca, Oran, Algiers)",
+      "value": "475 at Casablanca, 165 at Oran, 11 at Algiers (cited from a 1948 German-French publication; Howe notes reliable statistics are lacking)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. XII, footnote 32 (citing Pétain et les Allemands, Paris, 1948, p. 185)",
+          "quote": "This lists French killed at Casablanca as 475, at Oran 165, and at Algiers, 11."
+        },
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. XII, footnote 32",
+          "quote": "Reliable statistics are lacking"
+        }
+      ]
+    }
+  ]
 }

@@ -11,16 +11,22 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Dates and summary re-sourced. Start date from Wikipedia lead (revision 1388908312); Howe's volume does not state a start date for the campaign as a whole that was checked here. Prisoner totals: Howe gives about 275,000 for the last week only; Playfair's 238,243 'unwounded prisoners' is reported via Wikipedia (Playfair p. 460 was not read directly). The two are not strictly the same measure, so the range is flagged disputed. Wikipedia also cites Facchini for 'over 170,000' surrendering; that figure was not used. Geometry is still the Wikidata point for Tunisia as a whole."
   },
   "time": {
     "start": "1942-11-17",
-    "end": "1943-05-09",
+    "end": "1943-05-13",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q852365 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Tunisian campaign (revision 1388908312) § Lead",
+        "quote": "from 17 November 1942 to 13 May 1943"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXXIV, p. 665",
+        "quote": "Thus ended hostilities in Tunisia."
       }
     ]
   },
@@ -39,12 +45,54 @@
     ]
   },
   "summary": {
-    "text": "1942–43 series of battles in Tunisia during the Second World War.",
+    "text": "Series of battles in Tunisia between Allied forces (advancing from Algeria and, later, Libya) and Axis forces holding the Tunisian bridgehead, which ended in the surrender of the Axis forces in mid-May 1943.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q852365 description"
+        "source": "wikipedia",
+        "locator": "Tunisian campaign (revision 1388908312) § Lead",
+        "quote": "between Axis and Allied forces from 17 November 1942 to 13 May 1943"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXXIV, p. 665",
+        "quote": "Thus ended hostilities in Tunisia."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Axis prisoners taken",
+      "value": "238,243–about 275,000",
+      "low": 238243,
+      "high": 275000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. XXXIV, p. 666",
+          "quote": "The last week of the fighting had brought about 275,000 prisoners into Allied custody"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Tunisian campaign (revision 1388908312) § Casualties",
+          "quote": "the Allies took 238,243 unwounded prisoners; 101,784 German, 89,442 Italian and 47,017 others"
+        }
+      ]
+    },
+    {
+      "label": "Allied casualties",
+      "value": "76,020",
+      "low": 76020,
+      "high": 76020,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Tunisian campaign (revision 1388908312) § Casualties",
+          "quote": "Allied casualties of 76,020 include the losses incurred by the First Army from 8 November 1942 and the Eighth Army from 9 February 1943"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,84 @@
+{
+  "id": "torch-western-task-force-landings",
+  "name": "Torch: Western Task Force landings (French Morocco)",
+  "kind": "landing",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-torch",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Point is Fedala (Mohammedia) from Wikidata, a representative point for three landing areas (Safi, Fedala, Mehdia–Port-Lyautey) along about 250 km of coast. Naval Battle of Casablanca (existing record) not edited here. Howe's 337/637/122/71 figure is for U.S. Army and Navy losses in the Moroccan fighting."
+  },
+  "time": {
+    "start": "1942-11-08",
+    "end": "1942-11-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. VII, p. 123",
+        "quote": "in time for the 0400 H Hour"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. IX, p. 171",
+        "quote": "At about 0200 on 11 November"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -7.3833,
+      33.6833
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q647417 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The American Western Task Force under Maj. Gen. George S. Patton landed on the Atlantic coast of French Morocco at Safi, Fedala and Mehdia (for Port-Lyautey) on 8 November 1942. Fighting with French forces around Casablanca stopped on 11 November, when the French Casablanca Division was ordered to cease firing.",
+    "cite": [
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. V, p. 90",
+        "quote": "carrying the sub-task forces under General Patton's command were taking their positions as D Day arrived."
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. VI, p. 104",
+        "quote": "from the line of departure at 0400"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. VIII, p. 152",
+        "quote": "The preferred plan of attack of Mehdia-Port-Lyautey was thus to begin with landings at five points along ten miles of Atlantic shore line."
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. IX, p. 171",
+        "quote": "bearing orders from General Lascroux to General Desré, that the Casablanca Division cease firing."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "U.S. Army and Navy losses in the Moroccan fighting",
+      "value": "337 killed, 637 wounded, 122 missing, 71 captured",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. IX, p. 173",
+          "quote": "Their resistance had cost the U.S. Army and Navy 337 killed, 637 wounded, 122 missing, and 71 captured."
+        }
+      ]
+    }
+  ]
+}

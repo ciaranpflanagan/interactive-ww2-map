@@ -11,16 +11,22 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Re-sourced from Howe. Start 20 Mar is the first major attack (the Wikidata 16 Mar start was not supported); end 29 Mar is when El Hamma and Gabès were in Allied hands. Geometry is still the Wikidata point (Mareth)."
   },
   "time": {
-    "start": "1943-03-16",
-    "end": "1943-03-31",
+    "start": "1943-03-20",
+    "end": "1943-03-29",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1154689 P580 / P582"
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXVII, p. 531",
+        "quote": "on 20 March, the very day of the first major attack"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXVII, p. 537",
+        "quote": "On 29 March, El Hamma and Gabès were in Allied hands."
       }
     ]
   },
@@ -39,12 +45,32 @@
     ]
   },
   "summary": {
-    "text": "1943 battle in Tunisia.",
+    "text": "The British Eighth Army's attack on the Axis Mareth Position in southern Tunisia, beginning with a heavy artillery preparation on the evening of 20 March 1943. After the Axis line was outflanked through the El Hamma gap, the Axis forces pulled back to the Chott (Wadi Akarit) position and the battle of the Mareth Position was counted as won by the Allies.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1154689 description"
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXVII, p. 531",
+        "quote": "the Mareth Line with an extremely heavy artillery preparation by over 300 guns in the evening of 20 March"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXVII, p. 537",
+        "quote": "The battle of the Mareth Position had been won."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Prisoners taken by the British Eighth Army",
+      "value": "about 7,000",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-northwest-africa",
+          "locator": "Ch. XXVII, p. 537",
+          "quote": "took about 7,000 prisoners before winning the Mareth Position"
+        }
+      ]
+    }
+  ]
 }
