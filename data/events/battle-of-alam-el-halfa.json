@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative). Map is a modern redrawing by a Commons user; used as illustration only, not as a source for geometry. Horrocks's corps (XIII) is not in the Wikipedia text read; the 'XIII Corps' label is therefore removed. Checked by check-sources for PR #168 against the pinned Wikipedia revision and Commons extmetadata (2026-12-04); official histories still not consulted."
+    "notes": "Issue #183: re-cited against Maughan (AWM) ch. 13 pp. 625–630, which covers the battle from the 9th Australian Division's viewpoint but narrates the whole Eighth Army plan and the course of the fighting. Start: Maughan has the Africa Corps' move beginning at 11 p.m. on 30 Aug and running to 6 a.m. on the 31st (p. 625); the 30 Aug start in the record stands. End: Maughan says the enemy withdrew over 'the next few days' after 4 Sep (p. 629); the 5 Sep end is Wikipedia's and is not contradicted. Maughan puts the brunt of the Axis attack on XIII Corps under Horrocks (p. 626). The 'XIII Corps' label was not restored in this PR (a checker does not add claims); a researcher can add it with this cite. The Maughan figures (Axis 1,859 German and 1,051 Italian killed, wounded or missing and 49 tanks; British 1,750 and 67 tanks, pp. 629–630) are new. Maughan does not use the name 'Operation Beresford' (the record's NZ counter-attack, night 3–4 Sep, is described on p. 629 without a name); the Wikipedia cite for that name stands. Playfair vol. III and the NZ official history (Walker, Alam Halfa and Alamein) would be the stronger sources but could not be read: vol. III is not on HyperWar and NZETC redirects to a host this environment's network blocks. Independently checked by check-sources for PR #187 (2026-12-04): every Playfair cite checked against the HyperWar chapter pages and every Maughan cite against the AWM chapter PDFs; quotes verbatim, figures and page locators confirmed (page locators corrected where noted)."
   },
   "time": {
     "start": "1942-08-30",
@@ -26,6 +26,11 @@
       {
         "source": "wikidata",
         "locator": "Q541997 P580 / P582"
+      },
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 13, p. 625",
+        "quote": "travel seven miles between 11 p.m. on 30th August and 6 a.m. on the 31st"
       }
     ]
   },
@@ -50,6 +55,11 @@
         "source": "wikipedia",
         "locator": "Battle of Alam el Halfa (revision 1384387220) § Lead",
         "quote": "30 August and 5 September 1942"
+      },
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 13, p. 629",
+        "quote": "In the next few days the enemy withdrew as he had planned, and was not pressed."
       }
     ]
   },
@@ -88,6 +98,72 @@
         }
       ],
       "side": "axis"
+    },
+    {
+      "label": "German casualties (killed, wounded or missing)",
+      "value": "1,859",
+      "low": 1859,
+      "high": 1859,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "maughan-tobruk-and-el-alamein",
+          "locator": "ch. 13, p. 629",
+          "quote": "the Germans lost 1,859 killed, wounded or missing"
+        }
+      ]
+    },
+    {
+      "label": "Italian casualties (killed, wounded or missing)",
+      "value": "1,051",
+      "low": 1051,
+      "high": 1051,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "maughan-tobruk-and-el-alamein",
+          "locator": "ch. 13, p. 630",
+          "quote": "the Italians 1,051; 49 tanks were destroyed"
+        }
+      ]
+    },
+    {
+      "label": "Axis tanks destroyed",
+      "value": "49",
+      "low": 49,
+      "high": 49,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "maughan-tobruk-and-el-alamein",
+          "locator": "ch. 13, p. 630",
+          "quote": "the Italians 1,051; 49 tanks were destroyed"
+        }
+      ]
+    },
+    {
+      "label": "British casualties (killed, wounded or missing) and tank losses",
+      "value": "1,750 and 67 tanks",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "maughan-tobruk-and-el-alamein",
+          "locator": "ch. 13, p. 630",
+          "quote": "The British lost 1,750 killed, wounded or missing and 67 tanks."
+        }
+      ]
+    },
+    {
+      "label": "Casualties in the New Zealand 5th Brigade and British 132nd Brigade counter-attack, night of 3–4 September",
+      "value": "275 (5th NZ Brigade) and 697 (132nd Brigade)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "maughan-tobruk-and-el-alamein",
+          "locator": "ch. 13, p. 629",
+          "quote": "the 5th had had 275 casualties and the 132nd 697"
+        }
+      ]
     }
   ],
   "images": [

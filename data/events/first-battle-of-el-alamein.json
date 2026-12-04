@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative). Ruweisat Ridge has no separate record: no cited coordinate was found (its Wikipedia article carries none), so it is described here instead; follow-up recommended. Checked by check-sources for PR #168 against the pinned Wikipedia revision and Commons extmetadata (2026-12-04); official histories still not consulted."
+    "notes": "Issue #183: re-cited against Maughan (AWM) ch. 12 pp. 542–601, which is written from the 9th Australian Division's viewpoint (Tel el Eisa, Ruweisat, Miteiriya and the 26–27 July attack) so it checks the course of the battle but not the whole front. Start: Maughan describes the Eighth Army's 1 July dispositions on El Alamein line (p. 543) and says Rommel's army was pressing on towards the El Alamein position on 30 June (p. 542); the 1 July start stands. The 14–15 July and about-21-July Ruweisat attacks are confirmed (pp. 568, 576); Maughan calls them two 'ill-planned and ill-concerted Ruweisat battles' (p. 578). The 27 July end date is Wikipedia's; Maughan records the failed 26–27 July attack (p. 596) but does not define the end of the First Battle, so that date is unchanged. Two new facts are 9th Australian Division figures only (not army totals). Whole-battle casualties and prisoners remain unrecorded: Playfair vol. III is not on HyperWar and NZETC redirects to a host this environment blocks, so the Eighth Army and Axis totals could not be checked. Independently checked by check-sources for PR #187 (2026-12-04): every Playfair cite checked against the HyperWar chapter pages and every Maughan cite against the AWM chapter PDFs; quotes verbatim, figures and page locators confirmed (page locators corrected where noted)."
   },
   "time": {
     "start": "1942-07-01",
@@ -26,6 +26,11 @@
       {
         "source": "wikidata",
         "locator": "Q162250 P580 / P582"
+      },
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 12, p. 543",
+        "quote": "On 1st July the 1st South African Division was on the right of the British line"
       }
     ]
   },
@@ -70,6 +75,16 @@
         "source": "wikipedia",
         "locator": "First Battle of El Alamein (revision 1385727233) § Aftermath",
         "quote": "The battle was considered a tactical stalemate"
+      },
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 12, p. 568",
+        "quote": "The attack on Ruweisat Ridge, 14th-15th July"
+      },
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 12, p. 576",
+        "quote": "Now he planned to attack as soon as possible—about 21st July—at the centre, in the Ruweisat Ridge region"
       }
     ]
   },
@@ -108,6 +123,34 @@
         }
       ],
       "side": "axis"
+    },
+    {
+      "label": "Prisoners taken in the 9th Australian Division's first phase at Tel el Eisa (July)",
+      "value": "3,708",
+      "low": 3708,
+      "high": 3708,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "maughan-tobruk-and-el-alamein",
+          "locator": "ch. 12, p. 571",
+          "quote": "inflicted about 2,000 casualties on the enemy and taken 3,708 prisoners"
+        }
+      ]
+    },
+    {
+      "label": "9th Australian Division battle casualties, four weeks to end July 1942",
+      "value": "2,552 (including 127 officers)",
+      "low": 2552,
+      "high": 2552,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "maughan-tobruk-and-el-alamein",
+          "locator": "ch. 12, p. 601",
+          "quote": "the 9th Division had suffered 2,552 battle casualties (including 127 officers)"
+        }
+      ]
     }
   ],
   "images": [
