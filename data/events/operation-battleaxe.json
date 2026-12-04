@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Issue #183: re-cited against Playfair vol. II ch. VIII (HyperWar). 15–17 June confirmed by the title of Playfair's battle diagram (p. 163) and the account of the withdrawal on 17 June (p. 170). Casualty and tank figures are Playfair's and are new facts. German tank losses are given by Playfair as 8 destroyed (8th Panzer Regt) and 4 (5th Panzer Regt) with about fifty damaged or broken down (p. 171); not recorded as a fact because the damaged count is stated as uncertain. The Wavell/Auchinleck sentence remains cited to Wikipedia only (not covered by the chapters read). Coordinate is Wikidata's single representative point."
+    "status": "agent-checked",
+    "notes": "Issue #183: re-cited against Playfair vol. II ch. VIII (HyperWar). 15–17 June confirmed by the title of Playfair's battle diagram (p. 163) and the account of the withdrawal on 17 June (p. 170). Casualty and tank figures are Playfair's and are new facts. German tank losses are given by Playfair as 8 destroyed (8th Panzer Regt) and 4 (5th Panzer Regt) with about fifty damaged or broken down (p. 171); not recorded as a fact because the damaged count is stated as uncertain. The Wavell/Auchinleck sentence remains cited to Wikipedia only (not covered by the chapters read). Coordinate is Wikidata's single representative point. Independently checked by check-sources for PR #187 (2026-12-04): every Playfair cite checked against the HyperWar chapter pages and every Maughan cite against the AWM chapter PDFs; quotes verbatim, figures and page locators confirmed (page locators corrected where noted)."
   },
   "time": {
     "start": "1941-06-15",

@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Issue #183: Wikidata-only record re-cited against Playfair vol. I ch. XV. The 3 Jan start is confirmed by the barrage at 5.30 a.m. on 3rd January (p. 284); resistance was ending on 5 Jan (p. 287), so 3–5 Jan stands; the Wikidata cite is retained for the dates. Single Wikidata representative coordinate. Parent is operation-compass."
+    "status": "agent-checked",
+    "notes": "Issue #183: Wikidata-only record re-cited against Playfair vol. I ch. XV. The 3 Jan start is confirmed by the barrage at 5.30 a.m. on 3rd January (p. 284); resistance was ending on 5 Jan (p. 287), so 3–5 Jan stands; the Wikidata cite is retained for the dates. Single Wikidata representative coordinate. Parent is operation-compass. Independently checked by check-sources for PR #187 (2026-12-04): every Playfair cite checked against the HyperWar chapter pages and every Maughan cite against the AWM chapter PDFs; quotes verbatim, figures and page locators confirmed (page locators corrected where noted)."
   },
   "time": {
     "start": "1941-01-03",
@@ -57,8 +57,18 @@
       },
       {
         "source": "playfair-med-i",
+        "locator": "ch. XV, p. 284",
+        "quote": "By 7 a.m. the tanks had moved into the bridgehead"
+      },
+      {
+        "source": "playfair-med-i",
         "locator": "ch. XV, p. 287",
         "quote": "The Italians lost over 40,000 officers and men, killed and captured"
+      },
+      {
+        "source": "playfair-med-i",
+        "locator": "ch. XV, p. 287",
+        "quote": "In the three days' fighting the 6th Australian Division had 456 casualties."
       }
     ]
   },

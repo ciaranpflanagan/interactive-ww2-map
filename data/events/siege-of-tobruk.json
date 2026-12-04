@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Issue #183: re-cited against Playfair vol. II ch. II (HyperWar). Playfair says Rommel decided on 10 April to prevent a breakout from Tobruk and 'by 11th April the place was invested' (p. 35); the record's 10 April start (Wikipedia, 'between 10 April and 27 November 1941') is kept as the conventional start, and the one-day difference is noted rather than resolved. The 27 November end date, the Polish and Czechoslovak elements and the September relief of the Australians remain cited to Wikipedia only: Playfair vol. III covers them and could not be fetched (listed without a link on the HyperWar UK index). Coordinate is Wikidata's single representative point. Maughan (AWM) ch. 10 p. 462 now also cited for the link-up with the frontier forces at Ed Duda by dawn on 27 November, consistent with the 27 November end date."
+    "status": "agent-checked",
+    "notes": "Issue #183: re-cited against Playfair vol. II ch. II (HyperWar). Playfair says Rommel decided on 10 April to prevent a breakout from Tobruk and 'by 11th April the place was invested' (p. 35); the record's 10 April start (Wikipedia, 'between 10 April and 27 November 1941') is kept as the conventional start, and the one-day difference is noted rather than resolved. The 27 November end date, the Polish and Czechoslovak elements and the September relief of the Australians remain cited to Wikipedia only: Playfair vol. III covers them and could not be fetched (listed without a link on the HyperWar UK index). Coordinate is Wikidata's single representative point. Maughan (AWM) ch. 10 p. 462 now also cited for the link-up with the frontier forces at Ed Duda by dawn on 27 November, consistent with the 27 November end date. Independently checked by check-sources for PR #187 (2026-12-04): every Playfair cite checked against the HyperWar chapter pages and every Maughan cite against the AWM chapter PDFs; quotes verbatim, figures and page locators confirmed (page locators corrected where noted)."
   },
   "time": {
     "start": "1941-04-10",
@@ -77,7 +77,7 @@
         },
         {
           "source": "playfair-med-ii",
-          "locator": "ch. II, p. 36",
+          "locator": "ch. II, p. 37",
           "quote": "the perimeter, which was then held by the three brigades of the 9th Australian Division"
         }
       ]

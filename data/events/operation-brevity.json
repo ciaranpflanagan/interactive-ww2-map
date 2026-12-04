@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Issue #183: re-cited against Playfair vol. II ch. VIII (HyperWar). Playfair confirms the 15 May start and German advance and British withdrawal during 16 May (pp. 160–162); the 15–16 May dates stand. Playfair says Halfaya Pass was the only British gain and that the Germans recaptured it 'at the end of May' (p. 173), consistent with the 27 May date from Wikipedia. Detail that differs slightly from the summary wording: Playfair has the Guards Brigade Group withdrawing and 7th Armoured Brigade retiring to Bir el Khireigat (p. 162), where the summary says the force withdrew to the pass; the summary is left as drafted for the checker to judge. Coordinate is Wikidata's single representative point. British losses are given in Playfair only for the Durham Light Infantry, so no total is recorded."
+    "status": "agent-checked",
+    "notes": "Issue #183: re-cited against Playfair vol. II ch. VIII (HyperWar). Playfair confirms the 15 May start and German advance and British withdrawal during 16 May (pp. 160–162); the 15–16 May dates stand. Playfair says Halfaya Pass was the only British gain and that the Germans recaptured it 'at the end of May' (p. 173), consistent with the 27 May date from Wikipedia. Detail that differs slightly from the summary wording: Playfair has the Guards Brigade Group withdrawing and 7th Armoured Brigade retiring to Bir el Khireigat (p. 162), where the summary says the force withdrew to the pass; the summary is left as drafted for the checker to judge. Coordinate is Wikidata's single representative point. British losses are given in Playfair only for the Durham Light Infantry, so no total is recorded. Independently checked by check-sources for PR #187 (2026-12-04): every Playfair cite checked against the HyperWar chapter pages and every Maughan cite against the AWM chapter PDFs; quotes verbatim, figures and page locators confirmed (page locators corrected where noted)."
   },
   "time": {
     "start": "1941-05-15",

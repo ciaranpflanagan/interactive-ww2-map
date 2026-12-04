@@ -10,18 +10,14 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Issue #183: Wikidata gave 10–11 Dec 1940; Playfair vol. I (ch. XIV pp. 265, 273) puts the assault early on 9 Dec and counts the battle as 9–11 Dec, so the start date is corrected and the Wikidata cite kept on the time as the source of the earlier value. Playfair's casualty sentence reads '64 killed, wounded, and missing' in the HyperWar transcription, which looks like an OCR truncation, so British casualties are left out. Coordinate is Wikidata's single representative point. Parent is operation-compass."
+    "status": "agent-checked",
+    "notes": "Issue #183: Wikidata gave 10–11 Dec 1940; Playfair vol. I (ch. XIV pp. 265, 273) puts the assault early on 9 Dec and counts the battle as 9–11 Dec, so the start date is corrected; the Wikidata cite (which gives 10 Dec) was removed from the time by check-sources because it does not support the corrected start. Playfair's casualty sentence reads '64 killed, wounded, and missing' in the HyperWar transcription, which looks like an OCR truncation, so British casualties are left out. Coordinate is Wikidata's single representative point. Parent is operation-compass. Independently checked by check-sources for PR #187 (2026-12-04): every Playfair cite checked against the HyperWar chapter pages and every Maughan cite against the AWM chapter PDFs; quotes verbatim, figures and page locators confirmed (page locators corrected where noted)."
   },
   "time": {
     "start": "1940-12-09",
     "end": "1940-12-11",
     "precision": "day",
     "cite": [
-      {
-        "source": "wikidata",
-        "locator": "Q7508662 P580 / P582"
-      },
       {
         "source": "playfair-med-i",
         "locator": "ch. XIV, p. 273",
@@ -46,6 +42,11 @@
   "summary": {
     "text": "Opening battle of Operation Compass, 9–11 December 1940: the Western Desert Force attacked the fortified Italian camps in Egypt around Nibeiwa and Sidi Barrani and took tens of thousands of prisoners.",
     "cite": [
+      {
+        "source": "playfair-med-i",
+        "locator": "ch. XIV, p. 259",
+        "quote": "the enemy's widely separated fortified camps which stretched from Maktila (east of Sidi Barrani) on the coast to Sofafi"
+      },
       {
         "source": "playfair-med-i",
         "locator": "ch. XIV, p. 273",
