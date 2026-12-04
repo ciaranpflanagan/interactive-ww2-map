@@ -10,7 +10,8 @@ import type { WW2Event } from '../types';
 import type { LinkState } from '../deeplink';
 import { phase } from '../time';
 import type { Theme } from '../theme';
-import { basemapOption, type Basemap } from '../basemap';
+import { basemapOption, type Basemap, type Swipe } from '../basemap';
+import SwipeDivider from './SwipeDivider';
 
 // OpenFreeMap: free, no API key. Attribution is provided by the style itself.
 // Positron (light) and dark are muted basemaps, so the event markers carry the colour; liberty competed with them.
@@ -19,7 +20,7 @@ const STYLE_DARK = import.meta.env.VITE_MAP_STYLE ?? 'https://tiles.openfreemap.
 const styleFor = (t: Theme) => (t === 'dark' ? STYLE_DARK : STYLE_LIGHT);
 const token = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
-interface Props { initialView?: LinkState; home: { center: [number, number]; zoom: number; key: number; bounds?: [number, number, number, number] }; onViewChange?: (v: { z: number; lat: number; lon: number }) => void; theme: Theme; basemap: Basemap; events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
+interface Props { initialView?: LinkState; home: { center: [number, number]; zoom: number; key: number; bounds?: [number, number, number, number] }; onViewChange?: (v: { z: number; lat: number; lon: number }) => void; theme: Theme; basemap: Basemap; swipe: Swipe | null; onSwipePos: (pos: number) => void; events: WW2Event[]; day: number; selectedId: string | null; onSelect: (id: string | null) => void }
 
 /** Bearing (degrees clockwise from north) of the last segment of a line, with longitude scaled by latitude so it reads right on the map. */
 function endBearing(coords: [number, number][]): number {
@@ -81,6 +82,77 @@ function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: s
   };
 }
 
+/** Sources, images and layers for the events. Called for the main map and, in the swipe, for the "then" map, which draws the same markers under the divider. */
+function addEventLayers(m: MLMap) {
+    const active = token('--map-active'), past = token('--map-past'), stroke = token('--map-stroke'), selStroke = token('--map-selected-stroke');
+    m.addSource('events', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    m.addSource('events-clustered', { type: 'geojson', data: { type: 'FeatureCollection', features: [] }, cluster: true, clusterRadius: 45, clusterMaxZoom: CLUSTER_MAX_ZOOM });
+    m.addSource('events-arrows', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    // A style swap may keep images that were added at runtime; replace it so the arrow takes the new theme's colours.
+    if (m.hasImage('arrow')) m.removeImage('arrow');
+    m.addImage('arrow', arrowImage(active, stroke));
+    const approx: ExpressionSpecification = ['==', ['get', 'accuracy'], 'approximate'];
+    const isArea: ExpressionSpecification = ['match', ['geometry-type'], ['Polygon', 'MultiPolygon'], true, false];
+    const isShape: ExpressionSpecification = ['!=', ['geometry-type'], 'Point'];
+    const active_ = ['==', ['get', 'phase'], 'active'] as ExpressionSpecification;
+    // Areas: lighter fill when approximate; the selected event is stronger.
+    m.addLayer({
+      id: 'events-area', type: 'fill', source: 'events', filter: isArea,
+      paint: {
+        'fill-color': active,
+        'fill-opacity': ['case', ['get', 'selected'], ['case', approx, 0.22, 0.38], active_, ['case', approx, 0.12, 0.25], ['case', approx, 0.04, 0.08]],
+      },
+    });
+    // MapLibre cannot data-drive line-dasharray, so outlines and axes are two layers split by accuracy.
+    const lineWidth: ExpressionSpecification = ['case', ['get', 'selected'], 4, 2];
+    const lineOpacity: ExpressionSpecification = ['case', ['get', 'selected'], 1, active_, 0.9, 0.3];
+    m.addLayer({
+      id: 'events-line', type: 'line', source: 'events', filter: ['all', isShape, ['!', approx]],
+      layout: { 'line-join': 'round' },
+      paint: { 'line-color': active, 'line-width': lineWidth, 'line-opacity': lineOpacity },
+    });
+    m.addLayer({
+      id: 'events-line-approx', type: 'line', source: 'events', filter: ['all', isShape, approx],
+      layout: { 'line-join': 'round' },
+      paint: { 'line-color': active, 'line-width': lineWidth, 'line-opacity': lineOpacity, 'line-dasharray': [2, 2] },
+    });
+    m.addLayer({
+      id: 'events-arrow', type: 'symbol', source: 'events-arrows',
+      layout: { 'icon-image': 'arrow', 'icon-size': ['case', ['get', 'selected'], 0.75, 0.55], 'icon-rotate': ['get', 'bearing'], 'icon-rotation-alignment': 'map', 'icon-allow-overlap': true, 'icon-ignore-placement': true },
+      paint: { 'icon-opacity': ['case', ['get', 'selected'], 1, active_, 0.95, 0.4] },
+    });
+    m.addLayer({
+      id: 'events-point', type: 'circle', source: 'events', filter: ['==', ['geometry-type'], 'Point'],
+      paint: {
+        'circle-radius': ['case', ['get', 'selected'], 10, ['==', ['get', 'phase'], 'active'], 8, 5],
+        'circle-color': ['case', ['==', ['get', 'phase'], 'active'], active, past],
+        'circle-opacity': ['case', ['==', ['get', 'phase'], 'active'], 0.95, 0.55],
+        'circle-stroke-width': ['case', ['get', 'selected'], 3, 2],
+        'circle-stroke-color': ['case', ['get', 'selected'], selStroke, stroke],
+      },
+    });
+    // Past points live in a clustering source: stacks collapse into a counted bubble at low zoom, singles draw as ordinary past markers.
+    // They sit under events-point so a selected or active marker is never covered by a cluster.
+    m.addLayer({
+      id: 'events-past-point', type: 'circle', source: 'events-clustered', filter: ['!', ['has', 'point_count']],
+      paint: { 'circle-radius': 5, 'circle-color': past, 'circle-opacity': 0.55, 'circle-stroke-width': 2, 'circle-stroke-color': stroke },
+    }, 'events-point');
+    m.addLayer({
+      id: 'events-cluster', type: 'circle', source: 'events-clustered', filter: ['has', 'point_count'],
+      paint: { 'circle-radius': ['step', ['get', 'point_count'], 13, 10, 17, 30, 21], 'circle-color': past, 'circle-opacity': 0.9, 'circle-stroke-width': 2, 'circle-stroke-color': stroke },
+    }, 'events-point');
+    m.addLayer({
+      id: 'events-cluster-count', type: 'symbol', source: 'events-clustered', filter: ['has', 'point_count'],
+      layout: { 'text-field': ['get', 'point_count_abbreviated'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-allow-overlap': true },
+      paint: { 'text-color': token('--map-cluster-text') },
+    }, 'events-point');
+    m.addLayer({
+      id: 'events-label', type: 'symbol', source: 'events', filter: ['==', ['get', 'phase'], 'active'],
+      layout: { 'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.3], 'text-anchor': 'top', 'text-optional': true },
+      paint: { 'text-color': token('--map-label'), 'text-halo-color': token('--map-halo'), 'text-halo-width': 1.5 },
+    });
+}
+
 /** Show the chosen imagery (or none). The layer sits under the first symbol layer so the style's place names stay on top,
  *  and the event layers (added afterwards) sit above everything. Where imagery has no coverage, the base style shows through. */
 function applyBasemap(m: MLMap, basemap: Basemap) {
@@ -101,7 +173,7 @@ function applyBasemap(m: MLMap, basemap: Basemap) {
   }
 }
 
-export default function MapView({ initialView, home, onViewChange, theme, basemap, events, day, selectedId, onSelect }: Props) {
+export default function MapView({ initialView, home, onViewChange, theme, basemap, swipe, onSwipePos, events, day, selectedId, onSelect }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const map = useRef<MLMap | null>(null);
   const [styleVersion, setStyleVersion] = useState(0); // bumps each time the layers are (re)added
@@ -118,6 +190,10 @@ export default function MapView({ initialView, home, onViewChange, theme, basema
   basemapRef.current = basemap;
   const themeRef = useRef(theme);
   themeRef.current = theme;
+  const thenContainer = useRef<HTMLDivElement>(null);
+  const [thenMap, setThenMap] = useState<MLMap | null>(null); // the second, non-interactive map that draws the "then" side
+  const [pos, setPos] = useState(swipe?.pos ?? 50);
+  const swipeOn = !!swipe, thenId = swipe?.then;
   const [mapTheme, setMapTheme] = useState<Theme | null>(null); // theme of the style currently loaded
 
   useEffect(() => {
@@ -147,73 +223,7 @@ export default function MapView({ initialView, home, onViewChange, theme, basema
     m.on('mouseleave', 'events-cluster', () => (m.getCanvas().style.cursor = ''));
     // Runs on first load and again after a theme switch replaces the style.
     m.on('style.load', () => {
-      const active = token('--map-active'), past = token('--map-past'), stroke = token('--map-stroke'), selStroke = token('--map-selected-stroke');
-      m.addSource('events', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
-      m.addSource('events-clustered', { type: 'geojson', data: { type: 'FeatureCollection', features: [] }, cluster: true, clusterRadius: 45, clusterMaxZoom: CLUSTER_MAX_ZOOM });
-      m.addSource('events-arrows', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
-      // A style swap may keep images that were added at runtime; replace it so the arrow takes the new theme's colours.
-      if (m.hasImage('arrow')) m.removeImage('arrow');
-      m.addImage('arrow', arrowImage(active, stroke));
-      const approx: ExpressionSpecification = ['==', ['get', 'accuracy'], 'approximate'];
-      const isArea: ExpressionSpecification = ['match', ['geometry-type'], ['Polygon', 'MultiPolygon'], true, false];
-      const isShape: ExpressionSpecification = ['!=', ['geometry-type'], 'Point'];
-      const active_ = ['==', ['get', 'phase'], 'active'] as ExpressionSpecification;
-      // Areas: lighter fill when approximate; the selected event is stronger.
-      m.addLayer({
-        id: 'events-area', type: 'fill', source: 'events', filter: isArea,
-        paint: {
-          'fill-color': active,
-          'fill-opacity': ['case', ['get', 'selected'], ['case', approx, 0.22, 0.38], active_, ['case', approx, 0.12, 0.25], ['case', approx, 0.04, 0.08]],
-        },
-      });
-      // MapLibre cannot data-drive line-dasharray, so outlines and axes are two layers split by accuracy.
-      const lineWidth: ExpressionSpecification = ['case', ['get', 'selected'], 4, 2];
-      const lineOpacity: ExpressionSpecification = ['case', ['get', 'selected'], 1, active_, 0.9, 0.3];
-      m.addLayer({
-        id: 'events-line', type: 'line', source: 'events', filter: ['all', isShape, ['!', approx]],
-        layout: { 'line-join': 'round' },
-        paint: { 'line-color': active, 'line-width': lineWidth, 'line-opacity': lineOpacity },
-      });
-      m.addLayer({
-        id: 'events-line-approx', type: 'line', source: 'events', filter: ['all', isShape, approx],
-        layout: { 'line-join': 'round' },
-        paint: { 'line-color': active, 'line-width': lineWidth, 'line-opacity': lineOpacity, 'line-dasharray': [2, 2] },
-      });
-      m.addLayer({
-        id: 'events-arrow', type: 'symbol', source: 'events-arrows',
-        layout: { 'icon-image': 'arrow', 'icon-size': ['case', ['get', 'selected'], 0.75, 0.55], 'icon-rotate': ['get', 'bearing'], 'icon-rotation-alignment': 'map', 'icon-allow-overlap': true, 'icon-ignore-placement': true },
-        paint: { 'icon-opacity': ['case', ['get', 'selected'], 1, active_, 0.95, 0.4] },
-      });
-      m.addLayer({
-        id: 'events-point', type: 'circle', source: 'events', filter: ['==', ['geometry-type'], 'Point'],
-        paint: {
-          'circle-radius': ['case', ['get', 'selected'], 10, ['==', ['get', 'phase'], 'active'], 8, 5],
-          'circle-color': ['case', ['==', ['get', 'phase'], 'active'], active, past],
-          'circle-opacity': ['case', ['==', ['get', 'phase'], 'active'], 0.95, 0.55],
-          'circle-stroke-width': ['case', ['get', 'selected'], 3, 2],
-          'circle-stroke-color': ['case', ['get', 'selected'], selStroke, stroke],
-        },
-      });
-      // Past points live in a clustering source: stacks collapse into a counted bubble at low zoom, singles draw as ordinary past markers.
-      // They sit under events-point so a selected or active marker is never covered by a cluster.
-      m.addLayer({
-        id: 'events-past-point', type: 'circle', source: 'events-clustered', filter: ['!', ['has', 'point_count']],
-        paint: { 'circle-radius': 5, 'circle-color': past, 'circle-opacity': 0.55, 'circle-stroke-width': 2, 'circle-stroke-color': stroke },
-      }, 'events-point');
-      m.addLayer({
-        id: 'events-cluster', type: 'circle', source: 'events-clustered', filter: ['has', 'point_count'],
-        paint: { 'circle-radius': ['step', ['get', 'point_count'], 13, 10, 17, 30, 21], 'circle-color': past, 'circle-opacity': 0.9, 'circle-stroke-width': 2, 'circle-stroke-color': stroke },
-      }, 'events-point');
-      m.addLayer({
-        id: 'events-cluster-count', type: 'symbol', source: 'events-clustered', filter: ['has', 'point_count'],
-        layout: { 'text-field': ['get', 'point_count_abbreviated'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-allow-overlap': true },
-        paint: { 'text-color': token('--map-cluster-text') },
-      }, 'events-point');
-      m.addLayer({
-        id: 'events-label', type: 'symbol', source: 'events', filter: ['==', ['get', 'phase'], 'active'],
-        layout: { 'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.3], 'text-anchor': 'top', 'text-optional': true },
-        paint: { 'text-color': token('--map-label'), 'text-halo-color': token('--map-halo'), 'text-halo-width': 1.5 },
-      });
+      addEventLayers(m);
       applyBasemap(m, basemapRef.current);
       setMapTheme(themeRef.current);
       setStyleVersion((v) => v + 1);
@@ -221,6 +231,28 @@ export default function MapView({ initialView, home, onViewChange, theme, basema
     });
     return () => { m.remove(); };
   }, []);
+
+  // "Then and now": a second map, clipped to the left of the divider and laid over the main one. It follows the main map's camera,
+  // draws the "then" imagery and the same markers, and ignores input, so clicks and drags reach the main map underneath.
+  useEffect(() => {
+    if (!ready || !swipeOn || !container.current) return;
+    const main = map.current!;
+    const m = new maplibregl.Map({ container: thenContainer.current!, style: styleFor(theme), center: main.getCenter(), zoom: main.getZoom(), bearing: main.getBearing(), pitch: main.getPitch(), interactive: false, attributionControl: false, fadeDuration: 0 });
+    const follow = () => m.jumpTo({ center: main.getCenter(), zoom: main.getZoom(), bearing: main.getBearing(), pitch: main.getPitch() });
+    m.on('style.load', () => { addEventLayers(m); applyBasemap(m, thenIdRef.current!); setThenMap(m); (window as unknown as { __thenMap?: MLMap }).__thenMap = m; });
+    main.on('move', follow);
+    const ro = new ResizeObserver(() => { m.resize(); follow(); });
+    ro.observe(container.current);
+    return () => { main.off('move', follow); ro.disconnect(); setThenMap(null); (window as unknown as { __thenMap?: MLMap }).__thenMap = undefined; m.remove(); };
+  }, [ready, swipeOn, theme]);
+  const thenIdRef = useRef(thenId);
+  thenIdRef.current = thenId;
+  useEffect(() => { if (thenMap && thenId) applyBasemap(thenMap, thenId); }, [thenMap, thenId]);
+  useEffect(() => { if (swipe) setPos(swipe.pos); }, [swipe?.pos]); // eslint-disable-line react-hooks/exhaustive-deps
+  // The divider moves smoothly in local state; the URL hears about it once it settles.
+  const posTimer = useRef<number>(0);
+  const movePos = (p: number) => { setPos(p); window.clearTimeout(posTimer.current); posTimer.current = window.setTimeout(() => onSwipePos(p), 250); };
+  useEffect(() => () => window.clearTimeout(posTimer.current), []);
 
   // Choosing a theatre flies to its default view. The first render (key 0) keeps the linked or default view.
   useEffect(() => {
@@ -247,10 +279,13 @@ export default function MapView({ initialView, home, onViewChange, theme, basema
     if (!ready) return;
     const fc = toFeatures(events, day, zoom, selectedId);
     const { rest, clusterable } = splitClusterable(fc);
-    (map.current!.getSource('events') as GeoJSONSource).setData(rest);
-    (map.current!.getSource('events-clustered') as GeoJSONSource).setData(clusterable);
-    (map.current!.getSource('events-arrows') as GeoJSONSource).setData(toArrows(rest.features));
-  }, [styleVersion, events, day, zoom, selectedId]);
+    for (const m of [map.current!, thenMap]) {
+      if (!m) continue;
+      (m.getSource('events') as GeoJSONSource).setData(rest);
+      (m.getSource('events-clustered') as GeoJSONSource).setData(clusterable);
+      (m.getSource('events-arrows') as GeoJSONSource).setData(toArrows(rest.features));
+    }
+  }, [styleVersion, thenMap, events, day, zoom, selectedId]);
 
   // Fly to a newly selected event.
   useEffect(() => {
@@ -278,5 +313,16 @@ export default function MapView({ initialView, home, onViewChange, theme, basema
     map.current.easeTo({ center: first, zoom: Math.max(map.current.getZoom(), e.zoom.min), offset, duration: reducedMotion() ? 0 : 600 });
   }, [selectedId, events]);
 
-  return <div ref={container} className="map" data-testid="map" data-map-theme={mapTheme ?? undefined} data-basemap={basemap} role="region" aria-label="Map of events. Events cannot be selected from the map by keyboard: use the search box or filters above." />;
+  const thenLabel = thenId ? basemapOption(thenId) : null;
+  return (
+    <>
+      <div ref={container} className="map" data-testid="map" data-map-theme={mapTheme ?? undefined} data-basemap={basemap} data-then={thenId} role="region" aria-label="Map of events. Events cannot be selected from the map by keyboard: use the search box or filters above." />
+      {swipeOn && (
+        <>
+          <div ref={thenContainer} className="map map-then" data-testid="map-then" aria-hidden="true" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }} />
+          <SwipeDivider pos={pos} onChange={movePos} thenLabel={thenLabel!.label.replace('Aerial ', 'Aerial imagery ')} nowLabel={basemapOption(basemap).label} thenAttribution={thenLabel!.imagery!.attribution} />
+        </>
+      )}
+    </>
+  );
 }

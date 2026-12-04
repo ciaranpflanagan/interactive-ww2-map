@@ -1,5 +1,6 @@
 import { test, expect, type Page } from './helpers/base';
 import AxeBuilder from '@axe-core/playwright';
+import { routeEvents } from './helpers/data-route';
 
 const ready = (page: Page) => page.waitForFunction(() => (window as unknown as { __mapReady?: boolean }).__mapReady === true, null, { timeout: 20_000 });
 const themeBtn = (page: Page, name: 'Light' | 'Dark') => page.getByRole('group', { name: 'Colour theme' }).getByRole('button', { name, exact: true });
@@ -69,9 +70,15 @@ test('keyboard: search selects an event, panel closes back to search, dialogs tr
 
 test('reduced motion: selecting an event jumps the timeline and map without animating', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
+  // A fixture event, so the test never depends on the real data (its size changes the load time, and so whether the event is already loaded).
+  await routeEvents(page, async (route) => {
+    const real = (await (await route.fetch()).json()) as Record<string, any>[]; // eslint-disable-line @typescript-eslint/no-explicit-any
+    const tpl = real.find((e) => e.geometry.type === 'Point' && e.theatre === 'western-europe')!;
+    await route.fulfill({ json: [{ ...tpl, id: 'fx-reduced-motion', name: 'Fixture event', parent: undefined, images: undefined, facts: undefined, participants: undefined, modern: undefined, time: { ...tpl.time, start: '1944-06-06', end: '1944-06-06' }, zoom: { min: 4 } }] });
+  });
   await page.goto('/?date=1944-06-01');
   await ready(page);
-  await page.evaluate(() => (window as unknown as { __selectEvent: (id: string) => void }).__selectEvent('omaha-beach'));
+  await page.evaluate(() => (window as unknown as { __selectEvent: (id: string) => void }).__selectEvent('fx-reduced-motion'));
   await expect(page.getByTestId('current-date')).toHaveText('6 June 1944', { timeout: 300 });
   const animated = await page.evaluate(() => document.getAnimations().filter((a) => a.playState === 'running').length);
   expect(animated).toBe(0);
