@@ -1,8 +1,9 @@
 {
   "id": "battle-of-remagen",
-  "name": "Battle of Remagen",
+  "name": "Battle of Remagen (Ludendorff Bridge)",
   "kind": "battle",
   "theatre": "western-europe",
+  "parent": "rhine-crossings-1945",
   "wikidata": "Q2694984",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Remagen",
   "zoom": {
@@ -10,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (MacDonald, 'The Last Offensive'; Stacey, 'The Victory Campaign') was read: history.army.mil was not tried and the hyperwar copy on ibiblio.org and web.archive.org are blocked by this environment's network policy (HTTP 403 from the proxy), so every historical cite is tertiary. Upgrade to MacDonald and Stacey when readable. Dates: the article gives 7-25 March 1945 for the battle; the bridge itself was captured on 7 March and collapsed on 17 March. Geometry: the Wikipedia/Wikidata coordinate is a single point at Remagen (the Ludendorff Bridge, Wikidata Q677754, has an almost identical point); no shape drawn. The article infobox gives 'At least 990 casualties' for the US; it also notes MacDonald p. 230 as '28 killed/93 injured', which is not independently read here, so the range is left open. German casualties are unknown in the article. Not done: Kripp-Linz and other bridges, Remagen bridgehead expansion, museum and memorials (Friedensmuseum, out of scope)."
   },
   "time": {
     "start": "1945-03-07",
@@ -18,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2694984 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Remagen (revision 1389396813) § lead",
+        "quote": "It lasted from 7 to 25 March 1945"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Remagen (revision 1389396813) § infobox (Date)",
+        "quote": "7–25 March 1945"
       }
     ]
   },
@@ -34,16 +41,150 @@
       {
         "source": "wikidata",
         "locator": "Q2694984 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Remagen (revision 1389396813) § infobox (Location)",
+        "quote": "Remagen, Rhine Province, Germany"
       }
     ]
   },
   "summary": {
-    "text": "1945 battle during WWII.",
+    "text": "An 18-day battle in March 1945 in which US troops of the 9th Armored Division reached Remagen and found the Ludendorff Bridge over the Rhine still standing on 7 March. The Germans had placed demolition charges on it but only part of the explosives went off. The Americans captured the bridge and quickly expanded a bridgehead on the east bank, about two weeks before the planned British-led crossing (Operation Plunder). Germans attacked the bridge for ten days by ground, artillery, air and other means; it collapsed on 17 March, by which time US engineers had built other crossings nearby.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2694984 description"
+        "source": "wikipedia",
+        "locator": "Battle of Remagen (revision 1389396813) § lead",
+        "quote": "unexpectedly captured the Ludendorff Bridge over the Rhine intact"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Remagen (revision 1389396813) § lead",
+        "quote": "only a portion of the explosives detonated"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Remagen (revision 1389396813) § lead",
+        "quote": "two weeks before Field Marshal Bernard Montgomery's meticulously planned Operation Plunder"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Remagen (revision 1389396813) § lead",
+        "quote": "after the bridge's capture on 7 March 1945 and until its failure on 17 March"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Remagen (revision 1389396813) § lead",
+        "quote": "It finally collapsed at 3:00 pm on 17 March"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "US casualties",
+      "value": "At least 990 (infobox); the article's note cites a separate MacDonald figure of 28 killed and 93 injured; not reconciled here",
+      "low": 990,
+      "high": 990,
+      "side": "American",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Remagen (revision 1389396813) § infobox (Casualties)",
+          "quote": "At least 990 casualties"
+        }
+      ]
+    },
+    {
+      "label": "Bridge collapse, 17 March",
+      "value": "33 American engineers killed and 63 wounded",
+      "low": 33,
+      "high": 63,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Remagen (revision 1389396813) § lead",
+          "quote": "killing 33 American engineers and wounding 63"
+        }
+      ]
+    },
+    {
+      "label": "German aircraft counted attacking the bridge",
+      "value": "367 aircraft over ten days",
+      "low": 367,
+      "high": 367,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Remagen (revision 1389396813) § lead",
+          "quote": "The Americans counted 367 different German Luftwaffe aircraft attacking the bridge"
+        }
+      ]
+    },
+    {
+      "label": "V-2 rockets fired at the bridge",
+      "value": "11 launched; killed six Americans and a number of German civilians",
+      "low": 11,
+      "high": 11,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Remagen (revision 1389396813) § lead",
+          "quote": "The 11 missiles launched killed six Americans"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US First Army (Courtney Hodges); 9th Armored Division (Combat Command B, Task Force Engeman)",
+      "side": "allied",
+      "role": "Captured the bridge",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Remagen (revision 1389396813) § infobox (Commander)",
+          "quote": "Courtney Hodges"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Remagen (revision 1389396813) § Capture of the bridge",
+          "quote": "The task force, part of Combat Command B"
+        }
+      ]
+    },
+    {
+      "name": "German 7th and 15th Armies (Brandenberger, von Zangen)",
+      "side": "axis",
+      "role": "Defenders and counter-attackers (infobox)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Remagen (revision 1389396813) § infobox (Commander)",
+          "quote": "Erich Brandenberger"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/CROSS_THE_RHINE_WITH_DRY_FEET_COURTESY_OF_9TH_ARM%27D_DIV-LUDENDORFF_BRIDGE.jpg",
+      "alt": "A large hand-lettered sign beside a road reading 'Cross the Rhine with dry feet, courtesy of 9th Armd Div'.",
+      "caption": "Sign posted at the Ludendorff Bridge, Remagen, photographed on 11 March 1945: 'Cross the Rhine with dry feet, courtesy of 9th Armd Div'.",
+      "credit": "US Army",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:CROSS_THE_RHINE_WITH_DRY_FEET_COURTESY_OF_9TH_ARM%27D_DIV-LUDENDORFF_BRIDGE.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:CROSS THE RHINE WITH DRY FEET COURTESY OF 9TH ARM'D DIV-LUDENDORFF BRIDGE.jpg, file description and date (revision 1301559821)",
+          "quote": "CROSS THE RHINE WITH DRY FEET COURTESY OF 9TH ARM'D DIV-LUDENDORFF BRIDGE POSTED SIGN"
+        }
+      ]
+    }
+  ]
 }
