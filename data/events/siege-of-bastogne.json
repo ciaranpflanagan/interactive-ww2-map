@@ -1,26 +1,32 @@
 {
   "id": "siege-of-bastogne",
   "name": "Siege of Bastogne",
-  "kind": "other",
+  "kind": "battle",
   "theatre": "western-europe",
   "parent": "battle-of-the-bulge",
   "wikidata": "Q708181",
   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Bastogne",
   "zoom": {
-    "min": 8
+    "min": 7
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. Re-sourced from the Wikidata import. Dates: the article's infobox gives 20-26 December 1944 (Wikidata had 20-27 December); the 26 December end is the day the relief corridor opened, per the article. The relief by 4th Armored Division is covered in this record rather than as a separate event. Geometry: kept the Wikidata point; the article's own coordinate is 50.0, 5.7214 (essentially the same). The perimeter is not drawn: no fetched source locates it. The article's strength and casualty figures are the infobox figures citing secondary books (Hatfield, Bando, Avery & Lloyd), not read; German losses are unknown in the article."
   },
   "time": {
     "start": "1944-12-20",
-    "end": "1944-12-27",
+    "end": "1944-12-26",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q708181 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Siege of Bastogne (revision 1385528017) § infobox (Date)",
+        "quote": "20–26 December 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Siege of Bastogne (revision 1385528017) § lead",
+        "quote": "The siege was lifted on 26 December"
       }
     ]
   },
@@ -35,16 +41,137 @@
       {
         "source": "wikidata",
         "locator": "Q708181 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Siege of Bastogne (revision 1385528017) § infobox (Location)",
+        "quote": "Bastogne, Wallonia, Belgium"
       }
     ]
   },
   "summary": {
-    "text": "Engagement in December 1944 between American and German forces.",
+    "text": "The encirclement of the Belgian road junction of Bastogne during the Battle of the Bulge. All seven main roads of the Ardennes highlands converged on the town, so control of it mattered to the German advance. Regiments of the 28th Infantry Division delayed the Germans long enough for the 101st Airborne Division and other US units to reach the town before it was surrounded on 20 December. Poor weather prevented air resupply until 23 December. The siege was lifted on 26 December when a spearhead of the 4th Armored Division of Patton's Third Army opened a corridor to the town.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q708181 description"
+        "source": "wikipedia",
+        "locator": "Siege of Bastogne (revision 1385528017) § lead",
+        "quote": "all seven main roads in the densely wooded Ardennes highlands converged on Bastogne"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Siege of Bastogne (revision 1385528017) § lead",
+        "quote": "allowing American units, including the 101st Airborne Division, to reach Bastogne before the German forces surrounded the town and isolated it on 20 December"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Siege of Bastogne (revision 1385528017) § lead",
+        "quote": "Until 23 December, the weather prevented Allied aircraft from attempting to resupply Bastogne"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Siege of Bastogne (revision 1385528017) § lead",
+        "quote": "The siege was lifted on 26 December, when a spearhead of the 4th Armored Division"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "US forces in Bastogne (initial)",
+      "value": "22,800+ men (the 101st Airborne Division: 11,000 enlisted plus 800 officers; remaining units 11,000+)",
+      "low": 22800,
+      "high": 22800,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Bastogne (revision 1385528017) § infobox (Strength)",
+          "quote": "Total: 22,800+ men (initially)"
+        }
+      ]
+    },
+    {
+      "label": "German strength",
+      "value": "54,000 men",
+      "low": 54000,
+      "high": 54000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Bastogne (revision 1385528017) § infobox (Strength)",
+          "quote": "54,000 men"
+        }
+      ]
+    },
+    {
+      "label": "American casualties",
+      "value": "3,000+ total (2,000 of them in the 101st Airborne Division); German casualties unknown in the article",
+      "low": 3000,
+      "high": 3000,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Bastogne (revision 1385528017) § infobox (Casualties)",
+          "quote": "3,000+ total casualties (2,000 in the 101st)"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "101st Airborne Division (Brig. Gen. Anthony McAuliffe), with Combat Command B of the 10th Armored Division and the 969th Artillery Battalion",
+      "side": "allied",
+      "role": "Defenders of Bastogne",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Attack in the south › Siege of Bastogne",
+          "quote": "defended by the 101st Airborne Division, the all African American 969th Artillery Battalion, and Combat Command B of the 10th Armored Division"
+        }
+      ]
+    },
+    {
+      "name": "4th Armored Division, Third Army (Gen. George S. Patton)",
+      "side": "allied",
+      "role": "Relief: opened a corridor on 26 December",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Bastogne (revision 1385528017) § lead",
+          "quote": "a spearhead of the 4th Armored Division and other elements of General George Patton's Third Army opened a corridor to Bastogne"
+        }
+      ]
+    },
+    {
+      "name": "XLVII Panzer Corps (Heinrich von Lüttwitz): 26th Volksgrenadier, 2nd Panzer and Panzer Lehr Divisions",
+      "side": "axis",
+      "role": "Attackers of Bastogne",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Attack in the south › Siege of Bastogne",
+          "quote": "2nd Panzer Division and Panzer-Lehr-Division of XLVII Panzer Corps, as well as the Corps' infantry (26th Volksgrenadier Division)"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bastogne_resupply1944_sm.jpg",
+      "alt": "Transport aircraft fly low over a snowy field while soldiers on the ground watch parachuted supplies come down.",
+      "caption": "Troops of the 101st Airborne Division at Bastogne watch C-47s drop supplies, 26 December 1944.",
+      "credit": "U.S. Army Signal Corps photographer",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Bastogne_resupply1944_sm.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Bastogne resupply1944 sm.jpg, file description and date (1944-12-26) (revision 961263700)",
+          "quote": "as troops of the 101st Airborne Division watch C-47s drop supplies to them"
+        }
+      ]
+    }
+  ]
 }

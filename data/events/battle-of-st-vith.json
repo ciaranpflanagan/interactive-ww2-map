@@ -11,15 +11,22 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. Re-sourced from the Wikidata import, which gave only a start date of 21 December; the article's infobox gives 16-21 December 1944 and the town was given up on the evening of 21 December, with the withdrawal west of the Salm ordered by 23 December. The article's account of the Schnee Eifel surrender (about 7,000 men) is cited, and the article calls it the most extensive defeat suffered by American forces in the European Theatre. The Wikipedia strength and casualty figures cite Mitcham, Dupuy et al., Hasbrouck and MacDonald, none read. Geometry: kept the Wikidata point for the town; no shapes drawn."
   },
   "time": {
-    "start": "1944-12-21",
+    "start": "1944-12-16",
+    "end": "1944-12-21",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714298 P585"
+        "source": "wikipedia",
+        "locator": "Battle of St. Vith (revision 1381744963) § infobox (Date)",
+        "quote": "16–21 December 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of St. Vith (revision 1381744963) § The fall of St. Vith, 21 December 1944",
+        "quote": "The final attack on St. Vith was belatedly launched on 21 December"
       }
     ]
   },
@@ -34,16 +41,122 @@
       {
         "source": "wikidata",
         "locator": "Q714298 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of St. Vith (revision 1381744963) § infobox (Location)",
+        "quote": "St. Vith, Belgium"
       }
     ]
   },
   "summary": {
-    "text": "1944 battle.",
+    "text": "A series of actions at the road junction of St. Vith, near the boundary between the German 5th and 6th Panzer Armies and the western end of the Losheim Gap. US forces led by the 7th Armored Division, with the surviving 424th Infantry of the 106th Division, elements of the 9th Armored Division and the 112th Infantry of the 28th Division, delayed the German advance. The German plan had called for St. Vith to fall on 17 December. On 19 December most of two regiments of the 106th Division, about 7,000 men, surrendered in the Schnee Eifel pocket. St. Vith was given up on 21 December and the defenders withdrew west of the Salm River by 23-24 December.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714298 description"
+        "source": "wikipedia",
+        "locator": "Battle of St. Vith (revision 1381744963) § lead",
+        "quote": "The town of St. Vith, a vital road junction, was close to the boundary between the 5th Panzer Army and Sepp Dietrich’s 6th Panzer Army"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of St. Vith (revision 1381744963) § lead",
+        "quote": "These defenders were led by the U.S. 7th Armored Division and included the 424th Infantry"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of St. Vith (revision 1381744963) § lead",
+        "quote": "the German plan called for the capture of St. Vith by 18:00 on 17 December"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of St. Vith (revision 1381744963) § The surrender of the Schnee Eifel pocket, 19–21 December 1944",
+        "quote": "approximately 7,000 men, became prisoners"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of St. Vith (revision 1381744963) § lead",
+        "quote": "gave up St. Vith on 21 December 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of St. Vith (revision 1381744963) § lead",
+        "quote": "U.S. troops were ordered to retreat west of the Salm River"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "US forces surrendered in the Schnee Eifel pocket",
+      "value": "Approximately 7,000 men of the 422nd and 423rd Regiments and supporting units (19 December); a further group of about 500 surrendered later",
+      "low": 7000,
+      "high": 7000,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of St. Vith (revision 1381744963) § The surrender of the Schnee Eifel pocket, 19–21 December 1944",
+          "quote": "approximately 7,000 men, became prisoners"
+        }
+      ]
+    },
+    {
+      "label": "US strength",
+      "value": "22,000 men",
+      "low": 22000,
+      "high": 22000,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of St. Vith (revision 1381744963) § infobox (Strength)",
+          "quote": "22,000 men"
+        }
+      ]
+    },
+    {
+      "label": "US casualties",
+      "value": "12,500 killed, wounded, captured or missing (infobox, citing MacDonald); German casualties unknown in the article",
+      "low": 12500,
+      "high": 12500,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of St. Vith (revision 1381744963) § infobox (Casualties)",
+          "quote": "12,500 KIA, WIA, POW, or MIA"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 7th Armored Division (Brig. Gen. Robert W. Hasbrouck; Brig. Gen. Bruce C. Clarke, CCB) and 106th Infantry Division (Maj. Gen. Alan W. Jones)",
+      "side": "allied",
+      "role": "Defence of St. Vith",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of St. Vith (revision 1381744963) § lead",
+          "quote": "led by the U.S. 7th Armored Division"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of St. Vith (revision 1381744963) § lead",
+          "quote": "operated under the command of Generals Robert W. Hasbrouck (7th Armored) and Alan W. Jones (106th Infantry)"
+        }
+      ]
+    },
+    {
+      "name": "German LXVI Corps, 5th Panzer Army (Hasso von Manteuffel), with the Führer Begleit Brigade and 1st SS Panzer Division",
+      "side": "axis",
+      "role": "Attack on St. Vith",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of St. Vith (revision 1381744963) § infobox (Units)",
+          "quote": "18th Volksgrenadier Division"
+        }
+      ]
+    }
+  ]
 }
