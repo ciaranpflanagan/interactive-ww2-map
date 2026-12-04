@@ -10,14 +10,19 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative). Map is a modern redrawing by a Commons user; used as illustration only, not as a source for geometry. Horrocks's corps (XIII) is not in the Wikipedia text read; the 'XIII Corps' label is therefore removed. Checked by check-sources for PR #168 against the pinned Wikipedia revision and Commons extmetadata (2026-12-04); official histories still not consulted."
   },
   "time": {
     "start": "1942-08-30",
     "end": "1942-09-05",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Alam el Halfa (revision 1384387220) § Infobox",
+        "quote": "30 August – 5 September 1942"
+      },
       {
         "source": "wikidata",
         "locator": "Q541997 P580 / P582"
@@ -39,12 +44,67 @@
     ]
   },
   "summary": {
-    "text": "1942 battle of the Western Desert Campaign of the Second World War.",
+    "text": "Rommel's Panzerarmee Afrika tried to envelop the Eighth Army, now under Bernard Montgomery, in the last large Axis offensive of the Western Desert campaign. Montgomery, warned by signals intelligence, concentrated armour and artillery around Alam el Halfa Ridge, and the Axis attack stalled and was withdrawn. A New Zealand counter-attack (Operation Beresford) was a costly failure.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q541997 description"
+        "source": "wikipedia",
+        "locator": "Battle of Alam el Halfa (revision 1384387220) § Lead",
+        "quote": "30 August and 5 September 1942"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Result",
+      "value": "British victory",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Alam el Halfa (revision 1384387220) § Infobox",
+          "quote": "British victory"
+        }
+      ]
+    },
+    {
+      "label": "Commander (Allied)",
+      "value": "Bernard Montgomery (Eighth Army); Brian Horrocks",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Alam el Halfa (revision 1384387220) § Infobox",
+          "quote": "Bernard Montgomery"
+        }
+      ],
+      "side": "allied"
+    },
+    {
+      "label": "Commander (Axis)",
+      "value": "Erwin Rommel (Panzerarmee Afrika)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Alam el Halfa (revision 1384387220) § Infobox",
+          "quote": "Erwin Rommel"
+        }
+      ],
+      "side": "axis"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Karte_-_Schlacht_bei_Alam_Halfa_%281942%29.png",
+      "alt": "German-language map of the operations at Alam el Halfa in 1942",
+      "caption": "Map (in German) of the operations in the Battle of Alam el Halfa, 1942.",
+      "credit": "Memnon335bc",
+      "license": "CC BY-SA 3.0",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Karte_-_Schlacht_bei_Alam_Halfa_(1942).png",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Karte_-_Schlacht_bei_Alam_Halfa_(1942).png, file description (revision 647654112)"
+        }
+      ]
+    }
+  ]
 }
