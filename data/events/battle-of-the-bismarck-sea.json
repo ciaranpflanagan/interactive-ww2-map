@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-the-bismarck-sea",
+  "name": "Battle of the Bismarck Sea",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q1753578",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Bismarck_Sea",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-03-02",
+    "end": "1943-03-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1753578 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      148.25,
+      -7.25
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1753578 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 Allied attack on a Japanese convoy.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1753578 description"
+      }
+    ]
+  }
+}

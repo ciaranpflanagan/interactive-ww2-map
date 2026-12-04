@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-ambon",
+  "name": "Battle of Ambon",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q2392991",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ambon",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-01-30",
+    "end": "1942-02-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2392991 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      128.091944444,
+      -3.708888888
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2392991 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II battle between Allied and Japanese forces which occurred on the island in 1942.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2392991 description"
+      }
+    ]
+  }
+}

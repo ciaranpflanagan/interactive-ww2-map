@@ -1,0 +1,48 @@
+{
+  "id": "surrender-of-japan",
+  "name": "surrender of Japan",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q6540361",
+  "wikipedia": "https://en.wikipedia.org/wiki/Surrender_of_Japan",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-09-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6540361 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      139.76,
+      35.354722222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6540361 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "End of World War II, 2 September 1945.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6540361 description"
+      }
+    ]
+  }
+}

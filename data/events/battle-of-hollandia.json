@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-hollandia",
+  "name": "Battle of Hollandia",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q16844223",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hollandia",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-04-22",
+    "end": "1944-06-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16844223 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      140.717,
+      -2.533
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16844223 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle between American and Japanese forces during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16844223 description"
+      }
+    ]
+  }
+}

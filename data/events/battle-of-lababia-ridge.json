@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-lababia-ridge",
+  "name": "Battle of Lababia Ridge",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q22115501",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lababia_Ridge",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-06-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q22115501 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      147.01666667,
+      -7.21666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q22115501 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q22115501 description"
+      }
+    ]
+  }
+}

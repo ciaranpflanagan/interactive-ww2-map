@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-madang",
+  "name": "Battle of Madang",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q22947516",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Madang",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-04-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q22947516 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      145.8,
+      -5.216666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q22947516 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle of New Guinea campaign of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q22947516 description"
+      }
+    ]
+  }
+}

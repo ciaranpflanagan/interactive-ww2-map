@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-south-henan",
+  "name": "Battle of South Henan",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q709364",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_South_Henan",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-01-30",
+    "end": "1941-03-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709364 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      113.5,
+      33.8333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709364 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709364 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-prachuap-khiri-khan",
+  "name": "Battle of Prachuap Khiri Khan",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "south-east-asian-theater-of-world-war-ii",
+  "wikidata": "Q1280169",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Prachuap_Khiri_Khan",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-08",
+    "end": "1941-12-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1280169 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      99.811695,
+      11.786574
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1280169 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle in Thailand during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1280169 description"
+      }
+    ]
+  }
+}

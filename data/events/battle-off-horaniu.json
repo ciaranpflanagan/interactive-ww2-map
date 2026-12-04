@@ -1,0 +1,49 @@
+{
+  "id": "battle-off-horaniu",
+  "name": "Battle off Horaniu",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q515168",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_off_Horaniu",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-08-17",
+    "end": "1943-08-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q515168 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      156.716666666,
+      -7.7
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q515168 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 minor naval battle of the Pacific campaign of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q515168 description"
+      }
+    ]
+  }
+}

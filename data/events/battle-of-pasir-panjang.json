@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-pasir-panjang",
+  "name": "Battle of Pasir Panjang",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "battle-of-singapore",
+  "wikidata": "Q4208426",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pasir_Panjang",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-02-13",
+    "end": "1942-02-14",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4208426 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      103.767,
+      1.28333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4208426 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 final battle in Singapore during World War 2 against the Japanese.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4208426 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-prome",
+  "name": "Battle of Prome",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "burma-campaign",
+  "wikidata": "Q16822683",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Prome_(1942)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-03-30",
+    "end": "1942-04-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16822683 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      95.2167,
+      18.8167
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16822683 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16822683 description"
+      }
+    ]
+  }
+}

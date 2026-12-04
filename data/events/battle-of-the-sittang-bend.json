@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-the-sittang-bend",
+  "name": "Battle of the Sittang Bend",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "burma-campaign",
+  "wikidata": "Q16207303",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Sittang_Bend",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-07-02",
+    "end": "1945-08-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16207303 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      96.565385103,
+      18.225705366
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16207303 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Part of Burma Campaign during World War 2.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q16207303 description"
+      }
+    ]
+  }
+}

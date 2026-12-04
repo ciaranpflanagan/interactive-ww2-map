@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-shangshak",
+  "name": "Battle of Shangshak",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "battle-of-imphal",
+  "wikidata": "Q4872294",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Shangshak",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-03-20",
+    "end": "1944-03-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872294 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      93.94,
+      24.81
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872294 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle of the 1944 Burma campaign during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872294 description"
+      }
+    ]
+  }
+}

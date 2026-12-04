@@ -1,0 +1,94 @@
+{
+  "id": "liberation-of-buchenwald",
+  "name": "Liberation of Buchenwald camp",
+  "kind": "action",
+  "theatre": "western-europe",
+  "wikipedia": "https://en.wikipedia.org/wiki/Buchenwald_concentration_camp",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. Dates: arrival 11 April 1945 at 3:15 p.m. as given in the article; the article does not say whether that was the moment of liberation. Location: page coordinate (Wikidata Q152802 P625), the camp site on the Ettersberg near Weimar; accuracy approximate. The 56,545 deaths figure covers the camp's whole history; the article's infobox gives the same figure. Left out: the 83rd Infantry Division's 'over 21,000' at Langenstein (a subcamp), Eisenhower's visit, the later Soviet special camp."
+  },
+  "time": {
+    "start": "1945-04-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Buchenwald concentration camp (revision 1388187089) § Liberation",
+        "quote": "arrived at Buchenwald on 11 April 1945 at 3:15 p.m."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.24805556,
+      51.02222222
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Buchenwald concentration camp (revision 1388187089) § page coordinates (MediaWiki API prop=coordinates; Wikidata Q152802 P625)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "A detachment of the US 9th Armored Infantry Battalion, 6th Armored Division (Third Army), under Captain Frederic Keffer, reached Buchenwald near Weimar at 3:15 p.m. on 11 April 1945. The Germans had partially evacuated the camp between 6 and 11 April, forcing thousands of prisoners to leave on foot. Elements of the 80th Infantry Division took control on the morning of 12 April.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Buchenwald concentration camp (revision 1388187089) § Liberation",
+        "quote": "arrived at Buchenwald on 11 April 1945 at 3:15 p.m."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Buchenwald concentration camp (revision 1388187089) § Liberation",
+        "quote": "under the command of Captain Frederic Keffer"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Buchenwald concentration camp (revision 1388187089) § Liberation",
+        "quote": "Buchenwald was partially evacuated by the Germans from the 6th to 11th of April 1945"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Buchenwald concentration camp (revision 1388187089) § Liberation",
+        "quote": "the morning of Thursday 12 April 1945"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Prisoners who passed through Buchenwald and its subcamps, and deaths (whole history of the camp, not only the liberation)",
+      "value": "280,000 prisoners; 56,545 deaths",
+      "low": 56545,
+      "high": 56545,
+      "side": "Prisoners",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Buchenwald concentration camp (revision 1388187089) § lead",
+          "quote": "56,545 deaths at Buchenwald out of the 280,000 prisoners who passed through the camp and its 139 subcamps"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 9th Armored Infantry Battalion, 6th Armored Division (Third Army)",
+      "side": "allied",
+      "role": "First troops to arrive at the camp",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Buchenwald concentration camp (revision 1388187089) § Liberation",
+          "quote": "U.S. 9th Armored Infantry Battalion, from the 6th Armored Division"
+        }
+      ]
+    }
+  ]
+}

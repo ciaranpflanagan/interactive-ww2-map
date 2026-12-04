@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-tassafaronga",
+  "name": "Battle of Tassafaronga",
+  "kind": "naval",
+  "theatre": "pacific",
+  "parent": "guadalcanal-campaign",
+  "wikidata": "Q1475679",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tassafaronga",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-11-30",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1475679 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      159.83333333,
+      -9.2
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1475679 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 naval battle between US Navy and Imperial Japanese Navy warships during the Guadalcanal campaign.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1475679 description"
+      }
+    ]
+  }
+}

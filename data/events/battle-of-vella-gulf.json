@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-vella-gulf",
+  "name": "Battle of Vella Gulf",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q702142",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vella_Gulf",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-08-06",
+    "end": "1943-08-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q702142 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      156.82,
+      -7.9
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q702142 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q702142 description"
+      }
+    ]
+  }
+}

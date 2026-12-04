@@ -1,0 +1,47 @@
+{
+  "id": "oyamaguchi-train-air-raid-incident",
+  "name": "Oyamaguchi train air raid incident",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q11434597",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-07-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11434597 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      133.4614,
+      35.488
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11434597 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 airstrike.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11434597 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "landing-on-emirau",
+  "name": "Landing on Emirau",
+  "kind": "other",
+  "theatre": "pacific",
+  "parent": "operation-cartwheel",
+  "wikidata": "Q6484643",
+  "wikipedia": "https://en.wikipedia.org/wiki/Landing_on_Emirau",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-03-20",
+    "end": "1944-03-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6484643 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      150,
+      -1.685
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6484643 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 landing operation.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6484643 description"
+      }
+    ]
+  }
+}

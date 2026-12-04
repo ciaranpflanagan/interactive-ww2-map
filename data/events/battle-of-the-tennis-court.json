@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-the-tennis-court",
+  "name": "Battle of the Tennis Court",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "battle-of-kohima",
+  "wikidata": "Q4873023",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Tennis_Court",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-04-08",
+    "end": "1944-05-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4873023 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      94.103,
+      25.6677
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4873023 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Part of the Battle of Kohima in North East India in 1944.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4873023 description"
+      }
+    ]
+  }
+}

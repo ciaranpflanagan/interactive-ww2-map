@@ -1,0 +1,48 @@
+{
+  "id": "raid-on-los-banos",
+  "name": "Raid on Los Baños",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q7283721",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raid_on_Los_Ba%C3%B1os",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-02-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7283721 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      121.24239,
+      14.16161
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7283721 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 American-Filipino raid on a Japanese internment camp.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7283721 description"
+      }
+    ]
+  }
+}

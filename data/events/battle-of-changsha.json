@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-changsha",
+  "name": "Battle of Changsha",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q471955",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Changsha_(1944)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-05-27",
+    "end": "1944-08-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q471955 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      112.967,
+      28.2
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q471955 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Japanese invasion of Hunan, China during the Second Sino-Japanese War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q471955 description"
+      }
+    ]
+  }
+}

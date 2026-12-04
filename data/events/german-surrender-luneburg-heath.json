@@ -1,0 +1,106 @@
+{
+  "id": "german-surrender-luneburg-heath",
+  "name": "German surrender at Lüneburg Heath",
+  "kind": "action",
+  "theatre": "western-europe",
+  "zoom": {
+    "min": 8
+  },
+  "wikipedia": "https://en.wikipedia.org/wiki/German_surrender_at_L%C3%BCneburg_Heath",
+  "review": {
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. Place: the article's short description names Belgium, Denmark and north-west Germany, whereas its body and the instrument title give the Netherlands; the record follows the body. The signing was on the Timeloberg hill, Wendisch Evern; the point is the Wendisch Evern municipality coordinate (53°13′N 10°28′E, revision 1382060302), a few kilometres from the hill, accuracy approximate; the check-sources pass replaced the Lüneburg Heath centre point, which lay about 35 km to the south-west. Effective time (5 May) comes from the German Instrument of Surrender article, not from the Lüneburg article. Not done: the surrender of Army Group G to the Americans at Haar on 5 May, the Reims-to-Berlin sequence's wider context, and OSM memorials."
+  },
+  "time": {
+    "start": "1945-05-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "German surrender at Lüneburg Heath (revision 1376063832) § lead",
+        "quote": "On 4 May 1945, at 18:30 British Double Summer Time, at Lüneburg Heath"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.46666667,
+      53.21666667
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Wendisch Evern (revision 1382060302) § infobox (coordinates 53°13′N 10°28′E)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Wendisch Evern (revision 1382060302) § Recent history (Second World War)",
+        "quote": "On 4 May 1945 on the Timeloberg hill at the edge of Deutsch Evern"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German surrender at Lüneburg Heath (revision 1376063832) § lead",
+        "quote": "signed in a carpeted tent at Montgomery's headquarters on the Timeloberg hill at Wendisch Evern"
+      }
+    ]
+  },
+  "summary": {
+    "text": "At 18:30 on 4 May 1945, at Field Marshal Montgomery's tactical headquarters on the Timeloberg hill near Wendisch Evern, south of Hamburg, a German delegation led by Admiral von Friedeburg signed the unconditional surrender of German forces in the Netherlands, north-west Germany including all islands, and Denmark, together with all naval ships in those areas. It was to take effect on 5 May. The delegation had been sent by Grand Admiral Dönitz and first arrived on 3 May.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "German surrender at Lüneburg Heath (revision 1376063832) § lead",
+        "quote": "On 4 May 1945, at 18:30 British Double Summer Time, at Lüneburg Heath"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German surrender at Lüneburg Heath (revision 1376063832) § lead",
+        "quote": "accepted the unconditional surrender of the German forces in the Netherlands, northwest Germany including all islands, in Denmark and all naval ships in those areas"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German surrender at Lüneburg Heath (revision 1376063832) § lead",
+        "quote": "signed in a carpeted tent at Montgomery's headquarters on the Timeloberg hill at Wendisch Evern"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German Instrument of Surrender (revision 1387278472) § German forces in the north-west",
+        "quote": "to come into effect on 5 May"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German surrender at Lüneburg Heath (revision 1376063832) § The surrender negotiations and signing ceremony",
+        "quote": "A German delegation arrived at his tactical headquarters on the Timeloberg hill by car on 3 May"
+      }
+    ]
+  },
+  "facts": [],
+  "participants": [
+    {
+      "name": "British 21st Army Group (Field Marshal Bernard Montgomery)",
+      "side": "allied",
+      "role": "Accepted the surrender",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "German surrender at Lüneburg Heath (revision 1376063832) § lead",
+          "quote": "British Field Marshal Sir Bernard Montgomery accepted the unconditional surrender"
+        }
+      ]
+    },
+    {
+      "name": "German delegation (Admiral Hans-Georg von Friedeburg, sent by Grand Admiral Dönitz)",
+      "side": "axis",
+      "role": "Signed the instrument",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "German surrender at Lüneburg Heath (revision 1376063832) § The surrender negotiations and signing ceremony",
+          "quote": "headed by the new Commander-in-Chief of the German navy Admiral Hans-Georg von Friedeburg"
+        }
+      ]
+    }
+  ]
+}

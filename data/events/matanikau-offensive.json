@@ -1,0 +1,49 @@
+{
+  "id": "matanikau-offensive",
+  "name": "Matanikau Offensive",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q2395162",
+  "wikipedia": "https://en.wikipedia.org/wiki/Matanikau_Offensive",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-11-01",
+    "end": "1942-11-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2395162 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      159.951,
+      -9.43509
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2395162 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 World War II battle on the Solomon Islands.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2395162 description"
+      }
+    ]
+  }
+}

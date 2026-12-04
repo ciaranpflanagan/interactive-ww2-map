@@ -1,0 +1,48 @@
+{
+  "id": "attack-on-yokosuka",
+  "name": "Attack on Yokosuka",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q4818013",
+  "wikipedia": "https://en.wikipedia.org/wiki/Attack_on_Yokosuka",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-07-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4818013 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      139.671293,
+      35.2932
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4818013 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Part of Pacific War, World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4818013 description"
+      }
+    ]
+  }
+}

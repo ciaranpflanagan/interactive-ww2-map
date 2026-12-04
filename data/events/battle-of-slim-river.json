@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-slim-river",
+  "name": "Battle of Slim River",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "south-east-asian-theater-of-world-war-ii",
+  "wikidata": "Q4872395",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Slim_River",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-01-06",
+    "end": "1942-01-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872395 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      101.3,
+      4.05
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872395 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle of the Malayan Campaign in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872395 description"
+      }
+    ]
+  }
+}

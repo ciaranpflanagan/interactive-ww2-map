@@ -1,0 +1,49 @@
+{
+  "id": "1942-knilm-douglas-dc-3-shootdown",
+  "name": "1942 KNILM Douglas DC-3 shootdown",
+  "kind": "other",
+  "theatre": "pacific",
+  "parent": "south-east-asian-theater-of-world-war-ii",
+  "wikidata": "Q2663474",
+  "wikipedia": "https://en.wikipedia.org/wiki/1942_KNILM_Douglas_DC-3_shootdown",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-03-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2663474 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      122.2555556,
+      -17.11666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2663474 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Airliner shot down during World War II over Western Australia.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2663474 description"
+      }
+    ]
+  }
+}

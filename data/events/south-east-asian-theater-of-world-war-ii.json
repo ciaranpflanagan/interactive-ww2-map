@@ -1,0 +1,48 @@
+{
+  "id": "south-east-asian-theater-of-world-war-ii",
+  "name": "South-East Asian theater of World War II",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q524272",
+  "wikipedia": "https://en.wikipedia.org/wiki/South-East_Asian_theatre_of_World_War_II",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q524272 P580"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      110,
+      10
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q524272 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Campaigns of the Pacific War in Burma, Ceylon, India, Thailand, Indochina, the Philippines, Malaya and Singapore.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q524272 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-cape-esperance",
+  "name": "Battle of Cape Esperance",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q1475243",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cape_Esperance",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-10-11",
+    "end": "1942-10-12",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1475243 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      159.65,
+      -9.1
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1475243 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle in the Pacific theatre of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1475243 description"
+      }
+    ]
+  }
+}

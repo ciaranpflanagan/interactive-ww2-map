@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-the-santa-cruz-islands",
+  "name": "Battle of the Santa Cruz Islands",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q699669",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Santa_Cruz_Islands",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-10-25",
+    "end": "1942-10-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q699669 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      166.71666667,
+      -8.63333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q699669 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q699669 description"
+      }
+    ]
+  }
+}

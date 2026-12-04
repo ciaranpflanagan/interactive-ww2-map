@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-makin",
+  "name": "Battle of Makin",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "gilbert-and-marshall-islands-campaign",
+  "wikidata": "Q2670873",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Makin",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-11-21",
+    "end": "1943-11-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2670873 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      172.789,
+      3.07
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2670873 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Engagement of the Pacific Campaign of World War II from 20 to 23 November 1943.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2670873 description"
+      }
+    ]
+  }
+}

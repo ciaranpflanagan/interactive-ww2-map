@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-wickham-anchorage",
+  "name": "Battle of Wickham Anchorage",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q4872735",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wickham_Anchorage",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-06-30",
+    "end": "1943-07-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872735 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      158.057,
+      -8.742
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872735 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 Pacific War battle in the Solomon Islands.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872735 description"
+      }
+    ]
+  }
+}

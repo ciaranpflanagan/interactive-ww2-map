@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-midway",
+  "name": "Battle of Midway",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q173034",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-06-04",
+    "end": "1942-06-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q173034 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -178,
+      30
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q173034 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 World War II naval battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q173034 description"
+      }
+    ]
+  }
+}

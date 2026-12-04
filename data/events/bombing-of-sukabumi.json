@@ -1,0 +1,48 @@
+{
+  "id": "bombing-of-sukabumi",
+  "name": "Bombing of Sukabumi",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q105649597",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bombing_of_Sukabumi",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-03-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q105649597 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      106.916666666,
+      -6.916666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q105649597 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 aerial bombing of Java during the WW2.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q105649597 description"
+      }
+    ]
+  }
+}

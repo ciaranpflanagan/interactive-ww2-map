@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-gurun",
+  "name": "Battle of Gurun",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "south-east-asian-theater-of-world-war-ii",
+  "wikidata": "Q4871165",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Gurun",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-14",
+    "end": "1941-12-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871165 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      100.48333333,
+      5.81666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871165 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 minor engagement of the Malayan Campaign in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871165 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-leyte",
+  "name": "Battle of Leyte",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q717004",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Leyte",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-17",
+    "end": "1944-12-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q717004 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      125.012222222,
+      11.172222222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q717004 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 amphibious invasion of Leyte in the Philippines by American and Filipino guerrilla forces during WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q717004 description"
+      }
+    ]
+  }
+}

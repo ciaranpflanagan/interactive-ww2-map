@@ -1,0 +1,49 @@
+{
+  "id": "indian-ocean-raid-q3257552",
+  "name": "Indian Ocean raid",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q3257552",
+  "wikipedia": "https://en.wikipedia.org/wiki/Indian_Ocean_raid_(1944)",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-03-01",
+    "end": "1944-03-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3257552 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      87.16666667,
+      -20.53333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3257552 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 raid of Allied shipping by Imperial Japanese Navy.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3257552 description"
+      }
+    ]
+  }
+}

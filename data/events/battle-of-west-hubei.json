@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-west-hubei",
+  "name": "Battle of West Hubei",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q717521",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_West_Hubei",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-05-12",
+    "end": "1943-06-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q717521 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      112.24527778,
+      29.15555556
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q717521 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle of the Second Sino-Japanese War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q717521 description"
+      }
+    ]
+  }
+}

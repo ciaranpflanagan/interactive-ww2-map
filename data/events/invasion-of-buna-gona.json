@@ -1,0 +1,48 @@
+{
+  "id": "invasion-of-buna-gona",
+  "name": "Invasion of Buna-Gona",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q12406889",
+  "wikipedia": "https://en.wikipedia.org/wiki/Invasion_of_Buna%E2%80%93Gona",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-07-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q12406889 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      148.36666667,
+      -8.65
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q12406889 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Military operation by Imperial Japanese forces.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q12406889 description"
+      }
+    ]
+  }
+}

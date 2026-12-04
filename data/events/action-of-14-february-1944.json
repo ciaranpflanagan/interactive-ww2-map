@@ -1,0 +1,48 @@
+{
+  "id": "action-of-14-february-1944",
+  "name": "Action of 14 February 1944",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q4677257",
+  "wikipedia": "https://en.wikipedia.org/wiki/Action_of_14_February_1944",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-02-14",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4677257 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      100.183,
+      4.45
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4677257 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "British-German submarine fight in the Pacific.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4677257 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "battle-for-henderson-field",
+  "name": "Battle for Henderson Field",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q2277035",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_for_Henderson_Field",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-10-23",
+    "end": "1942-10-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2277035 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      160.052,
+      -9.42889
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2277035 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 World War II battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2277035 description"
+      }
+    ]
+  }
+}

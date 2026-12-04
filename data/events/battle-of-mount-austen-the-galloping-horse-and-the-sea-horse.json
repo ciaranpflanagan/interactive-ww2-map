@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-mount-austen-the-galloping-horse-and-the-sea-horse",
+  "name": "Battle of Mount Austen, the Galloping Horse, and the Sea Horse",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q2394315",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mount_Austen,_the_Galloping_Horse,_and_the_Sea_Horse",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-12-15",
+    "end": "1943-01-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2394315 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      159.96694444,
+      -9.43472222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2394315 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2394315 description"
+      }
+    ]
+  }
+}

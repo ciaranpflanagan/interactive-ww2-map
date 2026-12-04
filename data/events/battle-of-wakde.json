@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-wakde",
+  "name": "Battle of Wakde",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q4872707",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wakde",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-05-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872707 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      139.01666667,
+      -1.93333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872707 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle in New Guinea during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872707 description"
+      }
+    ]
+  }
+}

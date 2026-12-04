@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-south-shanxi",
+  "name": "Battle of South Shanxi",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q709346",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_South_Shanxi",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-05-07",
+    "end": "1941-05-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709346 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      112,
+      38
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709346 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle of the Second Sino-Japanese War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709346 description"
+      }
+    ]
+  }
+}

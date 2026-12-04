@@ -1,0 +1,50 @@
+{
+  "id": "philippines-campaign",
+  "name": "Philippines Campaign",
+  "kind": "operation",
+  "theatre": "pacific",
+  "parent": "south-east-asian-theater-of-world-war-ii",
+  "wikidata": "Q696462",
+  "wikipedia": "https://en.wikipedia.org/wiki/Philippines_campaign_(1941%E2%80%931942)",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. check-sources (PR #155): the start, 7 December 1941, is the date east of the International Date Line; in the Philippines the attacks began on 8 December 1941 local time (English Wikipedia), so the start is likely one day early."
+  },
+  "time": {
+    "start": "1941-12-07",
+    "end": "1942-05-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696462 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      121,
+      15
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696462 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Japanese invasion of the Philippines, fought 8 December 1941 – 8 May 1942.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696462 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "operation-boomerang",
+  "name": "Operation Boomerang",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q56032317",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Boomerang",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-08-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q56032317 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      104.755,
+      -2.986
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q56032317 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "United States air raid in Japanese-occupied Dutch East Indies during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q56032317 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "bougainville-counterattack",
+  "name": "Bougainville counterattack",
+  "kind": "operation",
+  "theatre": "pacific",
+  "parent": "bougainville-campaign",
+  "wikidata": "Q4949391",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bougainville_counterattack",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-03-08",
+    "end": "1944-03-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4949391 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      155.08,
+      -6.19
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4949391 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Japanese offensive on Bougainville Island during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4949391 description"
+      }
+    ]
+  }
+}

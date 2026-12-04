@@ -1,0 +1,49 @@
+{
+  "id": "attack-on-sydney-harbour",
+  "name": "Attack on Sydney Harbour",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q2659473",
+  "wikipedia": "https://en.wikipedia.org/wiki/Attack_on_Sydney_Harbour",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-05-31",
+    "end": "1942-06-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2659473 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      151.23333333,
+      -33.85833333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2659473 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 World War II attack by Japan.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2659473 description"
+      }
+    ]
+  }
+}

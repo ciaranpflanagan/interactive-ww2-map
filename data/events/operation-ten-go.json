@@ -1,0 +1,48 @@
+{
+  "id": "operation-ten-go",
+  "name": "Operation Ten-Go",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q379433",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Kikusui_I",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q379433 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      128.06666667,
+      30.36666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q379433 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 Japanese naval operation in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q379433 description"
+      }
+    ]
+  }
+}

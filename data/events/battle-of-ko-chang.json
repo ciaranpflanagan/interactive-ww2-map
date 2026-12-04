@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-ko-chang",
+  "name": "Battle of Ko Chang",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q702579",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ko_Chang",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-01-16",
+    "end": "1941-01-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q702579 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      102.451,
+      12.001
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q702579 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q702579 description"
+      }
+    ]
+  }
+}

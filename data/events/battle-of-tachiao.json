@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-tachiao",
+  "name": "Battle of Tachiao",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "battle-of-yunnan-burma-road",
+  "wikidata": "Q4872484",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tachiao",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-03-18",
+    "end": "1942-03-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872484 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      96.433144,
+      18.939529
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872484 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 Burma Campaign battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872484 description"
+      }
+    ]
+  }
+}

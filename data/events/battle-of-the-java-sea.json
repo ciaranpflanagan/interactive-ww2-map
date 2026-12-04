@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-the-java-sea",
+  "name": "Battle of the Java Sea",
+  "kind": "naval",
+  "theatre": "pacific",
+  "parent": "south-east-asian-theater-of-world-war-ii",
+  "wikidata": "Q263142",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Java_Sea",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-02-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q263142 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      111,
+      -5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q263142 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 naval battle on the Pacific campaign of WWII, in present-day western Indonesia.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q263142 description"
+      }
+    ]
+  }
+}
