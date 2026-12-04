@@ -10,16 +10,20 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. End date: Wikidata has two P582 statements (1943-08-17 and 1944-08-17); the 1943 one is used because the Wikipedia infobox gives 9 July – 17 August 1943."
   },
   "time": {
     "start": "1943-07-09",
-    "end": "1944-08-17",
+    "end": "1943-08-17",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
         "locator": "Q217981 P580 / P582"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Allied invasion of Sicily § infobox, date (revision 1389309041)"
       }
     ]
   },
