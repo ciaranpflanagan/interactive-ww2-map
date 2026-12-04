@@ -1,0 +1,130 @@
+{
+  "id": "raid-on-the-roman-ghetto",
+  "name": "Round-up of the Jews of Rome (16 October 1943)",
+  "kind": "atrocity",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q3930436",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raid_on_the_Roman_Ghetto",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Source: English Wikipedia only (tertiary), pinned revision. The deportee count differs inside the article (1,023 identified as Jews; 'at least 1,035' loaded on the trains), so a range is recorded. The ghetto coordinate is the article's page coordinate. No primary or named-historian source (e.g. Zuccotti, cited by the article) read yet."
+  },
+  "time": {
+    "start": "1943-10-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Raid on the Roman Ghetto (revision 1383078941) § lead",
+        "quote": "took place on 16 October 1943"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.4775,
+      41.8925
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Raid on the Roman Ghetto (revision 1383078941) § page coordinates (MediaWiki API coordinates prop; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Raid on the Roman Ghetto (revision 1383078941) § Ghetto",
+        "quote": "four cramped blocks around the Portico d'Ottavia"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On the morning of 16 October 1943, during the German occupation of Rome, German security and police forces sealed off the Roman Ghetto and detained 1,259 people. The non-Jewish prisoners were released; 1,023 Jews were held at the Collegio militare and, two days later, deported by train from Tiburtina station to Auschwitz. Only 16 survived.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Raid on the Roman Ghetto (revision 1383078941) § Raid",
+        "quote": "365 German security and police forces"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Raid on the Roman Ghetto (revision 1383078941) § Raid",
+        "quote": "1,259 people were detained"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Raid on the Roman Ghetto (revision 1383078941) § Raid",
+        "quote": "non-Jewish prisoners were released"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Raid on the Roman Ghetto (revision 1383078941) § Raid",
+        "quote": "1,023 Jews were taken to the Collegio militare"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Raid on the Roman Ghetto (revision 1383078941) § Raid",
+        "quote": "Two days later, at least 1,035 prisoners were loaded onto Holocaust trains at Tiburtina station"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Raid on the Roman Ghetto (revision 1383078941) § lead",
+        "quote": "only fifteen men and one woman survived"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "People detained",
+      "value": "1,259",
+      "low": 1259,
+      "high": 1259,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Raid on the Roman Ghetto (revision 1383078941) § Raid",
+          "quote": "In the raid, 1,259 people were detained"
+        }
+      ]
+    },
+    {
+      "label": "Jews deported to Auschwitz",
+      "value": "1,023 to 1,035 (the article gives both)",
+      "low": 1023,
+      "high": 1035,
+      "side": "Jewish",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Raid on the Roman Ghetto (revision 1383078941) § Raid",
+          "quote": "at least 1,035 prisoners were loaded onto Holocaust trains"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Raid on the Roman Ghetto (revision 1383078941) § lead",
+          "quote": "1,023 were identified as Jews and deported to the Auschwitz concentration camp"
+        }
+      ]
+    },
+    {
+      "label": "Deportees who survived",
+      "value": "16",
+      "low": 16,
+      "high": 16,
+      "side": "Jewish",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Raid on the Roman Ghetto (revision 1383078941) § lead",
+          "quote": "only fifteen men and one woman survived"
+        }
+      ]
+    }
+  ]
+}

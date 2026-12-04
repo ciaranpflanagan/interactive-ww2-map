@@ -1,0 +1,136 @@
+{
+  "id": "ardeatine-massacre",
+  "name": "Ardeatine massacre",
+  "kind": "atrocity",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q638761",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ardeatine_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Source: English Wikipedia only (tertiary), read in this session via the MediaWiki API at the pinned revision; no official history or the Atlante delle stragi (straginazifasciste.it, blocked by the session's network policy) was read. Upgrade to named historians (e.g. Robert Katz, cited by the article) when readable. Neutral wording; recorded as a reprisal killing of civilians and prisoners. The Via Rasella death toll differs within the article itself (28, 32, 33), so it is recorded as a range. Geometry: the article's page coordinate for the caves, approximate."
+  },
+  "time": {
+    "start": "1944-03-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Ardeatine massacre (revision 1383065029) § lead",
+        "quote": "on 24 March 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.51027778,
+      41.85666667
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Ardeatine massacre (revision 1383065029) § page coordinates (MediaWiki API coordinates prop; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ardeatine massacre (revision 1383065029) § Massacre",
+        "quote": "inside the tunnels of the disused quarries of pozzolana, near the Via Ardeatina"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 24 March 1944 German occupation troops in Rome killed 335 Italian civilians and political prisoners in the disused pozzolana quarries near the Via Ardeatina, as a reprisal for the partisan attack on a column of the SS Police Regiment Bozen in Via Rasella the previous day. Victims were taken to the caves in groups and shot, and the caves were then sealed with explosives. Of the 335, 75 were Jewish. The site is now a memorial cemetery and national monument.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Ardeatine massacre (revision 1383065029) § lead",
+        "quote": "a mass killing of 335 civilians and political prisoners carried out in Rome on 24 March 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ardeatine massacre (revision 1383065029) § Massacre",
+        "quote": "near the Via Ardeatina"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ardeatine massacre (revision 1383065029) § Massacre",
+        "quote": "set explosives to seal the caves"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ardeatine massacre (revision 1383065029) § Victims",
+        "quote": "only 75 of the 335 victims selected for death in the caves were Jewish"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ardeatine massacre (revision 1383065029) § lead",
+        "quote": "declared a Memorial Cemetery and National Monument"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Civilians and political prisoners killed",
+      "value": "335",
+      "low": 335,
+      "high": 335,
+      "side": "Italian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ardeatine massacre (revision 1383065029) § lead",
+          "quote": "a mass killing of 335 civilians and political prisoners"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Ardeatine massacre (revision 1383065029) § Massacre",
+          "quote": "a total of 335 Italian prisoners were taken"
+        }
+      ]
+    },
+    {
+      "label": "Jewish victims among the 335",
+      "value": "75",
+      "low": 75,
+      "high": 75,
+      "side": "Italian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ardeatine massacre (revision 1383065029) § Victims",
+          "quote": "only 75 of the 335 victims selected for death in the caves were Jewish"
+        }
+      ]
+    },
+    {
+      "label": "German police killed in the Via Rasella attack",
+      "value": "28 immediately; 32 by the time the reprisal list was drawn up; 33 eventually",
+      "low": 28,
+      "high": 33,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ardeatine massacre (revision 1383065029) § Preparations for the reprisal",
+          "quote": "the death toll eventually reaching 33"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Ardeatine massacre (revision 1383065029) § Partisan attack in Via Rasella",
+          "quote": "immediate deaths of 28 German SS policemen"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Ardeatine massacre (revision 1383065029) § Preparations for the reprisal",
+          "quote": "had risen to 32"
+        }
+      ]
+    }
+  ]
+}
