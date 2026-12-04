@@ -1,0 +1,123 @@
+{
+  "id": "market-nijmegen-bridge-waal-crossing",
+  "name": "Nijmegen road bridge and the Waal crossing, 20 September 1944",
+  "kind": "action",
+  "theatre": "western-europe",
+  "parent": "operation-market-garden",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Geometry: one point, the Wikipedia coordinate of the Waalbrug (the Nijmegen road bridge). The river crossing began upstream of the bridge; no source read gives its site, so no line or area is drawn. The article's casualty figures for the crossing are single figures and are not marked disputed; 'exceeded 267' is a lower bound. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
+  },
+  "time": {
+    "start": "1944-09-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+        "quote": "At about 15:00 (D+3), the 504th PIR began the river assault"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.87166667,
+      51.85111111
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Waalbrug (revision 1361332226) § page coordinates (action API prop=coordinates; primary)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "All of the 82nd Airborne's troops dropped south of the Waal, so the Nijmegen road bridge could be taken only by a frontal assault across the river. At about 15:00 on 20 September the 3rd Battalion, 504th Parachute Infantry Regiment, was rowed across in canvas folding boats from XXX Corps stores, under heavy fire, then advanced towards the north end of the bridge. Grenadier Guards tanks began crossing from the south that evening, and the German attempt to demolish it failed.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+        "quote": "all troops were dropped on the south side of the Waal river"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+        "quote": "At about 15:00 (D+3), the 504th PIR began the river assault"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+        "quote": "The only boats available were canvas folding boats (normally used only by engineers) from the British XXX Corps stores"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+        "quote": "the charges failed to activate"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+        "quote": "Despite heavy fire from the German side"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+        "quote": "toward the north end of the bridge"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+        "quote": "tanks of the Grenadier Guards began to cross the bridge from the south"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Boats in the first Waal crossing",
+      "value": "26 boats",
+      "low": 26,
+      "high": 26,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+          "quote": "were rowed across the Waal, by members of Company \"C\", 307th Engineer Battalion (C/307th) in 26 boats"
+        }
+      ]
+    },
+    {
+      "label": "US paratrooper casualties in the crossing",
+      "value": "About 200 (the article's figure)",
+      "low": 200,
+      "high": 200,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+          "quote": "The paratroopers took 200 casualties"
+        }
+      ]
+    },
+    {
+      "label": "German losses in the crossing",
+      "value": "More than 267",
+      "low": 267,
+      "high": 267,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 4: Wednesday 20 September › Nijmegen",
+          "quote": "German losses exceeded 267"
+        }
+      ]
+    }
+  ]
+}
