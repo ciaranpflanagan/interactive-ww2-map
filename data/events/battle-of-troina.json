@@ -3,7 +3,7 @@
   "name": "Battle of Troina",
   "kind": "battle",
   "theatre": "mediterranean-north-africa",
-  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "parent": "allied-invasion-of-sicily",
   "wikidata": "Q4872596",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Troina",
   "zoom": {
@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Corrected from the #148 Wikidata import (id kept; parent changed from the theatre record to the Sicily campaign). Point stays the Wikidata coordinate for Troina (representative). Start date is the 39th Infantry jump-off toward Cerami at dawn on 31 July; the Green Book counts 6 August as \"the seventh day\" of the effort and its Map 5 is titled 1-6 August, so the first days are a matter of definition. No casualty totals taken; the Green Book gives none as a single figure in the pages read. Canadian/British accounts not read."
   },
   "time": {
     "start": "1943-07-31",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4872596 P580 / P582"
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XVII, p. 331",
+        "quote": "jumped off toward Cerami at dawn on 31 July"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XVII, p. 346",
+        "quote": "By dawn of 6 August it was clear that the Germans were gone."
       }
     ]
   },
@@ -34,17 +40,58 @@
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q4872596 P625"
+        "locator": "Q56212 P625"
       }
     ]
   },
   "summary": {
-    "text": "1943 battle.",
+    "text": "From 31 July to 6 August 1943 the US 1st Infantry Division fought to take Troina, a town on a high ridge that controlled the highway east of Nicosia, from the German 15th Panzer Grenadier Division. The Germans were given permission to withdraw and pulled out on the night of 5 August; American patrols entered the town soon after 0800 on 6 August and found it in ruins.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4872596 description"
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XVII, p. 328",
+        "quote": "Troina proper, a town of 12,000 people, was itself a natural strongpoint"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XVII, p. 328",
+        "quote": "enabled it to control not only Highway 120"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XVII, p. 346",
+        "quote": "with permission at last to withdraw"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XVII, p. 347",
+        "quote": "Troina itself was in ruins."
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XVII, p. 346",
+        "quote": "Rodt started to pull out his troops late in the evening of 5 August"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XVII, p. 346",
+        "quote": "Soon after 0800, 16th Infantry"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Dead found in Troina on 6 August",
+      "value": "About 150, civilians as well as German and Italian soldiers",
+      "low": 150,
+      "high": 150,
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. XVII, p. 347",
+          "quote": "One hundred and fifty dead--civilians as well as German and Italian soldiers--lay in the highway"
+        }
+      ]
+    }
+  ]
 }

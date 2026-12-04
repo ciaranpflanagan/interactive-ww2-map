@@ -1,0 +1,105 @@
+{
+  "id": "husky-82nd-airborne-drop",
+  "name": "Husky: US parachute drop near Gela (10 July)",
+  "kind": "airborne",
+  "theatre": "mediterranean-north-africa",
+  "parent": "allied-invasion-of-sicily",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record. Point is Gela (Wikidata); the planned drop zone, Piano Lupo, is described as a hill seven miles north-east of Gela but not placed from a map. Time is the night of 9/10 July; the drops were planned between 2330 and 0006. Green Book calls the airborne mission almost a complete failure in its closing assessment (p. 417)."
+  },
+  "time": {
+    "start": "1943-07-10",
+    "end": "1943-07-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. V, p. 101",
+        "quote": "between 2330, 9 July, and 0006, 10 July"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 117",
+        "quote": "the 3,400 paratroopers who jumped"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.25,
+      37.06666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q39971 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On the night of 9/10 July 1943 about 3,400 American paratroopers of the 505th Parachute Infantry Regimental Combat Team and the 3rd Battalion, 504th, jumped to seize high ground near Gela ahead of the landings. High winds, haze and poor night-flying practice scattered them over south-eastern Sicily, and fewer than 200 reached the intended hill, Piano Lupo. Small groups nonetheless cut communications and ambushed enemy parties, adding to Axis uncertainty about where the main landing had come.",
+    "cite": [
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. V, p. 101",
+        "quote": "the seizure of the high ground (Piano Lupo) in the Gela area"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 115",
+        "quote": "222 C-47's of the U.S. 52d Troop Carrier Wing filled with American paratroopers of the 505th Parachute Infantry Regimental Combat Team"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 117",
+        "quote": "the 3,400 paratroopers who jumped found themselves scattered all over southeastern Sicily"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 119",
+        "quote": "less than 200 men were on the important high ground of Piano Lupo"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 119",
+        "quote": "creating confusion among enemy commanders"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Paratroopers who jumped",
+      "value": "About 3,400",
+      "low": 3400,
+      "high": 3400,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. VI, p. 117",
+          "quote": "the 3,400 paratroopers who jumped"
+        }
+      ]
+    },
+    {
+      "label": "Troop-carrier aircraft",
+      "value": "222 C-47s",
+      "low": 222,
+      "high": 222,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. VI, p. 115",
+          "quote": "222 C-47's of the U.S. 52d Troop Carrier Wing"
+        }
+      ]
+    }
+  ]
+}

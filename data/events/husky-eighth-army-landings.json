@@ -1,0 +1,124 @@
+{
+  "id": "husky-eighth-army-landings",
+  "name": "Husky: British Eighth Army landings (Gulf of Noto and Pachino)",
+  "kind": "landing",
+  "theatre": "mediterranean-north-africa",
+  "parent": "allied-invasion-of-sicily",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record. Point is Pachino (Wikidata), representative of landings spread from south of Syracuse to the Pachino peninsula; no beach polygons because no cited map was read. Canadian and British official histories not read."
+  },
+  "time": {
+    "start": "1943-07-10",
+    "end": "1943-07-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. V, p. 89",
+        "quote": "Eisenhower designated H-hour as 0245, D-day as 10 July, for the beach assaults."
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 120",
+        "quote": "The seaborne landings of the British Eighth Army were uniformly successful."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.1,
+      36.71666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q253989 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Montgomery's Eighth Army landed on 10 July 1943 on the Gulf of Noto and around the Pachino peninsula: 13 Corps near Cassibile and Avola, and 30 Corps with the 1st Canadian, 51st Highland and 231st Brigade at the south-eastern corner of the island. The first waves achieved tactical surprise against weak Italian coastal units. By the end of the day 30 Corps held the Pachino peninsula and the 5th Division had taken Syracuse; the 13 Corps advance up the coast was halted at Priolo that evening.",
+    "cite": [
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. V, p. 91",
+        "quote": "the 5th Division near Cassibile, the 50th Division near Avola"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. V, p. 91",
+        "quote": "The 30 Corps (General Leese) was to make its amphibious landings on both sides of the Pachino peninsula"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 120",
+        "quote": "the first assault waves achieved tactical surprise"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 123",
+        "quote": "By the end of D-day the British 30 Corps had secured the whole of the Pachino peninsula"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 123",
+        "quote": "halted the 13 Corps advance"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Planned Eighth Army landing force",
+      "value": "Four divisions and one brigade",
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. V, p. 91",
+          "quote": "The British Eighth Army was to land four divisions and one brigade"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "13 Corps (Dempsey)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. V, p. 91",
+          "quote": "The 13 Corps (General Dempsey) on the right"
+        }
+      ]
+    },
+    {
+      "name": "30 Corps (Leese)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. V, p. 91",
+          "quote": "The 30 Corps (General Leese)"
+        }
+      ]
+    },
+    {
+      "name": "1st Canadian Division",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. V, p. 91",
+          "quote": "the 1st Canadian Division, with two Royal Marine Commando units attached"
+        }
+      ]
+    }
+  ]
+}

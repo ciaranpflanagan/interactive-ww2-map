@@ -1,0 +1,100 @@
+{
+  "id": "operation-lehrgang",
+  "name": "Operation Lehrgang: Axis evacuation across the Strait of Messina",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "allied-invasion-of-sicily",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record. Point is Messina (Wikidata), representative of the ferry crossings on both sides of the Strait. Evacuation totals are the Green Book citing German and Italian reports (Ruge, Baade diary, Faldella); it gives the Italian numbers as ranges, kept as such. German totals in footnote 21 are for the whole evacuation and differ from the 13 August interim total (15,000 men by that evening). Not cross-checked against Italian or British sources."
+  },
+  "time": {
+    "start": "1943-08-11",
+    "end": "1943-08-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XIX, p. 375",
+        "quote": "designating the night of 11 August as the first of five nights for ferrying troops across the strait in Operation LEHRGANG"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XXI, p. 416",
+        "quote": "\"Operation LEHRGANG completed.\""
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.55416667,
+      38.19361111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q13666 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Operation Lehrgang was the German evacuation of Sicily across the Strait of Messina. General Hube ordered it on 10 August 1943 and ferrying began the night of 11 August under heavy Allied air attack. The Italians evacuated their own troops separately. Hube reported the operation complete at 0635 on 17 August, about two hours after the last German defenders crossed, and American patrols entered Messina the same morning.",
+    "cite": [
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XIX, p. 375",
+        "quote": "Hube issued the formal order for evacuation"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XXI, p. 410",
+        "quote": "the evacuation of Italian personnel from Sicily was virtually completed by 16 August"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XXI, p. 416",
+        "quote": "In Calabria, General Hube reported at 0635, 17 August"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XXI, p. 416",
+        "quote": "entered Messina"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Germans evacuated",
+      "value": "39,569 men (of whom 4,444 wounded), 9,605 vehicles, 94 guns, 47 tanks",
+      "low": 39569,
+      "high": 39569,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. XXI, p. 431 (footnote 21)",
+          "quote": "The Germans evacuated from Sicily 39,569 men, of which number 4,444 were wounded; 9,605 vehicles; 94 guns; 47 tanks"
+        }
+      ]
+    },
+    {
+      "label": "Italians evacuated",
+      "value": "70,000 to 75,000 men",
+      "low": 70000,
+      "high": 75000,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. XXI, p. 410",
+          "quote": "the Italians evacuated between 70,000 and 75,000 men"
+        }
+      ]
+    }
+  ]
+}

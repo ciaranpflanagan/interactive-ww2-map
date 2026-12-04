@@ -1,0 +1,90 @@
+{
+  "id": "husky-504th-airborne-reinforcement",
+  "name": "Husky: 504th Parachute Infantry reinforcement and friendly-fire losses (11 July)",
+  "kind": "airborne",
+  "theatre": "mediterranean-north-africa",
+  "parent": "allied-invasion-of-sicily",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record. Point is Gela (Wikidata), standing for the Gela-Farello landing ground and the corridor flown. Casualty figure is the Green Book citing Ridgway's 19 May 1944 report; the same footnote gives different 52nd Troop Carrier Wing figures at 24 July, which were not entered. Recorded neutrally: the cause was Allied ground and naval fire on Allied aircraft."
+  },
+  "time": {
+    "start": "1943-07-11",
+    "end": "1943-07-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. IX, p. 181",
+        "quote": "the 504th Combat Team suffered a total of 229 casualties on the night of 11 July 1943"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.25,
+      37.06666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q39971 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On the evening of 11 July 1943 the 504th Parachute Infantry Combat Team flew from Tunisia to reinforce the Gela beachhead. The transport formations flew over the invasion fleet and the beachhead, where Allied ground and naval anti-aircraft gunners fired on them. Aircraft were shot down, paratroopers were hit in the air and some on the ground, and the unit was scattered over the 1st and 45th Division areas.",
+    "cite": [
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. IX, p. 178",
+        "quote": "Not identifying the C-47 as friendly, both ships opened fire."
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. IX, p. 179",
+        "quote": "Some paratroopers were killed in the planes before they had a chance to get out."
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. IX, p. 182",
+        "quote": "In less than an hour, the 504th Combat Team had become a completely disorganized unit."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "504th Combat Team casualties",
+      "value": "229: 81 dead, 132 wounded, 16 missing",
+      "low": 229,
+      "high": 229,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. IX, p. 182",
+          "quote": "the 504th Combat Team suffered a total of 229 casualties on the night of 11 July 1943: 81 dead, 132 wounded, and 16 missing"
+        }
+      ]
+    },
+    {
+      "label": "Aircraft lost",
+      "value": "23 of the 144 that departed Tunisia never returned; 37 badly damaged",
+      "low": 23,
+      "high": 23,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. IX, p. 181",
+          "quote": "Of the 144 planes that had departed Tunisia, 23 never returned, 37 were badly damaged."
+        }
+      ]
+    }
+  ]
+}

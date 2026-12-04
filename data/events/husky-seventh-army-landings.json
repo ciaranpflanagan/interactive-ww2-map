@@ -1,0 +1,127 @@
+{
+  "id": "husky-seventh-army-landings",
+  "name": "Husky: US Seventh Army landings (Licata, Gela, Scoglitti)",
+  "kind": "landing",
+  "theatre": "mediterranean-north-africa",
+  "parent": "allied-invasion-of-sicily",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record. Point is Gela (Wikidata), representative of a front of about 70 miles of beach; no beach polygons drawn because no cited map was read. Green Book Map IV (p. 127) shows the assault but was not georeferenced. Beach-level detail is limited to RED Beach at Licata."
+  },
+  "time": {
+    "start": "1943-07-10",
+    "end": "1943-07-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. V, p. 89",
+        "quote": "Eisenhower designated H-hour as 0245, D-day as 10 July, for the beach assaults."
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 119",
+        "quote": "initial waves of the 15 Army Group assault divisions began to come ashore"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.25,
+      37.06666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q39971 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Patton's Seventh Army came ashore on 10 July 1943 along seventy miles of beach on the Gulf of Gela, with three divisions landing around Licata, Gela and Scoglitti. Heavy seas delayed the naval task forces, and the 45th Division's landing was put back an hour. The 3rd Division landed on either side of Licata against the weakest defences of the Seventh Army's sector. An Axis counterattack toward Gela was ordered for the morning of 11 July.",
+    "cite": [
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. V, p. 89",
+        "quote": "Patton's Seventh Army was to come ashore on seventy miles of beach along the Gulf of Gela"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. V, p. 91",
+        "quote": "The American Seventh Army was to land three divisions on beaches oriented on the ports of Licata and Gela"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 123",
+        "quote": "Those landings were postponed an hour"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VI, p. 125",
+        "quote": "probably the weakest of all the Seventh Army's assault areas"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. VIII, p. 163",
+        "quote": "ordered it to counterattack toward Gela on the morning of 11 July"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Planned Seventh Army landing force",
+      "value": "Three divisions",
+      "low": 3,
+      "high": 3,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. V, p. 91",
+          "quote": "The American Seventh Army was to land three divisions"
+        }
+      ]
+    },
+    {
+      "label": "First wave ashore at RED Beach, Licata",
+      "value": "0430 (planned for 0245 H-hour; the first wave touched down late)",
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. VI, p. 126",
+          "quote": "did not touch down until 0430"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "3rd Infantry Division (Truscott)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. VI, p. 123",
+          "quote": "brought the 3d Division to the Seventh Army's westernmost assault area"
+        }
+      ]
+    },
+    {
+      "name": "Italian 207th Coastal Division",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-sicily-surrender-of-italy",
+          "locator": "Ch. VI, p. 126",
+          "quote": "Lying in the Italian 207th Coastal Division's zone"
+        }
+      ]
+    }
+  ]
+}
