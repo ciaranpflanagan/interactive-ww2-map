@@ -12,6 +12,7 @@ export interface EventRecord {
   review: { status: 'unreviewed' | 'agent-checked' | 'approved'; by?: string; date?: string; notes?: string };
   time: { start: string; end?: string; precision: string; cite: Cite[] };
   geometry: { type: string; coordinates: unknown; accuracy: string; cite: Cite[] };
+  track?: { accuracy: string; points: { at: string; coordinates: number[]; cite: Cite[] }[] };
   summary: { text: string; cite: Cite[] };
   facts?: { label: string; value: string; low?: number; high?: number; side?: string; disputed?: boolean; cite: Cite[] }[];
   participants?: { name: string; side: string; role?: string; cite: Cite[] }[];

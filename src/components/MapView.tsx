@@ -9,6 +9,7 @@ maplibregl.setWorkerUrl(workerUrl);
 import type { WW2Event } from '../types';
 import type { LinkState } from '../deeplink';
 import { phase } from '../time';
+import { endOfDay, trackProgress } from '../track';
 import type { Theme } from '../theme';
 import { basemapOption, type Basemap, type Swipe } from '../basemap';
 import SwipeDivider from './SwipeDivider';
@@ -64,22 +65,39 @@ function splitClusterable(fc: GeoJSON.FeatureCollection): { rest: GeoJSON.Featur
   };
 }
 
+/** Future events are hidden; past events stay as faint context. The selected event is always shown. */
+const shownOnMap = (e: WW2Event, p: ReturnType<typeof phase>, zoom: number, selectedId: string | null) =>
+  e.id === selectedId || (p !== 'future' && zoom >= e.zoom.min - 0.5 && (e.zoom.max === undefined || zoom <= e.zoom.max));
+
 function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: string | null): GeoJSON.FeatureCollection {
   return {
     type: 'FeatureCollection',
     features: events.flatMap((e) => {
       const p = phase(e, day);
-      const visibleAtZoom = zoom >= e.zoom.min - 0.5 && (e.zoom.max === undefined || zoom <= e.zoom.max);
-      // Future events are hidden; past events stay as faint context. The selected event is always shown.
-      if (e.id !== selectedId && (p === 'future' || !visibleAtZoom)) return [];
-      return [{
-        type: 'Feature' as const,
-        id: e.id,
-        geometry: e.geometry as GeoJSON.Geometry,
-        properties: { id: e.id, name: e.name, phase: p, review: e.review.status, accuracy: e.geometry.accuracy, selected: e.id === selectedId },
-      }];
+      if (!shownOnMap(e, p, zoom, selectedId)) return [];
+      const properties = { id: e.id, name: e.name, phase: p, review: e.review.status, accuracy: e.track?.accuracy ?? e.geometry.accuracy, selected: e.id === selectedId };
+      // A timed track replaces the event's own geometry: only the part travelled by the timeline's time is drawn (and gets the arrowhead).
+      if (e.track) {
+        const drawn = trackProgress(e.track.points, endOfDay(day)).drawn;
+        return drawn.length < 2 ? [] : [{ type: 'Feature' as const, id: e.id, geometry: { type: 'LineString' as const, coordinates: drawn }, properties }];
+      }
+      return [{ type: 'Feature' as const, id: e.id, geometry: e.geometry as GeoJSON.Geometry, properties }];
     }),
   };
+}
+
+/** For timed tracks: the not-yet-travelled part of each route (faint) and a marker at the current position of tracks under way or finished. */
+function toTrackExtras(events: WW2Event[], day: number, zoom: number, selectedId: string | null): { rest: GeoJSON.FeatureCollection; marker: GeoJSON.FeatureCollection } {
+  const rest: GeoJSON.Feature[] = [], marker: GeoJSON.Feature[] = [];
+  for (const e of events) {
+    const p = phase(e, day);
+    if (!e.track || !shownOnMap(e, p, zoom, selectedId)) continue;
+    const t = trackProgress(e.track.points, endOfDay(day));
+    const properties = { id: e.id, name: e.name, phase: p, review: e.review.status, accuracy: e.track.accuracy, selected: e.id === selectedId };
+    if (t.rest.length >= 2) rest.push({ type: 'Feature', geometry: { type: 'LineString', coordinates: t.rest }, properties });
+    if (t.position && (properties.selected || p === 'active')) marker.push({ type: 'Feature', geometry: { type: 'Point', coordinates: t.position }, properties });
+  }
+  return { rest: { type: 'FeatureCollection', features: rest }, marker: { type: 'FeatureCollection', features: marker } };
 }
 
 /** Sources, images and layers for the events. Called for the main map and, in the swipe, for the "then" map, which draws the same markers under the divider. */
@@ -88,6 +106,8 @@ function addEventLayers(m: MLMap) {
     m.addSource('events', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
     m.addSource('events-clustered', { type: 'geojson', data: { type: 'FeatureCollection', features: [] }, cluster: true, clusterRadius: 45, clusterMaxZoom: CLUSTER_MAX_ZOOM });
     m.addSource('events-arrows', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    m.addSource('events-track-rest', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    m.addSource('events-track-marker', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
     // A style swap may keep images that were added at runtime; replace it so the arrow takes the new theme's colours.
     if (m.hasImage('arrow')) m.removeImage('arrow');
     m.addImage('arrow', arrowImage(active, stroke));
@@ -116,10 +136,20 @@ function addEventLayers(m: MLMap) {
       layout: { 'line-join': 'round' },
       paint: { 'line-color': active, 'line-width': lineWidth, 'line-opacity': lineOpacity, 'line-dasharray': [2, 2] },
     });
+    // The part of a timed track the timeline has not reached yet: faint and dotted.
+    m.addLayer({
+      id: 'events-track-rest', type: 'line', source: 'events-track-rest',
+      layout: { 'line-join': 'round' },
+      paint: { 'line-color': active, 'line-width': 2, 'line-opacity': ['case', ['get', 'selected'], 0.5, 0.25], 'line-dasharray': [1, 2] },
+    });
     m.addLayer({
       id: 'events-arrow', type: 'symbol', source: 'events-arrows',
       layout: { 'icon-image': 'arrow', 'icon-size': ['case', ['get', 'selected'], 0.75, 0.55], 'icon-rotate': ['get', 'bearing'], 'icon-rotation-alignment': 'map', 'icon-allow-overlap': true, 'icon-ignore-placement': true },
       paint: { 'icon-opacity': ['case', ['get', 'selected'], 1, active_, 0.95, 0.4] },
+    });
+    m.addLayer({
+      id: 'events-track-marker', type: 'circle', source: 'events-track-marker',
+      paint: { 'circle-radius': ['case', ['get', 'selected'], 7, 5], 'circle-color': active, 'circle-stroke-width': 2, 'circle-stroke-color': ['case', ['get', 'selected'], selStroke, stroke] },
     });
     m.addLayer({
       id: 'events-point', type: 'circle', source: 'events', filter: ['==', ['geometry-type'], 'Point'],
@@ -206,7 +236,7 @@ export default function MapView({ initialView, home, onViewChange, theme, basema
     const reportView = () => { const c = m.getCenter(); onViewRef.current?.({ z: m.getZoom(), lat: c.lat, lon: c.lng }); };
     m.on('moveend', reportView);
     // Handlers are registered once: layer-scoped listeners also fire for layers added later, after a style swap.
-    for (const layer of ['events-point', 'events-past-point', 'events-area', 'events-line', 'events-line-approx', 'events-arrow']) {
+    for (const layer of ['events-point', 'events-past-point', 'events-area', 'events-line', 'events-line-approx', 'events-arrow', 'events-track-marker']) {
       m.on('click', layer, (ev: MapLayerMouseEvent) => onSelectRef.current(String(ev.features?.[0]?.properties?.id)));
       m.on('mouseenter', layer, () => (m.getCanvas().style.cursor = 'pointer'));
       m.on('mouseleave', layer, () => (m.getCanvas().style.cursor = ''));
@@ -279,11 +309,14 @@ export default function MapView({ initialView, home, onViewChange, theme, basema
     if (!ready) return;
     const fc = toFeatures(events, day, zoom, selectedId);
     const { rest, clusterable } = splitClusterable(fc);
+    const extras = toTrackExtras(events, day, zoom, selectedId);
     for (const m of [map.current!, thenMap]) {
       if (!m) continue;
       (m.getSource('events') as GeoJSONSource).setData(rest);
       (m.getSource('events-clustered') as GeoJSONSource).setData(clusterable);
       (m.getSource('events-arrows') as GeoJSONSource).setData(toArrows(rest.features));
+      (m.getSource('events-track-rest') as GeoJSONSource).setData(extras.rest);
+      (m.getSource('events-track-marker') as GeoJSONSource).setData(extras.marker);
     }
   }, [styleVersion, thenMap, events, day, zoom, selectedId]);
 
@@ -292,6 +325,20 @@ export default function MapView({ initialView, home, onViewChange, theme, basema
     const e = events.find((x) => x.id === selectedId);
     if (!e || !map.current) return;
     if (skipFly.current) { skipFly.current = false; return; }
+    if (e.track) {
+      // A timed track: show the whole route, in the part of the map the panel leaves uncovered.
+      const b = new maplibregl.LngLatBounds();
+      e.track.points.forEach((p) => b.extend(p.coordinates));
+      const panel = document.querySelector('[data-testid="event-panel"]'), box = container.current!.getBoundingClientRect();
+      const padding = { top: 60, right: 60, bottom: 60, left: 60 };
+      if (panel) {
+        const r = panel.getBoundingClientRect();
+        if (r.width >= box.width - 1) padding.bottom += Math.min(r.height, box.height * 0.6);
+        else padding.left += r.right - box.left;
+      }
+      map.current.fitBounds(b, { padding, maxZoom: 9, duration: reducedMotion() ? 0 : 600 });
+      return;
+    }
     const first = (function find(c: unknown): [number, number] | null {
       if (Array.isArray(c) && typeof c[0] === 'number') return c as [number, number];
       return Array.isArray(c) ? find(c[0]) : null;

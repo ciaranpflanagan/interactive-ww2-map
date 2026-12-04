@@ -7,6 +7,7 @@
  *  - time window inside WW2 (schema) and start <= end
  *  - approved records name a reviewer and date
  *  - images: at most one hero, upload.wikimedia.org src, allowed licences
+ *  - track points are in time order and valid coordinates
  *  - geometry is structurally valid GeoJSON per type; coordinates are plausible [lon, lat]
  */
 import Ajv2020 from 'ajv/dist/2020.js';
@@ -14,6 +15,7 @@ import addFormats from 'ajv-formats';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { geometryErrors } from './geometry.ts';
+import { trackErrors } from './track.ts';
 import { ROOT, EVENTS_DIR, SOURCES_DIR, readJsonDir, allCites, type EventRecord, type SourceRecord } from './lib.ts';
 
 const IMAGE_LICENSES = ['Public domain', 'CC0', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY 3.0', 'CC BY-SA 3.0', 'CC BY-SA 2.0'];
@@ -61,6 +63,7 @@ for (const { file, data } of events) {
   });
 
   geometryErrors(data.geometry).forEach((m) => err(f, `geometry.${m}`));
+  if (data.track) trackErrors(data.track).forEach((m) => err(f, `track.${m}`));
   const pts: number[][] = [];
   const collect = (c: unknown): void => {
     if (Array.isArray(c) && typeof c[0] === 'number') pts.push(c as number[]);

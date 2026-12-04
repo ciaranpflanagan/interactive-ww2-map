@@ -42,6 +42,8 @@ HTTP 429 wait and retry a few times instead of switching to memory.
 
 - `data/events/<id>.json`: one event per file, validated by `schema/event.schema.json`. `id` equals the file name.
 - `theatre` (optional) places an event in a theatre of war (`western-europe`, `eastern-front`, `mediterranean-north-africa`, `pacific`, `atlantic`, `other`) for the map's theatre picker. It is a classification, not a historical claim, so it needs no `cite`.
+- `track` (optional) is a timed route: `{ accuracy, points: [{ at, coordinates, cite }] }`, at least two points, each position a cited claim, `at` strictly increasing
+  (an ISO date or datetime; a bare date is 00:00 UTC). The map draws it up to the timeline's time and moves a marker along it, so use it for convoys and cruises, not static axes.
 - `data/sources/<id>.json`: the source register, validated by `schema/source.schema.json`.
 - Events form a tree via `parent` (Overlord → Normandy landings → Omaha Beach → Easy Red). `zoom.min` sets
   the level of detail: campaign ~4, operation ~5, battle ~7, beach ~8–9, sector or strongpoint ~11–13.
