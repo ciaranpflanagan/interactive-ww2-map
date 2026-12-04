@@ -1,0 +1,49 @@
+{
+  "id": "convoys-hx-229-sc-122",
+  "name": "Convoys HX 229/SC 122",
+  "kind": "other",
+  "theatre": "atlantic",
+  "wikidata": "Q2311064",
+  "wikipedia": "https://en.wikipedia.org/wiki/Convoys_HX_229/SC_122",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-03-16",
+    "end": "1943-03-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2311064 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -34.7666671,
+      50.6333331
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2311064 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Convoy during naval battles of the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2311064 description"
+      }
+    ]
+  }
+}

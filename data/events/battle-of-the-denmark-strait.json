@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-the-denmark-strait",
+  "name": "Battle of the Denmark Strait",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "wikidata": "Q696607",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Denmark_Strait",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-05-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696607 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -31,
+      67.766667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696607 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 naval battle between ships of the Royal Navy and the German Kriegsmarine.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696607 description"
+      }
+    ]
+  }
+}
