@@ -1,0 +1,48 @@
+{
+  "id": "action-of-8-may-1941",
+  "name": "Action of 8 May 1941",
+  "kind": "other",
+  "theatre": "other",
+  "wikidata": "Q4677388",
+  "wikipedia": "https://en.wikipedia.org/wiki/Action_of_8_May_1941",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-05-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4677388 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      57.8,
+      3.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4677388 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "WWII naval battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4677388 description"
+      }
+    ]
+  }
+}

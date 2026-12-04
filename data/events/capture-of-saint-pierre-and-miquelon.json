@@ -1,0 +1,48 @@
+{
+  "id": "capture-of-saint-pierre-and-miquelon",
+  "name": "Capture of Saint Pierre and Miquelon",
+  "kind": "other",
+  "theatre": "atlantic",
+  "wikidata": "Q3418131",
+  "wikipedia": "https://en.wikipedia.org/wiki/Capture_of_Saint_Pierre_and_Miquelon",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3418131 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -56.1778,
+      46.7778
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3418131 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Takeover of overseas territories of France.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3418131 description"
+      }
+    ]
+  }
+}
