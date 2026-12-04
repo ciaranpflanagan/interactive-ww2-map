@@ -1,0 +1,95 @@
+{
+  "id": "market-veghel-counterattacks",
+  "name": "Market Garden: German attacks on Veghel, 22 September 1944",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "parent": "market-101st-airborne",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Geometry: one point, the Wikipedia coordinate of Veghel (representative); the article gives no coordinates for the highway cut or the fighting between Veghel and Uden. The article's heading for 22 September ('Black Friday') is the day of the attack; the later cutting of the road on 24 September and its recapture are not covered here. No casualty figures are given in the article for this action, so none are recorded. Sources: English Wikipedia only (plain-text extract read via the Action API at the pinned revision in each locator); no official history or named historian was read directly, so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
+  },
+  "time": {
+    "start": "1944-09-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 6: Friday 22 September (\"Black Friday\") › Eindhoven–Veghel",
+        "quote": "Early on 22 September the Germans attacked towards Veghel in an uncoordinated pincer movement to cut Highway 69"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.55,
+      51.61666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Veghel (revision 1377155356) § page coordinates (action API prop=coordinates; primary)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 22 September German forces attacked towards Veghel in an uncoordinated pincer to cut Highway 69. Kampfgruppe Huber of the 59th Infantry Division attacked from the west and briefly cut the highway south of Veghel before being cut off and destroyed by US paratroop and glider infantry and British tanks. Kampfgruppe Walther, including the 107th Panzer Brigade, attacked from the east and clashed with US and British units between Veghel and Uden. The Germans suffered heavy losses and could not enter Veghel to destroy the bridge, but stayed close enough to halt traffic on the highway.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 6: Friday 22 September (\"Black Friday\") › Eindhoven–Veghel",
+        "quote": "Early on 22 September the Germans attacked towards Veghel in an uncoordinated pincer movement to cut Highway 69"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 6: Friday 22 September (\"Black Friday\") › Eindhoven–Veghel",
+        "quote": "It briefly cut the highway south of Veghel but was cut off and decimated"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 6: Friday 22 September (\"Black Friday\") › Eindhoven–Veghel",
+        "quote": "The Germans took heavy losses and could not enter Veghel to destroy the bridge, but remained close enough to halt traffic on the highway"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 6: Friday 22 September (\"Black Friday\") › Eindhoven–Veghel",
+        "quote": "Kampfgruppe Huber of 59th Infantry Division attacked from the west"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 6: Friday 22 September (\"Black Friday\") › Eindhoven–Veghel",
+        "quote": "Attacking from the east was Kampfgruppe Walther, comprising 107th Panzer Brigade"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "Kampfgruppe Huber (German 59th Infantry Division)",
+      "side": "axis",
+      "role": "Attacked Veghel from the west",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 6: Friday 22 September (\"Black Friday\") › Eindhoven–Veghel",
+          "quote": "Kampfgruppe Huber of 59th Infantry Division attacked from the west"
+        }
+      ]
+    },
+    {
+      "name": "Kampfgruppe Walther (including 107th Panzer Brigade)",
+      "side": "axis",
+      "role": "Attacked from the east towards Veghel",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 6: Friday 22 September (\"Black Friday\") › Eindhoven–Veghel",
+          "quote": "Attacking from the east was Kampfgruppe Walther, comprising 107th Panzer Brigade"
+        }
+      ]
+    }
+  ]
+}
