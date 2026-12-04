@@ -1,0 +1,117 @@
+{
+  "id": "gothic-line-offensive",
+  "name": "Gothic Line offensive (Operation Olive)",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q696810",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gothic_Line",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Dates are Fisher's: the Eighth Army attacked on the night of 25 August 1944 and Fisher treats the operation as completed on 21 September (Rimini). The Fifth Army's assault on the Apennine sector began on 12 September (Ch. XX) and fighting there continued past 21 September, so the end date marks the Eighth Army's objective, not the end of fighting in the mountains. The point is the Futa Pass (Wikipedia coordinate, revision 1345304808), which Fisher calls the weakest point topographically in the Gothic Line in the Fifth Army's zone, about twenty miles north of Florence, and stands for a front of about 180 miles (representative). Wikidata Q696810 is the Gothic Line itself, not the offensive."
+  },
+  "time": {
+    "start": "1944-08-25",
+    "end": "1944-09-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XVIII, p. 314",
+        "quote": "When the Eighth Army attacked on schedule an hour before midnight on 25 August,"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XX, p. 342",
+        "quote": "had been completed but far behind schedule."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.2782,
+      44.0935
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Futa Pass (revision 1345304808), coordinates 44.0935, 11.2782"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XVIII, p. 318",
+        "quote": "Futa Pass, about twenty miles north of Florence."
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Gothic Line was the German defensive position across the Northern Apennines, about 180 miles from the Ligurian coast near Massa to Pesaro on the Adriatic. The Allied offensive against it opened with the Eighth Army's attack on the Metauro on the night of 25 August 1944; the Fifth Army's II Corps began its assault on the Apennine sector on 12 September. The Eighth Army broke into the line but fell short of a breakthrough to the Romagna, and by 18 September U.S. troops held the heights over the Il Giogo Pass. The Eighth Army took Rimini on 21 September.",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XVII, p. 300",
+        "quote": "The line covered a total air line distance of some 180 miles."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XVIII, p. 314",
+        "quote": "When the Eighth Army attacked on schedule an hour before midnight on 25 August,"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XX, p. 340",
+        "quote": "Even as the Fifth Army's II Corps on 12 September began its assault against the Gothic Line north of Florence,"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XVIII, p. 318",
+        "quote": "The Eighth Army's offensive had penetrated the Gothic Line but had fallen short of a breakthrough to the Romagna."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XIX, p. 335",
+        "quote": "By 18 September the western height overlooking Il Giogo Pass was firmly in American hands,"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XX, p. 342",
+        "quote": "Early on the 21st a motorized patrol from the Greek brigade entered."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Length of the Gothic Line (air-line distance), miles",
+      "value": "180",
+      "low": 180,
+      "high": 180,
+      "side": "german",
+      "cite": [
+        {
+          "source": "cmh-cassino-to-the-alps",
+          "locator": "Ch. XVII, p. 300",
+          "quote": "The line covered a total air line distance of some 180 miles."
+        }
+      ]
+    },
+    {
+      "label": "Eighth Army combat casualties since the start of the Gothic Line offensive (figure in Fisher's account of early October 1944)",
+      "value": "14,000",
+      "low": 14000,
+      "high": 14000,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-cassino-to-the-alps",
+          "locator": "Ch. XXI, p. 373",
+          "quote": "A total of 14,000 combat casualties since the beginning of the Gothic Line"
+        }
+      ]
+    }
+  ]
+}

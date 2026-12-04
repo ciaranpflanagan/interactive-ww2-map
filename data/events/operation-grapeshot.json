@@ -1,0 +1,98 @@
+{
+  "id": "operation-grapeshot",
+  "name": "Spring 1945 offensive in Italy (Operation Grapeshot)",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q714196",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spring_1945_offensive_in_Italy",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Fisher dates the offensive from the Eighth Army's attack on 9 April 1945 (the Fifth Army's phase began on 14 April); Wikidata (Q714196) gives a start of 6 April, which Fisher does not support, so 9 April is used. The end date is the cease-fire agreed at Caserta for noon GMT on 2 May, not a battle. The code name Grapeshot is not used in the Fisher passages cited here; it comes from the Wikipedia/Wikidata title and is not yet confirmed against a source read in full. Point is Bologna, the main objective (Wikidata Q3403811, representative); the offensive ran from the Adriatic to the Alps."
+  },
+  "time": {
+    "start": "1945-04-09",
+    "end": "1945-05-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXVI, p. 462",
+        "quote": "Army attacked on 9 April in the first of two blows against Vietinghoff's Army Group C"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXX, p. 524",
+        "quote": "were to cease, beginning at noon, GMT, on Wednesday, 2 May 1945."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.342778,
+      44.493889
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3403811 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Allied spring offensive in Italy opened with the Eighth Army's attack on 9 April 1945, the first of two blows against Army Group C; the Fifth Army's phase began on 14 April. Allied forces entered Bologna on 21 April and crossed the Po from 23 April, with fighter-bombers harassing the retreating Germans. The German surrender signed at Caserta on 29 April set hostilities to end at noon GMT on 2 May.",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXVI, p. 462",
+        "quote": "Army attacked on 9 April in the first of two blows against Vietinghoff's Army Group C"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXVII, p. 483",
+        "quote": "since 14 April. The six days since the Fifth Army's phase of the Allied"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXVII, p. 482",
+        "quote": "Early on the 21st the Poles entered Bologna to join the U.S. 34th Division and the Italian Legnano Group in occupying the city."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXIX, p. 499",
+        "quote": "As the 10th Mountain Division led the IV Corps and the Fifth Army across the Po on 23 April,"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXVIII, p. 498",
+        "quote": "Contingents of both the 5 and 13 Corps crossed the Po on 24 April against no opposition."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXX, p. 524",
+        "quote": "were to cease, beginning at noon, GMT, on Wednesday, 2 May 1945."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Allied sorties flown over the battle area, 14 to about 20 April 1945",
+      "value": "11,902",
+      "low": 11902,
+      "high": 11902,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-cassino-to-the-alps",
+          "locator": "Ch. XXVII, p. 483",
+          "quote": "culmination of 11,902 Allied sorties of all types, flown over the battle area since 14 April."
+        }
+      ]
+    }
+  ]
+}

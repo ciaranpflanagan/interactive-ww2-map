@@ -1,17 +1,16 @@
 {
   "id": "battle-of-bologna",
-  "name": "Battle of Bologna",
+  "name": "Battle of Bologna (April 1945)",
   "kind": "battle",
   "theatre": "mediterranean-north-africa",
-  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "parent": "operation-grapeshot",
   "wikidata": "Q3403811",
-  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bologna",
   "zoom": {
-    "min": 7
+    "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Imported record re-cited from Fisher, Chs. XXVI–XXVII. The imported dates (9 to 21 April 1945) are kept: 9 April is the Eighth Army's attack and 21 April is the day Bologna was entered. Point is Wikidata's single coordinate for the city (representative). Fisher gives the 0851 entry by a battalion of the 34th Division's 133d Infantry and the Polish corps' entry early the same day; he does not say which was first into the centre."
   },
   "time": {
     "start": "1945-04-09",
@@ -19,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3403811 P580 / P582"
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXVI, p. 462",
+        "quote": "Army attacked on 9 April in the first of two blows against Vietinghoff's Army Group C"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXVII, p. 482",
+        "quote": "Early on the 21st the Poles entered Bologna to join the U.S. 34th Division and the Italian Legnano Group in occupying the city."
       }
     ]
   },
@@ -39,11 +44,27 @@
     ]
   },
   "summary": {
-    "text": "1945 battle.",
+    "text": "After the Eighth Army attacked on 9 April 1945 and the Fifth Army joined from 14 April, the long struggle to break out of the northern Apennines reached a climax on 20 April. That night troops of a 34th Division battalion rode tanks up Highway 65 and reported entering Bologna at 0851 the next morning, finding all but a few stragglers gone. The Polish corps entered early on 21 April to join them and the Italian Legnano Group in occupying the city.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3403811 description"
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXVI, p. 462",
+        "quote": "Army attacked on 9 April in the first of two blows against Vietinghoff's Army Group C"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXVII, p. 482",
+        "quote": "At long last, on 20 April, the bitter struggle to break out of the northern Apennines finally reached a climax."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXVII, p. 482",
+        "quote": "the little force nevertheless reported entering the city at 0851 the next morning. All but a few German stragglers had departed."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXVII, p. 482",
+        "quote": "Early on the 21st the Poles entered Bologna to join the U.S. 34th Division and the Italian Legnano Group in occupying the city."
       }
     ]
   }

@@ -1,0 +1,70 @@
+{
+  "id": "german-surrender-in-italy-caserta",
+  "name": "German surrender in Italy (Caserta, 29 April 1945)",
+  "kind": "action",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-grapeshot",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Fisher, Ch. XXX: the document was signed shortly after 1400 on 29 April 1945 and set the cease-fire for noon GMT on 2 May. Point is the Royal Palace of Caserta (Wikipedia coordinate, revision 1372028956), standing for Caserta, where Fisher places the Allied headquarters (representative); Fisher is not read as saying the signing took place in the palace itself. The unconditional-surrender terms were Fisher's account of the document; names and ranks of the signatories beyond Schweinitz and Wenner were not sourced."
+  },
+  "time": {
+    "start": "1945-04-29",
+    "end": "1945-05-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXX, p. 524",
+        "quote": "Shortly after 1400, 29 April, Schweinitz and Wenner signed the document,"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXX, p. 524",
+        "quote": "were to cease, beginning at noon, GMT, on Wednesday, 2 May 1945."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.32638889,
+      41.07333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Royal Palace of Caserta (revision 1372028956), coordinates 41.07333333, 14.32638889"
+      }
+    ]
+  },
+  "summary": {
+    "text": "German envoys Schweinitz and Wenner signed an instrument of surrender at Caserta shortly after 1400 on 29 April 1945. It stipulated that the capitulation was to be unconditional and that hostilities in Italy would cease at noon GMT on Wednesday, 2 May 1945, giving the Germans four days to get word to their troops. The surrender followed approaches by SS General Karl Wolff, who, according to the German ambassador Rudolf Rahn, was eager to make contact with the Allies.",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXX, p. 524",
+        "quote": "Shortly after 1400, 29 April, Schweinitz and Wenner signed the document,"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXX, p. 524",
+        "quote": "were to cease, beginning at noon, GMT, on Wednesday, 2 May 1945."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXX, p. 524",
+        "quote": "The Germans thus had four days to get word of the capitulation to their troops."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXX, p. 514",
+        "quote": "According to Rahn, Wolff was eager to make contact with the Allies."
+      }
+    ]
+  }
+}
