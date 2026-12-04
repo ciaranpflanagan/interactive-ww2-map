@@ -1,0 +1,99 @@
+{
+  "id": "rhine-crossing-at-oppenheim",
+  "name": "US Third Army crossing at Nierstein and Oppenheim",
+  "kind": "action",
+  "theatre": "western-europe",
+  "parent": "rhine-crossings-1945",
+  "wikipedia": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (MacDonald, 'The Last Offensive'; Stacey, 'The Victory Campaign') was read: history.army.mil was not tried and the hyperwar copy on ibiblio.org and web.archive.org are blocked by this environment's network policy (HTTP 403 from the proxy), so every historical cite is tertiary. Upgrade to MacDonald and Stacey when readable. No dedicated Wikipedia article exists; the account is the 'Western Allied invasion of Germany' article's section on the 3rd Army's crossing, which is tertiary. Dates: assault began on 22 March 1945 (night), the 5th Division was fully in the bridgehead by the afternoon of 23 March. Geometry: representative point at Oppenheim (Wikipedia coordinate); Nierstein is about 2 km north. No casualty figures given in the section, so none recorded (it only says counterattacks caused few casualties). Not done: VIII Corps crossings at Boppard (25 March) and St. Goar (26 March), Mainz feint, Third Army's later bridgehead."
+  },
+  "time": {
+    "start": "1945-03-22",
+    "end": "1945-03-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Western Allied invasion of Germany (revision 1385327855) § U.S. 12th Army Group crosses the Rhine (22 March)",
+        "quote": "On 22 March, with a bright moon lighting the late-night sky, elements of U.S. XII Corps' 5th Infantry Division began the 3rd Army's Rhine crossing"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Western Allied invasion of Germany (revision 1385327855) § U.S. 12th Army Group crosses the Rhine (22 March)",
+        "quote": "By midafternoon on 23 March, all three regiments of the 5th Infantry Division were in the bridgehead"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.36027778,
+      49.85555556
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Oppenheim (revision 1380416270) § coordinates"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Nierstein (revision 1388290168) § coordinates"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On the night of 22 March 1945 the US 5th Infantry Division of XII Corps, Third Army, crossed the Rhine in assault boats at Nierstein and Oppenheim, south of Mainz. There was no resistance at Nierstein; at Oppenheim the first wave came under machine-gun fire for about thirty minutes before the defenders surrendered. By the evening of 23 March a treadway bridge was open to traffic. The crossing was made the day before Montgomery's Operation Plunder.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Western Allied invasion of Germany (revision 1385327855) § U.S. 12th Army Group crosses the Rhine (22 March)",
+        "quote": "At Nierstein assault troops did not meet any resistance"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Western Allied invasion of Germany (revision 1385327855) § U.S. 12th Army Group crosses the Rhine (22 March)",
+        "quote": "An intense exchange of fire lasted for about thirty minutes"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Western Allied invasion of Germany (revision 1385327855) § U.S. 12th Army Group crosses the Rhine (22 March)",
+        "quote": "by evening a Treadway bridge was open to traffic"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Western Allied invasion of Germany (revision 1385327855) § Operations",
+        "quote": "he decided to feint at Mainz while making his real effort at Nierstein and Oppenheim"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Western Allied invasion of Germany (revision 1385327855) § Operations",
+        "quote": "one day before Montgomery's scheduled crossing"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "US Third Army (George S. Patton); XII Corps; 5th Infantry Division with an attached regiment of the 90th Infantry Division",
+      "side": "allied",
+      "role": "Assault crossing",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Western Allied invasion of Germany (revision 1385327855) § U.S. 12th Army Group crosses the Rhine (22 March)",
+          "quote": "an attached regiment from the 90th Infantry Division was crossing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Western Allied invasion of Germany (revision 1385327855) § Operations",
+          "quote": "On 21 March, Patton ordered his XII Corps to prepare for an assault over the Rhine"
+        }
+      ]
+    }
+  ]
+}
