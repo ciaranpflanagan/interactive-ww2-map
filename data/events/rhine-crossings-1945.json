@@ -1,0 +1,70 @@
+{
+  "id": "rhine-crossings-1945",
+  "name": "Crossings of the Rhine, March 1945",
+  "kind": "campaign",
+  "theatre": "western-europe",
+  "wikipedia": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany",
+  "zoom": {
+    "min": 4
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (MacDonald, 'The Last Offensive'; Stacey, 'The Victory Campaign') was read: history.army.mil was not tried and the hyperwar copy on ibiblio.org and web.archive.org are blocked by this environment's network policy (HTTP 403 from the proxy), so every historical cite is tertiary. Upgrade to MacDonald and Stacey when readable. This is a grouping record, not a Wikipedia topic: its dates (7-25 March 1945) are the span of its child records (Remagen 7-25 March; the Oppenheim crossing 22-23 March; Plunder 23-27 March; Varsity 24 March). The issue asked for 'Feb-Mar 1945'; the February operations (Veritable, Grenade) are separate records and are not children here. Geometry: Remagen's coordinate (Wikidata Q2694984) used as a single representative point, roughly central between the Wesel and Oppenheim crossings; no extent is drawn because the line of the front is not sourced. Not done: Veritable and Grenade, Boppard/St. Goar, Ruhr Pocket (separate record, follow-up)."
+  },
+  "time": {
+    "start": "1945-03-07",
+    "end": "1945-03-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Remagen (revision 1389396813) § lead",
+        "quote": "It lasted from 7 to 25 March 1945"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Plunder (revision 1370698634) § infobox (Date; start-and-end-date template, renders 23–27 March 1945)",
+        "quote": "1945|03|23|1945|03|27"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.24416667,
+      50.57916667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2694984 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Western Allies' crossings of the Rhine in March 1945. The first, unplanned, came on 7 March when US troops captured the Ludendorff Bridge at Remagen intact. The US Third Army crossed at Nierstein and Oppenheim on 22 March, and the 21st Army Group's planned assault, Operation Plunder, began on the night of 23 March with the Varsity airborne landing on 24 March.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Remagen (revision 1389396813) § lead",
+        "quote": "unexpectedly captured the Ludendorff Bridge over the Rhine intact"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Western Allied invasion of Germany (revision 1385327855) § Third Army crossing",
+        "quote": "began the 3rd Army's Rhine crossing"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Plunder (revision 1370698634) § lead",
+        "quote": "to cross the Rhine on the night of 23 March 1945"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Varsity (revision 1382958424) § lead",
+        "quote": "Operation Varsity (24 March 1945)"
+      }
+    ]
+  }
+}

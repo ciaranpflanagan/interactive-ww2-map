@@ -1,24 +1,31 @@
 {
   "id": "operation-varsity",
   "name": "Operation Varsity",
-  "kind": "operation",
+  "kind": "airborne",
   "theatre": "western-europe",
+  "parent": "operation-plunder",
   "wikidata": "Q1360624",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Varsity",
   "zoom": {
-    "min": 5
+    "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (MacDonald, 'The Last Offensive'; Stacey, 'The Victory Campaign') was read: history.army.mil was not tried and the hyperwar copy on ibiblio.org and web.archive.org are blocked by this environment's network policy (HTTP 403 from the proxy), so every historical cite is tertiary. Upgrade to MacDonald and Stacey when readable. Corrected from the imported Wikidata record (single date, 'operation' kind, zoom 5): now an 'airborne' record under Operation Plunder, zoom 7. Casualties are disputed: the infobox gives 2,378-2,700 for the two airborne divisions with a note that Ellis gives about 1,400 (British 6th Airborne) and 1,300 (US 17th Airborne) and the Parachute Regiment website 1,078 killed or wounded for the 6th; the body text gives the same 1,400 and 1,300 as killed, wounded or missing. Aircraft losses are given as 56 on 24 March (body) and 72 (infobox). Geometry: the Wikidata/Wikipedia coordinate (north of Wesel, near Hamminkeln) kept as a single point; drop zones not drawn. Not done: drop-zone and bridge sub-events (Hamminkeln, Diersfordt, Issel bridges), 1st Canadian Parachute Battalion."
   },
   "time": {
     "start": "1945-03-24",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1360624 P585"
+        "source": "wikipedia",
+        "locator": "Operation Varsity (revision 1382958424) § lead",
+        "quote": "Operation Varsity (24 March 1945)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Varsity (revision 1382958424) § infobox (Date)",
+        "quote": "24 March 1945"
       }
     ]
   },
@@ -33,16 +40,146 @@
       {
         "source": "wikidata",
         "locator": "Q1360624 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Varsity (revision 1382958424) § infobox (Location)",
+        "quote": "North of Wesel, Germany"
       }
     ]
   },
   "summary": {
-    "text": "1945 Allied operation in WWII.",
+    "text": "A British–American–Canadian airborne landing on 24 March 1945, east of the Rhine near Hamminkeln and Wesel, flown in support of Operation Plunder. The British 6th and US 17th Airborne Divisions of the US XVIII Airborne Corps were dropped behind German lines to take bridges and villages and help the ground forces cross. It is described as the largest airborne operation ever conducted on a single day in one location, and the last large-scale Allied airborne operation of the war.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1360624 description"
+        "source": "wikipedia",
+        "locator": "Operation Varsity (revision 1382958424) § lead",
+        "quote": "Varsity was part of Operation Plunder"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Varsity (revision 1382958424) § lead",
+        "quote": "it is the largest airborne operation ever conducted on a single day and in one location"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Varsity (revision 1382958424) § lead",
+        "quote": "The operation was the last large-scale Allied airborne operation of World War II"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Airborne troops landed",
+      "value": "16,870 (6th Airborne 7,220; 17th Airborne 9,650)",
+      "low": 16870,
+      "high": 16870,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Varsity (revision 1382958424) § infobox (Strength)",
+          "quote": "16,870"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Varsity (revision 1382958424) § infobox (Strength), note",
+          "quote": "17th Airborne landed 9,650 men, and 6th Airborne landed 7,220 men"
+        }
+      ]
+    },
+    {
+      "label": "Allied airborne casualties",
+      "value": "2,378 to 2,700 (infobox); Ellis, cited in the article, gives about 1,400 (6th Airborne) and 1,300 (17th Airborne)",
+      "low": 2378,
+      "high": 2700,
+      "side": "Allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Varsity (revision 1382958424) § infobox (Casualties)",
+          "quote": "2,378–2,700 casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Varsity (revision 1382958424) § Aftermath",
+          "quote": "the 6th Airborne Division had suffered around 1,400 casualties killed, wounded or missing in action out of the 7,220 personnel"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Varsity (revision 1382958424) § Aftermath",
+          "quote": "reporting around 1,300 casualties out of 9,650 personnel"
+        }
+      ]
+    },
+    {
+      "label": "German prisoners taken by the airborne divisions",
+      "value": "About 3,500 (6th Airborne about 1,500; 17th Airborne 2,000, as reported by the divisions)",
+      "low": 3500,
+      "high": 3500,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Varsity (revision 1382958424) § lead",
+          "quote": "they captured about 3,500 German soldiers"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Varsity (revision 1382958424) § Aftermath",
+          "quote": "The division said that it captured around 1,500"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Varsity (revision 1382958424) § Aftermath",
+          "quote": "Its commanders said that it had taken 2,000 POWs"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US XVIII Airborne Corps (Matthew Ridgway): British 6th Airborne Division, US 17th Airborne Division, 1st Canadian Parachute Battalion",
+      "side": "allied",
+      "role": "Airborne assault (infobox)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Varsity (revision 1382958424) § infobox (Units)",
+          "quote": "6th Airborne Div."
+        }
+      ]
+    },
+    {
+      "name": "German 7th Parachute Division and 84th Infantry Division",
+      "side": "axis",
+      "role": "Defenders (infobox)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Varsity (revision 1382958424) § infobox (Units)",
+          "quote": "7th Parachute Div."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/C-47_transport_planes_release_hundreds_of_paratroops.jpg",
+      "alt": "Transport aircraft in the sky with many parachutes open beneath them.",
+      "caption": "C-47 transport aircraft release paratroopers and supplies over the Rees–Wesel area east of the Rhine, 24 March 1945 (Operation Varsity).",
+      "credit": "US Army Signal Corps photographer. Post-Work: User:W.wolny",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:C-47_transport_planes_release_hundreds_of_paratroops.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:C-47 transport planes release hundreds of paratroops.jpg, file description and date (1945-03-24) (revision 1191475503)",
+          "quote": "C-47 transport planes release hundreds of paratroops and their supplies over the Rees-Wesel area to the east of the Rhine"
+        }
+      ]
+    }
+  ]
 }
