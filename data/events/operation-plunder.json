@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (MacDonald, 'The Last Offensive'; Stacey, 'The Victory Campaign') was read: history.army.mil was not tried and the hyperwar copy on ibiblio.org and web.archive.org are blocked by this environment's network policy (HTTP 403 from the proxy), so every historical cite is tertiary. Upgrade to MacDonald and Stacey when readable. Dates: the infobox gives 23-27 March 1945 (a date template, so the end date is evidenced here by the bridgehead description on 27 March, not a quoted infobox string); the crossing began on the night of 23 March. Geometry: the article carries no coordinate, so a single representative point is the Wikipedia coordinate of Wesel (the centre of the crossing front between Rees and the Lippe); the crossings ran over many kilometres and no shape is drawn. The British Second Army and US Ninth Army casualty figures are the infobox's (Ford 2007 p. 91, not read here). Operation Varsity is a separate child record. Not done: individual crossing sectors (Rees, Wesel, Rheinberg), Operation Archway, Operation Turnscrew, Veritable and Grenade (follow-up issue)."
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (MacDonald, 'The Last Offensive'; Stacey, 'The Victory Campaign') was read: history.army.mil was not tried and the hyperwar copy on ibiblio.org and web.archive.org are blocked by this environment's network policy (HTTP 403 from the proxy), so every historical cite is tertiary. Upgrade to MacDonald and Stacey when readable. Dates: the infobox gives 23-27 March 1945 (a start-and-end-date template; the quote is the template's parameters); the crossing began on the night of 23 March. Geometry: the article carries no coordinate, so a single representative point is the Wikipedia coordinate of Wesel (the centre of the crossing front between Rees and the Lippe); the crossings ran over many kilometres and no shape is drawn. The British Second Army and US Ninth Army casualty figures are the infobox's (Ford 2007 p. 91, not read here). Operation Varsity is a separate child record. Not done: individual crossing sectors (Rees, Wesel, Rheinberg), Operation Archway, Operation Turnscrew, Veritable and Grenade (follow-up issue). check-sources: removed the bombardment ('four thousand guns for four hours') and the 27 March bridgehead size (35 by 20 miles) from the summary; both sentences carry 'Citation needed' tags in the pinned revision, and the gun count conflicts with the lead's 'five-thousand-gun' barrage and the infobox's 5,481 artillery pieces."
   },
   "time": {
     "start": "1945-03-23",
@@ -25,8 +25,8 @@
       },
       {
         "source": "wikipedia",
-        "locator": "Operation Plunder (revision 1370698634) § Battle",
-        "quote": "By 27 March, the bridgehead was 35 mi wide and 20 mi deep"
+        "locator": "Operation Plunder (revision 1370698634) § infobox (Date; start-and-end-date template, renders 23–27 March 1945)",
+        "quote": "1945|03|23|1945|03|27"
       }
     ]
   },
@@ -50,7 +50,7 @@
     ]
   },
   "summary": {
-    "text": "The 21st Army Group's assault crossing of the lower Rhine, begun on the night of 23 March 1945 under Field Marshal Montgomery. The British Second Army and US Ninth Army crossed at Rees, Wesel and south of the Lippe, after a long artillery bombardment, with an airborne landing (Operation Varsity) on the east bank in support. By 27 March the bridgehead was about 35 miles wide and 20 miles deep.",
+    "text": "The 21st Army Group's assault crossing of the lower Rhine, begun on the night of 23 March 1945 under Field Marshal Montgomery. The British Second Army and US Ninth Army crossed at Rees, Wesel and south of the Lippe, with an airborne landing (Operation Varsity) on the east bank in support.",
     "cite": [
       {
         "source": "wikipedia",
@@ -64,13 +64,13 @@
       },
       {
         "source": "wikipedia",
-        "locator": "Operation Plunder (revision 1370698634) § Battle",
-        "quote": "Four thousand Allied guns fired for four hours during the opening bombardment"
+        "locator": "Operation Plunder (revision 1370698634) § lead",
+        "quote": "The crossing of the river was at Rees, Wesel, and south of the river Lippe"
       },
       {
         "source": "wikipedia",
-        "locator": "Operation Plunder (revision 1370698634) § Battle",
-        "quote": "By 27 March, the bridgehead was 35 mi wide and 20 mi deep"
+        "locator": "Operation Plunder (revision 1370698634) § lead",
+        "quote": "conducted Operation Varsity on the east bank of the Rhine in support of Operation Plunder"
       }
     ]
   },
@@ -124,6 +124,11 @@
           "source": "wikipedia",
           "locator": "Operation Plunder (revision 1370698634) § infobox (Strength)",
           "quote": "1,284,712 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Plunder (revision 1370698634) § infobox (Strength)",
+          "quote": "5,481 artillery pieces"
         }
       ]
     },
@@ -138,6 +143,11 @@
           "source": "wikipedia",
           "locator": "Operation Plunder (revision 1370698634) § infobox (Strength)",
           "quote": "69,000 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Plunder (revision 1370698634) § infobox (Strength)",
+          "quote": "45 tanks"
         }
       ]
     }

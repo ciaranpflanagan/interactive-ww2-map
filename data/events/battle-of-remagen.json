@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (MacDonald, 'The Last Offensive'; Stacey, 'The Victory Campaign') was read: history.army.mil was not tried and the hyperwar copy on ibiblio.org and web.archive.org are blocked by this environment's network policy (HTTP 403 from the proxy), so every historical cite is tertiary. Upgrade to MacDonald and Stacey when readable. Dates: the article gives 7-25 March 1945 for the battle; the bridge itself was captured on 7 March and collapsed on 17 March. Geometry: the Wikipedia/Wikidata coordinate is a single point at Remagen (the Ludendorff Bridge, Wikidata Q677754, has an almost identical point); no shape drawn. The article infobox gives 'At least 990 casualties' for the US; it also notes MacDonald p. 230 as '28 killed/93 injured', which is not independently read here, so the range is left open. German casualties are unknown in the article. Not done: Kripp-Linz and other bridges, Remagen bridgehead expansion, museum and memorials (Friedensmuseum, out of scope)."
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (MacDonald, 'The Last Offensive'; Stacey, 'The Victory Campaign') was read: history.army.mil was not tried and the hyperwar copy on ibiblio.org and web.archive.org are blocked by this environment's network policy (HTTP 403 from the proxy), so every historical cite is tertiary. Upgrade to MacDonald and Stacey when readable. Dates: the article gives 7-25 March 1945 for the battle; the bridge itself was captured on 7 March and collapsed on 17 March. Geometry: the Wikipedia/Wikidata coordinate is a single point at Remagen (the Ludendorff Bridge, Wikidata Q677754, has an almost identical point); no shape drawn. The article infobox gives 'At least 990 casualties' for the US; it also notes MacDonald p. 230 as '28 killed/93 injured', which is not independently read here, so the range is left open. German casualties are unknown in the article. Not done: Kripp-Linz and other bridges, Remagen bridgehead expansion, museum and memorials (Friedensmuseum, out of scope). Image date: the Commons file page gives 'Taken on 11 March 1945' (NARA 111-SC-203736); the Wikipedia infobox caption says 8 March. The caption follows the file page."
   },
   "time": {
     "start": "1945-03-07",
@@ -92,14 +92,17 @@
           "source": "wikipedia",
           "locator": "Battle of Remagen (revision 1389396813) § infobox (Casualties)",
           "quote": "At least 990 casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Remagen (revision 1389396813) § infobox (Casualties), footnote",
+          "quote": "Charles B. MacDonald A Rhine Bridge at Remagen p. 230 gives casualties as 28 killed/93 injured"
         }
       ]
     },
     {
       "label": "Bridge collapse, 17 March",
       "value": "33 American engineers killed and 63 wounded",
-      "low": 33,
-      "high": 63,
       "side": "American",
       "cite": [
         {
@@ -125,7 +128,7 @@
     },
     {
       "label": "V-2 rockets fired at the bridge",
-      "value": "11 launched; killed six Americans and a number of German civilians",
+      "value": "11 launched; killed six Americans and a number of German citizens in nearby towns",
       "low": 11,
       "high": 11,
       "side": "German",
@@ -133,7 +136,7 @@
         {
           "source": "wikipedia",
           "locator": "Battle of Remagen (revision 1389396813) § lead",
-          "quote": "The 11 missiles launched killed six Americans"
+          "quote": "The 11 missiles launched killed six Americans and a number of German citizens in nearby towns"
         }
       ]
     }
