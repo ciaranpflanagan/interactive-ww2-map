@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. Re-sourced from the Wikidata import, which gave only a start date of 21 December; the article's infobox gives 16-21 December 1944 and the town was given up on the evening of 21 December, with the withdrawal west of the Salm ordered by 23 December. The article's account of the Schnee Eifel surrender (about 7,000 men) is cited, and the article calls it the most extensive defeat suffered by American forces in the European Theatre. The Wikipedia strength and casualty figures cite Mitcham, Dupuy et al., Hasbrouck and MacDonald, none read. Geometry: kept the Wikidata point for the town; no shapes drawn."
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. Re-sourced from the Wikidata import, which gave only a start date of 21 December; the article's infobox gives 16-21 December 1944 and the town was given up on the evening of 21 December, with the withdrawal west of the Salm ordered by 23 December. The article's account of the Schnee Eifel surrender (about 7,000 men) is cited, and the article calls it the most extensive defeat suffered by American forces in the European Theatre. The Wikipedia strength and casualty figures cite Mitcham, Dupuy et al., Hasbrouck and MacDonald, none read. Geometry: kept the Wikidata point for the town; no shapes drawn. Source check (PR #144): an independent check-sources session re-fetched every pinned Wikipedia revision, the cited Wikidata coordinates and the Commons file pages, and verified each cite and quote; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-12-16",
@@ -50,7 +50,7 @@
     ]
   },
   "summary": {
-    "text": "A series of actions at the road junction of St. Vith, near the boundary between the German 5th and 6th Panzer Armies and the western end of the Losheim Gap. US forces led by the 7th Armored Division, with the surviving 424th Infantry of the 106th Division, elements of the 9th Armored Division and the 112th Infantry of the 28th Division, delayed the German advance. The German plan had called for St. Vith to fall on 17 December. On 19 December most of two regiments of the 106th Division, about 7,000 men, surrendered in the Schnee Eifel pocket. St. Vith was given up on 21 December and the defenders withdrew west of the Salm River by 23-24 December.",
+    "text": "A series of actions at the road junction of St. Vith, near the boundary between the German 5th and 6th Panzer Armies and the western end of the Losheim Gap. US forces led by the 7th Armored Division, with the surviving 424th Infantry of the 106th Division, elements of the 9th Armored Division and the 112th Infantry of the 28th Division, delayed the German advance. The German plan had called for St. Vith to fall on 17 December. On 19 December two regiments of the 106th Division and their supporting units, about 7,000 men, surrendered in the Schnee Eifel pocket. St. Vith was given up on 21 December and the defenders withdrew west of the Salm River by 23-24 December.",
     "cite": [
       {
         "source": "wikipedia",
@@ -130,7 +130,7 @@
   ],
   "participants": [
     {
-      "name": "US 7th Armored Division (Brig. Gen. Robert W. Hasbrouck; Brig. Gen. Bruce C. Clarke, CCB) and 106th Infantry Division (Maj. Gen. Alan W. Jones)",
+      "name": "US 7th Armored Division (Robert W. Hasbrouck; Brig. Gen. Bruce C. Clarke, CCB) and 106th Infantry Division (Alan W. Jones)",
       "side": "allied",
       "role": "Defence of St. Vith",
       "cite": [
@@ -143,6 +143,11 @@
           "source": "wikipedia",
           "locator": "Battle of St. Vith (revision 1381744963) § lead",
           "quote": "operated under the command of Generals Robert W. Hasbrouck (7th Armored) and Alan W. Jones (106th Infantry)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of St. Vith (revision 1381744963) § The fall of St. Vith, 21 December 1944",
+          "quote": "Brigadier general Bruce C. Clarke, leader of Combat Command-B 7th Armored Division"
         }
       ]
     },

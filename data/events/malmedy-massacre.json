@@ -10,8 +10,8 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. New record. Recorded neutrally as a war crime against prisoners of war. Numbers: the article gives 84 prisoners from the 285th Field Artillery Observation Battalion killed at the Baugnez crossroads; the Bulge article says 'at least 84' and that accounts vary. Wider killings of prisoners and civilians by the same unit (Büllingen, Ligneuville, Stavelot and others) are not listed here and need their own sourced records. The trial and its later controversies are summarised only to the extent the article states. Geometry: the article's coordinate for the crossroads (Baugnez, about 4 km south-east of Malmedy), approximate. A shape for the field is not drawn."
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. New record. Recorded neutrally as a war crime against prisoners of war. Numbers: the article gives 84 prisoners from the 285th Field Artillery Observation Battalion killed at the Baugnez crossroads; the Bulge article says 'at least 84' and that accounts vary. Wider killings of prisoners and civilians by the same unit (Büllingen, Ligneuville, Stavelot and others) are not listed here and need their own sourced records. The trial and its later controversies are summarised only to the extent the article states. Geometry: the article's coordinate for the crossroads (Baugnez, about 4 km south-east of Malmedy), approximate. A shape for the field is not drawn. Source check (PR #144): an independent check-sources session re-fetched every pinned Wikipedia revision, the cited Wikidata coordinates and the Commons file pages, and verified each cite and quote; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-12-17",
@@ -44,7 +44,7 @@
     ]
   },
   "summary": {
-    "text": "On 17 December 1944, during the Battle of the Bulge, soldiers of Kampfgruppe Peiper of the 1st SS Panzer Division killed American prisoners of war at the Baugnez crossroads near Malmedy, Belgium. The prisoners, men of the 285th Field Artillery Observation Battalion and others captured with them, had surrendered after a brief skirmish and were held in a field; the article states that at least 84 were murdered, that some survived, and that accounts of the killing vary. Members of the unit, including Joachim Peiper and the general Sepp Dietrich, were later tried at the Malmedy massacre trial (May-July 1946), part of the Dachau trials. The same term is also used for other killings of prisoners and civilians by the unit in nearby Belgian villages.",
+    "text": "On 17 December 1944, during the Battle of the Bulge, soldiers of Kampfgruppe Peiper of the 1st SS Panzer Division killed American prisoners of war at the Baugnez crossroads near Malmedy, Belgium. The prisoners, men of the 285th Field Artillery Observation Battalion and other Americans captured earlier, had surrendered after a brief skirmish and were held in a field; the article states that at least 84 were murdered, that some survived, and that accounts of the killing vary. Members of the unit, including Joachim Peiper and the general Sepp Dietrich, were later tried at the Malmedy massacre trial (May-July 1946), part of the Dachau trials. The same term is also used for other killings of prisoners and civilians by the unit in nearby Belgian villages.",
     "cite": [
       {
         "source": "wikipedia",
@@ -64,7 +64,12 @@
       {
         "source": "wikipedia",
         "locator": "Malmedy massacre (revision 1389452101) § lead",
-        "quote": "Besides the summary execution of the eighty-four U.S. POWs at the farmer's field, the term \"Malmedy massacre\" also includes other massacres of civilians and POWs in Belgian villages"
+        "quote": "massacres of civilians and POWs in Belgian villages and towns in the time after their first massacre of U.S. POWs at Malmedy"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § Attack on the northern shoulder › Malmedy massacres",
+        "quote": "with some other Americans captured earlier (approximately 150 men)"
       }
     ]
   },

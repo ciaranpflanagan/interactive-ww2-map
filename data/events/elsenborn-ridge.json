@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. Re-sourced from the Wikidata import, which gave a single start date of 26 December; the article's infobox gives 16-26 December 1944, and its text says the battle lasted ten days. The article says an exact casualty accounting is not possible; its infobox gives about 5,000 killed or missing for the Americans while its text gives 2nd Division over 1,000 killed or unaccounted for and 99th Division over 3,000 casualties, so the figure is recorded as approximate and German losses are left out (only armoured vehicle losses are accounted for). Geometry: kept the Wikidata point for Elsenborn; the ridge's outline is not drawn since no fetched source gives coordinates for it."
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. Re-sourced from the Wikidata import, which gave a single start date of 26 December; the article's infobox gives 16-26 December 1944, and its text says the battle lasted ten days. The article says an exact casualty accounting is not possible; its infobox gives about 5,000 killed or missing for the Americans while its text gives 2nd Division over 1,000 killed or unaccounted for and 99th Division over 3,000 casualties, so the figure is recorded as approximate and German losses are left out (only armoured vehicle losses are accounted for). Geometry: kept the Wikidata point for Elsenborn; the ridge's outline is not drawn since no fetched source gives coordinates for it. Source check (PR #144): an independent check-sources session re-fetched every pinned Wikipedia revision, the cited Wikidata coordinates and the Commons file pages, and verified each cite and quote; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-12-16",
@@ -61,6 +61,11 @@
         "source": "wikipedia",
         "locator": "Battle of Elsenborn Ridge (revision 1379497309) § Impact of the battle",
         "quote": "The stubborn American resistance forced Kampfgruppe Peiper to choose an alternative route"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § lead",
+        "quote": "blocked German access to key roads to the northwest and west"
       }
     ]
   },
@@ -87,7 +92,7 @@
   ],
   "participants": [
     {
-      "name": "US V Corps units: 99th, 2nd, 1st and 9th Infantry Divisions (Walter M. Robertson)",
+      "name": "US V Corps units: 99th, 2nd, 1st and 9th Infantry Divisions",
       "side": "allied",
       "role": "Defence of the ridge",
       "cite": [
@@ -98,8 +103,8 @@
         },
         {
           "source": "wikipedia",
-          "locator": "Battle of Elsenborn Ridge (revision 1379497309) § infobox (Commanders)",
-          "quote": "Walter M. Robertson"
+          "locator": "Battle of Elsenborn Ridge (revision 1379497309) § infobox (Units involved)",
+          "quote": "2nd Infantry Division"
         }
       ]
     },
