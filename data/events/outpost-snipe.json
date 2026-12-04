@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Summary, dates (Maughan's running head '26-27 Oct', matching Wikidata) and tank figure from Maughan ch. 15, p. 697 (updated for #163; checked by check-sources for PR #171). Maughan notes the 2/Rifle Brigade was in this position owing to a map-misreading, and withdrew that night. Left unreviewed because the coordinate is unverified: Wikidata (Q7112857 P625) and the Wikipedia article 'Defence of Outpost Snipe' give unsourced points about 25 km apart; Maughan places Snipe only 'on the left front' of Kidney Ridge."
   },
   "time": {
     "start": "1942-10-26",
@@ -21,6 +21,11 @@
       {
         "source": "wikidata",
         "locator": "Q7112857 P580 / P582"
+      },
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 15, p. 697 (running head)",
+        "quote": "26-27 Oct"
       }
     ]
   },
@@ -39,12 +44,29 @@
     ]
   },
   "summary": {
-    "text": "World War II location in the Second Battle of El Alamein.",
+    "text": "A position (Snipe) near Kidney Ridge held by the 2nd Battalion, Rifle Brigade, with 19 six-pounder anti-tank guns, which beat off repeated German armoured attacks on 26–27 October 1942 and was littered with destroyed tanks. The battalion withdrew that night.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7112857 description"
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 15, p. 697",
+        "quote": "outpost (appropriately named Snipe) was littered with tanks destroyed by them"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Axis tanks and self-propelled guns knocked out in the day",
+      "value": "60–70 (at least 32 irrecoverable)",
+      "low": 60,
+      "high": 70,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "maughan-tobruk-and-el-alamein",
+          "locator": "ch. 15, p. 697",
+          "quote": "having knocked out in the day some 60 or 70 tanks and self-propelled guns, of which at least 32 were irrecoverable"
+        }
+      ]
+    }
+  ]
 }
