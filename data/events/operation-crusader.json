@@ -3,15 +3,15 @@
   "name": "Operation Crusader",
   "kind": "operation",
   "theatre": "mediterranean-north-africa",
-  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "parent": "western-desert-campaign",
   "wikidata": "Q327085",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Crusader",
   "zoom": {
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Parent changed to western-desert-campaign. Sidi Rezegh and the relief of Tobruk are not yet separate records; tank-loss, prisoner and casualty figures left out pending official-history sources. Independently checked by check-sources (PR #166) against the pinned revisions: every quote found verbatim and each paraphrase supported; Wikipedia remains a tertiary source, so an official-history check is still worthwhile."
   },
   "time": {
     "start": "1941-11-18",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q327085 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Crusader § lead (revision 1388678338)",
+        "quote": "Operation Crusader (18 November – 30 December 1941)"
       }
     ]
   },
@@ -35,16 +36,48 @@
       {
         "source": "wikidata",
         "locator": "Q327085 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Crusader § lead (revision 1388678338)",
+        "quote": "defeat the Axis armoured forces near Tobruk, raise the Siege of Tobruk"
       }
     ]
   },
   "summary": {
-    "text": "1941 military operation during the Second World War in North Africa.",
+    "text": "A British Eighth Army offensive from 18 November to 30 December 1941 against Axis forces under Generalleutnant Erwin Rommel, intended to defeat the Axis armour near Tobruk, raise the siege and reoccupy Cyrenaica. New Zealand troops reached the Tobruk garrison on 27 November, and the Axis forces later fell back, first to the Gazala position.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q327085 description"
+        "source": "wikipedia",
+        "locator": "Operation Crusader § lead (revision 1388678338)",
+        "quote": "On 27 November, the New Zealanders reached the Tobruk garrison and ended the siege."
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "British Eighth Army",
+      "side": "allied",
+      "role": "attacking army with Commonwealth, Indian and Allied contingents",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Crusader § lead (revision 1388678338)",
+          "quote": "the British Eighth Army (with Commonwealth, Indian and Allied contingents)"
+        }
+      ]
+    },
+    {
+      "name": "German and Italian forces in North Africa",
+      "side": "axis",
+      "role": "commanded by Generalleutnant Erwin Rommel",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Crusader § lead (revision 1388678338)",
+          "quote": "commanded by Generalleutnant (Lieutenant-General) Erwin Rommel"
+        }
+      ]
+    }
+  ]
 }

@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Prisoner and casualty figures deliberately left out pending official-history sources. Key actions are separate records: battle-of-sidi-barrani, battle-of-bardia, british-capture-of-tobruk, battle-of-beda-fomm. Independently checked by check-sources (PR #166) against the pinned revisions: every quote found verbatim and each paraphrase supported; Wikipedia remains a tertiary source, so an official-history check is still worthwhile."
   },
   "time": {
     "start": "1940-12-09",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q696018 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Siege of Tobruk § lead (revision 1388284936)",
+        "quote": "Operation Compass (9 December 1940 – 9 February 1941)"
       }
     ]
   },
@@ -35,16 +36,48 @@
       {
         "source": "wikidata",
         "locator": "Q696018 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Compass § lead (revision 1383443050)",
+        "quote": "fortified posts around Sidi Barrani in Egypt"
       }
     ]
   },
   "summary": {
-    "text": "1940 military operation.",
+    "text": "The first large British offensive of the Western Desert campaign. From December 1940 to February 1941 the Western Desert Force under Lieutenant-General Richard O'Connor attacked the Italian 10th Army, drove it out of Egypt, took the Cyrenaican ports and cut off its remnants at Beda Fomm.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q696018 description"
+        "source": "wikipedia",
+        "locator": "Operation Compass § lead (revision 1383443050)",
+        "quote": "The Western Desert Force (WDF) (Lieutenant-General Richard O'Connor)"
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "Western Desert Force",
+      "side": "allied",
+      "role": "British, Imperial and Commonwealth force under Lt-Gen Richard O'Connor",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Compass § lead (revision 1383443050)",
+          "quote": "The Western Desert Force (WDF) (Lieutenant-General Richard O'Connor)"
+        }
+      ]
+    },
+    {
+      "name": "Italian 10th Army",
+      "side": "axis",
+      "role": "Italian and Libyan forces in Egypt and Cyrenaica (Marshal Rodolfo Graziani, Governor-General)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Compass § lead (revision 1383443050)",
+          "quote": "10th Army (Marshal Rodolfo Graziani)"
+        }
+      ]
+    }
+  ]
 }
