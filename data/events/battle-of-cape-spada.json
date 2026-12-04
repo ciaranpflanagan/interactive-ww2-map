@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-cape-spada",
+  "name": "Battle of Cape Spada",
+  "kind": "naval",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q1636800",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cape_Spada",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-07-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1636800 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.720555555,
+      35.692777777
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1636800 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 naval battle during the battle of the Mediterranean in Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1636800 description"
+      }
+    ]
+  }
+}

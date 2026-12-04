@@ -1,0 +1,49 @@
+{
+  "id": "allied-invasion-of-sicily",
+  "name": "Allied invasion of Sicily",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "wikidata": "Q217981",
+  "wikipedia": "https://en.wikipedia.org/wiki/Allied_invasion_of_Sicily",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-07-09",
+    "end": "1944-08-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q217981 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.433333,
+      36.883333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q217981 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 military campaign of World War II on the island of Sicily, Italy.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q217981 description"
+      }
+    ]
+  }
+}

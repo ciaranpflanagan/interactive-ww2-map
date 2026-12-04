@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-kissoue",
+  "name": "Battle of Kissoué",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q4871454",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kissou%C3%A9",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-06-15",
+    "end": "1941-06-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871454 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      36.2331,
+      33.352183
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871454 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871454 description"
+      }
+    ]
+  }
+}

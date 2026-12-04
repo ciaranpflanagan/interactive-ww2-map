@@ -1,0 +1,50 @@
+{
+  "id": "british-capture-of-tobruk",
+  "name": "British capture of Tobruk",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-compass",
+  "wikidata": "Q76643875",
+  "wikipedia": "https://en.wikipedia.org/wiki/British_capture_of_Tobruk",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-01-21",
+    "end": "1941-01-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q76643875 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.961388888,
+      32.076111111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q76643875 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q76643875 description"
+      }
+    ]
+  }
+}

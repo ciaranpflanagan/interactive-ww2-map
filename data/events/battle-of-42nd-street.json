@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-42nd-street",
+  "name": "Battle of 42nd Street",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "wikidata": "Q4870203",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_42nd_Street",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-05-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870203 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.0559,
+      35.4819
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870203 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II battle on the island of Crete, Greece.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870203 description"
+      }
+    ]
+  }
+}

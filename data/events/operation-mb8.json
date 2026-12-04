@@ -1,0 +1,50 @@
+{
+  "id": "operation-mb8",
+  "name": "Operation MB8",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q4354480",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_MB_8",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-11-04",
+    "end": "1940-11-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4354480 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      18,
+      35
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4354480 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Operation MB8.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4354480 description"
+      }
+    ]
+  }
+}

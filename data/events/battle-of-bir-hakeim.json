@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-bir-hakeim",
+  "name": "Battle of Bir Hakeim",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "battle-of-gazala",
+  "wikidata": "Q836128",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bir_Hakeim",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-05-26",
+    "end": "1942-06-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q836128 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.479766666,
+      31.593869444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q836128 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 part of the battle of Gazala in the Western Desert Campaign of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q836128 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "operation-reservist",
+  "name": "Operation Reservist",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-torch",
+  "wikidata": "Q2080058",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Reservist",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-11-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2080058 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -0.643805555,
+      35.712222222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2080058 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 Second World War operation.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2080058 description"
+      }
+    ]
+  }
+}

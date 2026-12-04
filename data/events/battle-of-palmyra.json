@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-palmyra",
+  "name": "Battle of Palmyra",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q4671597",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Palmyra_(1941)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-07-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4671597 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      38.267222222,
+      34.56
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4671597 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle in Syria during the Syria-Lebanon campaign in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4671597 description"
+      }
+    ]
+  }
+}

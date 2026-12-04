@@ -1,0 +1,50 @@
+{
+  "id": "siege-of-giarabub",
+  "name": "Siege of Giarabub",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "western-desert-campaign",
+  "wikidata": "Q18216807",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Giarabub",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-12-01",
+    "end": "1941-03-21",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q18216807 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.5169,
+      29.7425
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q18216807 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 siege.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q18216807 description"
+      }
+    ]
+  }
+}

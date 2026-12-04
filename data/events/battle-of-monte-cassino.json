@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-monte-cassino",
+  "name": "Battle of Monte Cassino",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q335288",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Monte_Cassino",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-01-17",
+    "end": "1944-05-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q335288 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.813888888,
+      41.49
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q335288 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 assaults by the Allies against the Winter Line in Italy held by Axis forces during the Italian Campaign of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q335288 description"
+      }
+    ]
+  }
+}

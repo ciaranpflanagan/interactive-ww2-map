@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-ksar-ghilane",
+  "name": "Battle of Ksar Ghilane",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "tunisia-campaign",
+  "wikidata": "Q2237578",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-03-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237578 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.6375,
+      32.983333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237578 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle in Tunisia.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237578 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-sedjenane",
+  "name": "Battle of Sedjenane",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "tunisia-campaign",
+  "wikidata": "Q4872340",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sedjenane",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-02-26",
+    "end": "1943-03-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872340 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.23333333,
+      37.05
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872340 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle in Tunisia.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872340 description"
+      }
+    ]
+  }
+}

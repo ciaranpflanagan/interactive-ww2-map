@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-riva-ridge",
+  "name": "Battle of Riva Ridge",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-encore",
+  "wikidata": "Q3883998",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-02-18",
+    "end": "1945-02-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3883998 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.83441,
+      44.18811
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3883998 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II battle in Italy.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3883998 description"
+      }
+    ]
+  }
+}

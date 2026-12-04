@@ -1,0 +1,50 @@
+{
+  "id": "bardia-raid",
+  "name": "Bardia raid",
+  "kind": "other",
+  "theatre": "mediterranean-north-africa",
+  "parent": "siege-of-tobruk",
+  "wikidata": "Q2544250",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raid_on_Bardia",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-04-19",
+    "end": "1941-04-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2544250 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      25.1,
+      31.7667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2544250 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Amphibious landing in North Africa during the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2544250 description"
+      }
+    ]
+  }
+}

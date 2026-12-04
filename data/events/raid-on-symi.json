@@ -1,0 +1,50 @@
+{
+  "id": "raid-on-symi",
+  "name": "Raid on Symi",
+  "kind": "other",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q17022571",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raid_on_Symi",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-07-13",
+    "end": "1944-07-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q17022571 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.833,
+      36.583
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q17022571 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II Allied raid of Greek island.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q17022571 description"
+      }
+    ]
+  }
+}

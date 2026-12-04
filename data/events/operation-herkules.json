@@ -1,0 +1,48 @@
+{
+  "id": "operation-herkules",
+  "name": "Operation Herkules",
+  "kind": "other",
+  "theatre": "mediterranean-north-africa",
+  "wikidata": "Q705332",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Herkules",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-07-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q705332 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.5,
+      35.883333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q705332 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Abortive plan for the invasion of Malta during the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q705332 description"
+      }
+    ]
+  }
+}

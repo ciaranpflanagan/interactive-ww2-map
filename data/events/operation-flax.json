@@ -1,0 +1,49 @@
+{
+  "id": "operation-flax",
+  "name": "Operation Flax",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "tunisia-campaign",
+  "wikidata": "Q3533209",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Flax",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-04-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3533209 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.3333,
+      37.3333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3533209 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle in Tunisia.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3533209 description"
+      }
+    ]
+  }
+}

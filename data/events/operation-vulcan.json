@@ -1,0 +1,50 @@
+{
+  "id": "operation-vulcan",
+  "name": "Operation Vulcan",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "tunisia-campaign",
+  "wikidata": "Q136309503",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Vulcan",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-04-22",
+    "end": "1943-05-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q136309503 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9,
+      34
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q136309503 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle in Tunisia.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q136309503 description"
+      }
+    ]
+  }
+}

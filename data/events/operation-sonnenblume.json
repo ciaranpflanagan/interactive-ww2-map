@@ -1,0 +1,50 @@
+{
+  "id": "operation-sonnenblume",
+  "name": "Operation Sonnenblume",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "western-desert-campaign",
+  "wikidata": "Q708223",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Sonnenblume",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-02-06",
+    "end": "1941-05-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q708223 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      17,
+      27
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q708223 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q708223 description"
+      }
+    ]
+  }
+}

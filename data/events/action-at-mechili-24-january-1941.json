@@ -1,0 +1,49 @@
+{
+  "id": "action-at-mechili-24-january-1941",
+  "name": "Action at Mechili, 24 January 1941",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-compass",
+  "wikidata": "Q15918532",
+  "wikipedia": "https://en.wikipedia.org/wiki/Action_at_Mechili",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-01-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15918532 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      22.266667,
+      32.183333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15918532 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q15918532 description"
+      }
+    ]
+  }
+}

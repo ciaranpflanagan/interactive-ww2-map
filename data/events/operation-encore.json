@@ -1,0 +1,50 @@
+{
+  "id": "operation-encore",
+  "name": "Operation Encore",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q123279245",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Encore",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-02-18",
+    "end": "1945-03-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q123279245 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.916666666,
+      44.216666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q123279245 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 Allied offensive in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q123279245 description"
+      }
+    ]
+  }
+}

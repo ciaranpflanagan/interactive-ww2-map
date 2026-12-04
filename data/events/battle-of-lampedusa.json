@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-lampedusa",
+  "name": "Battle of Lampedusa",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "wikidata": "Q2889088",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-06-05",
+    "end": "1943-06-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2889088 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.6056,
+      35.5108
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2889088 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2889088 description"
+      }
+    ]
+  }
+}

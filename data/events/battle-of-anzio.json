@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-anzio",
+  "name": "Battle of Anzio",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q696844",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Anzio",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-01-22",
+    "end": "1944-06-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696844 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.624979,
+      41.443022
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696844 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle in Italy.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696844 description"
+      }
+    ]
+  }
+}

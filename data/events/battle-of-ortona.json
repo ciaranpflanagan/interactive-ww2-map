@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-ortona",
+  "name": "Battle of Ortona",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q1634968",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ortona",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-12-20",
+    "end": "1943-12-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1634968 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.403611111,
+      42.353055555
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1634968 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II battle in Ortona, Italy in December 1943.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1634968 description"
+      }
+    ]
+  }
+}

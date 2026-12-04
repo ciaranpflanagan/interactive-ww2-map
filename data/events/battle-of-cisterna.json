@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-cisterna",
+  "name": "Battle of Cisterna",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "battle-of-anzio",
+  "wikidata": "Q3636398",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cisterna",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-01-30",
+    "end": "1944-02-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636398 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.98333333,
+      41.4
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636398 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636398 description"
+      }
+    ]
+  }
+}

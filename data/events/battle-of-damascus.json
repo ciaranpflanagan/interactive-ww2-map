@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-damascus",
+  "name": "Battle of Damascus",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q4671621",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Damascus_(1941)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-06-18",
+    "end": "1941-06-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4671621 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      36.3,
+      33.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4671621 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle in Syria during the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4671621 description"
+      }
+    ]
+  }
+}

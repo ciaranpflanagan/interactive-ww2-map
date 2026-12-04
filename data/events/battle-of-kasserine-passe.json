@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-kasserine-passe",
+  "name": "Battle of Kasserine Passe",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "tunisia-campaign",
+  "wikidata": "Q327099",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kasserine_Pass",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-02-19",
+    "end": "1943-02-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q327099 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7424,
+      35.2596
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q327099 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle in Tunisia.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q327099 description"
+      }
+    ]
+  }
+}

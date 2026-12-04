@@ -1,0 +1,50 @@
+{
+  "id": "second-battle-of-bir-el-gubi",
+  "name": "Second Battle of Bir el Gubi",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-crusader",
+  "wikidata": "Q3636347",
+  "wikipedia": "https://en.wikipedia.org/wiki/Action_at_Bir_el_Gubi_(December_1941)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-04",
+    "end": "1941-12-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636347 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.0307,
+      31.5374
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636347 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 Libyan battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636347 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "outpost-snipe",
+  "name": "Outpost Snipe",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "second-battle-of-el-alamein",
+  "wikidata": "Q7112857",
+  "wikipedia": "https://en.wikipedia.org/wiki/Defence_of_Outpost_Snipe",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-10-26",
+    "end": "1942-10-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7112857 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.734944444,
+      30.845416666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7112857 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II location in the Second Battle of El Alamein.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7112857 description"
+      }
+    ]
+  }
+}

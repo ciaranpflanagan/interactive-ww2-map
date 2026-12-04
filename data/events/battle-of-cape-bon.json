@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-cape-bon",
+  "name": "Battle of Cape Bon",
+  "kind": "naval",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q714242",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cape_Bon_(1941)",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714242 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.75,
+      36.75
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714242 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 naval battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q714242 description"
+      }
+    ]
+  }
+}

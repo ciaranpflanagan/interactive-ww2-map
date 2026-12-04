@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-monte-castello",
+  "name": "Battle of Monte Castello",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q1818854",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Monte_Castello",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-11-25",
+    "end": "1945-02-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1818854 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.9542,
+      44.2218
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1818854 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle of the World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1818854 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "point-175",
+  "name": "Point 175",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-crusader",
+  "wikidata": "Q7207923",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Point_175",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-11-29",
+    "end": "1941-12-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7207923 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.136111111,
+      31.826666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7207923 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "WWII battle of the Western Desert Campaign.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7207923 description"
+      }
+    ]
+  }
+}

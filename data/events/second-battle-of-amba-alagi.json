@@ -1,0 +1,49 @@
+{
+  "id": "second-battle-of-amba-alagi",
+  "name": "Second Battle of Amba Alagi",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "wikidata": "Q1410792",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Amba_Alagi_(1941)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-05-04",
+    "end": "1941-05-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1410792 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      39.55,
+      12.983333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1410792 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1410792 description"
+      }
+    ]
+  }
+}

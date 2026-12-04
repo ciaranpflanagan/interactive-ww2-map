@@ -1,0 +1,49 @@
+{
+  "id": "gran-sasso-raid",
+  "name": "Gran Sasso raid",
+  "kind": "other",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q698778",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gran_Sasso_raid",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-09-12",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q698778 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.52833333,
+      42.42611111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q698778 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 rescue of Benito Mussolini by German forces.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q698778 description"
+      }
+    ]
+  }
+}

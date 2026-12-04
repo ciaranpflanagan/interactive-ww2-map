@@ -1,0 +1,49 @@
+{
+  "id": "four-days-of-naples",
+  "name": "Four days of Naples",
+  "kind": "other",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q1635328",
+  "wikipedia": "https://en.wikipedia.org/wiki/Four_Days_of_Naples",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-09-30",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1635328 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.25,
+      40.8333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1635328 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Uprising in Naples, Italy against German forces in September 1943.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1635328 description"
+      }
+    ]
+  }
+}

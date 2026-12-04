@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-heraklion",
+  "name": "Battle of Heraklion",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "wikidata": "Q4871210",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Heraklion",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-05-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871210 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      25.138611111,
+      35.336388888
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871210 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 World War II battle in Crete.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871210 description"
+      }
+    ]
+  }
+}

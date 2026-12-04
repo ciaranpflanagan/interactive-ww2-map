@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-keren",
+  "name": "Battle of Keren",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "wikidata": "Q1970005",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Keren",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-02-05",
+    "end": "1941-04-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1970005 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      38.45111111,
+      15.77666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1970005 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle in Africa.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1970005 description"
+      }
+    ]
+  }
+}

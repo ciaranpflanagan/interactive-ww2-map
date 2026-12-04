@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-merdjayoun",
+  "name": "Battle of Merdjayoun",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q4871714",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Merdjayoun",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-06-19",
+    "end": "1941-06-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871714 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      35.6,
+      33.4
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871714 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871714 description"
+      }
+    ]
+  }
+}

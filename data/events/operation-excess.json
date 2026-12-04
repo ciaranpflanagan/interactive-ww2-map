@@ -1,0 +1,50 @@
+{
+  "id": "operation-excess",
+  "name": "Operation Excess",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "siege-of-malta",
+  "wikidata": "Q2389095",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Excess",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-01-10",
+    "end": "1941-01-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2389095 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14,
+      37.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2389095 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 military operation.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2389095 description"
+      }
+    ]
+  }
+}

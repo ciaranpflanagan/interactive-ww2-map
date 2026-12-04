@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-nibeiwa",
+  "name": "Battle of Nibeiwa",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-compass",
+  "wikidata": "Q3636549",
+  "wikipedia": "https://en.wikipedia.org/wiki/Attack_on_Nibeiwa",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-12-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636549 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      25.883333,
+      31.383333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636549 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 WWII: British Army raid on Italian fort in Egypt.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3636549 description"
+      }
+    ]
+  }
+}

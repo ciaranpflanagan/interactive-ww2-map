@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-san-pietro-infine",
+  "name": "Battle of San Pietro Infine",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q4568436",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_San_Pietro_Infine",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-12-08",
+    "end": "1943-12-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4568436 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.95861111,
+      41.44444444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4568436 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "WWII major engagement from 8–17 December 1943, in the Italian Campaign.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4568436 description"
+      }
+    ]
+  }
+}
