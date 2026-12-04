@@ -10,7 +10,7 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Source: English Wikipedia only (tertiary), pinned revision; one figure given (1,500 killed), no competing figure read, so no range or disputed flag; other counts exist in the literature and need a fetched named-historian source. Geometry: coordinate of the San Lorenzo district from its Wikipedia page, approximate; not the raid's footprint."
   },
   "time": {
@@ -39,7 +39,7 @@
     ]
   },
   "summary": {
-    "text": "On 19 July 1943, 690 US aircraft attacked Rome, aiming at the freight yard and steel works in the San Lorenzo district. Bombs also fell on the district's apartment blocks and damaged the basilica; the article gives 1,500 killed. Rome was declared an open city on 14 August 1943, the day after the last Allied raid.",
+    "text": "On 19 July 1943, 690 US aircraft attacked Rome, aiming at the freight yard and steel works in the San Lorenzo district. Bombs also fell on the district's apartment blocks and damaged the basilica; the article gives 1,500 killed. Rome was declared an open city on 14 August 1943.",
     "cite": [
       {
         "source": "wikipedia",

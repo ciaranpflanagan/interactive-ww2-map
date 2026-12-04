@@ -10,7 +10,7 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Source: English Wikipedia only (tertiary), read in this session via the MediaWiki API at the pinned revision; no official history or the Atlante delle stragi (straginazifasciste.it, blocked by the session's network policy) was read. Upgrade to named historians (e.g. Robert Katz, cited by the article) when readable. Neutral wording; recorded as a reprisal killing of civilians and prisoners. The Via Rasella death toll differs within the article itself (28, 32, 33), so it is recorded as a range. Geometry: the article's page coordinate for the caves, approximate."
   },
   "time": {
@@ -124,6 +124,11 @@
           "source": "wikipedia",
           "locator": "Ardeatine massacre (revision 1383065029) § Partisan attack in Via Rasella",
           "quote": "immediate deaths of 28 German SS policemen"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Ardeatine massacre (revision 1383065029) § Preparations for the reprisal",
+          "quote": "had risen to 32"
         }
       ]
     }

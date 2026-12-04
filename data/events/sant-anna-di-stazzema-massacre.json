@@ -10,8 +10,8 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Source: English Wikipedia only (tertiary), pinned revision. The Atlante delle stragi (blocked here) and the Gentile and Buratti/Cipollini works listed by the article were not read; the article gives one figure ('about 560'), so no range is recorded, but other counts exist in the literature and should be added when a fetchable named-historian source is read. Geometry: article page coordinate for the village, approximate."
+    "status": "agent-checked",
+    "notes": "Source: English Wikipedia only (tertiary), pinned revision. The Atlante delle stragi (blocked here) and the Gentile and Buratti/Cipollini works listed by the article were not read; the article gives one death toll ('about 560'), so no range is recorded for it, but other counts exist in the literature and should be added when a fetchable named-historian source is read. Geometry: article page coordinate for the village, approximate. check-sources: the children count differs inside the article (at least 107 in the body, 130 in the infobox), so it is recorded as a range."
   },
   "time": {
     "start": "1944-08-12",
@@ -90,9 +90,9 @@
     },
     {
       "label": "Children among the victims",
-      "value": "At least 107",
+      "value": "At least 107 (article body); 130 (article infobox)",
       "low": 107,
-      "high": 107,
+      "high": 130,
       "side": "Italian",
       "cite": [
         {
@@ -104,8 +104,14 @@
           "source": "wikipedia",
           "locator": "Sant'Anna di Stazzema massacre (revision 1383084666) § lead",
           "quote": "including more than a hundred children"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sant'Anna di Stazzema massacre (revision 1383084666) § infobox (Deaths)",
+          "quote": "130 were children"
         }
-      ]
+      ],
+      "disputed": true
     }
   ]
 }

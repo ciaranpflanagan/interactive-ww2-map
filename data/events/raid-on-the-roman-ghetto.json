@@ -10,7 +10,7 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Source: English Wikipedia only (tertiary), pinned revision. The deportee count differs inside the article (1,023 identified as Jews; 'at least 1,035' loaded on the trains), so a range is recorded. The ghetto coordinate is the article's page coordinate. No primary or named-historian source (e.g. Zuccotti, cited by the article) read yet."
   },
   "time": {
@@ -64,7 +64,12 @@
       {
         "source": "wikipedia",
         "locator": "Raid on the Roman Ghetto (revision 1383078941) § Raid",
-        "quote": "loaded onto Holocaust trains at Tiburtina station"
+        "quote": "1,023 Jews were taken to the Collegio militare"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Raid on the Roman Ghetto (revision 1383078941) § Raid",
+        "quote": "Two days later, at least 1,035 prisoners were loaded onto Holocaust trains at Tiburtina station"
       },
       {
         "source": "wikipedia",

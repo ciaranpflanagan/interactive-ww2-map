@@ -10,7 +10,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Source: English Wikipedia only (tertiary), pinned revision; the article is thinly referenced and its lead (Allied raids) and body (French and German raids) cover different attackers, so the span 10 June 1940 to 15 March 1944 is the article's own. The 20,000-25,000 toll is quoted as an estimate range as the article gives it, without a source for either end. Gribaudi (Guerra totale, 2005) and Stefanile are listed by the article; not read. Single representative point (Naples centre). Other cities (Milan, Turin) not covered: no fetched source."
   },
   "time": {
@@ -22,6 +22,11 @@
         "source": "wikipedia",
         "locator": "Bombing of Naples in World War II (revision 1370605533) § The first years of WWII",
         "quote": "four bombardments between 10 and 15 June 1940"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Bombing of Naples in World War II (revision 1370605533) § Bombing in 1943",
+        "quote": "The largest Nazi bombings happened on the nights of 14 and 15 March 1944"
       }
     ]
   },
@@ -93,7 +98,7 @@
     {
       "label": "Air raids",
       "value": "About 200 (181 in the first nine months of 1943)",
-      "low": 181,
+      "low": 200,
       "high": 200,
       "cite": [
         {

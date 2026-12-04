@@ -10,7 +10,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Source: English Wikipedia only (tertiary), pinned revision. Recorded factually; figures are a disputed range (low end Italian Ministry of Defence 1997; high end victims' associations), not a favoured number. The article's quotation attributed to General Juin is described by the article itself as unevidenced and is not used. Start date is the capture of Monte Cassino (18 May), the article's reference point, at month precision; the article does not give an end date, so none is recorded. Geometry: Esperia, from Wikidata P625 (the article has no coordinate); representative of a wider area. Atlante delle stragi and academic sources (e.g. Baris) were not read."
   },
   "time": {
@@ -44,7 +44,7 @@
     ]
   },
   "summary": {
-    "text": "After the capture of Monte Cassino on 18 May 1944, troops of the French Expeditionary Corps, mostly Moroccan Goumiers, committed mass rapes and killings against civilians, mostly women and girls, in the villages of southern Lazio (the Ciociaria) between Naples and Rome; abuses continued northward into Tuscany. The number of victims is disputed: the Italian Ministry of Defence set the figure at 2,000 to 3,000 women in 1997, while victims' associations claim 12,000. Italian authorities received about 10,000 compensation cases by December 1948. The point marks Esperia, one of the worst-affected communes, and stands for the whole area.",
+    "text": "After the capture of Monte Cassino on 18 May 1944, troops of the French Expeditionary Corps, mostly Moroccan Goumiers, committed mass rapes and killings against civilians, mostly women and girls, in the villages of southern Lazio (the Ciociaria) between Naples and Rome; abuses continued northward into Tuscany. The number of victims is disputed: the Italian Ministry of Defence set the figure at 2,000 to 3,000 women in 1997, while victims' associations claim 12,000. Italian authorities received about 10,000 compensation cases by December 1948. The point marks Esperia, one of the affected communes, and stands for the whole area.",
     "cite": [
       {
         "source": "wikipedia",

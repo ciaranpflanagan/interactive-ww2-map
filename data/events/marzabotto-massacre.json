@@ -10,7 +10,7 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Source: English Wikipedia only (tertiary), pinned revision. Victim numbers are recorded as a range from 770 (Peace School Foundation) to 1,830, with 955 also mentioned; Reder's own report of 728 'executed bandits' is cited as context only, not as a count of the dead. Atlante delle stragi and Monte Sole Park sources were blocked or not read. Geometry: article page coordinate (Marzabotto), approximate; the killings spread over several communes."
   },
   "time": {
