@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-kursk",
+  "name": "Battle of Kursk",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q130861",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kursk",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-07-05",
+    "end": "1943-08-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q130861 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      36.1,
+      51.7
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q130861 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II battle that took place in 1943.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q130861 description"
+      }
+    ]
+  }
+}

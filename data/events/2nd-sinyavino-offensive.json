@@ -1,0 +1,49 @@
+{
+  "id": "2nd-sinyavino-offensive",
+  "name": "2nd Sinyavino Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "siege-of-leningrad",
+  "wikidata": "Q4029854",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-10-20",
+    "end": "1941-10-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4029854 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      31.08,
+      59.91
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4029854 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 military operation.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4029854 description"
+      }
+    ]
+  }
+}

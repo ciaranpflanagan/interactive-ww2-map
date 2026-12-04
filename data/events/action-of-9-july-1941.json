@@ -1,0 +1,48 @@
+{
+  "id": "action-of-9-july-1941",
+  "name": "Action of 9 July 1941",
+  "kind": "naval",
+  "theatre": "eastern-front",
+  "wikidata": "Q43080120",
+  "wikipedia": "https://en.wikipedia.org/wiki/Action_of_9_July_1941",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-07-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q43080120 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.582,
+      43.817
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q43080120 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 naval battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q43080120 description"
+      }
+    ]
+  }
+}

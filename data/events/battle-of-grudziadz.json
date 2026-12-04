@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-grudziadz",
+  "name": "Battle of Grudziądz",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q4871145",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Grudzi%C4%85dz",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-01",
+    "end": "1939-09-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871145 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      18.756944,
+      53.486944
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871145 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871145 description"
+      }
+    ]
+  }
+}

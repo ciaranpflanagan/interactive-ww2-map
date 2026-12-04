@@ -1,0 +1,48 @@
+{
+  "id": "dunamunde-action",
+  "name": "Dünamünde Action",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q422352",
+  "wikipedia": "https://en.wikipedia.org/wiki/D%C3%BCnam%C3%BCnde_Action",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-03-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q422352 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.213055555,
+      56.967777777
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q422352 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 Nazi operation in Latvia.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q422352 description"
+      }
+    ]
+  }
+}

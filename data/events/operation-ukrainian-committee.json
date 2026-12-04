@@ -1,0 +1,48 @@
+{
+  "id": "operation-ukrainian-committee",
+  "name": "Operation \"Ukrainian Committee\"",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q48866888",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_%22Ukrainian_Committee%22",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-03-31",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q48866888 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      21.011111111,
+      52.23
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q48866888 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Operation \"Ukrainian Committee\".",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q48866888 description"
+      }
+    ]
+  }
+}

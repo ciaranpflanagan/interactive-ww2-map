@@ -1,0 +1,48 @@
+{
+  "id": "soviet-evacuation-of-tallinn",
+  "name": "Soviet evacuation of Tallinn",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q836124",
+  "wikipedia": "https://en.wikipedia.org/wiki/Soviet_evacuation_of_Tallinn",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-08-31",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q836124 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.768033,
+      59.446344
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q836124 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Evacuation of the Baltic Fleet and pro-Soviet citizens from Tallinn.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q836124 description"
+      }
+    ]
+  }
+}

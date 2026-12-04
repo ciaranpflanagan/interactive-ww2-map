@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-memel",
+  "name": "Battle of Memel",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q3620958",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Memel",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-05",
+    "end": "1945-01-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3620958 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      21.5,
+      55.6667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3620958 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 battle that took place during world war 2 on the Eastern Front.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3620958 description"
+      }
+    ]
+  }
+}

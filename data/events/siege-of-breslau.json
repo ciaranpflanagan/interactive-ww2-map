@@ -1,0 +1,49 @@
+{
+  "id": "siege-of-breslau",
+  "name": "Siege of Breslau",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q664581",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Breslau",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-01-23",
+    "end": "1945-05-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q664581 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      17.03533,
+      51.10773
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q664581 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 siege of the German city of Breslau during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q664581 description"
+      }
+    ]
+  }
+}

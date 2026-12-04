@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-czesniki",
+  "name": "Battle of Cześniki",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q9172900",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cze%C5%9Bniki",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-21",
+    "end": "1939-09-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9172900 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.441389,
+      50.705
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9172900 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9172900 description"
+      }
+    ]
+  }
+}

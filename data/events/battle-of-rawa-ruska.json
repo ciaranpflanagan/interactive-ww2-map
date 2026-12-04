@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-rawa-ruska",
+  "name": "Battle of Rawa Ruska",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q27767483",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-24",
+    "end": "1939-09-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q27767483 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.616667,
+      50.25
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q27767483 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q27767483 description"
+      }
+    ]
+  }
+}

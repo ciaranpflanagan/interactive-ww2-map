@@ -1,0 +1,50 @@
+{
+  "id": "battle-at-borodino-field",
+  "name": "Battle at Borodino Field",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "parent": "battle-of-moscow",
+  "wikidata": "Q4870136",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_at_Borodino_Field",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-10-13",
+    "end": "1942-01-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870136 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      35.82111111,
+      55.50861111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870136 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4870136 description"
+      }
+    ]
+  }
+}

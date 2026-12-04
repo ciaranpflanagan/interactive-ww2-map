@@ -1,0 +1,49 @@
+{
+  "id": "defense-of-katowice",
+  "name": "Defense of Katowice",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q85756209",
+  "wikipedia": "https://en.wikipedia.org/wiki/Defense_of_Katowice",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-03",
+    "end": "1939-09-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q85756209 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      19.023611,
+      50.264167
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q85756209 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle for control of Katowice, Poland, in 1939.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q85756209 description"
+      }
+    ]
+  }
+}

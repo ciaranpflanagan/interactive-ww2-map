@@ -1,0 +1,47 @@
+{
+  "id": "bombing-of-cluj-in-ww2",
+  "name": "Bombing of Cluj in WW2",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q28722628",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-06-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q28722628 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.586913,
+      46.785016
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q28722628 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 occurrence.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q28722628 description"
+      }
+    ]
+  }
+}

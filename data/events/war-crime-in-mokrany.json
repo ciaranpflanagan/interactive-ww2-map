@@ -1,0 +1,48 @@
+{
+  "id": "war-crime-in-mokrany",
+  "name": "war crime in Mokrany",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "parent": "soviet-invasion-of-poland",
+  "wikidata": "Q132127985",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q132127985 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.25,
+      51.833333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q132127985 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 crime.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q132127985 description"
+      }
+    ]
+  }
+}

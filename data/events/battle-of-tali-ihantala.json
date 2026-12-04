@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-tali-ihantala",
+  "name": "Battle of Tali-Ihantala",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q697680",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tali%E2%80%93Ihantala",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-06-25",
+    "end": "1944-07-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q697680 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.8786,
+      60.7681
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q697680 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q697680 description"
+      }
+    ]
+  }
+}

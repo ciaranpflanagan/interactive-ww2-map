@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-ka-uszyn",
+  "name": "Battle of Kałuszyn",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q4871407",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ka%C5%82uszyn",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-11",
+    "end": "1939-09-12",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871407 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      21.8117,
+      52.2083
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871407 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle of the Invasion of Poland 1939.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871407 description"
+      }
+    ]
+  }
+}

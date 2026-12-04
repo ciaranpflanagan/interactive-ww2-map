@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-studzianki",
+  "name": "Battle of Studzianki",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q4872455",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Studzianki",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-08-09",
+    "end": "1944-08-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872455 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      21.3261,
+      51.6883
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872455 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872455 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-kelja",
+  "name": "Battle of Kelja",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q211211",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kelja",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-12-25",
+    "end": "1939-12-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q211211 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      30.245,
+      60.67472222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q211211 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle in the Winter War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q211211 description"
+      }
+    ]
+  }
+}

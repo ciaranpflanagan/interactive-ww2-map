@@ -1,0 +1,49 @@
+{
+  "id": "defense-of-brest-fortress",
+  "name": "Defense of Brest Fortress",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q611789",
+  "wikipedia": "https://en.wikipedia.org/wiki/Defense_of_Brest_Fortress",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-06-22",
+    "end": "1941-06-29",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q611789 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.652777777,
+      52.083333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q611789 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 siege in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q611789 description"
+      }
+    ]
+  }
+}

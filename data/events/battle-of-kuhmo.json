@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-kuhmo",
+  "name": "Battle of Kuhmo",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q751002",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kuhmo",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-01-04",
+    "end": "1940-01-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q751002 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      29.32638889,
+      64.84805556
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q751002 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q751002 description"
+      }
+    ]
+  }
+}

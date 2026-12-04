@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-tehumardi",
+  "name": "Battle of Tehumardi",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q2065459",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tehumardi",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2065459 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      22.25,
+      58.17638889
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2065459 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 military conflict in Estonia during WW II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2065459 description"
+      }
+    ]
+  }
+}

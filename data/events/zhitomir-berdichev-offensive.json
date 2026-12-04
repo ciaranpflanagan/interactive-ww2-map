@@ -1,0 +1,49 @@
+{
+  "id": "zhitomir-berdichev-offensive",
+  "name": "Zhitomir–Berdichev Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q2525805",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zhitomir%E2%80%93Berdichev_offensive",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-12-24",
+    "end": "1944-01-14",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2525805 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.566666666,
+      49.9
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2525805 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle on the Eastern Front of WW2.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2525805 description"
+      }
+    ]
+  }
+}

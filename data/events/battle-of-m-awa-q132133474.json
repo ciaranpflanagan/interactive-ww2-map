@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-m-awa-q132133474",
+  "name": "Battle of Mława",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q132133474",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-01-18",
+    "end": "1945-01-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q132133474 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      20.3575,
+      53.127222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q132133474 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Armed clash during World War II (1945).",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q132133474 description"
+      }
+    ]
+  }
+}

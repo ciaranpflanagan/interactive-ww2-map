@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-mokra",
+  "name": "Battle of Mokra",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q4871764",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mokra",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871764 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      18.9167,
+      50.9667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871764 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 one of the first battles of the Invasion of Poland in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4871764 description"
+      }
+    ]
+  }
+}

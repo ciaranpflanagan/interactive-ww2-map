@@ -1,0 +1,48 @@
+{
+  "id": "action-of-26-june-1941",
+  "name": "Action of 26 June 1941",
+  "kind": "naval",
+  "theatre": "eastern-front",
+  "wikidata": "Q48998827",
+  "wikipedia": "https://en.wikipedia.org/wiki/Action_of_26_June_1941",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-06-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q48998827 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.783,
+      45.283
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q48998827 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Action of 26 June 1941.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q48998827 description"
+      }
+    ]
+  }
+}

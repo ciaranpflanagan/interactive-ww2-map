@@ -1,0 +1,49 @@
+{
+  "id": "operation-sonnenwende",
+  "name": "Operation Sonnenwende",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q638112",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Solstice",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-02-15",
+    "end": "1945-02-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q638112 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.02,
+      53.2
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q638112 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "One of the last German armoured offensive operations on the Eastern Front in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q638112 description"
+      }
+    ]
+  }
+}

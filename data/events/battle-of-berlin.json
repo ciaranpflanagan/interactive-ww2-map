@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-berlin",
+  "name": "Battle of Berlin",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q154182",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Berlin",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-16",
+    "end": "1945-05-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q154182 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.376111111,
+      52.518611111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q154182 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 last major offensive of the European theatre of World War Il.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q154182 description"
+      }
+    ]
+  }
+}

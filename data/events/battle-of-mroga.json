@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-mroga",
+  "name": "Battle of Mrogą",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "parent": "battle-of-the-bzura",
+  "wikidata": "Q9172480",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9172480 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      19.711667,
+      51.964167
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9172480 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9172480 description"
+      }
+    ]
+  }
+}

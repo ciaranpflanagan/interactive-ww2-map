@@ -1,0 +1,49 @@
+{
+  "id": "moonsund-landing-operation",
+  "name": "Moonsund Landing Operation",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q2008158",
+  "wikipedia": "https://en.wikipedia.org/wiki/Moonsund_operation",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-09-29",
+    "end": "1944-11-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2008158 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23,
+      58.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2008158 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 amphibious operation and offensive by the Red Army during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2008158 description"
+      }
+    ]
+  }
+}

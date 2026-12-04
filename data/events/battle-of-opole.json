@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-opole",
+  "name": "Battle of Opole",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q11688153",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-01-22",
+    "end": "1945-01-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11688153 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      17.926944,
+      50.664722
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11688153 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle of Opole.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11688153 description"
+      }
+    ]
+  }
+}

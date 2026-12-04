@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-wizna",
+  "name": "Battle of Wizna",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q694500",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wizna",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-07",
+    "end": "1939-09-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q694500 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      22.4896574,
+      53.2124837
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q694500 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 early battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q694500 description"
+      }
+    ]
+  }
+}

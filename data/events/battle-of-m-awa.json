@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-m-awa",
+  "name": "Battle of Mława",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q443587",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_M%C5%82awa",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-01",
+    "end": "1939-09-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q443587 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      20.3667,
+      53.1167
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q443587 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 the battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q443587 description"
+      }
+    ]
+  }
+}

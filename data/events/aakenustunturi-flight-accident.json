@@ -1,0 +1,47 @@
+{
+  "id": "aakenustunturi-flight-accident",
+  "name": "Aakenustunturi flight accident",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q116151417",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-02-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q116151417 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.542611111,
+      67.681444444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q116151417 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 aviation accident in Finland.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q116151417 description"
+      }
+    ]
+  }
+}

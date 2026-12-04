@@ -1,0 +1,49 @@
+{
+  "id": "narva-offensive",
+  "name": "Narva Offensive",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q6966494",
+  "wikipedia": "https://en.wikipedia.org/wiki/Narva_offensive_(18%E2%80%9324_March_1944)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-03-18",
+    "end": "1944-03-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6966494 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.2,
+      59.38333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6966494 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "March 1944 battle in Estonia during WW II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6966494 description"
+      }
+    ]
+  }
+}

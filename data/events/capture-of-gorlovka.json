@@ -1,0 +1,47 @@
+{
+  "id": "capture-of-gorlovka",
+  "name": "Capture of Gorlovka",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q136763494",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-11-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q136763494 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      38.05,
+      48.3
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q136763494 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Capture of Gorlovka.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q136763494 description"
+      }
+    ]
+  }
+}

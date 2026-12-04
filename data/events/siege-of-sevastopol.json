@@ -1,0 +1,49 @@
+{
+  "id": "siege-of-sevastopol",
+  "name": "Siege of Sevastopol",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q154860",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Sevastopol_(1941%E2%80%931942)",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-10-30",
+    "end": "1942-07-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q154860 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      33.54111111,
+      44.60472222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q154860 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II Eastern Front battle (1941–1942).",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q154860 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-tomaszow-lubelski",
+  "name": "Battle of Tomaszów Lubelski",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q1814334",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tomasz%C3%B3w_Lubelski",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-09-17",
+    "end": "1939-09-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1814334 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.4167,
+      50.45
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1814334 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1814334 description"
+      }
+    ]
+  }
+}

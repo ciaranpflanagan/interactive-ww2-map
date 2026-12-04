@@ -1,0 +1,48 @@
+{
+  "id": "niederkaina-massacre",
+  "name": "Niederkaina massacre",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "wikidata": "Q124296183",
+  "wikipedia": "https://en.wikipedia.org/wiki/Niederkaina_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-04-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q124296183 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.476722,
+      51.192361
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q124296183 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Massacre of German POWs commited by the Red Army during the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q124296183 description"
+      }
+    ]
+  }
+}

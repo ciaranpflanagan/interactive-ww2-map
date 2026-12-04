@@ -1,0 +1,49 @@
+{
+  "id": "ostrogozhsk-rossosh-offensive",
+  "name": "Ostrogozhsk–Rossosh Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q562797",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ostrogozhsk%E2%80%93Rossosh_offensive",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-01-13",
+    "end": "1943-01-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q562797 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      39.416666666,
+      50.7
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q562797 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 Soviet offensive of WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q562797 description"
+      }
+    ]
+  }
+}

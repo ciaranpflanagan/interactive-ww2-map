@@ -1,0 +1,49 @@
+{
+  "id": "charge-of-the-savoia-cavalleria-at-isbuscenskij",
+  "name": "Charge of the Savoia Cavalleria at Isbuscenskij",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "parent": "case-blue",
+  "wikidata": "Q3658595",
+  "wikipedia": "https://en.wikipedia.org/wiki/Charge_of_the_Savoia_Cavalleria_at_Izbushensky",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-08-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3658595 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.55666667,
+      49.93666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3658595 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Cavalry charge in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3658595 description"
+      }
+    ]
+  }
+}

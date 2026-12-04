@@ -1,0 +1,47 @@
+{
+  "id": "battle-of-m-odzawy",
+  "name": "Battle of Młodzawy",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q20034940",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-07-31",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q20034940 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      20.504722,
+      50.461944
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q20034940 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle of Młodzawy.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q20034940 description"
+      }
+    ]
+  }
+}

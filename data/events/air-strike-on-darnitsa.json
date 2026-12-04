@@ -1,0 +1,48 @@
+{
+  "id": "air-strike-on-darnitsa",
+  "name": "Air strike on Darnitsa",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q9370605",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-04-07",
+    "end": "1944-04-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9370605 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      30.64608,
+      50.432093
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9370605 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 World War II night bombing raid.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9370605 description"
+      }
+    ]
+  }
+}

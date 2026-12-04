@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-suomussalmi",
+  "name": "Battle of Suomussalmi",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q477095",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Suomussalmi",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-12-07",
+    "end": "1940-01-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q477095 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.888888888,
+      64.888333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q477095 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle fought between Finnish and Soviet forces in the Winter War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q477095 description"
+      }
+    ]
+  }
+}

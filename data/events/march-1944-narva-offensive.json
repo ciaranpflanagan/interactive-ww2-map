@@ -1,0 +1,50 @@
+{
+  "id": "march-1944-narva-offensive",
+  "name": "March 1944 Narva Offensive",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "parent": "battle-for-narva",
+  "wikidata": "Q6966495",
+  "wikipedia": "https://en.wikipedia.org/wiki/Narva_offensive_(1%E2%80%934_March_1944)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-03-01",
+    "end": "1944-03-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6966495 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.2,
+      59.38333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6966495 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "March 1944 operation conducted by the Soviet Leningrad Front.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6966495 description"
+      }
+    ]
+  }
+}

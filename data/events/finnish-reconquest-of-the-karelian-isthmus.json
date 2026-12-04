@@ -1,0 +1,48 @@
+{
+  "id": "finnish-reconquest-of-the-karelian-isthmus",
+  "name": "Finnish reconquest of the Karelian Isthmus",
+  "kind": "other",
+  "theatre": "eastern-front",
+  "wikidata": "Q2701353",
+  "wikipedia": "https://en.wikipedia.org/wiki/Finnish_invasion_of_the_Karelian_Isthmus",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-09-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2701353 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      29.9,
+      60.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2701353 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Finnish offensive during the Continuation War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2701353 description"
+      }
+    ]
+  }
+}

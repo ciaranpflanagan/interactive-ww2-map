@@ -1,0 +1,48 @@
+{
+  "id": "bobruysk-offensive",
+  "name": "Bobruysk Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q2653174",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bobruysk_offensive",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-06-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2653174 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      29.2,
+      53.1
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2653174 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "June 1944 military offensive in the Byelorussian Soviet Socialist Republic, part of Operation Bagration.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2653174 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "operation-silver-fox",
+  "name": "Operation Silver Fox",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "wikidata": "Q313442",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Silver_Fox",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-06-29",
+    "end": "1941-11-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q313442 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      33.083333333,
+      68.966666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q313442 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "German–Finnish military operation during World War II, to cut off and capture the key Soviet port at Murmansk through attacks from Finnish and Norwegian territory.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q313442 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "nemmersdorf-massacre",
+  "name": "Nemmersdorf massacre",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "wikidata": "Q125955",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nemmersdorf_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q125955 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      22.06555556,
+      54.52
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q125955 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Massacre perpetrated by Red Army soldiers in the late stages of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q125955 description"
+      }
+    ]
+  }
+}

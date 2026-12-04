@@ -1,0 +1,50 @@
+{
+  "id": "demyansk-pocket",
+  "name": "Demyansk Pocket",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "parent": "siege-of-leningrad",
+  "wikidata": "Q161033",
+  "wikipedia": "https://en.wikipedia.org/wiki/Demyansk_Pocket",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-01-07",
+    "end": "1942-05-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q161033 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      32.466666666,
+      57.65
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q161033 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Military operation from 8 February – 20 May 1942.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q161033 description"
+      }
+    ]
+  }
+}

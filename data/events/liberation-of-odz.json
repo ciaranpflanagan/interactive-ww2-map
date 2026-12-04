@@ -1,0 +1,47 @@
+{
+  "id": "liberation-of-odz",
+  "name": "Liberation of Łódź",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "wikidata": "Q9380570",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-01-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9380570 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      19.454722,
+      51.776667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9380570 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Liberation of Łódź.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q9380570 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "zivotice-tragedy",
+  "name": "Životice tragedy",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "wikidata": "Q3505714",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-08-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3505714 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      18.476389,
+      49.768889
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3505714 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Životice tragedy.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3505714 description"
+      }
+    ]
+  }
+}
