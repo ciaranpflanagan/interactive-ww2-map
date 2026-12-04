@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative). Ruweisat Ridge has no separate record: no cited coordinate was found (its Wikipedia article carries none), so it is described here instead; follow-up recommended."
+    "status": "agent-checked",
+    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative). Ruweisat Ridge has no separate record: no cited coordinate was found (its Wikipedia article carries none), so it is described here instead; follow-up recommended. Checked by check-sources for PR #168 against the pinned Wikipedia revision and Commons extmetadata (2026-12-04); official histories still not consulted."
   },
   "time": {
     "start": "1942-07-01",
@@ -50,6 +50,26 @@
         "source": "wikipedia",
         "locator": "First Battle of El Alamein (revision 1385727233) § Lead",
         "quote": "1–27 July 1942"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "First Battle of El Alamein (revision 1385727233) § Lead",
+        "quote": "only 106 km"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "First Battle of El Alamein (revision 1385727233) § First Battle of Ruweisat Ridge",
+        "quote": "The attack commenced at 23:00 on 14 July"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "First Battle of El Alamein (revision 1385727233) § Second Battle of Ruweisat Ridge (El Mreir)",
+        "quote": "The infantry night attack began at 16:30 on 21 July"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "First Battle of El Alamein (revision 1385727233) § Aftermath",
+        "quote": "The battle was considered a tactical stalemate"
       }
     ]
   },
@@ -102,7 +122,7 @@
       "cite": [
         {
           "source": "wikimedia-commons",
-          "locator": "File:1stAlameinBritDefense.jpg (file page)"
+          "locator": "File:1stAlameinBritDefense.jpg, file description (revision 1051014988)"
         }
       ]
     }

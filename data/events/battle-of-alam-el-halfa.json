@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative). Map is a modern redrawing by a Commons user; used as illustration only, not as a source for geometry. Horrocks's corps (XIII) is not in the Wikipedia text read; the 'XIII Corps' label is therefore removed."
+    "status": "agent-checked",
+    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative). Map is a modern redrawing by a Commons user; used as illustration only, not as a source for geometry. Horrocks's corps (XIII) is not in the Wikipedia text read; the 'XIII Corps' label is therefore removed. Checked by check-sources for PR #168 against the pinned Wikipedia revision and Commons extmetadata (2026-12-04); official histories still not consulted."
   },
   "time": {
     "start": "1942-08-30",
@@ -102,7 +102,7 @@
       "cite": [
         {
           "source": "wikimedia-commons",
-          "locator": "File:Karte_-_Schlacht_bei_Alam_Halfa_(1942).png (file page)"
+          "locator": "File:Karte_-_Schlacht_bei_Alam_Halfa_(1942).png, file description (revision 647654112)"
         }
       ]
     }

@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative). Previous Wikidata date (29 June) was the end date; start corrected to 26 June per Wikipedia."
+    "status": "agent-checked",
+    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative). Previous Wikidata date (29 June) was the end date; start corrected to 26 June per Wikipedia. Checked by check-sources for PR #168 against the pinned Wikipedia revision and Commons extmetadata (2026-12-04); official histories still not consulted."
   },
   "time": {
     "start": "1942-06-26",
@@ -21,10 +21,6 @@
         "source": "wikipedia",
         "locator": "Battle of Mersa Matruh (revision 1384560263) § Infobox",
         "quote": "26–29 June 1942"
-      },
-      {
-        "source": "wikidata",
-        "locator": "Q22947785 P585"
       }
     ],
     "end": "1942-06-29"
@@ -82,7 +78,7 @@
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Advance_of_the_Panzerjager-Abteilung_39-AC1942.jpg",
       "alt": "Anti-tank vehicles of Panzerjäger-Abteilung 39 advancing across the desert",
-      "caption": "Panzerjäger-Abteilung 39 of the 21st Panzer Division advancing (original caption: 'Vormarsch der Panzerjäger-Abteilung 39'); undated 1942 photograph.",
+      "caption": "Panzerjäger-Abteilung 39 of the 21st Panzer Division (Afrika Korps) on the move (original caption: 'Vormarsch der Panzerjäger-Abteilung 39'); undated photograph, not identified with this battle.",
       "credit": "Georg Weber",
       "license": "Public domain",
       "filePage": "https://commons.wikimedia.org/wiki/File:Advance_of_the_Panzerjager-Abteilung_39-AC1942.jpg",
@@ -90,7 +86,7 @@
       "cite": [
         {
           "source": "wikimedia-commons",
-          "locator": "File:Advance_of_the_Panzerjager-Abteilung_39-AC1942.jpg (file page)"
+          "locator": "File:Advance_of_the_Panzerjager-Abteilung_39-AC1942.jpg, file description (revision 1250846912)"
         }
       ]
     }
