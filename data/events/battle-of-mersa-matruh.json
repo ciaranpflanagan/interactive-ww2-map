@@ -11,17 +11,23 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative). Previous Wikidata date (29 June) was the end date; start corrected to 26 June per Wikipedia."
   },
   "time": {
-    "start": "1942-06-29",
+    "start": "1942-06-26",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Mersa Matruh (revision 1384560263) § Infobox",
+        "quote": "26–29 June 1942"
+      },
       {
         "source": "wikidata",
         "locator": "Q22947785 P585"
       }
-    ]
+    ],
+    "end": "1942-06-29"
   },
   "geometry": {
     "type": "Point",
@@ -38,12 +44,55 @@
     ]
   },
   "summary": {
-    "text": "1942 battle of the Western Desert Campaign in World War II.",
+    "text": "Following the Gazala defeat, the Eighth Army fell back into Egypt to Mersa Matruh. Rommel's Panzerarmee Afrika attacked on 26–29 June 1942; the port and a large amount of supplies were taken, although the Axis was too weak to prevent the British from breaking out.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q22947785 description"
+        "source": "wikipedia",
+        "locator": "Battle of Mersa Matruh (revision 1384560263) § Lead",
+        "quote": "fought from 26 to 29 June 1942"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Result",
+      "value": "German–Italian victory",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Mersa Matruh (revision 1384560263) § Infobox",
+          "quote": "German–Italian victory"
+        }
+      ]
+    },
+    {
+      "label": "Commander (Allied)",
+      "value": "Claude Auchinleck; William Gott; Brian Horrocks",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Mersa Matruh (revision 1384560263) § Infobox",
+          "quote": "Claude Auchinleck"
+        }
+      ],
+      "side": "allied"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Advance_of_the_Panzerjager-Abteilung_39-AC1942.jpg",
+      "alt": "Anti-tank vehicles of Panzerjäger-Abteilung 39 advancing across the desert",
+      "caption": "Panzerjäger-Abteilung 39 of the 21st Panzer Division advancing (original caption: 'Vormarsch der Panzerjäger-Abteilung 39'); undated 1942 photograph.",
+      "credit": "Georg Weber",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Advance_of_the_Panzerjager-Abteilung_39-AC1942.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Advance_of_the_Panzerjager-Abteilung_39-AC1942.jpg (file page)"
+        }
+      ]
+    }
+  ]
 }

@@ -11,13 +11,18 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative). Image caption date (12 June) is the file page's; it is one day after the Wikipedia end date, so the checker should compare."
   },
   "time": {
     "start": "1942-05-26",
     "end": "1942-06-11",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Bir Hakeim (revision 1389270509) § Infobox",
+        "quote": "26 May – 11 June 1942"
+      },
       {
         "source": "wikidata",
         "locator": "Q836128 P580 / P582"
@@ -39,12 +44,56 @@
     ]
   },
   "summary": {
-    "text": "1942 part of the battle of Gazala in the Western Desert Campaign of World War II.",
+    "text": "The 1st Free French Brigade under Marie-Pierre Kœnig held the Bir Hakeim position at the southern end of the Gazala line from 26 May to 11 June 1942 against Axis attacks. The delay it imposed on Rommel's offensive is credited in the cited article with influencing the cancellation of the planned Axis invasion of Malta.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q836128 description"
+        "source": "wikipedia",
+        "locator": "Battle of Bir Hakeim (revision 1389270509) § Lead",
+        "quote": "defended the position from 26 May to 11 June"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Commander (Free French)",
+      "value": "Marie-Pierre Kœnig",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bir Hakeim (revision 1389270509) § Infobox",
+          "quote": "Marie-Pierre Kœnig"
+        }
+      ],
+      "side": "allied"
+    },
+    {
+      "label": "Commander (Axis)",
+      "value": "Erwin Rommel (Panzerarmee Afrika)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Bir Hakeim (revision 1389270509) § Infobox",
+          "quote": "Erwin Rommel"
+        }
+      ],
+      "side": "axis"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Free_French_Foreign_Legionnairs.jpg",
+      "alt": "Free French Foreign Legionnaires rising from the desert floor to charge an enemy position",
+      "caption": "Free French Foreign Legionnaires charging an enemy strong point at Bir Hacheim, 12 June 1942.",
+      "credit": "Len Chetwyn",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Free_French_Foreign_Legionnairs.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Free_French_Foreign_Legionnairs.jpg (file page)"
+        }
+      ]
+    }
+  ]
 }

@@ -11,13 +11,18 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative). Ruweisat Ridge has no separate record: no cited coordinate was found (its Wikipedia article carries none), so it is described here instead; follow-up recommended."
   },
   "time": {
     "start": "1942-07-01",
     "end": "1942-07-27",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "First Battle of El Alamein (revision 1385727233) § Infobox",
+        "quote": "1–27 July 1942"
+      },
       {
         "source": "wikidata",
         "locator": "Q162250 P580 / P582"
@@ -39,12 +44,67 @@
     ]
   },
   "summary": {
-    "text": "1942 battle of the Western Desert Campaign of the Second World War.",
+    "text": "In July 1942 the Eighth Army, under Claude Auchinleck, halted the second Axis advance into Egypt at El Alamein, about 106 km from Alexandria. The fighting included the actions on and around Ruweisat Ridge: a night attack on 14–15 July and a second attempt on 21–22 July. Described as a tactical stalemate that prevented an Axis advance on Alexandria.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q162250 description"
+        "source": "wikipedia",
+        "locator": "First Battle of El Alamein (revision 1385727233) § Lead",
+        "quote": "1–27 July 1942"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Result",
+      "value": "Stalemate (halted the Axis advance into Egypt)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "First Battle of El Alamein (revision 1385727233) § Infobox",
+          "quote": "Stalemate"
+        }
+      ]
+    },
+    {
+      "label": "Commander (Allied)",
+      "value": "Claude Auchinleck (Eighth Army)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "First Battle of El Alamein (revision 1385727233) § Infobox",
+          "quote": "Claude Auchinleck"
+        }
+      ],
+      "side": "allied"
+    },
+    {
+      "label": "Commander (Axis)",
+      "value": "Erwin Rommel (Panzer Army Africa)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "First Battle of El Alamein (revision 1385727233) § Infobox",
+          "quote": "Erwin Rommel"
+        }
+      ],
+      "side": "axis"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/1stAlameinBritDefense.jpg",
+      "alt": "British infantry in a sandbagged defensive position in the desert near El Alamein",
+      "caption": "British infantry manning a sandbagged defensive position near El Alamein, 17 July 1942.",
+      "credit": "Fox (Sgt), No 1 Army Film & Photographic Unit",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:1stAlameinBritDefense.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:1stAlameinBritDefense.jpg (file page)"
+        }
+      ]
+    }
+  ]
 }

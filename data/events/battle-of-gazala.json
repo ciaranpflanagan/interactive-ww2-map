@@ -11,13 +11,18 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Researched for #160. Dates, summary and commanders drawn from the pinned Wikipedia revision (tertiary) because the official histories (Playfair, Maughan/AWM, NZ official histories) could not be fetched from this environment; casualty and prisoner figures are deliberately left out until an official source can be read. Coordinate is Wikipedia/Wikidata's single point (representative)."
   },
   "time": {
     "start": "1942-05-26",
     "end": "1942-06-21",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Gazala (revision 1384465171) § Infobox",
+        "quote": "26 May – 21 June 1942"
+      },
       {
         "source": "wikidata",
         "locator": "Q327035 P580 / P582"
@@ -39,12 +44,50 @@
     ]
   },
   "summary": {
-    "text": "Battle of the Western Desert Campaign of World War II, fought around the port of Tobruk in Libya.",
+    "text": "Axis forces of Panzerarmee Afrika under Erwin Rommel attacked the British Eighth Army's defensive line at Gazala, west of Tobruk, in Libya. A flanking move round the southern end of the line met unexpected resistance at Bir Hakeim, and fighting around the 'Cauldron' minefields followed. The Eighth Army withdrew eastwards and the Axis took Tobruk, ending in an Axis victory.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q327035 description"
+        "source": "wikipedia",
+        "locator": "Battle of Gazala (revision 1384465171) § Lead",
+        "quote": "Axis victory"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Result",
+      "value": "Axis victory",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Gazala (revision 1384465171) § Infobox",
+          "quote": "| result        = Axis victory"
+        }
+      ]
+    },
+    {
+      "label": "Commander (Axis)",
+      "value": "Erwin Rommel (Panzerarmee Afrika); Ettore Bastico",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Gazala (revision 1384465171) § Infobox",
+          "quote": "Erwin Rommel"
+        }
+      ],
+      "side": "axis"
+    },
+    {
+      "label": "Commander (Allied)",
+      "value": "Claude Auchinleck; Neil Ritchie (Eighth Army)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Gazala (revision 1384465171) § Infobox",
+          "quote": "Neil Ritchie"
+        }
+      ],
+      "side": "allied"
+    }
+  ]
 }
