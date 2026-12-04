@@ -1,0 +1,70 @@
+{
+  "id": "italy-winter-stalemate-1944-45",
+  "name": "Winter stalemate in the Northern Apennines (1944–45)",
+  "kind": "campaign",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "A phase, not a single battle: Fisher dates its start only to the end of October 1944 (month precision) and the end here is 9 April 1945, the day the Eighth Army opened the spring offensive. The Fifth Army's own Bologna offensive was halted in October and the Eighth Army's last significant advances of 1944 were Ravenna (4 Dec), Faenza (16 Dec) and Bagnacavallo (21 Dec). Point is Bologna, the objective neither army reached (Wikidata Q3403811, representative)."
+  },
+  "time": {
+    "start": "1944-10-01",
+    "end": "1945-04-09",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXIII, p. 393",
+        "quote": "By the end of October it seemed unlikely that the Allied armies would wrest control of the Po Valley from the Germans before winter set in."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXVI, p. 462",
+        "quote": "Army attacked on 9 April in the first of two blows against Vietinghoff's Army Group C"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.342778,
+      44.493889
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3403811 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "By the end of October 1944 it seemed unlikely that the Allies would take the Po Valley before winter. The Eighth Army had been checked on the Ronco and the Fifth Army south of Bologna was ordered onto the defensive. The Germans were driven from Ravenna on 4 December and from Faenza on 16 December, but those were the Eighth Army's last significant advances of 1944. Weather and terrain favoured the defence, and the assault on Bologna was put off until spring.",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXIII, p. 393",
+        "quote": "By the end of October it seemed unlikely that the Allied armies would wrest control of the Po Valley from the Germans before winter set in."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXIII, p. 393",
+        "quote": "south of Bologna the Fifth Army had been ordered to go onto the defensive."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXIII, p. 410",
+        "quote": "Although the Germans had been driven from Ravenna on 4 December, from Faenza on the 16th,"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XXIII, p. 410",
+        "quote": "a fourth and, what proved to be, a final postponement, until spring, of the assault on Bologna."
+      }
+    ]
+  }
+}

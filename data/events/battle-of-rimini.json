@@ -3,24 +3,29 @@
   "name": "Battle of Rimini",
   "kind": "battle",
   "theatre": "mediterranean-north-africa",
-  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "parent": "gothic-line-offensive",
   "wikidata": "Q2405911",
-  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rimini_(1944)",
   "zoom": {
-    "min": 7
+    "min": 8
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Imported record re-cited from Fisher, Ch. XX. Fisher dates the Eighth Army's resumed offensive on the Adriatic flank from 12 September 1944; the imported Wikidata start of 13 September is replaced. Fisher gives no single day for the battle's start beyond that, and the end is the day the Greek 3d Mountain Brigade entered Rimini. Point is Wikidata's single coordinate (representative). The Fifth Army fought the Gothic Line in the Apennines in parallel; see gothic-line-offensive."
   },
   "time": {
-    "start": "1944-09-13",
+    "start": "1944-09-12",
     "end": "1944-09-21",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2405911 P580 / P582"
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XX, p. 340",
+        "quote": "Even as the Fifth Army's II Corps on 12 September began its assault against the Gothic Line north of Florence,"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XX, p. 342",
+        "quote": "Early on the 21st a motorized patrol from the Greek brigade entered."
       }
     ]
   },
@@ -39,11 +44,32 @@
     ]
   },
   "summary": {
-    "text": "Part of the September 1944 battle during the Italian Campaign in the Second World War.",
+    "text": "In mid-September 1944 the Eighth Army's 5 Corps and 1st Canadian Corps resumed the offensive on the Adriatic flank, fighting for the Coriano Ridge and then the San Fortunato Ridge, the last German defences south of Rimini. The Germans withdrew beyond the Marecchia and evacuated the city, and a patrol of the 3d Greek Mountain Brigade entered it early on 21 September. Fisher records that three quarters of the city lay in ruins.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2405911 description"
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XX, p. 340",
+        "quote": "resumed the Eighth Army offensive on the Adriatic flank."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XX, p. 339",
+        "quote": "the Coriano Ridge, the key to Rimini."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XX, p. 342",
+        "quote": "The loss of the San Fortunato Ridge and the San Martino strongpoint, last German defenses south of Rimini,"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XX, p. 342",
+        "quote": "Early on the 21st a motorized patrol from the Greek brigade entered."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XX, p. 342",
+        "quote": "Seventy-five percent of the city lay in ruins,"
       }
     ]
   }

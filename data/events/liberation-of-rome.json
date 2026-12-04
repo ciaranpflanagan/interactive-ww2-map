@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Imported record re-cited from Fisher, Cassino to the Alps, Ch. XI. The point is Wikidata's single coordinate for the city (representative). Dates are Fisher's: the Fifth Army entered Rome on 4 June 1944 and had closed up to the Tiber by the morning of 5 June. The German casualty total is disputed inside Fisher (two German channels) and the prisoner and missing figures differ by Fisher's own account because of auxiliaries classed as POWs by the Allies. Casualty and prisoner figures cover the whole of Diadem to the fall of Rome, with different cut-off dates as the labels say."
   },
   "time": {
     "start": "1944-06-04",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3831648 P580 / P582"
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XI, p. 219",
+        "quote": "By 2300, 4 June, all bridges in the II Corps zone had been secured."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XI, p. 220",
+        "quote": "By the morning of 5 June most of the Fifth Army had drawn up to the line of the Tiber along a 20-mile front"
       }
     ]
   },
@@ -39,12 +45,102 @@
     ]
   },
   "summary": {
-    "text": "Liberation of Rome from Nazi German occupation on 4 June 1944.",
+    "text": "Rome fell to the U.S. Fifth Army on 4 June 1944, the first Axis capital to be taken by the Allies. Howze's column entered the city at 1015, and by 2300 all the bridges in the II Corps zone had been secured. The German commanders had known the city's fall would carry weight far beyond Italy. By the morning of 5 June most of the Fifth Army stood along a 20-mile front on the Tiber.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3831648 description"
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XI, p. 203",
+        "quote": "would take full advantage of the capture of the first of the Axis capitals."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XI, p. 218",
+        "quote": "entered Rome at 1015."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XI, p. 219",
+        "quote": "By 2300, 4 June, all bridges in the II Corps zone had been secured."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. XI, p. 220",
+        "quote": "By the morning of 5 June most of the Fifth Army had drawn up to the line of the Tiber along a 20-mile front"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "U.S. Fifth Army casualties, 11 May to 4 June 1944",
+      "value": "17,931",
+      "low": 17931,
+      "high": 17931,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-cassino-to-the-alps",
+          "locator": "Ch. XI, p. 222",
+          "quote": "a total of 17,931 casualties."
+        }
+      ]
+    },
+    {
+      "label": "Fifth Army effective strength, 4 June 1944",
+      "value": "369,356",
+      "low": 369356,
+      "high": 369356,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-cassino-to-the-alps",
+          "locator": "Ch. XI, p. 222",
+          "quote": "an effective strength of 369,356"
+        }
+      ]
+    },
+    {
+      "label": "Total Allied losses, Operation Diadem (Fisher's total)",
+      "value": "40,205",
+      "low": 40205,
+      "high": 40205,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-cassino-to-the-alps",
+          "locator": "Ch. XI, p. 223",
+          "quote": "Total Allied losses, therefore, amounted to 40,205 of all categories."
+        }
+      ]
+    },
+    {
+      "label": "German army casualties, 10 May to 10 June 1944",
+      "value": "31,759 to 38,024",
+      "low": 31759,
+      "high": 38024,
+      "side": "german",
+      "cite": [
+        {
+          "source": "cmh-cassino-to-the-alps",
+          "locator": "Ch. XI, p. 223",
+          "quote": "the totals given through the latter, 31,759, and the total of 38,024, given by the OKW War Diary."
+        }
+      ],
+      "disputed": true
+    },
+    {
+      "label": "Prisoners claimed by the Allies versus men listed missing by the Germans, 1 April to 4 June 1944",
+      "value": "6,122 to 15,606",
+      "low": 6122,
+      "high": 15606,
+      "side": "german",
+      "cite": [
+        {
+          "source": "cmh-cassino-to-the-alps",
+          "locator": "Ch. XI, p. 223",
+          "quote": "the 15,606 prisoners of war the Allies claim to have captured during the period 1 April to 4 June 1944 and the 6,122 listed by the Germans as missing in action."
+        }
+      ],
+      "disputed": true
+    }
+  ]
 }
