@@ -1,24 +1,27 @@
 {
   "id": "elsenborn-ridge",
-  "name": "Elsenborn Ridge",
+  "name": "Battle of Elsenborn Ridge",
   "kind": "battle",
   "theatre": "western-europe",
+  "parent": "battle-of-the-bulge",
   "wikidata": "Q3535104",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Elsenborn_Ridge",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. Re-sourced from the Wikidata import, which gave a single start date of 26 December; the article's infobox gives 16-26 December 1944, and its text says the battle lasted ten days. The article says an exact casualty accounting is not possible; its infobox gives about 5,000 killed or missing for the Americans while its text gives 2nd Division over 1,000 killed or unaccounted for and 99th Division over 3,000 casualties, so the figure is recorded as approximate and German losses are left out (only armoured vehicle losses are accounted for). Geometry: kept the Wikidata point for Elsenborn; the ridge's outline is not drawn since no fetched source gives coordinates for it. Source check (PR #144): an independent check-sources session re-fetched every pinned Wikipedia revision, the cited Wikidata coordinates and the Commons file pages, and verified each cite and quote; see the PR comment for the verification table and fixes."
   },
   "time": {
-    "start": "1944-12-26",
+    "start": "1944-12-16",
+    "end": "1944-12-26",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3535104 P585"
+        "source": "wikipedia",
+        "locator": "Battle of Elsenborn Ridge (revision 1379497309) § infobox (Date)",
+        "quote": "16–26 December 1944"
       }
     ]
   },
@@ -37,12 +40,90 @@
     ]
   },
   "summary": {
-    "text": "1944 part of the Battle of the Bulge of WWII.",
+    "text": "The northern shoulder of the German offensive in Belgium, centred on Elsenborn Ridge and the twin villages of Rocherath-Krinkelt. The area from the ridge to Monschau was the only sector of the American front attacked during the Battle of the Bulge in which the Germans failed to advance. The 99th Infantry Division, in the line since mid-November, and the 2nd Infantry Division, with other units, held against attacks by Sixth Panzer Army, supported by artillery positioned behind the ridge. The stand forced Kampfgruppe Peiper to take a more southerly route and denied the Germans key roads west.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3535104 description"
+        "source": "wikipedia",
+        "locator": "Battle of Elsenborn Ridge (revision 1379497309) § lead",
+        "quote": "the only sector of the American front line attacked during the Battle of the Bulge in which the Germans failed to advance"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Elsenborn Ridge (revision 1379497309) § lead",
+        "quote": "The untested troops of the US 99th Infantry Division had been placed in the sector during mid-November"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Elsenborn Ridge (revision 1379497309) § lead",
+        "quote": "The Americans had positioned considerable artillery behind Elsenborn Ridge"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Elsenborn Ridge (revision 1379497309) § Impact of the battle",
+        "quote": "The stubborn American resistance forced Kampfgruppe Peiper to choose an alternative route"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § lead",
+        "quote": "blocked German access to key roads to the northwest and west"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "American casualties (approximate)",
+      "value": "About 5,000 killed or missing in the infobox; the text gives over 3,000 casualties for the 99th Division and over 1,000 killed or unaccounted for in the 2nd Division, and says an exact accounting is not possible",
+      "low": 5000,
+      "high": 5000,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Elsenborn Ridge (revision 1379497309) § infobox (Casualties)",
+          "quote": "~5,000 men killed or missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Elsenborn Ridge (revision 1379497309) § Casualties",
+          "quote": "An exact casualty accounting for the Elsenborn Ridge battle is not possible"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US V Corps units: 99th, 2nd, 1st and 9th Infantry Divisions",
+      "side": "allied",
+      "role": "Defence of the ridge",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Elsenborn Ridge (revision 1379497309) § infobox (Units and commanders)",
+          "quote": "99th Infantry Division"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Elsenborn Ridge (revision 1379497309) § infobox (Units involved)",
+          "quote": "2nd Infantry Division"
+        }
+      ]
+    },
+    {
+      "name": "I SS and II SS Panzer Corps, 6th Panzer Army (Sepp Dietrich)",
+      "side": "axis",
+      "role": "Attackers; 12th SS Panzer Division, 277th Volksgrenadier Division and others",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Elsenborn Ridge (revision 1379497309) § infobox (Commanders)",
+          "quote": "Sepp Dietrich"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Elsenborn Ridge (revision 1379497309) § Background",
+          "quote": "The lead role was given to Sepp Dietrich's 6th Panzer Army"
+        }
+      ]
+    }
+  ]
 }
