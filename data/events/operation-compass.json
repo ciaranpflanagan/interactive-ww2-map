@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Prisoner and casualty figures deliberately left out pending official-history sources. Key actions are separate records: battle-of-sidi-barrani, battle-of-bardia, british-capture-of-tobruk, battle-of-beda-fomm."
+    "status": "agent-checked",
+    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Prisoner and casualty figures deliberately left out pending official-history sources. Key actions are separate records: battle-of-sidi-barrani, battle-of-bardia, british-capture-of-tobruk, battle-of-beda-fomm. Independently checked by check-sources (PR #166) against the pinned revisions: every quote found verbatim and each paraphrase supported; Wikipedia remains a tertiary source, so an official-history check is still worthwhile."
   },
   "time": {
     "start": "1940-12-09",
@@ -36,6 +36,11 @@
       {
         "source": "wikidata",
         "locator": "Q696018 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Compass § lead (revision 1383443050)",
+        "quote": "fortified posts around Sidi Barrani in Egypt"
       }
     ]
   },

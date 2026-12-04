@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Parent changed from the theatre record to western-desert-campaign (the article calls it an offensive of the campaign). Tank-loss and casualty figures left out pending official-history sources."
+    "status": "agent-checked",
+    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Parent changed from the theatre record to western-desert-campaign (the article calls it an offensive of the campaign). Tank-loss and casualty figures left out pending official-history sources. Independently checked by check-sources (PR #166) against the pinned revisions: every quote found verbatim and each paraphrase supported; Wikipedia remains a tertiary source, so an official-history check is still worthwhile."
   },
   "time": {
     "start": "1941-06-15",
@@ -36,6 +36,11 @@
       {
         "source": "wikidata",
         "locator": "Q682399 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Battleaxe § infobox (revision 1385850171)",
+        "quote": "31.50361°N 25.11500°E"
       }
     ]
   },
@@ -59,6 +64,11 @@
           "source": "wikipedia",
           "locator": "Siege of Tobruk § Analysis (revision 1388284936)",
           "quote": "conducted by the 7th Armoured Division and a composite infantry force based on the 4th Indian Division headquarters"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Battleaxe § Orders of battle (revision 1385850171)",
+          "quote": "Western Desert Force (Lieutenant-general Noel Beresford-Peirse)"
         }
       ]
     },

@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Dates: the Brevity article gives a one-day operation (15 May, withdrawal 16 May), while the Battleaxe article says it ended 17 May; the Siege of Tobruk article says 15–16 May, which is kept. Needs an official-history check."
+    "status": "agent-checked",
+    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Dates: the Brevity article gives a one-day operation (15 May, withdrawal 16 May), while the Battleaxe article says it ended 17 May; the Siege of Tobruk article says 15–16 May, which is kept. Needs an official-history check. Independently checked by check-sources (PR #166) against the pinned revisions: every quote found verbatim and each paraphrase supported; Wikipedia remains a tertiary source, so an official-history check is still worthwhile."
   },
   "time": {
     "start": "1941-05-15",
@@ -36,11 +36,16 @@
       {
         "source": "wikidata",
         "locator": "Q764714 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Brevity § infobox (revision 1370631131)",
+        "quote": "31.58083°N 25.05222°E"
       }
     ]
   },
   "summary": {
-    "text": "A limited British attack in mid-May 1941 on weak Axis forces around Sollum, Fort Capuzzo and Halfaya Pass. Halfaya Pass was taken and Fort Capuzzo briefly captured, but German counter-attacks regained the fort and the force withdrew to the pass; Axis forces retook Halfaya Pass on 27 May.",
+    "text": "A limited British attack in mid-May 1941 on weak Axis front-line forces in the Sollum–Capuzzo–Bardia border area. Halfaya Pass was taken and Fort Capuzzo briefly captured, but German counter-attacks regained the fort and the force withdrew to the pass; Axis forces retook Halfaya Pass on 27 May.",
     "cite": [
       {
         "source": "wikipedia",
@@ -69,7 +74,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Operation Brevity § lead (revision 1370631131)",
+          "locator": "Operation Brevity § lead and § Background (revision 1370631131)",
           "quote": "German counter-attacks commanded by Colonel Maximilian von Herff"
         }
       ]

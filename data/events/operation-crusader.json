@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Parent changed to western-desert-campaign. Sidi Rezegh and the relief of Tobruk are not yet separate records; tank-loss, prisoner and casualty figures left out pending official-history sources."
+    "status": "agent-checked",
+    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Parent changed to western-desert-campaign. Sidi Rezegh and the relief of Tobruk are not yet separate records; tank-loss, prisoner and casualty figures left out pending official-history sources. Independently checked by check-sources (PR #166) against the pinned revisions: every quote found verbatim and each paraphrase supported; Wikipedia remains a tertiary source, so an official-history check is still worthwhile."
   },
   "time": {
     "start": "1941-11-18",
@@ -36,6 +36,11 @@
       {
         "source": "wikidata",
         "locator": "Q327085 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Crusader § lead (revision 1388678338)",
+        "quote": "defeat the Axis armoured forces near Tobruk, raise the Siege of Tobruk"
       }
     ]
   },

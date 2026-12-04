@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Garrison composition from the Wikipedia article only; the Polish and Czechoslovak elements need an official-history source (and strengths, losses and the 231-day figure were left out)."
+    "status": "agent-checked",
+    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Garrison composition from the Wikipedia article only; the Polish and Czechoslovak elements need an official-history source (and strengths, losses and the 231-day figure were left out). Independently checked by check-sources (PR #166) against the pinned revisions: every quote found verbatim and each paraphrase supported; Wikipedia remains a tertiary source, so an official-history check is still worthwhile."
   },
   "time": {
     "start": "1941-04-10",
@@ -36,6 +36,11 @@
       {
         "source": "wikidata",
         "locator": "Q611089 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Siege of Tobruk § infobox (revision 1388284936)",
+        "quote": "32.07611°N 23.96139°E"
       }
     ]
   },
