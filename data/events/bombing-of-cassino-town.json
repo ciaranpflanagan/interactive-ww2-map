@@ -1,0 +1,94 @@
+{
+  "id": "bombing-of-cassino-town",
+  "name": "Bombing of Cassino town",
+  "kind": "air",
+  "theatre": "mediterranean-north-africa",
+  "parent": "battle-of-monte-cassino",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Point is the English Wikipedia page coordinate for Cassino (town centre), representative of the target area. Civilian losses in the town are not given in the passages read and are not recorded here; this is an open gap."
+  },
+  "time": {
+    "start": "1944-03-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXV, p. 441",
+        "quote": "Between 0830 and 1200, 15 March, 72"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXV, p. 439",
+        "quote": "On the morning of 15 March, General Clark drove to Cervaro to witness what"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.8331611,
+      41.48997889
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Cassino (revision 1386786480), page coordinates 41.48997889 N 13.8331611 E"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On the morning of 15 March 1944 Allied medium and heavy bombers attacked the town of Cassino in a massed raid planned to reach its climax at the start of a ground attack. Blumenson counts 435 aircraft and almost 1,000 tons of bombs between 0830 and 1200.",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXV, p. 441",
+        "quote": "72 B-25's, 101 B-26's, 262 B-17's and B-24's--a total of 435 aircraft--bombed the Cassino area."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXV, p. 441",
+        "quote": "almost 1,000 tons, in an unprecedented bombardment of awesome proportions."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXV, p. 437",
+        "quote": "The bombing was to increase in intensity and reach a climax at H-hour of the ground attack."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Aircraft",
+      "value": "435 (72 B-25, 101 B-26, 262 B-17 and B-24)",
+      "low": 435,
+      "high": 435,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XXV, p. 441",
+          "quote": "72 B-25's, 101 B-26's, 262 B-17's and B-24's--a total of 435 aircraft--bombed the Cassino area."
+        }
+      ]
+    },
+    {
+      "label": "Bomb tonnage",
+      "value": "almost 1,000 tons",
+      "low": 1000,
+      "high": 1000,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XXV, p. 441",
+          "quote": "almost 1,000 tons, in an unprecedented bombardment of awesome proportions."
+        }
+      ]
+    }
+  ]
+}

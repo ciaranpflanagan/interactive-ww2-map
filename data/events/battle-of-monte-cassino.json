@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Imported record corrected. The 17 January to 18 May span is Wikipedia's (\"four occasions\"); Blumenson and Fisher (US-centred) were read for the sub-events but do not give a single span for the whole battle. The end date rests on Wikipedia (revision 1384220512), which cites Molony vol. VI p. 133 and was not read directly. Point is Wikidata's single coordinate (representative). The four battles are not all separate records yet: the bombing of the abbey, the Rapido crossing, the bombing of Cassino town and the Polish capture are."
   },
   "time": {
     "start": "1944-01-17",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q335288 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Monte Cassino (revision 1384220512) § lead",
+        "quote": "Between 17 January and 18 May, Monte Cassino and the Gustav Line defences were attacked on four occasions by Allied troops."
       }
     ]
   },
@@ -39,11 +40,12 @@
     ]
   },
   "summary": {
-    "text": "1944 assaults by the Allies against the Winter Line in Italy held by Axis forces during the Italian Campaign of World War II.",
+    "text": "Between 17 January and 18 May 1944 the Allies attacked the German defences at Monte Cassino, the keystone of the Gustav Line, on four occasions. The sub-events recorded here are the US 36th Division's Rapido crossing (20 to 22 January), the bombing of the abbey (15 February), the bombing of Cassino town (15 March) and the Polish II Corps capture of the heights (18 May).",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q335288 description"
+        "source": "wikipedia",
+        "locator": "Battle of Monte Cassino (revision 1384220512) § lead",
+        "quote": "Between 17 January and 18 May, Monte Cassino and the Gustav Line defences were attacked on four occasions by Allied troops."
       }
     ]
   }
