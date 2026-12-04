@@ -1,0 +1,118 @@
+{
+  "id": "german-surrender-reims",
+  "name": "German surrender at Reims",
+  "kind": "action",
+  "theatre": "western-europe",
+  "zoom": {
+    "min": 8
+  },
+  "wikipedia": "https://en.wikipedia.org/wiki/German_Instrument_of_Surrender",
+  "review": {
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. Record id and URL: the Wikipedia link points to the German Instrument of Surrender article (revision 1387278472), which covers Reims, Berlin and the earlier partial surrenders; a Reims-specific article was not fetched. Time of signing: the article gives 02:41 CET on 7 May; the record shows only the date. Geometry: Reims city page coordinate (Wikidata Q41876 P625), representative; the schoolhouse (now the Surrender Museum) was not located in OSM. Not done: the Berlin ratification on 8 May and the Soviet-side time (the article gives a later time and a range), the Haar and Caserta partial surrenders."
+  },
+  "time": {
+    "start": "1945-05-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "German Instrument of Surrender (revision 1387278472) § Preliminary surrender document in Reims",
+        "quote": "the first Instrument of Surrender was signed in Reims at 02:41 Central European Time (CET) on 7 May 1945"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.0347,
+      49.2628
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Reims (revision 1382012519) § page coordinates (MediaWiki API prop=coordinates; Wikidata Q41876 P625)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The first Instrument of Surrender of all German forces was signed at the Reims headquarters of Eisenhower's SHAEF, a red-brick schoolhouse, at 02:41 CET on 7 May 1945. General Alfred Jodl signed for the German High Command, General Walter Bedell Smith for the Supreme Commander, and General Ivan Susloparov for the Soviet High Command, with French Major-General François Sevez as witness. It took effect at 23:01 CET on 8 May. The Soviet Union did not recognise this document and a second signing took place in Berlin.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "German Instrument of Surrender (revision 1387278472) § Preliminary surrender document in Reims",
+        "quote": "the first Instrument of Surrender was signed in Reims at 02:41 Central European Time (CET) on 7 May 1945"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German Instrument of Surrender (revision 1387278472) § Preliminary surrender document in Reims",
+        "quote": "The signing took place in a red brick schoolhouse"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German Instrument of Surrender (revision 1387278472) § Preliminary surrender document in Reims",
+        "quote": "It was to take effect at 23:01 CET"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German Instrument of Surrender (revision 1387278472) § Preliminary surrender document in Reims",
+        "quote": "The unconditional surrender of the German armed forces was signed by Jodl, on behalf of the OKW"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German Instrument of Surrender (revision 1387278472) § lead",
+        "quote": "it was not recognized by the Soviet Union"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German Instrument of Surrender (revision 1387278472) § lead",
+        "quote": "Therefore, another document needed to be signed."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German Instrument of Surrender (revision 1387278472) § Preliminary surrender document in Reims",
+        "quote": "French Major-General François Sevez signed as the official witness."
+      }
+    ]
+  },
+  "facts": [],
+  "participants": [
+    {
+      "name": "Supreme Headquarters Allied Expeditionary Force (Dwight Eisenhower; General Walter Bedell Smith signed)",
+      "side": "allied",
+      "role": "Accepted the surrender at its headquarters",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "German Instrument of Surrender (revision 1387278472) § Preliminary surrender document in Reims",
+          "quote": "General Walter Bedell Smith signed on behalf of the Supreme Commander"
+        }
+      ]
+    },
+    {
+      "name": "German High Command (General Alfred Jodl)",
+      "side": "axis",
+      "role": "Signed the instrument",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "German Instrument of Surrender (revision 1387278472) § Preliminary surrender document in Reims",
+          "quote": "The unconditional surrender of the German armed forces was signed by Jodl, on behalf of the OKW"
+        }
+      ]
+    },
+    {
+      "name": "Soviet High Command (General Ivan Susloparov)",
+      "side": "other",
+      "role": "Signed as the Soviet representative; Soviet approval had not been confirmed",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "German Instrument of Surrender (revision 1387278472) § Preliminary surrender document in Reims",
+          "quote": "General Ivan Susloparov on behalf of the Soviet High Command"
+        }
+      ]
+    }
+  ]
+}
