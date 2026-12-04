@@ -1,0 +1,99 @@
+{
+  "id": "marzabotto-massacre",
+  "name": "Marzabotto massacre (Monte Sole)",
+  "kind": "atrocity",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q704206",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marzabotto_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Source: English Wikipedia only (tertiary), pinned revision. Victim numbers are recorded as a range from 770 (Peace School Foundation) to 1,830, with 955 also mentioned; Reder's own report of 728 'executed bandits' is cited as context only, not as a count of the dead. Atlante delle stragi and Monte Sole Park sources were blocked or not read. Geometry: article page coordinate (Marzabotto), approximate; the killings spread over several communes."
+  },
+  "time": {
+    "start": "1944-09-29",
+    "end": "1944-10-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Marzabotto massacre (revision 1384227340) § Massacre",
+        "quote": "between 29 September and 5 October 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.21972222,
+      44.31027778
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Marzabotto massacre (revision 1384227340) § page coordinates (MediaWiki API coordinates prop; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Marzabotto massacre (revision 1384227340) § Massacre",
+        "quote": "the area of the massif of Monte Sole"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Between 29 September and 5 October 1944, soldiers of the 16th SS Panzergrenadier Division Reichsführer-SS under SS-Sturmbannführer Walter Reder killed hundreds of civilians in the Marzabotto area and the neighbouring communes of Grizzana Morandi and Monzuno, on the Monte Sole massif south of Bologna, in reprisal for partisan attacks. Sources disagree on the number of victims; the Peace School Foundation figure of 770 is among the estimates. Reder was tried in Italy in 1951, and ten former SS members were convicted in absentia in 2007.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Marzabotto massacre (revision 1384227340) § Massacre",
+        "quote": "between 29 September and 5 October 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Marzabotto massacre (revision 1384227340) § Massacre",
+        "quote": "SS-Sturmbannführer Walter Reder led soldiers of the 16th SS Panzergrenadier Division"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Marzabotto massacre (revision 1384227340) § Massacre",
+        "quote": "Grizzana Morandi and Monzuno"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Marzabotto massacre (revision 1384227340) § Massacre",
+        "quote": "The Peace School Foundation of Monte Sole reports 770 victims"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Marzabotto massacre (revision 1384227340) § Justice",
+        "quote": "sentenced to life imprisonment"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Civilians killed",
+      "value": "770 (Peace School Foundation of Monte Sole); other estimates 955 and up to 1,830",
+      "low": 770,
+      "high": 1830,
+      "side": "Italian",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Marzabotto massacre (revision 1384227340) § Massacre",
+          "quote": "Some sources report up to 1,830 victims; others estimate 955 people killed. The Peace School Foundation of Monte Sole reports 770 victims"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Marzabotto massacre (revision 1384227340) § Massacre",
+          "quote": "execution of 728 bandits"
+        }
+      ]
+    }
+  ]
+}

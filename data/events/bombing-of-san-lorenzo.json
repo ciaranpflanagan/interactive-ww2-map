@@ -1,0 +1,95 @@
+{
+  "id": "bombing-of-san-lorenzo",
+  "name": "Bombing of Rome: San Lorenzo district (19 July 1943)",
+  "kind": "air",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q3641960",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bombing_of_Rome_in_World_War_II",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Source: English Wikipedia only (tertiary), pinned revision; one figure given (1,500 killed), no competing figure read, so no range or disputed flag; other counts exist in the literature and need a fetched named-historian source. Geometry: coordinate of the San Lorenzo district from its Wikipedia page, approximate; not the raid's footprint."
+  },
+  "time": {
+    "start": "1943-07-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Bombing of Rome in World War II (revision 1382195196) § lead",
+        "quote": "The first bombing raid was on July 19, 1943"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.515745,
+      41.897102
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "San Lorenzo (Rome) (revision 1375177473) § page coordinates (MediaWiki API coordinates prop; primary)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 19 July 1943, 690 US aircraft attacked Rome, aiming at the freight yard and steel works in the San Lorenzo district. Bombs also fell on the district's apartment blocks and damaged the basilica; the article gives 1,500 killed. Rome was declared an open city on 14 August 1943, the day after the last Allied raid.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Bombing of Rome in World War II (revision 1382195196) § lead",
+        "quote": "690 aircraft of the United States Army Air Forces"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Bombing of Rome in World War II (revision 1382195196) § lead",
+        "quote": "targeted the freight yard and steel factory in the San Lorenzo district"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Bombing of Rome in World War II (revision 1382195196) § lead",
+        "quote": "damaging the Papal Basilica and killing 1,500 people"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Bombing of Rome in World War II (revision 1382195196) § lead",
+        "quote": "declared an open city on August 14, 1943"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "People killed",
+      "value": "About 1,500",
+      "low": 1500,
+      "high": 1500,
+      "side": "Italian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Bombing of Rome in World War II (revision 1382195196) § lead",
+          "quote": "killing 1,500 people"
+        }
+      ]
+    },
+    {
+      "label": "Aircraft",
+      "value": "690",
+      "low": 690,
+      "high": 690,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Bombing of Rome in World War II (revision 1382195196) § lead",
+          "quote": "690 aircraft of the United States Army Air Forces"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "marocchinate",
+  "name": "Marocchinate (mass rapes in southern Lazio)",
+  "kind": "atrocity",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "wikidata": "Q2525563",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marocchinate",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Source: English Wikipedia only (tertiary), pinned revision. Recorded factually; figures are a disputed range (low end Italian Ministry of Defence 1997; high end victims' associations), not a favoured number. The article's quotation attributed to General Juin is described by the article itself as unevidenced and is not used. Start date is the capture of Monte Cassino (18 May), the article's reference point, at month precision; the article does not give an end date, so none is recorded. Geometry: Esperia, from Wikidata P625 (the article has no coordinate); representative of a wider area. Atlante delle stragi and academic sources (e.g. Baris) were not read."
+  },
+  "time": {
+    "start": "1944-05-18",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Marocchinate (revision 1377108671) § Mass rape",
+        "quote": "Monte Cassino was captured by the Allies on 18 May 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.68333333,
+      41.38333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q116819 P625 (Esperia, comune named in the article)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Marocchinate (revision 1377108671) § Mass rape",
+        "quote": "The mayor of Esperia"
+      }
+    ]
+  },
+  "summary": {
+    "text": "After the capture of Monte Cassino on 18 May 1944, troops of the French Expeditionary Corps, mostly Moroccan Goumiers, committed mass rapes and killings against civilians, mostly women and girls, in the villages of southern Lazio (the Ciociaria) between Naples and Rome; abuses continued northward into Tuscany. The number of victims is disputed: the Italian Ministry of Defence set the figure at 2,000 to 3,000 women in 1997, while victims' associations claim 12,000. Italian authorities received about 10,000 compensation cases by December 1948. The point marks Esperia, one of the worst-affected communes, and stands for the whole area.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Marocchinate (revision 1377108671) § lead",
+        "quote": "mass rapes and killings committed during World War II after the Battle of Monte Cassino"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Marocchinate (revision 1377108671) § lead",
+        "quote": "mostly committed by the Moroccan Goumiers"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Marocchinate (revision 1377108671) § lead",
+        "quote": "Southern Lazio, between Naples and Rome"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Marocchinate (revision 1377108671) § lead",
+        "quote": "Mass rapes continued across the entire campaign northward"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Marocchinate (revision 1377108671) § Mass rape",
+        "quote": "set the figure at 2,000 to 3,000 female victims"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Marocchinate (revision 1377108671) § Background",
+        "quote": "10,000 cases submitted to Italian authorities"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Women raped (estimates)",
+      "value": "2,000–3,000 (Italian Ministry of Defence, 1997); up to 12,000 (victims' associations)",
+      "low": 2000,
+      "high": 12000,
+      "side": "Italian",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Marocchinate (revision 1377108671) § Mass rape",
+          "quote": "Estimates made by the Italian Ministry of Defence in 1997 set the figure at 2,000 to 3,000 female victims"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Marocchinate (revision 1377108671) § Mass rape",
+          "quote": "alleged that 12,000 women"
+        }
+      ]
+    },
+    {
+      "label": "Men killed (estimate)",
+      "value": "About 800",
+      "low": 800,
+      "high": 800,
+      "side": "Italian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Marocchinate (revision 1377108671) § Mass rape",
+          "quote": "The number of men killed has been estimated at 800"
+        }
+      ]
+    },
+    {
+      "label": "Cases submitted to Italian authorities by December 1948",
+      "value": "10,000",
+      "low": 10000,
+      "high": 10000,
+      "side": "Italian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Marocchinate (revision 1377108671) § Background",
+          "quote": "By December 1948 there were 10,000 cases submitted to Italian authorities"
+        }
+      ]
+    }
+  ]
+}
