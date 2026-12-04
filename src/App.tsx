@@ -147,9 +147,12 @@ export default function App() {
 
   // Mirror state into the URL. A changed event pushes a history entry (so Back returns to the previous event);
   // everything else (date, basemap, view) replaces the current one.
-  const writeUrl = useCallback((push: boolean) => {
+  const writeUrl = useCallback((pushIn: boolean) => {
     const url = `${window.location.pathname}${searchRef.current()}${window.location.hash}`;
     if (url === `${window.location.pathname}${window.location.search}${window.location.hash}`) return;
+    // A debounced view write can run between the render that selected an event and its effect, and would replace
+    // the entry instead of pushing. Whoever writes first pushes when the event in the URL is changing.
+    const push = pushIn || new URLSearchParams(window.location.search).get('event') !== new URLSearchParams(searchRef.current()).get('event');
     try { window.history[push ? 'pushState' : 'replaceState'](null, '', url); } catch { /* sandboxed */ }
   }, []);
   const urlReady = events !== null;
