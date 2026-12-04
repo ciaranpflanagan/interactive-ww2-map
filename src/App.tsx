@@ -14,7 +14,7 @@ import AboutDialog from './components/AboutDialog';
 import ChangelogDialog from './components/ChangelogDialog';
 import ThemeSwitch from './components/ThemeSwitch';
 import { useTheme } from './theme';
-import { useBasemap, inFrance, DEFAULT_SWIPE_POS, type Basemap, type Swipe } from './basemap';
+import { useBasemap, defaultBasemap, inFrance, DEFAULT_SWIPE_POS, type Basemap, type Swipe } from './basemap';
 import BasemapToggle from './components/BasemapToggle';
 
 import Legend from './components/Legend';
@@ -52,7 +52,8 @@ export default function App() {
   const [chosenBasemap, setBasemap] = useBasemap(initial.basemap);
   // "Then and now": the swipe's "now" side is the modern map or satellite, never an aerial layer.
   const [swipe, setSwipe] = useState<Swipe | null>(() => (initial.then ? { then: initial.then, pos: initial.split ?? DEFAULT_SWIPE_POS } : null));
-  const basemap: Basemap = swipe && chosenBasemap.startsWith('aerial-') ? 'map' : chosenBasemap;
+  const picked: Basemap = chosenBasemap ?? defaultBasemap(theatre);
+  const basemap: Basemap = swipe && picked.startsWith('aerial-') ? 'map' : picked;
   const [centre, setCentre] = useState<[number, number]>(() => (initial.lon !== undefined && initial.lat !== undefined ? [initial.lon, initial.lat] : home.center));
 
   useEffect(() => {
