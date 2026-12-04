@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Dates: the Brevity article gives a one-day operation (15 May, withdrawal 16 May), while the Battleaxe article says it ended 17 May; the Siege of Tobruk article says 15–16 May, which is kept. Needs an official-history check."
   },
   "time": {
     "start": "1941-05-15",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q764714 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Siege of Tobruk § lead (revision 1388284936)",
+        "quote": "Operation Brevity (15–16 May)"
       }
     ]
   },
@@ -39,12 +40,39 @@
     ]
   },
   "summary": {
-    "text": "World War II military offensive.",
+    "text": "A limited British attack in mid-May 1941 on weak Axis forces around Sollum, Fort Capuzzo and Halfaya Pass. Halfaya Pass was taken and Fort Capuzzo briefly captured, but German counter-attacks regained the fort and the force withdrew to the pass; Axis forces retook Halfaya Pass on 27 May.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q764714 description"
+        "source": "wikipedia",
+        "locator": "Operation Brevity § lead (revision 1370631131)",
+        "quote": "the operation was called off after one day"
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "British force under Brigadier William Gott",
+      "side": "allied",
+      "role": "attacked in three columns on 15 May 1941",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Brevity § lead (revision 1370631131)",
+          "quote": "on 15 May Brigadier William Gott attacked in three columns"
+        }
+      ]
+    },
+    {
+      "name": "Kampfgruppe von Herff and Italian forces",
+      "side": "axis",
+      "role": "German counter-attacks under Colonel Maximilian von Herff",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Brevity § lead (revision 1370631131)",
+          "quote": "German counter-attacks commanded by Colonel Maximilian von Herff"
+        }
+      ]
+    }
+  ]
 }

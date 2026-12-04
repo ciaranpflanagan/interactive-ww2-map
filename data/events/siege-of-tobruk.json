@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Garrison composition from the Wikipedia article only; the Polish and Czechoslovak elements need an official-history source (and strengths, losses and the 231-day figure were left out)."
   },
   "time": {
     "start": "1941-04-10",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q611089 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Siege of Tobruk § lead (revision 1388284936)",
+        "quote": "took place between 10 April and 27 November 1941"
       }
     ]
   },
@@ -39,12 +40,75 @@
     ]
   },
   "summary": {
-    "text": "1941 military Confrontation in North Africa During the Second World War.",
+    "text": "From 10 April to 27 November 1941 an Allied garrison, mostly the 9th Australian Division under Lieutenant-General Leslie Morshead, held the Libyan port of Tobruk while besieged by German and Italian forces. The Australians were gradually replaced from September, and the siege ended when Operation Crusader linked the Eighth Army with the garrison.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q611089 description"
+        "source": "wikipedia",
+        "locator": "Siege of Tobruk § lead (revision 1388284936)",
+        "quote": "consisting mostly of the 9th Australian Division, commanded by Lieutenant-General Leslie Morshead"
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "9th Australian Division",
+      "side": "allied",
+      "role": "main garrison until September 1941 (Lt-Gen Leslie Morshead)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Tobruk § lead (revision 1388284936)",
+          "quote": "consisting mostly of the 9th Australian Division, commanded by Lieutenant-General Leslie Morshead"
+        }
+      ]
+    },
+    {
+      "name": "British 70th Infantry Division",
+      "side": "allied",
+      "role": "replaced the Australians from September 1941 (Maj-Gen Ronald Scobie)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Tobruk § Analysis (revision 1388284936)",
+          "quote": "replaced by the 70th Infantry Division, the Polish Carpathian Brigade and Czechoslovak 11th Infantry Battalion (East)"
+        }
+      ]
+    },
+    {
+      "name": "Polish Carpathian Brigade",
+      "side": "allied",
+      "role": "garrison from September 1941",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Tobruk § Analysis (revision 1388284936)",
+          "quote": "the Polish Carpathian Brigade and Czechoslovak 11th Infantry Battalion (East)"
+        }
+      ]
+    },
+    {
+      "name": "Czechoslovak 11th Infantry Battalion (East)",
+      "side": "allied",
+      "role": "garrison from September 1941",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Tobruk § Analysis (revision 1388284936)",
+          "quote": "the Polish Carpathian Brigade and Czechoslovak 11th Infantry Battalion (East)"
+        }
+      ]
+    },
+    {
+      "name": "German and Italian forces",
+      "side": "axis",
+      "role": "besieging force under Generalleutnant Erwin Rommel",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Tobruk § lead (revision 1388284936)",
+          "quote": "besieged in the North African port of Tobruk by German and Italian forces"
+        }
+      ]
+    }
+  ]
 }
