@@ -1,0 +1,73 @@
+{
+  "id": "market-eindhoven-liberation",
+  "name": "Market Garden: XXX Corps reaches Eindhoven, 18 September 1944",
+  "kind": "action",
+  "theatre": "western-europe",
+  "parent": "operation-market-garden",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Geometry: one point, the Wikipedia coordinate of Eindhoven city, standing in for the whole action (representative). Covers 18 September only: the Irish Guards entering the city and the Guards Armoured Division settling in the area. The article does not describe a fight inside the city, so none is claimed. The air raid of 19-20 September is the separate record market-eindhoven-air-raid. Sources: English Wikipedia only (plain-text extract read via the Action API at the pinned revision in each locator); no official history or named historian was read directly, so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
+  },
+  "time": {
+    "start": "1944-09-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 2: Monday 18 September (section heading)"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.48333333,
+      51.43333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Eindhoven (revision 1389312148) § page coordinates (action API prop=coordinates; primary)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 18 September, after Aalst was cleared, the Guards Armoured Division's reconnaissance was held up further along the road by four German 88 mm flak guns defending a bridge over the Dommel. A British reconnaissance squadron found a crossing and attacked the guns from the rear; the gunners withdrew at 17:00. The Irish Guards reached Eindhoven at 18:00 and the Son bridge area at 19:00, and by nightfall the Guards Armoured Division had established itself in the Eindhoven area. Earlier in the day two scouting vehicles had linked up with the 101st Airborne at the Son bridge site.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 2: Monday 18 September › 101st Airborne zone",
+        "quote": "At 17:00 the flak gunners withdrew, allowing the Irish Guards to reach Eindhoven at 18:00"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 2: Monday 18 September › 101st Airborne zone",
+        "quote": "By nightfall, the Guards Armoured Division had established itself in the Eindhoven area."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 2: Monday 18 September › 101st Airborne zone",
+        "quote": "At 12:30 two vehicles scouting the Grenadier Guards' route linked up with the 101st Airborne at the Son bridge site"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 2: Monday 18 September › 101st Airborne zone",
+        "quote": "recon encountered four of Köppel's 88mm flak guns defending a bridge over the Dommel"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 2: Monday 18 September › 101st Airborne zone",
+        "quote": "A British recon squadron found a river crossing a mile north of the roadblock and attacked Köppel's flak battery from the rear"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 2: Monday 18 September › 101st Airborne zone",
+        "quote": "Aalst, defended by three Sturmgeschütze and the remnants of Kerutt's I./18 Fallschirmjäger Battalion, was cleared by late morning"
+      }
+    ]
+  }
+}
