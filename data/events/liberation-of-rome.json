@@ -10,7 +10,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Imported record re-cited from Fisher, Cassino to the Alps, Ch. XI. The point is Wikidata's single coordinate for the city (representative). Dates are Fisher's: the Fifth Army entered Rome on 4 June 1944 and had closed up to the Tiber by the morning of 5 June. The German casualty total is disputed inside Fisher (two German channels) and the prisoner and missing figures differ by Fisher's own account because of auxiliaries classed as POWs by the Allies. Casualty and prisoner figures cover the whole of Diadem to the fall of Rome, with different cut-off dates as the labels say."
   },
   "time": {
@@ -45,7 +45,7 @@
     ]
   },
   "summary": {
-    "text": "Rome fell to the U.S. Fifth Army on 4 June 1944, the first Axis capital to be taken by the Allies. Howze's column entered the city at 1015, and by 2300 all the bridges in the II Corps zone had been secured. The German commanders had known the city's fall would carry weight far beyond Italy. By the morning of 5 June most of the Fifth Army stood along a 20-mile front on the Tiber.",
+    "text": "Rome fell to the U.S. Fifth Army on 4 June 1944, the first Axis capital to be taken by the Allies. Howze's column entered the city at 1015, and by 2300 all the bridges in the II Corps zone had been secured. The German High Command had known the city's fall would carry weight far beyond Italy. By the morning of 5 June most of the Fifth Army stood along a 20-mile front on the Tiber.",
     "cite": [
       {
         "source": "cmh-cassino-to-the-alps",
@@ -71,7 +71,7 @@
   },
   "facts": [
     {
-      "label": "U.S. Fifth Army casualties, 11 May to 4 June 1944",
+      "label": "American casualties in the Fifth Army, 11 May to 4 June 1944",
       "value": "17,931",
       "low": 17931,
       "high": 17931,

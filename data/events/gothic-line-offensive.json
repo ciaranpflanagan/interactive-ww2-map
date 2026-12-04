@@ -10,8 +10,8 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Dates are Fisher's: the Eighth Army attacked on the night of 25 August 1944 and Fisher treats the operation as completed on 21 September (Rimini). The Fifth Army's assault on the Apennine sector began on 12 September (Ch. XX) and fighting there continued past 21 September, so the end date marks the Eighth Army's objective, not the end of fighting in the mountains. The point is the Futa Pass (Wikipedia coordinate, revision 1345304808), the Fifth Army's initial objective in the Apennines north of Florence, and stands for a front of about 180 miles (representative). Wikidata Q696810 is the Gothic Line itself, not the offensive."
+    "status": "agent-checked",
+    "notes": "Dates are Fisher's: the Eighth Army attacked on the night of 25 August 1944 and Fisher treats the operation as completed on 21 September (Rimini). The Fifth Army's assault on the Apennine sector began on 12 September (Ch. XX) and fighting there continued past 21 September, so the end date marks the Eighth Army's objective, not the end of fighting in the mountains. The point is the Futa Pass (Wikipedia coordinate, revision 1345304808), which Fisher calls the weakest point topographically in the Gothic Line in the Fifth Army's zone, about twenty miles north of Florence, and stands for a front of about 180 miles (representative). Wikidata Q696810 is the Gothic Line itself, not the offensive."
   },
   "time": {
     "start": "1944-08-25",

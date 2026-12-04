@@ -8,7 +8,7 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "A phase, not a single battle: Fisher dates its start only to the end of October 1944 (month precision) and the end here is 9 April 1945, the day the Eighth Army opened the spring offensive. The Fifth Army's own Bologna offensive was halted in October and the Eighth Army's last significant advances of 1944 were Ravenna (4 Dec), Faenza (16 Dec) and Bagnacavallo (21 Dec). Point is Bologna, the objective neither army reached (Wikidata Q3403811, representative)."
   },
   "time": {
@@ -43,7 +43,7 @@
     ]
   },
   "summary": {
-    "text": "By the end of October 1944 it seemed unlikely that the Allies would take the Po Valley before winter. The Eighth Army had been checked on the Ronco and the Fifth Army south of Bologna was ordered onto the defensive. The Germans were driven from Ravenna on 4 December and from Faenza on 16 December, but those were the Eighth Army's last significant advances of 1944. Weather and terrain favoured the defence, and the assault on Bologna was put off until spring.",
+    "text": "By the end of October 1944 it seemed unlikely that the Allies would take the Po Valley before winter. The Eighth Army had been checked on the Ronco and the Fifth Army south of Bologna was ordered onto the defensive. The Germans were driven from Ravenna on 4 December and from Faenza on 16 December, among the Eighth Army's last significant advances of 1944. The assault on Bologna was postponed a final time, until spring.",
     "cite": [
       {
         "source": "cmh-cassino-to-the-alps",
@@ -57,7 +57,7 @@
       },
       {
         "source": "cmh-cassino-to-the-alps",
-        "locator": "Ch. XXIII, p. 410",
+        "locator": "Ch. XXIII, pp. 410-411",
         "quote": "Although the Germans had been driven from Ravenna on 4 December, from Faenza on the 16th,"
       },
       {

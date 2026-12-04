@@ -9,7 +9,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Imported record re-cited from Fisher, Ch. XX. Fisher dates the Eighth Army's resumed offensive on the Adriatic flank from 12 September 1944; the imported Wikidata start of 13 September is replaced. Fisher gives no single day for the battle's start beyond that, and the end is the day the Greek 3d Mountain Brigade entered Rimini. Point is Wikidata's single coordinate (representative). The Fifth Army fought the Gothic Line in the Apennines in parallel; see gothic-line-offensive."
   },
   "time": {
