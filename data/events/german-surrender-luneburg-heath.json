@@ -8,8 +8,8 @@
   },
   "wikipedia": "https://en.wikipedia.org/wiki/German_surrender_at_L%C3%BCneburg_Heath",
   "review": {
-    "status": "unreviewed",
-    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. Place: the article's short description names Belgium, Denmark and north-west Germany, whereas its body and the instrument title give the Netherlands; the record follows the body. The signing was on the Timeloberg hill, Wendisch Evern; the point is the Lüneburg Heath page coordinate (Wikidata Q311124 P625), representative of the area, not the tent site. Effective time (5 May) comes from the German Instrument of Surrender article, not from the Lüneburg article. Not done: the surrender of Army Group G to the Americans at Haar on 5 May, the Reims-to-Berlin sequence's wider context, and OSM memorials."
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. Place: the article's short description names Belgium, Denmark and north-west Germany, whereas its body and the instrument title give the Netherlands; the record follows the body. The signing was on the Timeloberg hill, Wendisch Evern; the point is the Wendisch Evern municipality coordinate (53°13′N 10°28′E, revision 1382060302), a few kilometres from the hill, accuracy approximate; the check-sources pass replaced the Lüneburg Heath centre point, which lay about 35 km to the south-west. Effective time (5 May) comes from the German Instrument of Surrender article, not from the Lüneburg article. Not done: the surrender of Army Group G to the Americans at Haar on 5 May, the Reims-to-Berlin sequence's wider context, and OSM memorials."
   },
   "time": {
     "start": "1945-05-04",
@@ -25,14 +25,24 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.93972222,
-      53.16861111
+      10.46666667,
+      53.21666667
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Lüneburg Heath (revision 1363044822) § page coordinates (MediaWiki API prop=coordinates; Wikidata Q311124 P625)"
+        "locator": "Wendisch Evern (revision 1382060302) § infobox (coordinates 53°13′N 10°28′E)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Wendisch Evern (revision 1382060302) § Recent history (Second World War)",
+        "quote": "On 4 May 1945 on the Timeloberg hill at the edge of Deutsch Evern"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German surrender at Lüneburg Heath (revision 1376063832) § lead",
+        "quote": "signed in a carpeted tent at Montgomery's headquarters on the Timeloberg hill at Wendisch Evern"
       }
     ]
   },

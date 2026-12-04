@@ -8,7 +8,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. Dates: arrival 11 April 1945 at 3:15 p.m. as given in the article; the article does not say whether that was the moment of liberation. Location: page coordinate (Wikidata Q152802 P625), the camp site on the Ettersberg near Weimar; accuracy approximate. The 56,545 deaths figure covers the camp's whole history; the article's infobox gives the same figure. Left out: the 83rd Infantry Division's 'over 21,000' at Langenstein (a subcamp), Eisenhower's visit, the later Soviet special camp."
   },
   "time": {

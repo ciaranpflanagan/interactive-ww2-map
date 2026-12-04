@@ -8,7 +8,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. Dates: the infobox and text give 4 April 1945. Location: Ohrdruf page coordinate (Wikidata Q131852 P625), accuracy approximate. The article lists the liberating units but the issue of exactly which unit entered first is not addressed in it. The count of prisoners killed on the death marches (an estimate in the article) is left out because the sentence was not read in full."
   },
   "time": {
@@ -91,7 +91,12 @@
         {
           "source": "wikipedia",
           "locator": "Ohrdruf concentration camp (revision 1382791341) § Liberation",
-          "quote": "by the 4th Armored Division, led by Brig. Gen. Joseph F. H. Cutrona, and the 89th Infantry Division"
+          "quote": "Ohrdruf was liberated on April 4, 1945, by the 4th Armored Division"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Ohrdruf concentration camp (revision 1382791341) § Liberation",
+          "quote": "and the 89th Infantry Division commanded by Maj. Gen. Thomas D. Finley"
         }
       ]
     }

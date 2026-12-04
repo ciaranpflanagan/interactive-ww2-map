@@ -9,7 +9,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. Date: the article gives 25 April 1945 for both the first documented contact (morning, near Strehla) and the Torgau meeting (about 4 p.m.). The article's account of the approximate time of day rests on MacDonald pp. 451-457, not read here. Geometry: Torgau's page coordinate, standing for the whole link-up; the Strehla contact (Strehla page coordinate 51.3525 N, 13.2258 E) is about 35 km north-west and is not drawn separately. The photograph usually shown was taken on 26 April and is not an image of the first contact; no image is included. Not done: the advance to the Elbe itself (Ninth Army's Elbe bridgehead at Magdeburg, the halt on the Elbe and Mulde), the Third Army's southern advance, and Torgau memorials (OSM not read)."
   },
   "time": {
@@ -48,7 +48,7 @@
     ]
   },
   "summary": {
-    "text": "On 25 April 1945 reconnaissance patrols of the US First Army and the Soviet First Ukrainian Front met on the Elbe in central Germany, dividing the territory still held by Germany into two parts. The first documented contact was in the morning near Strehla, between a patrol of the US 69th Infantry Division and Soviet cavalry and the 175th Rifle Regiment. The best-known meeting took place at about 4 p.m. on the wrecked Elbe bridge at Torgau, where a patrol led by Second Lieutenant William D. Robertson met Soviet soldiers.",
+    "text": "On 25 April 1945 reconnaissance patrols of the US First Army and the Soviet First Ukrainian Front met on the Elbe in central Germany, dividing the territory still held by Germany into two parts. The first documented contact was in the morning near Strehla, when a patrol of the US 69th Infantry Division met a Soviet cavalryman, crossed the river and was then met by the commander of the Soviet 175th Rifle Regiment. The best-known meeting took place at about 4 p.m. on the wrecked Elbe bridge at Torgau, where a patrol led by Second Lieutenant William D. Robertson met Soviet soldiers.",
     "cite": [
       {
         "source": "wikipedia",
@@ -59,6 +59,11 @@
         "source": "wikipedia",
         "locator": "Elbe Day (revision 1387821510) § First contact near Strehla",
         "quote": "from the 273rd Infantry Regiment of the 69th Infantry Division"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Elbe Day (revision 1387821510) § First contact near Strehla",
+        "quote": "the patrol encountered a Soviet cavalryman"
       },
       {
         "source": "wikipedia",
@@ -85,13 +90,18 @@
   "facts": [
     {
       "label": "Date of the best-known photograph",
-      "value": "26 April 1945, the day after first contact (a celebratory re-enactment, not the first meeting)",
+      "value": "26 April 1945, during the celebrations the day after first contact (not an image of the first meeting)",
       "side": "American",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Elbe Day (revision 1387821510) § lead",
           "quote": "was taken by Associated Press photographer Allan Jackson on April 26, 1945"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Elbe Day (revision 1387821510) § lead",
+          "quote": "during celebratory activities following the initial contact between American and Soviet troops the previous day"
         }
       ]
     }

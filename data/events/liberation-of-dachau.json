@@ -8,7 +8,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. A separate record, dachau-liberation-reprisals (imported, unreviewed), covers the killings of German guards on 29 April; this record neither repeats nor edits it. Counts: the deaths range spans 'murdered in the camp' (25,613), the memorial archive's documented deaths (32,000) and the website figure shown in the infobox (41,500); they measure related but not identical things, hence disputed. Location: page coordinate (Wikidata Q151198 P625); accuracy approximate."
   },
   "time": {

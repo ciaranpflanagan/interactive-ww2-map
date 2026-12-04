@@ -8,7 +8,7 @@
   },
   "wikipedia": "https://en.wikipedia.org/wiki/German_Instrument_of_Surrender",
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext (markup stripped). No official history (MacDonald, 'The Last Offensive'; Ellis; Stacey) was read: history.army.mil returns HTTP 403 and ibiblio.org/loc.gov/ushmm.org are blocked by this environment's proxy, so every cite is tertiary. Where the article states a figure that it attributes to MacDonald or another work, that attribution is the article's, not read here. Upgrade to the official histories when readable. Record id and URL: the Wikipedia link points to the German Instrument of Surrender article (revision 1387278472), which covers Reims, Berlin and the earlier partial surrenders; a Reims-specific article was not fetched. Time of signing: the article gives 02:41 CET on 7 May; the record shows only the date. Geometry: Reims city page coordinate (Wikidata Q41876 P625), representative; the schoolhouse (now the Surrender Museum) was not located in OSM. Not done: the Berlin ratification on 8 May and the Soviet-side time (the article gives a later time and a range), the Haar and Caserta partial surrenders."
   },
   "time": {
@@ -68,6 +68,11 @@
         "source": "wikipedia",
         "locator": "German Instrument of Surrender (revision 1387278472) § lead",
         "quote": "Therefore, another document needed to be signed."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German Instrument of Surrender (revision 1387278472) § Preliminary surrender document in Reims",
+        "quote": "French Major-General François Sevez signed as the official witness."
       }
     ]
   },
