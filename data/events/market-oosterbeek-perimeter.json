@@ -106,5 +106,44 @@
         }
       ]
     }
+  ],
+  "modern": [
+    {
+      "name": "Airborne Museum 'Hartenstein'",
+      "kind": "museum",
+      "coordinates": [
+        5.8325,
+        51.988056
+      ],
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q408081 P625"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Airborne Museum 'Hartenstein' (revision 1363274596) § intro",
+          "quote": "Hartenstein served as the headquarters of the British 1st Airborne Division"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Commemoration › Memorials and remembrance",
+          "quote": "Several museums in the Netherlands are dedicated to Operation Market Garden, including the Freedom Museum in Groesbeek, Wings of Liberation Museum Park in Best (near Eindhoven) and Airborne Museum Hartenstein in Oosterbeek"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Opened as a museum",
+          "value": "11 May 1978",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Airborne Museum 'Hartenstein' (revision 1363274596) § The museum",
+              "quote": "On 11 May 1978, Major General Roy Urquhart officially opened the Airborne Museum"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }
