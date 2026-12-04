@@ -1,0 +1,49 @@
+{
+  "id": "allied-entry-into-naples",
+  "name": "Allied entry into Naples",
+  "kind": "action",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Blumenson's account of the rear guard gives a date in a way that looks like a typo (the chapter text reads '3 September'), so the rear-guard date is not asserted. The Four Days of Naples uprising preceded this entry; see four-days-of-naples."
+  },
+  "time": {
+    "start": "1943-10-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. X, p. 165",
+        "quote": "The 82d Airborne Division moved into Naples on 1 October, followed next day by the Rangers."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.2486,
+      40.8358
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Naples (revision 1386835310), page coordinates 40.8358 N 14.2486 E"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The US 82d Airborne Division moved into Naples on 1 October 1943, followed the next day by the Rangers, after a German rear guard on the coastal road had been overcome and British troops had gone through the city's eastern outskirts.",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. X, p. 165",
+        "quote": "The 82d Airborne Division moved into Naples on 1 October, followed next day by the Rangers."
+      }
+    ]
+  }
+}

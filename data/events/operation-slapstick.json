@@ -1,0 +1,80 @@
+{
+  "id": "operation-slapstick",
+  "name": "Operation Slapstick",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted from Blumenson only. The Abdiel death toll is not given by Blumenson and is left out. Point is the Taranto town coordinate (Wikipedia), representative of the port."
+  },
+  "time": {
+    "start": "1943-09-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 95",
+        "quote": "entered the harbor on 9 September, the day of the Salerno landings"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      17.2431,
+      40.4711
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Taranto (revision 1388709404), page coordinates 40.4711 N 17.2431 E"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 95",
+        "quote": "entered the harbor on 9 September, the day of the Salerno landings"
+      }
+    ]
+  },
+  "summary": {
+    "text": "A quick seaborne move by British paratroopers of the 1st Airborne Division to the heel of Italy, made possible by the Italian armistice. They entered Taranto harbour on 9 September 1943 to find no German forces in the city and a friendly reception from the Italian port garrison, and occupied Brindisi two days later. The British minelayer Abdiel struck a mine while waiting to unload, with heavy loss of life.",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 95",
+        "quote": "No German forces were in the city"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 95",
+        "quote": "the tragic sinking, with heavy loss of life, of the British mine layer Abdiel"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 95",
+        "quote": "occupied the port of Brindisi without opposition"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "British airborne troops landed at Taranto",
+      "value": "3,600",
+      "low": 3600,
+      "high": 3600,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. VI, p. 95",
+          "quote": "3,600 troops of the 1st British Airborne Division sailed in light cruisers and mine layers"
+        }
+      ]
+    }
+  ]
+}

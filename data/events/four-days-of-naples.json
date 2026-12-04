@@ -1,6 +1,6 @@
 {
   "id": "four-days-of-naples",
-  "name": "Four days of Naples",
+  "name": "Four Days of Naples",
   "kind": "other",
   "theatre": "mediterranean-north-africa",
   "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
@@ -11,15 +11,17 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Dates and summary re-sourced: Wikipedia (pinned revision, lead section) for the 27-30 September span, which replaces Wikidata's single date of 30 Sep; Blumenson (CMH) for the 1 Oct entry. Blumenson does not describe the uprising. The Wikipedia article is tagged 'no footnotes', so no casualty or civilian-loss figures are recorded: the infobox numbers there are unreferenced. Civilian and insurgent losses are left out until a fetchable reputable source is read; the Italian sources found (ANPI Napoli, Atlante delle stragi nazifasciste, MeteoWeb, Il Post) were blocked by the session's network policy. Geometry is still the single Wikidata point (representative)."
   },
   "time": {
-    "start": "1943-09-30",
+    "start": "1943-09-27",
+    "end": "1943-09-30",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1635328 P585"
+        "source": "wikipedia",
+        "locator": "Four Days of Naples (revision 1388911395), lead section",
+        "quote": "from 27 September to 30 September 1943"
       }
     ]
   },
@@ -38,11 +40,17 @@
     ]
   },
   "summary": {
-    "text": "Uprising in Naples, Italy against German forces in September 1943.",
+    "text": "A popular uprising in Naples against the German occupation forces, fought from 27 to 30 September 1943, just before Allied troops entered the city; the US 82d Airborne Division moved in on 1 October.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1635328 description"
+        "source": "wikipedia",
+        "locator": "Four Days of Naples (revision 1388911395), lead section",
+        "quote": "from 27 September to 30 September 1943"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. X, p. 165",
+        "quote": "The 82d Airborne Division moved into Naples on 1 October, followed next day by the Rangers."
       }
     ]
   }

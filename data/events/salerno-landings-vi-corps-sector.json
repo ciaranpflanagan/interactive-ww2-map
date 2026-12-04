@@ -1,0 +1,77 @@
+{
+  "id": "salerno-landings-vi-corps-sector",
+  "name": "Salerno landings: US VI Corps sector (Paestum)",
+  "kind": "landing",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-avalanche",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "No beach polygons: the four beaches (Red, Green, Yellow, Blue) are named in Blumenson's text, but no coordinates were read from Map I, so only a representative point at Paestum is given. Add polygons only from a cited map."
+  },
+  "time": {
+    "start": "1943-09-09T03:30",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 76",
+        "quote": "Very close to H-hour, 0330, 9 September"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.0053,
+      40.4222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Paestum (revision 1369259720), page coordinates 40.4222 N 15.0053 E"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 76",
+        "quote": "The beaches on which the 36th Division was to land were near the ancient town of Paestum"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The US 36th Division landed two reinforced regiments abreast on the beaches near Paestum, south of the Sele River, at H-hour 0330 on 9 September 1943. Enemy machine-gun and mortar fire began as the first waves grounded, disarranging the assault and slowing the advance inland.",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 75",
+        "quote": "In the 36th Division zone, where two reinforced regiments were landing abreast"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 76",
+        "quote": "Very close to H-hour, 0330, 9 September"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VI, p. 77",
+        "quote": "the troops met more resistance than did the soldiers who had invaded North Africa and Sicily"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "US 36th Division",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. VI, p. 75",
+          "quote": "In the 36th Division zone, where two reinforced regiments were landing abreast"
+        }
+      ]
+    }
+  ]
+}

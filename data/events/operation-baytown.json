@@ -1,0 +1,87 @@
+{
+  "id": "operation-baytown",
+  "name": "Operation Baytown",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted from Blumenson (CMH). Playfair and Nicholson (Canadians in Italy) not read, so no Eighth Army order of battle beyond the corps and divisions Blumenson names. The point is the Reggio Calabria town coordinate from Wikipedia, a representative marker for the crossing, not a mapped beach."
+  },
+  "time": {
+    "start": "1943-09-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. IV, p. 52",
+        "quote": "The initial landing in the three-pronged invasion of southern Italy occurred on 3 September"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.6619,
+      38.1114
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. VII, p. 96",
+        "quote": "when the Eighth Army had landed near Reggio"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Reggio Calabria (revision 1389200442), page coordinates 38.1114 N 15.6619 E"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 3 September 1943 the British Eighth Army crossed the Strait of Messina from Sicily into Calabria, the first of the three prongs of the Allied invasion of mainland Italy. XIII Corps made the crossing under heavy artillery, naval and air support and met no German opposition; Italian resistance was practically nonexistent.",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. IV, p. 53",
+        "quote": "as the 13 Corps, with the 1st Canadian and 5th British Divisions"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. IV, p. 53",
+        "quote": "There was no German opposition, and Italian resistance was practically nonexistent."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Guns in support of the crossing",
+      "value": "600 Army and Navy guns",
+      "low": 600,
+      "high": 600,
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. IV, p. 53",
+          "quote": "Six hundred Army and Navy guns delivered fire."
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "British Eighth Army (XIII Corps: 1st Canadian and 5th British Divisions)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. IV, p. 53",
+          "quote": "as the 13 Corps, with the 1st Canadian and 5th British Divisions"
+        }
+      ]
+    }
+  ]
+}
