@@ -8,7 +8,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New record. Point is Gela (Wikidata); the planned drop zone, Piano Lupo, is described as a hill seven miles north-east of Gela but not placed from a map. Time is the night of 9/10 July; the drops were planned between 2330 and 0006. Green Book calls the airborne mission almost a complete failure in its closing assessment (p. 417)."
   },
   "time": {

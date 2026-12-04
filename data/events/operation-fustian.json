@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Corrected from the #148 Wikidata import (id kept; name widened to cover the bridge fighting). Point is the Wikidata coordinate for the airborne operation, representative of the drop zones around the Primosole bridge over the Simeto. End date 16 July is the day the bridge was regained by a British ground attack; the Green Book notes later fighting to the 17th. Playfair not read."
   },
   "time": {
@@ -45,7 +45,7 @@
     ]
   },
   "summary": {
-    "text": "On the evening of 13 July 1943 British paratroopers of the 1st Parachute Brigade were dropped to seize the Primosole bridge over the Simeto river, seven miles south of Catania, to open the way for the Eighth Army. Allied ships fired on the transport aircraft, the drops were widely scattered, and the main drop fell almost on top of German paratroopers. Only a small group reached and held the bridge until the 50th Division joined them; a British attack on 16 July regained the bridge and crossed the river on a shallow bridgehead, but the Germans held their Catania defences.",
+    "text": "On the evening of 13 July 1943 British paratroopers of the 1st Parachute Brigade were dropped to seize the Primosole bridge over the Simeto river, seven miles south of Catania, to open the way for the Eighth Army. Allied ships fired on the transport aircraft, the drops were widely scattered, and the main drop fell almost on top of German paratroopers. Only a small group reached the bridge. They held it through the next day, then withdrew to a ridge on the south bank to cover it with fire until the 50th Division joined them; a British attack on 16 July regained the bridge and crossed the river on a shallow bridgehead, but the Germans held their Catania defences.",
     "cite": [
       {
         "source": "cmh-sicily-surrender-of-italy",
@@ -56,6 +56,16 @@
         "source": "cmh-sicily-surrender-of-italy",
         "locator": "Ch. XII, p. 218",
         "quote": "only about two hundred men with three antitank guns reached the bridge"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XII, p. 218",
+        "quote": "the little band of British paratroopers managed to hold on to the bridge all day long"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XII, p. 219",
+        "quote": "joined the British paratroopers at the southern end of the Primosole bridge"
       },
       {
         "source": "cmh-sicily-surrender-of-italy",

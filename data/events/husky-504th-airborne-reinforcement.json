@@ -8,7 +8,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New record. Point is Gela (Wikidata), standing for the Gela-Farello landing ground and the corridor flown. Casualty figure is the Green Book citing Ridgway's 19 May 1944 report; the same footnote gives different 52nd Troop Carrier Wing figures at 24 July, which were not entered. Recorded neutrally: the cause was Allied ground and naval fire on Allied aircraft."
   },
   "time": {
@@ -18,7 +18,7 @@
     "cite": [
       {
         "source": "cmh-sicily-surrender-of-italy",
-        "locator": "Ch. IX, p. 181",
+        "locator": "Ch. IX, p. 182",
         "quote": "the 504th Combat Team suffered a total of 229 casualties on the night of 11 July 1943"
       }
     ]
@@ -38,7 +38,7 @@
     ]
   },
   "summary": {
-    "text": "On the evening of 11 July 1943 the 504th Parachute Infantry Combat Team flew from Tunisia to reinforce the Gela beachhead. The transport formations flew over the invasion fleet and the beachhead, where Allied ground and naval anti-aircraft gunners fired on them. Aircraft were shot down, paratroopers were hit in the air and some on the ground, and the unit was scattered over the 1st and 45th Division areas.",
+    "text": "On the evening of 11 July 1943 the 504th Parachute Infantry Combat Team flew from Tunisia to reinforce the Gela beachhead. The transport formations flew over the invasion fleet and the beachhead, where Allied ground and naval anti-aircraft gunners fired on them. Aircraft were shot down, paratroopers were hit in the air and some on the ground, and the unit was scattered from Gela as far as the east coast.",
     "cite": [
       {
         "source": "cmh-sicily-surrender-of-italy",
@@ -54,6 +54,11 @@
         "source": "cmh-sicily-surrender-of-italy",
         "locator": "Ch. IX, p. 182",
         "quote": "In less than an hour, the 504th Combat Team had become a completely disorganized unit."
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. IX, p. 182",
+        "quote": "with paratroopers landing on Sicily from Gela on the west to the east coast"
       }
     ]
   },

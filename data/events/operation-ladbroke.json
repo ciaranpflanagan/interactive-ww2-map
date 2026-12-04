@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Corrected from the #148 Wikidata import (id kept). Point is the Wikidata coordinate (near Syracuse), representative of the glider landing zones and the Ponte Grande, whose exact position is not taken from a cited map. Green Book gives glider counts as estimates (\"perhaps about 115\"); Playfair not read."
   },
   "time": {
@@ -47,6 +47,11 @@
   "summary": {
     "text": "The British 1st Airlanding Brigade flew from North Africa in gliders on the evening of 9 July 1943 to seize the Ponte Grande bridge over the Anapo river south of Syracuse ahead of the Eighth Army landings. Many pilots released their gliders early or lost their way, and many gliders came down in the sea. A small band of airborne troops held the bridge until they were overrun on 10 July, and a column of the 5th Division recaptured it intact.",
     "cite": [
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. V, p. 91",
+        "quote": "The British 1st Airlanding Brigade was to precede the main British amphibious landings"
+      },
       {
         "source": "cmh-sicily-surrender-of-italy",
         "locator": "Ch. V, p. 92",

@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Corrected from the #148 Wikidata import (id kept; parent changed from the theatre record to the Sicily campaign). Point stays the Wikidata coordinate for Troina (representative). Start date is the 39th Infantry jump-off toward Cerami at dawn on 31 July; the Green Book counts 6 August as \"the seventh day\" of the effort and its Map 5 is titled 1-6 August, so the first days are a matter of definition. No casualty totals taken; the Green Book gives none as a single figure in the pages read. Canadian/British accounts not read."
   },
   "time": {
@@ -45,7 +45,7 @@
     ]
   },
   "summary": {
-    "text": "From 31 July to 6 August 1943 the US 1st Infantry Division fought to take Troina, a town on a high ridge that controlled the highway east of Nicosia, from the German 15th Panzer Grenadier Division. The Germans were given permission to withdraw and pulled out on the night of 5 August; American patrols entered the town soon after 0800 on 6 August and found it in ruins.",
+    "text": "From 31 July to 6 August 1943 the US 1st Infantry Division fought to take Troina, a town on a high ridge that controlled Highway 120, from the German 15th Panzer Grenadier Division. The Germans were given permission to withdraw and pulled out on the night of 5 August; American patrols entered the town soon after 0800 on 6 August and found it in ruins.",
     "cite": [
       {
         "source": "cmh-sicily-surrender-of-italy",

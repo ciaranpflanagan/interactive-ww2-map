@@ -9,7 +9,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Corrected from the #148 Wikidata import using Garland and Smyth (read via HyperWar). Start date is the evening of 9 July, when the airborne forces took off; the beach assaults were on 10 July. Point is Wikidata coordinate (representative of the whole island campaign). Eighth Army casualty figure is the Green Book's own; other national histories (Playfair, Nicholson) were not read, so the figures are not cross-checked. Playfair vol. V could not be fetched."
   },
   "time": {
@@ -44,7 +44,7 @@
     ]
   },
   "summary": {
-    "text": "Allied forces landed on the south-east coast of Sicily on 10 July 1943, with British and American airborne drops the night before. They were the largest and most dispersed amphibious assault of the war to that date. Eighth Army landed around the Gulf of Noto and the Pachino peninsula and Seventh Army along the Gulf of Gela. The Axis forces held out in the north-east until they evacuated across the Strait of Messina; American troops entered Messina on 17 August.",
+    "text": "Allied forces landed on the south-east coast of Sicily on 10 July 1943, with British and American airborne drops the night before. The US Army official history describes the invasion as the largest and most dispersed amphibious assault of the Second World War. Eighth Army landed around the Gulf of Noto and the Pachino peninsula and Seventh Army along the Gulf of Gela. The Axis forces held out in the north-east until they evacuated across the Strait of Messina; American troops entered Messina on 17 August.",
     "cite": [
       {
         "source": "cmh-sicily-surrender-of-italy",
@@ -60,6 +60,11 @@
         "source": "cmh-sicily-surrender-of-italy",
         "locator": "Ch. XXI, p. 416",
         "quote": "patrols from the other 7th Infantry battalions plus a platoon from the 1st Battalion, 157th Infantry, entered Messina"
+      },
+      {
+        "source": "cmh-sicily-surrender-of-italy",
+        "locator": "Ch. XXI, p. 416",
+        "quote": "The last of the German defenders had crossed to the Italian mainland just about two hours earlier."
       }
     ]
   },
@@ -85,7 +90,7 @@
       "cite": [
         {
           "source": "cmh-sicily-surrender-of-italy",
-          "locator": "Ch. XXI, p. 431 (footnote 24)",
+          "locator": "Ch. XXI, p. 417, n. 24",
           "quote": "The Seventh Army had a peak strength on Sicily of 217,000 men"
         }
       ]
@@ -99,7 +104,7 @@
       "cite": [
         {
           "source": "cmh-sicily-surrender-of-italy",
-          "locator": "Ch. XXI, p. 431 (footnote 24)",
+          "locator": "Ch. XXI, p. 417, n. 24",
           "quote": "the Eighth Army, a peak strength of 250,000 men"
         }
       ]

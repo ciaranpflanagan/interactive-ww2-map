@@ -8,7 +8,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New record. Point is Pachino (Wikidata), representative of landings spread from south of Syracuse to the Pachino peninsula; no beach polygons because no cited map was read. Canadian and British official histories not read."
   },
   "time": {

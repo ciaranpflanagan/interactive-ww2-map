@@ -8,7 +8,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New record. Point is Messina (Wikidata), representative of the ferry crossings on both sides of the Strait. Evacuation totals are the Green Book citing German and Italian reports (Ruge, Baade diary, Faldella); it gives the Italian numbers as ranges, kept as such. German totals in footnote 21 are for the whole evacuation and differ from the 13 August interim total (15,000 men by that evening). Not cross-checked against Italian or British sources."
   },
   "time": {
@@ -77,7 +77,7 @@
       "cite": [
         {
           "source": "cmh-sicily-surrender-of-italy",
-          "locator": "Ch. XXI, p. 431 (footnote 21)",
+          "locator": "Ch. XXI, p. 416, n. 21",
           "quote": "The Germans evacuated from Sicily 39,569 men, of which number 4,444 were wounded; 9,605 vehicles; 94 guns; 47 tanks"
         }
       ]

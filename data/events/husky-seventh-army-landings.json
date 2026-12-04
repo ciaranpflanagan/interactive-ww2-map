@@ -8,7 +8,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New record. Point is Gela (Wikidata), representative of a front of about 70 miles of beach; no beach polygons drawn because no cited map was read. Green Book Map IV (p. 127) shows the assault but was not georeferenced. Beach-level detail is limited to RED Beach at Licata."
   },
   "time": {
