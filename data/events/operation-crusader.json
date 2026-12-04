@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Parent changed to western-desert-campaign. Sidi Rezegh and the relief of Tobruk are not yet separate records; tank-loss, prisoner and casualty figures left out pending official-history sources. Independently checked by check-sources (PR #166) against the pinned revisions: every quote found verbatim and each paraphrase supported; Wikipedia remains a tertiary source, so an official-history check is still worthwhile."
+    "notes": "Issue #183: Maughan (AWM) ch. 10 'Ed Duda' now cited for the start (British formations moved on 18 Nov, p. 442) and the Tobruk link-up (junction at Ed Duda achieved by dawn on 27 Nov, p. 462). Nuance from Maughan, not a contradiction: a Tobruk sortie force took Ed Duda on 26 Nov (p. 461) and New Zealand units (44th Royal Tanks' tanks and the 19th Battalion) joined it around midnight 26–27 Nov (pp. 461–462), but there was still no free passage between Ed Duda and the rest of the New Zealand Division on 27 Nov (p. 462); the summary wording is left as drafted. The 30 Dec end date and the Axis fall-back to Gazala remain cited to Wikipedia only. Playfair vol. III (which covers Crusader) is not on HyperWar and the NZ official history (NZETC) redirects to a web archive host (ndhadeliver.natlib.govt.nz) that this environment's network blocks, so those checks are still outstanding (see issue #183). Independently checked by check-sources for PR #187 (2026-12-04): every Playfair cite checked against the HyperWar chapter pages and every Maughan cite against the AWM chapter PDFs; quotes verbatim, figures and page locators confirmed (page locators corrected where noted)."
   },
   "time": {
     "start": "1941-11-18",
@@ -22,6 +22,11 @@
         "source": "wikipedia",
         "locator": "Operation Crusader § lead (revision 1388678338)",
         "quote": "Operation Crusader (18 November – 30 December 1941)"
+      },
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 10, p. 442",
+        "quote": "The British formations moved on the 18th to their designated first objectives"
       }
     ]
   },
@@ -51,6 +56,11 @@
         "source": "wikipedia",
         "locator": "Operation Crusader § lead (revision 1388678338)",
         "quote": "On 27 November, the New Zealanders reached the Tobruk garrison and ended the siege."
+      },
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 10, p. 462",
+        "quote": "Thus by dawn on 27th November the junction at Ed Duda between the Tobruk garrison and the frontier-based forces"
       }
     ]
   },

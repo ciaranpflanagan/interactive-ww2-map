@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Dates, summary and participants drafted from the English Wikipedia article (pinned revision), a tertiary lead only; official histories (Playfair, Long, Maughan, Murphy) could not be fetched from this environment (HTTP 403 from the proxy). Coordinate is still Wikidata's single representative point. Parent changed from the theatre record to western-desert-campaign (the article calls it an offensive of the campaign). Tank-loss and casualty figures left out pending official-history sources. Independently checked by check-sources (PR #166) against the pinned revisions: every quote found verbatim and each paraphrase supported; Wikipedia remains a tertiary source, so an official-history check is still worthwhile."
+    "notes": "Issue #183: re-cited against Playfair vol. II ch. VIII (HyperWar). 15–17 June confirmed by the title of Playfair's battle diagram (p. 163) and the account of the withdrawal on 17 June (p. 170). Casualty and tank figures are Playfair's and are new facts. German tank losses are given by Playfair as 8 destroyed (8th Panzer Regt) and 4 (5th Panzer Regt) with about fifty damaged or broken down (p. 171); not recorded as a fact because the damaged count is stated as uncertain. The Wavell/Auchinleck sentence remains cited to Wikipedia only (not covered by the chapters read). Coordinate is Wikidata's single representative point. Independently checked by check-sources for PR #187 (2026-12-04): every Playfair cite checked against the HyperWar chapter pages and every Maughan cite against the AWM chapter PDFs; quotes verbatim, figures and page locators confirmed (page locators corrected where noted)."
   },
   "time": {
     "start": "1941-06-15",
@@ -22,6 +22,11 @@
         "source": "wikipedia",
         "locator": "Operation Battleaxe § lead (revision 1385850171)",
         "quote": "Operation Battleaxe (15–17 June 1941)"
+      },
+      {
+        "source": "playfair-med-ii",
+        "locator": "ch. VIII, p. 163, Map 16 title",
+        "quote": "15-17th June 1941"
       }
     ]
   },
@@ -51,6 +56,11 @@
         "source": "wikipedia",
         "locator": "Operation Battleaxe § lead (revision 1385850171)",
         "quote": "to raise the Siege of Tobruk and re-capture eastern Cyrenaica"
+      },
+      {
+        "source": "playfair-med-ii",
+        "locator": "ch. VIII, p. 171",
+        "quote": "122 officers and men killed, 588 wounded, and 259 missing"
       }
     ]
   },
@@ -81,6 +91,44 @@
           "source": "wikipedia",
           "locator": "Operation Battleaxe § lead (revision 1385850171)",
           "quote": "a significant German force fought on the defensive"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "British (Western Desert Force) casualties",
+      "value": "122 killed, 588 wounded, 259 missing",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "playfair-med-ii",
+          "locator": "ch. VIII, p. 171",
+          "quote": "122 officers and men killed, 588 wounded, and 259 missing"
+        }
+      ]
+    },
+    {
+      "label": "German casualties (German records)",
+      "value": "93 killed, 350 wounded, 235 missing",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "playfair-med-ii",
+          "locator": "ch. VIII, p. 171",
+          "quote": "German records show 93 officers and men killed, 350 wounded, and 235 missing."
+        }
+      ]
+    },
+    {
+      "label": "British tanks lost to enemy action or breakdown",
+      "value": "27 cruiser and 64 'I' tanks",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "playfair-med-ii",
+          "locator": "ch. VIII, p. 171",
+          "quote": "27 cruisers and 64 'I' tanks were lost from enemy action or breakdown"
         }
       ]
     }
