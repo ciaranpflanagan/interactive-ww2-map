@@ -1,0 +1,85 @@
+{
+  "id": "operation-diadem",
+  "name": "Operation Diadem",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "mediterranean-and-middle-east-theater-of-world-war-ii",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Opening date and artillery figures are Fisher's. No end date is given: the offensive ran on beyond the junction with the Anzio beachhead on 25 May and the sources read do not mark one end point. The point is the abbey hill (Wikidata coordinate), the northern end of the 25-mile front, not the centre of the operation."
+  },
+  "time": {
+    "start": "1944-05-11",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. I, p. 3",
+        "quote": "An hour before midnight on 11 May 1944, 1,660 guns opened fire."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.813888888,
+      41.49
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q335288 P625"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. I, p. 3",
+        "quote": "Shells crashed along a 25-mile front from the slopes of Monte Cassino to the Tyrrhenian Sea."
+      }
+    ]
+  },
+  "summary": {
+    "text": "Operation Diadem was the Allied spring offensive in Italy. It opened an hour before midnight on 11 May 1944 with 1,660 guns firing along a 25-mile front from Monte Cassino to the Tyrrhenian Sea. It broke the Gustav and Hitler Lines and, on 25 May, the southern front linked up with the Anzio beachhead.",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. I, p. 3",
+        "quote": "An hour before midnight on 11 May 1944, 1,660 guns opened fire."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. I, p. 3",
+        "quote": "Shells crashed along a 25-mile front from the slopes of Monte Cassino to the Tyrrhenian Sea."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. V, p. 99",
+        "quote": "having successively broken through the Gustav and Hitler Lines,"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. V, p. 99",
+        "quote": "had linked with those from the beachhead."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Guns in opening bombardment",
+      "value": "1,660",
+      "low": 1660,
+      "high": 1660,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-cassino-to-the-alps",
+          "locator": "Ch. I, p. 3",
+          "quote": "An hour before midnight on 11 May 1944, 1,660 guns opened fire."
+        }
+      ]
+    }
+  ]
+}

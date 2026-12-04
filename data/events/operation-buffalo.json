@@ -1,0 +1,75 @@
+{
+  "id": "operation-buffalo",
+  "name": "Operation Buffalo (Anzio breakout)",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-diadem",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Point is Wikidata's coordinate for the Battle of Anzio (representative); the thrust ran northeast from the beachhead through Cisterna and Cori toward Valmontone, none of which was located on a cited map here."
+  },
+  "time": {
+    "start": "1944-05-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. VI, p. 118",
+        "quote": "Operation BUFFALO will be launched at 0630 hours on 23 May"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.624979,
+      41.443022
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696844 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Operation Buffalo was the breakout of the US VI Corps from the Anzio beachhead, launched at 0630 on 23 May 1944. It aimed to thrust northeast through Cisterna, Cori and Artena to Valmontone, block Highway 6 and cut off the retreat of the German Tenth Army's right wing. On 25 May a patrol from the Fifth Army's southern front met an engineer patrol from VI Corps near Borgo Grappo.",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. VI, p. 118",
+        "quote": "Operation BUFFALO will be launched at 0630 hours on 23 May"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. VI, p. 105",
+        "quote": "called for a thrust northeastward through Cisterna, Cori, and Artena to Valmontone."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. V, p. 99",
+        "quote": "the village of Borgo Grappo, where shortly after daylight on 25 May the troopers met an engineer patrol from the U.S. VI Corps."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Air sorties, first day",
+      "value": "722 (XII Tactical Air Command)",
+      "low": 722,
+      "high": 722,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-cassino-to-the-alps",
+          "locator": "Ch. VII, p. 120",
+          "quote": "the XII TAC would manage to fly 722 sorties during the first day of the offensive."
+        }
+      ]
+    }
+  ]
+}

@@ -10,17 +10,23 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Imported record corrected from Blumenson and Fisher. Wikidata gave an end date of 5 June 1944; the end date used here, 25 May 1944, is the day the Fifth Army's southern front linked with the beachhead (Fisher), a convention rather than a date either book calls the end of the battle. Casualty figures are Blumenson's totals for the first month only and come from a single source, so they are not marked disputed. The point is Wikidata's single coordinate (representative)."
   },
   "time": {
     "start": "1944-01-22",
-    "end": "1944-06-05",
+    "end": "1944-05-25",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q696844 P580 / P582"
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XX, p. 358",
+        "quote": "Shortly before 0200, 22 January, the boats of the first assault wave were heading toward the beaches."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. V, p. 99",
+        "quote": "had linked with those from the beachhead."
       }
     ]
   },
@@ -39,12 +45,89 @@
     ]
   },
   "summary": {
-    "text": "1944 battle in Italy.",
+    "text": "On 22 January 1944 the US VI Corps landed at Anzio on the Italian coast south of Rome, with British units, in an operation meant to dissolve the German Gustav Line defences and open the way to Rome. The Germans contained the beachhead and launched counter-attacks in February and early March that failed to eliminate it. The Allied breakout (Operation Buffalo) began on 23 May, and on 25 May troops advancing from the south linked with the beachhead.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q696844 description"
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XX, p. 352",
+        "quote": "A successful landing at Anzio would dissolve the Gustav Line defenses and enable General Clark to move quickly into Rome"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XX, p. 359",
+        "quote": "General Lucas switched the British to the newly opened port."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXIV, p. 423",
+        "quote": "had failed to break them."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. VI, p. 118",
+        "quote": "Operation BUFFALO will be launched at 0630 hours on 23 May"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. V, p. 99",
+        "quote": "had linked with those from the beachhead."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Allied casualties, first month of the battle",
+      "value": "~19,000 (2,000 killed, 8,500 wounded, 8,500 missing)",
+      "low": 19000,
+      "high": 19000,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XXIV, p. 424",
+          "quote": "German and Allied casualties each numbered almost 19,000 men--for the Allied forces, 2000 killed, 8,500 wounded, and 8,500 missing."
+        }
+      ]
+    },
+    {
+      "label": "German casualties, first month of the battle",
+      "value": "almost 19,000",
+      "low": 19000,
+      "high": 19000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XXIV, p. 424",
+          "quote": "German and Allied casualties each numbered almost 19,000 men"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US VI Corps",
+      "side": "allied",
+      "role": "Anzio landing force headquarters",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XX, p. 353",
+          "quote": "The Allied force that was to go ashore at Anzio was to be headed by the VI Corps headquarters."
+        }
+      ]
+    },
+    {
+      "name": "German Fourteenth Army (Mackensen)",
+      "side": "axis",
+      "role": "Opposing army at the beachhead",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XXIV, p. 419",
+          "quote": "Ever since he had recaptured Aprilia, the Fourteenth Army commander, Mackensen,"
+        }
+      ]
+    }
+  ]
 }

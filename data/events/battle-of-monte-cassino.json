@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Imported record corrected. The 17 January to 18 May span and the four battles are Wikipedia's (revision 1384220512, lead) and are confirmed by Fisher (Ch. IV, p. 78), who dates the end of the fourth battle to the Polish capture of the abbey on 18 May and the first to 17 January 1944. Fisher attributes 17 January to the 36th Division's Rapido crossing, which Blumenson dates 20 to 22 January; the start date here rests on both sources' 17 January, not on that attribution. Point is Wikidata's single coordinate (representative). The four battles are not all separate records yet: the bombing of the abbey, the Rapido crossing, the bombing of Cassino town and the Polish capture are."
   },
   "time": {
     "start": "1944-01-17",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q335288 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Monte Cassino (revision 1384220512) § lead",
+        "quote": "Between 17 January and 18 May, Monte Cassino and the Gustav Line defences were attacked on four occasions by Allied troops."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. IV, p. 78",
+        "quote": "thus ending the fourth in a series of battles for the height which had begun on 17 January 1944"
       }
     ]
   },
@@ -39,11 +45,32 @@
     ]
   },
   "summary": {
-    "text": "1944 assaults by the Allies against the Winter Line in Italy held by Axis forces during the Italian Campaign of World War II.",
+    "text": "Between 17 January and 18 May 1944 the Allies attacked Monte Cassino and the German Gustav Line defences on four occasions. The sub-events recorded here are the US 36th Division's Rapido crossing (20 to 22 January), the bombing of the abbey (15 February), the bombing of Cassino town (15 March) and the Polish II Corps capture of the heights (18 May).",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q335288 description"
+        "source": "wikipedia",
+        "locator": "Battle of Monte Cassino (revision 1384220512) § lead",
+        "quote": "Between 17 January and 18 May, Monte Cassino and the Gustav Line defences were attacked on four occasions by Allied troops."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. IV, p. 78",
+        "quote": "thus ending the fourth in a series of battles for the height which had begun on 17 January 1944"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XIX, p. 325",
+        "quote": "H-hour was to be 2000, 20 January"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXIII, p. 409",
+        "quote": "At 0945, 15 February--nineteen hours before the abbey was to be evacuated,"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXV, p. 441",
+        "quote": "Between 0830 and 1200, 15 March, 72 B-25's, 101 B-26's, 262 B-17's and B-24's--a total of 435 aircraft--bombed the Cassino area."
       }
     ]
   }

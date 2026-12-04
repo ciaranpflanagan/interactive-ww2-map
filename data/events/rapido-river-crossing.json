@@ -1,0 +1,126 @@
+{
+  "id": "rapido-river-crossing",
+  "name": "Rapido river crossing (36th Division)",
+  "kind": "action",
+  "theatre": "mediterranean-north-africa",
+  "parent": "battle-of-monte-cassino",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Point is the page coordinate of the English Wikipedia article 'Rapido (river)' (revision 1374549956), which stands for the river as a whole and is not at the Sant'Angelo crossing itself; the crossing site was not located more precisely, so the point is representative and should be moved to the Sant'Angelo bluff when a cited map is found. Casualty totals are for the 36th Division's organic units only; Blumenson says attached units must be added and gives no figure. 500 is the German division's own claim of Americans captured, as reported by Blumenson, not an Allied figure."
+  },
+  "time": {
+    "start": "1944-01-20",
+    "end": "1944-01-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XIX, p. 325",
+        "quote": "H-hour was to be 2000, 20 January"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XIX, p. 346",
+        "quote": "Further offensive efforts by the 36th Division ceased."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.8372,
+      41.471
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Rapido (river) (revision 1374549956), page coordinates 41.4710 N 13.8372 E"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XIX, p. 322",
+        "quote": "On the west bank, midway between the town of Cassino and the junction of the Liri and the Gari Rivers, was the battered village of Sant'Angelo."
+      }
+    ]
+  },
+  "summary": {
+    "text": "On the evening of 20 January 1944 the US 36th Division began an assault crossing of the Rapido river near Sant'Angelo, intended to open the Liri valley for an armoured advance. German defenders on prepared positions on the far bank destroyed the assault boats and footbridges and inflicted heavy losses on the two regiments across the river. By 22 January the attempt had failed and further offensive efforts by the division stopped.",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XIX, p. 322",
+        "quote": "If the 36th Division could establish a bridgehead two and a half miles deep at Sant'Angelo, it could open the Liri valley."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XIX, p. 346",
+        "quote": "With all boats by then destroyed, the infantrymen on the far side of the river were isolated."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XIX, p. 346",
+        "quote": "Further offensive efforts by the 36th Division ceased."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "36th Division casualties (organic units)",
+      "value": "1,681 (143 killed, 663 wounded, 875 missing)",
+      "low": 1681,
+      "high": 1681,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XIX, p. 346",
+          "quote": "the 36th Division had incurred 1,681 casualties in its organic organizations--143 killed, 663 wounded, and 875 missing during the 48-hour operation"
+        }
+      ]
+    },
+    {
+      "label": "Americans captured (German divisional claim)",
+      "value": "500",
+      "low": 500,
+      "high": 500,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XIX, p. 346",
+          "quote": "According to its figures, the division had captured 500 Americans during the 2-day battle."
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US 36th Infantry Division",
+      "side": "allied",
+      "role": "Assault division",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XIX, p. 322",
+          "quote": "If the 36th Division could establish a bridgehead two and a half miles deep at Sant'Angelo, it could open the Liri valley."
+        }
+      ]
+    },
+    {
+      "name": "German 15th Panzer Grenadier Division",
+      "side": "axis",
+      "role": "Defenders",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XIX, p. 346",
+          "quote": "The 15th Panzer Grenadier Division, operating on a plain behind the Gari River"
+        }
+      ]
+    }
+  ]
+}

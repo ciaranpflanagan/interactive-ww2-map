@@ -1,0 +1,116 @@
+{
+  "id": "polish-capture-of-monte-cassino",
+  "name": "Fourth Battle of Monte Cassino (Polish II Corps)",
+  "kind": "battle",
+  "theatre": "mediterranean-north-africa",
+  "parent": "operation-diadem",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Fisher gives the Polish first attack at 0100, two hours after the Fifth Army moved at 2300 on 11 May, so the start is 12 May. The second attack (17 May) and the capture of the abbey at 1020 on 18 May are in Fisher Ch. IV, pp. 77-78, which also calls it the end of the fourth battle; Wikipedia (revision 1384220512) agrees on both dates and is kept for the 78th Division linkup in the Liri valley, which Fisher does not place on 18 May. Point is Wikidata's coordinate for the battle, on the abbey hill (representative)."
+  },
+  "time": {
+    "start": "1944-05-12",
+    "end": "1944-05-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. III, p. 43",
+        "quote": "At 0100, two hours after the Fifth Army had begun to move, the Polish 2 Corps attacked enemy positions on Monte Cassino."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. IV, p. 78",
+        "quote": "At 1020 the Polish lancers hoisted their standard over Monte Cassino"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Monte Cassino (revision 1384220512) § Fourth battle",
+        "quote": "In the early hours of 18 May, the British 78th Division and Polish II Corps linked up in the Liri valley"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.813888888,
+      41.49
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q335288 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Polish II Corps attacked Monte Cassino at 0100 on 12 May 1944, two hours after Operation Diadem's opening assault, but fell back to its line of departure, leaving the German 1st Parachute Division still holding the ruined abbey. A second attack began early on 17 May. In the early hours of 18 May the Polish corps and the British 78th Division linked up in the Liri valley west of Cassino, and at 1020 that morning a patrol of the 12th Podolski Lancers raised its standard over the ruins of the abbey, where it found only thirty badly wounded German soldiers.",
+    "cite": [
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. III, p. 43",
+        "quote": "At 0100, two hours after the Fifth Army had begun to move, the Polish 2 Corps attacked enemy positions on Monte Cassino."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. IV, p. 63",
+        "quote": "the 2 Polish Corps had withdrawn to its line of departure as of the night of 11 May"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. IV, p. 77",
+        "quote": "early on the 17th, the British in the valley and the Poles in the mountains launched a pincers attack"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Monte Cassino (revision 1384220512) § Fourth battle",
+        "quote": "On 17 May, General Anders led the Polish II Corps in launching their second attack on Monte Cassino."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Monte Cassino (revision 1384220512) § Fourth battle",
+        "quote": "In the early hours of 18 May, the British 78th Division and Polish II Corps linked up in the Liri valley"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. IV, p. 78",
+        "quote": "it found only thirty badly wounded German soldiers"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. IV, p. 78",
+        "quote": "At 1020 the Polish lancers hoisted their standard over Monte Cassino"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "Polish II Corps (Anders)",
+      "side": "allied",
+      "role": "Assault on the abbey hill",
+      "cite": [
+        {
+          "source": "cmh-cassino-to-the-alps",
+          "locator": "Ch. III, p. 43",
+          "quote": "the Polish 2 Corps attacked enemy positions on Monte Cassino."
+        }
+      ]
+    },
+    {
+      "name": "German 1st Parachute Division",
+      "side": "axis",
+      "role": "Defenders",
+      "cite": [
+        {
+          "source": "cmh-cassino-to-the-alps",
+          "locator": "Ch. IV, p. 63",
+          "quote": "leaving the 1st Parachute Division still master of the ruined"
+        }
+      ]
+    }
+  ]
+}

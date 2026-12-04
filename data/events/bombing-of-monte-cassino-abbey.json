@@ -1,0 +1,117 @@
+{
+  "id": "bombing-of-monte-cassino-abbey",
+  "name": "Bombing of Monte Cassino abbey",
+  "kind": "air",
+  "theatre": "mediterranean-north-africa",
+  "parent": "battle-of-monte-cassino",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Point is Wikidata's coordinate for the Battle of Monte Cassino, which matches the English Wikipedia page coordinate for the abbey (Monte Cassino, revision 1387320046); treated as approximate. Blumenson records conflicting accounts of how many civilians were inside; they are given as a disputed range, not reconciled. The abbot's statement that \"hundreds\" were killed is quoted by Blumenson from a conversation; no tally of deaths was found in the sources read, so none is given."
+  },
+  "time": {
+    "start": "1944-02-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXIII, p. 409",
+        "quote": "At 0945, 15 February--nineteen hours before the abbey was to be evacuated,"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.813888888,
+      41.49
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q335288 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Monte Cassino (revision 1387320046), page coordinates 41°29′24″N 13°48′50″E"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On the morning of 15 February 1944 about 250 Allied bombers attacked the Benedictine abbey on Monte Cassino. The raid came before the abbot and the Germans had completed an agreed evacuation of the building. Allied commanders disagreed about whether it was necessary, and Blumenson records that the German corps commander later stated that no German troops were inside before the bombing.",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXIII, p. 409",
+        "quote": "about 250 bombers attacked the monastery"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXIII, p. 407",
+        "quote": "Generals Clark, Keyes, and Ryder felt that bombing the abbey would be unwise"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXIII, p. 409",
+        "quote": "Agreement was reached for everyone to quit the abbey by a mule path at 0500, 16 February."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXIII, p. 407",
+        "quote": "he stated categorically that no German troops were inside the abbey before the bombardment."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Bombers",
+      "value": "about 250",
+      "low": 250,
+      "high": 250,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XXIII, p. 409",
+          "quote": "about 250 bombers attacked the monastery"
+        }
+      ]
+    },
+    {
+      "label": "High explosive dropped",
+      "value": "almost 600 tons",
+      "low": 600,
+      "high": 600,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XXIII, p. 411",
+          "quote": "Almost 600 tons of high explosive virtually demolished the monastery."
+        }
+      ]
+    },
+    {
+      "label": "Civilians reported inside the abbey",
+      "value": "800–2,500 (accounts differ)",
+      "low": 800,
+      "high": 2500,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XXIII, p. 414",
+          "quote": "the some 800 guests of the monastery"
+        },
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XXIII, p. 413",
+          "quote": "approximately 2,500 civilians, no Germans, he said, had been in the monastery."
+        }
+      ]
+    }
+  ]
+}

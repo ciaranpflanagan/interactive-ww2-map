@@ -1,0 +1,103 @@
+{
+  "id": "anzio-landing",
+  "name": "Anzio landing (Operation Shingle)",
+  "kind": "landing",
+  "theatre": "mediterranean-north-africa",
+  "parent": "battle-of-anzio",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Point is Wikidata's single coordinate for the Battle of Anzio, used as a representative point for the landing area; the landing beaches were not located on a cited map. SHINGLE is the code name of the operation in Blumenson (Ch. XX)."
+  },
+  "time": {
+    "start": "1944-01-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XX, p. 358",
+        "quote": "Shortly before 0200, 22 January, the boats of the first assault wave were heading toward the beaches."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.624979,
+      41.443022
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696844 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Shortly before 0200 on 22 January 1944 the first assault boats of the US VI Corps headed for the beaches near Anzio. The landing met little opposition, and by midnight about 36,000 men and 3,200 vehicles were ashore at a cost of 13 killed, 97 wounded and 44 missing.",
+    "cite": [
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XX, p. 358",
+        "quote": "Shortly before 0200, 22 January, the boats of the first assault wave were heading toward the beaches."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XX, p. 359",
+        "quote": "By midnight of 22 January, VI Corps had some 36,000 men, 3,200 vehicles"
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XX, p. 359",
+        "quote": "Casualties were extremely light: 13 killed, 97 wounded, and 44 missing."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Men ashore by midnight, 22 January",
+      "value": "about 36,000",
+      "low": 36000,
+      "high": 36000,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XX, p. 359",
+          "quote": "By midnight of 22 January, VI Corps had some 36,000"
+        }
+      ]
+    },
+    {
+      "label": "Allied casualties, 22 January",
+      "value": "154 (13 killed, 97 wounded, 44 missing)",
+      "low": 154,
+      "high": 154,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XX, p. 359",
+          "quote": "Casualties were extremely light: 13 killed, 97 wounded, and 44 missing."
+        }
+      ]
+    },
+    {
+      "label": "Prisoners taken by VI Corps",
+      "value": "227",
+      "low": 227,
+      "high": 227,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XX, p. 359",
+          "quote": "The VI Corps had taken 227 prisoners."
+        }
+      ]
+    }
+  ]
+}
