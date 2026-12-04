@@ -1,4 +1,4 @@
-import { BASEMAPS, type Basemap } from './basemap';
+import { BASEMAPS, isThen, type Basemap } from './basemap';
 import { SIDES, STATUSES, type Side } from './filters';
 import type { ReviewStatus } from './types';
 import { isTheatreChoice, type TheatreChoice } from './theatres';
@@ -12,6 +12,8 @@ export interface LinkState {
   lat?: number;
   lon?: number;
   basemap?: Basemap;
+  then?: Basemap; // `?then=aerial-1950` turns the "Then and now" swipe on, with `basemap` as the "now" side
+  split?: number; // divider position, percent of the map width
   kind?: string[];
   side?: Side[];
   status?: ReviewStatus[];
@@ -46,6 +48,13 @@ export function parseLink(search: string): LinkState {
   const basemap = q.get('basemap');
   const known = BASEMAPS.find((b) => b.id === basemap);
   if (known) out.basemap = known.id;
+  const then = q.get('then');
+  if (isThen(then)) {
+    out.then = then;
+    const split = num(q.get('split'), 0, 100);
+    if (split !== undefined) out.split = split;
+    if (out.basemap?.startsWith('aerial-')) out.basemap = 'map'; // the "now" side is the modern map
+  }
   if (q.get('view') === 'changelog') out.panel = 'changelog';
   const list = (key: string) => [...new Set((q.get(key) ?? '').split(',').map((v) => v.trim()).filter(Boolean))];
   const kind = list('kind').filter((k) => /^[a-z0-9-]{1,40}$/.test(k)).slice(0, 30);
@@ -67,6 +76,7 @@ export function buildSearch(s: LinkState): string {
   if (s.z !== undefined) q.set('z', round(s.z, 2));
   if (s.lat !== undefined && s.lon !== undefined) { q.set('lat', round(s.lat, 4)); q.set('lon', round(s.lon, 4)); }
   if (s.basemap) q.set('basemap', s.basemap);
+  if (s.then) { q.set('then', s.then); if (s.split !== undefined) q.set('split', round(s.split, 1)); }
   if (s.kind?.length) q.set('kind', s.kind.join(','));
   if (s.side?.length) q.set('side', s.side.join(','));
   if (s.status?.length) q.set('status', s.status.join(','));

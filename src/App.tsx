@@ -14,7 +14,7 @@ import AboutDialog from './components/AboutDialog';
 import ChangelogDialog from './components/ChangelogDialog';
 import ThemeSwitch from './components/ThemeSwitch';
 import { useTheme } from './theme';
-import { useBasemap } from './basemap';
+import { useBasemap, inFrance, DEFAULT_SWIPE_POS, type Basemap, type Swipe } from './basemap';
 import BasemapToggle from './components/BasemapToggle';
 
 import Legend from './components/Legend';
@@ -49,7 +49,11 @@ export default function App() {
   const [aboutOpen, setAboutOpen] = useState(false);
   const [changelogOpen, setChangelogOpen] = useState(initial.panel === 'changelog');
   const { pref, setPref, theme } = useTheme();
-  const [basemap, setBasemap] = useBasemap(initial.basemap);
+  const [chosenBasemap, setBasemap] = useBasemap(initial.basemap);
+  // "Then and now": the swipe's "now" side is the modern map or satellite, never an aerial layer.
+  const [swipe, setSwipe] = useState<Swipe | null>(() => (initial.then ? { then: initial.then, pos: initial.split ?? DEFAULT_SWIPE_POS } : null));
+  const basemap: Basemap = swipe && chosenBasemap.startsWith('aerial-') ? 'map' : chosenBasemap;
+  const [centre, setCentre] = useState<[number, number]>(() => (initial.lon !== undefined && initial.lat !== undefined ? [initial.lon, initial.lat] : home.center));
 
   useEffect(() => {
     Promise.all([fetchIndex(), fetchSources()])
@@ -139,8 +143,8 @@ export default function App() {
   useEffect(() => stopTween, [stopTween]);
 
   const currentSearch = useCallback(
-    () => buildSearch({ event: selectedId ?? undefined, theatre, date: fmtIso(day), basemap, ...filters, ...(changelogOpen ? { panel: 'changelog' as const } : {}), ...(view.current ?? {}) }),
-    [selectedId, theatre, day, basemap, filters, changelogOpen],
+    () => buildSearch({ event: selectedId ?? undefined, theatre, date: fmtIso(day), basemap, ...(swipe ? { then: swipe.then, split: swipe.pos } : {}), ...filters, ...(changelogOpen ? { panel: 'changelog' as const } : {}), ...(view.current ?? {}) }),
+    [selectedId, theatre, day, basemap, swipe, filters, changelogOpen],
   );
   const searchRef = useRef(currentSearch);
   searchRef.current = currentSearch;
@@ -161,12 +165,13 @@ export default function App() {
     const changed = lastEvent.current !== selectedId;
     lastEvent.current = selectedId;
     writeUrl(changed);
-  }, [urlReady, selectedId, theatre, day, basemap, filters, changelogOpen, writeUrl]);
+  }, [urlReady, selectedId, theatre, day, basemap, swipe, filters, changelogOpen, writeUrl]);
 
   // Debounced so panning doesn't flood the history API.
   const viewTimer = useRef<number>(0);
   const onViewChange = useCallback((v: { z: number; lat: number; lon: number }) => {
     view.current = v;
+    setCentre([v.lon, v.lat]);
     window.clearTimeout(viewTimer.current);
     viewTimer.current = window.setTimeout(() => writeUrl(false), 300);
   }, [writeUrl]);
@@ -258,9 +263,9 @@ export default function App() {
       <main className="stage">
         <DataLoading theatres={pending} />
         <Suspense fallback={<MapLoading />}>
-          <MapView initialView={initial} home={home} onViewChange={onViewChange} theme={theme} basemap={basemap} events={mapEvents} day={day} selectedId={selectedId} onSelect={setSelectedId} />
+          <MapView initialView={initial} home={home} onViewChange={onViewChange} theme={theme} basemap={basemap} swipe={swipe} onSwipePos={(pos) => setSwipe((w) => (w ? { ...w, pos } : w))} events={mapEvents} day={day} selectedId={selectedId} onSelect={setSelectedId} />
         </Suspense>
-        <BasemapToggle basemap={basemap} onChange={setBasemap} />
+        <BasemapToggle basemap={basemap} onChange={setBasemap} swipe={swipe} onSwipe={setSwipe} hasImagery={inFrance(centre[0], centre[1])} />
         <Legend shifted={!!selected} />
         {selected && (
           <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => { setSelectedId(null); document.querySelector<HTMLElement>('.search-input')?.focus(); }} onOpenMethod={() => setAboutOpen(true)} onCopyLink={copyLink} />

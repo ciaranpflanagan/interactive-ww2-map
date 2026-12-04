@@ -69,3 +69,13 @@ export function useBasemap(override?: Basemap): [Basemap, (b: Basemap) => void] 
   }, []);
   return [basemap, set];
 }
+
+// "Then and now": the swipe compares a historical aerial layer (left of the divider) with the modern map (right).
+export const THEN_OPTIONS = BASEMAPS.filter((b) => b.id.startsWith('aerial-'));
+export const NOW_OPTIONS = BASEMAPS.filter((b) => !b.id.startsWith('aerial-'));
+export const isThen = (id: string | null | undefined): id is Basemap => THEN_OPTIONS.some((b) => b.id === id);
+/** IGN imagery covers metropolitan France only. A rough bounding box (west, south, east, north), including Corsica; a gate for the control, not a border. */
+export const FRANCE_BBOX: [number, number, number, number] = [-5.5, 41.3, 9.7, 51.2];
+export const inFrance = (lon: number, lat: number) => lon >= FRANCE_BBOX[0] && lon <= FRANCE_BBOX[2] && lat >= FRANCE_BBOX[1] && lat <= FRANCE_BBOX[3];
+export interface Swipe { then: Basemap; pos: number } // pos: divider position, percent of the map width
+export const DEFAULT_SWIPE_POS = 50;
