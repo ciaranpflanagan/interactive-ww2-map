@@ -29,7 +29,7 @@ The maintainer edits this file to steer the factory.
 - [x] Deep links (#69): `?event=omaha-beach&date=1944-06-06&z=12` (shareable URLs)
 - [x] Search and filters (#86) (kind, side, review status)
 - [x] Selecting an event moves the timeline into its date range; keyboard navigation on the timeline (#74)
-- [ ] Then and now: a swipe comparison of historical aerial photography against the modern map. Partly done: the basemap selector offers IGN 1950–65, 1965–80 and 1980–95 aerial mosaics (#39); the side-by-side swipe is still open
+- [ ] Then and now (moved to M7): a swipe comparison of historical aerial photography against the modern map. Partly done: the basemap selector offers IGN 1950–65, 1965–80 and 1980–95 aerial mosaics (#39); the side-by-side swipe is still open
 - [x] Clustering and declutter at low zoom; panel must not cover the selected marker (#76)
 - [x] Accessibility pass (keyboard, screen reader labels, contrast) (#93); dark-mode map style done (#24, #28)
 - [x] Code-split MapLibre (bundle > 500 kB; initial JS 374 → 80 kB gzipped, #92)
@@ -39,17 +39,38 @@ The maintainer edits this file to steer the factory.
 ## M5 The whole war, as a skeleton
 The full 1939–45 timeline, quickly: coarse events from Wikidata, honestly labelled `unreviewed`, which later milestones deepen.
 Chosen by the maintainer (option 5 of the M5 brainstorm, before option 1 = M6).
-- [ ] App spans the whole war: a 1939–45 timeline that can zoom between years, months and days; a theatre picker (Western Europe, Eastern Front, Mediterranean and North Africa, Pacific, others as the data needs) in the URL; a theatre-aware scope label and default view instead of "Normandy, 1944"
-- [ ] Data scales: events split or loaded per theatre so the first load stays small with thousands of records
-- [ ] Generalise the Wikidata importer to the whole war: WW2 battles and operations with coordinates and dates, a theatre for each, `unreviewed`, never overwriting curated records; dry-run report before writing
+- [x] App spans the whole war (#103, #123, #137): a 1939–45 timeline that can zoom between years, months and days; a theatre picker (Western Europe, Eastern Front, Mediterranean and North Africa, Pacific, others as the data needs) in the URL; a theatre-aware scope label and default view instead of "Normandy, 1944"
+- [x] Data scales (#123): events split or loaded per theatre so the first load stays small with thousands of records
+- [x] Generalise the Wikidata importer to the whole war: WW2 battles and operations with coordinates and dates, a theatre for each, `unreviewed`, never overwriting curated records; dry-run report before writing
 - [ ] Import the skeleton theatre by theatre. Checks are mechanical at this scale: every imported value re-queried from Wikidata, plus a manual spot check; records stay `unreviewed`
-- [ ] Imagery beyond France: a satellite or aerial source for areas IGN doesn't cover. Licence decision for the maintainer
+  - [x] Western Europe (#128)
+  - [ ] Eastern Front (#133)
+  - [ ] Mediterranean and North Africa (#145)
+  - [ ] Pacific (#146)
+  - [ ] Atlantic and other theatres
+- [ ] Imagery beyond France: a satellite or aerial source for areas IGN doesn't cover. Licence decision for the maintainer (#106)
 
 ## M6 Western Front, continued (in depth, like Normandy)
 In chronological order; each campaign gets the Normandy treatment (sourced records, shapes, images, present-day places).
-- [ ] Operation Dragoon, southern France (Aug 1944): still in France, so IGN imagery applies
-- [ ] Brittany and the Channel ports (Brest, Le Havre, Boulogne, Calais; Aug–Sep 1944)
-- [ ] Liberation of Paris (Aug 1944): in depth (currently a single imported point)
-- [ ] Operation Market Garden (Sep 1944)
-- [ ] Battle of the Bulge (Dec 1944–Jan 1945)
-- [ ] Rhine crossings and the advance into Germany (1945)
+- [x] Operation Dragoon, southern France (Aug 1944): still in France, so IGN imagery applies
+- [x] Brittany and the Channel ports (Brest, Le Havre, Boulogne, Calais; Aug–Sep 1944) (#120, #119)
+- [x] Liberation of Paris (Aug 1944): in depth (#118)
+- [ ] Operation Market Garden (Sep 1944): main records and key actions done (#126, #138); museums and drop zones #141
+- [ ] Battle of the Bulge (Dec 1944–Jan 1945): first slice done (#144); follow-ups: museums, Nordwind, Bodenplatte
+- [ ] Rhine crossings and the advance into Germany (1945): first slice #147; then the Ruhr Pocket and the advance to the Elbe
+
+## M7 North Africa and Italy (in depth), plus "Then and now"
+Chosen by the maintainer: option 3 of the M5 brainstorm (a second theatre in depth), with the M4 swipe finished alongside.
+Builds on the Mediterranean skeleton (#145). In chronological order, each campaign gets the Normandy treatment.
+Preferred sources: the UK Official History (*The Mediterranean and Middle East*), the US Army CMH Mediterranean Theater
+volumes, the official histories of Australia, New Zealand, Canada and South Africa; named historians by page.
+- [ ] Then and now: a side-by-side swipe of historical aerial imagery against the modern map (finishes M4; France only until #106 is decided)
+- [ ] Western Desert, 1940–41: Operation Compass, the siege of Tobruk, Operation Crusader
+- [ ] Gazala and the First Battle of El Alamein (1942)
+- [ ] Second Battle of El Alamein (Oct–Nov 1942)
+- [ ] Operation Torch and the Tunisian campaign, including Kasserine Pass (Nov 1942–May 1943)
+- [ ] Sicily: Operation Husky (Jul–Aug 1943)
+- [ ] Mainland Italy: Salerno (Avalanche) and the Volturno line (Sep–Oct 1943)
+- [ ] Anzio and Monte Cassino (Jan–May 1944)
+- [ ] Rome to the Gothic Line, and the final offensive in Italy (1944–45)
+- [ ] Civilian toll and atrocities in the theatre, with the same care as battles (e.g. bombing of Naples, Marzabotto)
