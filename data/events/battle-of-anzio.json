@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Imported record corrected from Blumenson and Fisher. Wikidata gave an end date of 5 June 1944; the end date used here, 25 May 1944, is the day the Fifth Army's southern front linked with the beachhead (Fisher), a convention rather than a date either book calls the end of the battle. Casualty figures are Blumenson's totals for the first month only and come from a single source, so they are not marked disputed. The point is Wikidata's single coordinate (representative)."
   },
   "time": {

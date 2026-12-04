@@ -8,7 +8,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Point is Wikidata's single coordinate for the Battle of Anzio, used as a representative point for the landing area; the landing beaches were not located on a cited map. SHINGLE is the code name of the operation in Blumenson (Ch. XX)."
   },
   "time": {

@@ -8,7 +8,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Two phases: the main attack from 16 February (the five-day attack that Blumenson says ended by 20 February) and the last attack from 29 February, halted on the evening of 1 March. The end date is the day Kesselring told Mackensen to stop. Point is Wikidata's coordinate for the Battle of Anzio (representative); the fighting was along the Albano-Anzio road and the final beachhead line, not located on a cited map. The 3,000 figure is \"more than 3,000\" and not a range from conflicting sources."
   },
   "time": {
@@ -43,7 +43,7 @@
     ]
   },
   "summary": {
-    "text": "From 16 February 1944 the German Fourteenth Army attacked the Anzio beachhead on a narrow front on a narrow front on Hitler's orders, aiming to eliminate it. After five days the attack had failed to break the Allied final defensive positions. A last German attack began on 29 February and was halted on 1 March, after which Kesselring restricted the Germans to local counter-attacks.",
+    "text": "From 16 February 1944 the German Fourteenth Army attacked the Anzio beachhead on a narrow front on Hitler's orders, aiming to eliminate it. After five days the attack had failed to break the Allied final defensive positions. A last German attack began on 29 February and was halted on 1 March, after which Kesselring restricted the Germans to local counter-attacks.",
     "cite": [
       {
         "source": "cmh-salerno-to-cassino",
@@ -89,7 +89,7 @@
     },
     {
       "label": "US 45th Division casualties, February attack",
-      "value": "about 3,400 (400 killed, 2,000 wounded, 1,000 missing)",
+      "value": "3,400 (400 killed, 2,000 wounded, 1,000 missing)",
       "low": 3400,
       "high": 3400,
       "side": "allied",

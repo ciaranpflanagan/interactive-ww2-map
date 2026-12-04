@@ -8,7 +8,7 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Point is the English Wikipedia page coordinate for Cassino (town centre), representative of the target area. Civilian losses in the town are not given in the passages read and are not recorded here; this is an open gap."
   },
   "time": {
@@ -42,7 +42,7 @@
     ]
   },
   "summary": {
-    "text": "On the morning of 15 March 1944 Allied medium and heavy bombers attacked the town of Cassino in a massed raid planned to reach its climax at the start of a ground attack. Blumenson counts 435 aircraft and almost 1,000 tons of bombs between 0830 and 1200.",
+    "text": "On the morning of 15 March 1944 Allied medium and heavy bombers attacked Cassino in a massed raid planned to reach its climax at the start of a ground attack. Blumenson counts 435 aircraft and almost 1,000 tons of bombs dropped on the Cassino area between 0830 and 1200, of which only about 300 tons fell into the town itself.",
     "cite": [
       {
         "source": "cmh-salerno-to-cassino",
@@ -58,12 +58,17 @@
         "source": "cmh-salerno-to-cassino",
         "locator": "Ch. XXV, p. 437",
         "quote": "The bombing was to increase in intensity and reach a climax at H-hour of the ground attack."
+      },
+      {
+        "source": "cmh-salerno-to-cassino",
+        "locator": "Ch. XXV, p. 441",
+        "quote": "Only about 300 tons fell into the town of Cassino."
       }
     ]
   },
   "facts": [
     {
-      "label": "Aircraft",
+      "label": "Aircraft over the Cassino area",
       "value": "435 (72 B-25, 101 B-26, 262 B-17 and B-24)",
       "low": 435,
       "high": 435,
@@ -77,7 +82,7 @@
       ]
     },
     {
-      "label": "Bomb tonnage",
+      "label": "Bomb tonnage on the Cassino area (about 300 tons fell in the town)",
       "value": "almost 1,000 tons",
       "low": 1000,
       "high": 1000,
@@ -87,6 +92,11 @@
           "source": "cmh-salerno-to-cassino",
           "locator": "Ch. XXV, p. 441",
           "quote": "almost 1,000 tons, in an unprecedented bombardment of awesome proportions."
+        },
+        {
+          "source": "cmh-salerno-to-cassino",
+          "locator": "Ch. XXV, p. 441",
+          "quote": "Only about 300 tons fell into the town of Cassino."
         }
       ]
     }

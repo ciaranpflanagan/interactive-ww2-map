@@ -8,18 +8,23 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "11 May is the Polish II Corps assault in Fisher; the 18 May capture and the linkup with the 78th Division rest only on English Wikipedia (revision 1384220512), which in turn cites Molony vol. VI p. 133 (not read by this session). A primary or official-history confirmation of 18 May is needed. Point is Wikidata's coordinate for the battle, on the abbey hill."
+    "status": "agent-checked",
+    "notes": "Fisher gives the Polish first attack at 0100, two hours after the Fifth Army moved at 2300 on 11 May, so the start is 12 May. The second attack (17 May) and the capture of the abbey at 1020 on 18 May are in Fisher Ch. IV, pp. 77-78, which also calls it the end of the fourth battle; Wikipedia (revision 1384220512) agrees on both dates and is kept for the 78th Division linkup in the Liri valley, which Fisher does not place on 18 May. Point is Wikidata's coordinate for the battle, on the abbey hill (representative)."
   },
   "time": {
-    "start": "1944-05-11",
+    "start": "1944-05-12",
     "end": "1944-05-18",
     "precision": "day",
     "cite": [
       {
         "source": "cmh-cassino-to-the-alps",
         "locator": "Ch. III, p. 43",
-        "quote": "the Polish 2 Corps attacked enemy positions on Monte Cassino."
+        "quote": "At 0100, two hours after the Fifth Army had begun to move, the Polish 2 Corps attacked enemy positions on Monte Cassino."
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. IV, p. 78",
+        "quote": "At 1020 the Polish lancers hoisted their standard over Monte Cassino"
       },
       {
         "source": "wikipedia",
@@ -43,17 +48,22 @@
     ]
   },
   "summary": {
-    "text": "The Polish II Corps attacked Monte Cassino on 11 May 1944 as part of Operation Diadem, but had withdrawn to its start line that night with the German 1st Parachute Division still holding the ruined abbey. A second attack began on 17 May. In the early hours of 18 May the Polish corps and the British 78th Division linked up in the Liri valley west of Cassino, and a Polish patrol raised its flag over the ruins of the abbey.",
+    "text": "The Polish II Corps attacked Monte Cassino at 0100 on 12 May 1944, two hours after Operation Diadem's opening assault, but fell back to its line of departure, leaving the German 1st Parachute Division still holding the ruined abbey. A second attack began early on 17 May. In the early hours of 18 May the Polish corps and the British 78th Division linked up in the Liri valley west of Cassino, and at 1020 that morning a patrol of the 12th Podolski Lancers raised its standard over the ruins of the abbey, where it found only thirty badly wounded German soldiers.",
     "cite": [
       {
         "source": "cmh-cassino-to-the-alps",
         "locator": "Ch. III, p. 43",
-        "quote": "the Polish 2 Corps attacked enemy positions on Monte Cassino."
+        "quote": "At 0100, two hours after the Fifth Army had begun to move, the Polish 2 Corps attacked enemy positions on Monte Cassino."
       },
       {
         "source": "cmh-cassino-to-the-alps",
         "locator": "Ch. IV, p. 63",
         "quote": "the 2 Polish Corps had withdrawn to its line of departure as of the night of 11 May"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. IV, p. 77",
+        "quote": "early on the 17th, the British in the valley and the Poles in the mountains launched a pincers attack"
       },
       {
         "source": "wikipedia",
@@ -63,7 +73,17 @@
       {
         "source": "wikipedia",
         "locator": "Battle of Monte Cassino (revision 1384220512) § Fourth battle",
-        "quote": "raised a Polish flag over the ruins"
+        "quote": "In the early hours of 18 May, the British 78th Division and Polish II Corps linked up in the Liri valley"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. IV, p. 78",
+        "quote": "it found only thirty badly wounded German soldiers"
+      },
+      {
+        "source": "cmh-cassino-to-the-alps",
+        "locator": "Ch. IV, p. 78",
+        "quote": "At 1020 the Polish lancers hoisted their standard over Monte Cassino"
       }
     ]
   },

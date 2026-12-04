@@ -8,8 +8,8 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Point is Wikidata's coordinate for the Battle of Monte Cassino, which lies on the abbey hill; treated as approximate. Blumenson records conflicting accounts of how many civilians were inside; they are given as a disputed range, not reconciled. The abbot's statement that \"hundreds\" were killed is quoted by Blumenson from a conversation; no tally of deaths was found in the sources read, so none is given."
+    "status": "agent-checked",
+    "notes": "Point is Wikidata's coordinate for the Battle of Monte Cassino, which matches the English Wikipedia page coordinate for the abbey (Monte Cassino, revision 1387320046); treated as approximate. Blumenson records conflicting accounts of how many civilians were inside; they are given as a disputed range, not reconciled. The abbot's statement that \"hundreds\" were killed is quoted by Blumenson from a conversation; no tally of deaths was found in the sources read, so none is given."
   },
   "time": {
     "start": "1944-02-15",
@@ -33,11 +33,15 @@
       {
         "source": "wikidata",
         "locator": "Q335288 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Monte Cassino (revision 1387320046), page coordinates 41°29′24″N 13°48′50″E"
       }
     ]
   },
   "summary": {
-    "text": "On the morning of 15 February 1944 about 250 Allied bombers attacked the Benedictine abbey on Monte Cassino,. The raid came before the abbot and the Germans had completed an agreed evacuation of the building. Allied commanders disagreed about whether it was necessary, and Blumenson records that the German corps commander later stated that no German troops were inside before the bombing.",
+    "text": "On the morning of 15 February 1944 about 250 Allied bombers attacked the Benedictine abbey on Monte Cassino. The raid came before the abbot and the Germans had completed an agreed evacuation of the building. Allied commanders disagreed about whether it was necessary, and Blumenson records that the German corps commander later stated that no German troops were inside before the bombing.",
     "cite": [
       {
         "source": "cmh-salerno-to-cassino",

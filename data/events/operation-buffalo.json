@@ -8,7 +8,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Point is Wikidata's coordinate for the Battle of Anzio (representative); the thrust ran northeast from the beachhead through Cisterna and Cori toward Valmontone, none of which was located on a cited map here."
   },
   "time": {
