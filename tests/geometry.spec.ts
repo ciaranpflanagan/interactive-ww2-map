@@ -1,4 +1,5 @@
-import { test, expect, type Page } from '@playwright/test';
+import { test, expect, type Page, mapSettled } from './helpers/base';
+
 import { routeEvents } from './helpers/data-route';
 
 type W = { __mapReady?: boolean; __map: import('maplibre-gl').Map };
@@ -27,7 +28,7 @@ async function load(page: Page) {
   await page.goto('/');
   await page.waitForFunction(() => (window as unknown as W).__mapReady === true, null, { timeout: 20_000 });
   await page.evaluate(() => (window as unknown as W).__map.jumpTo({ center: [-0.75, 49.25], zoom: 9.5 }));
-  await page.waitForFunction(() => (window as unknown as W).__map.loaded(), null, { timeout: 20_000 });
+  await mapSettled(page);
 }
 
 const rendered = (page: Page, layers: string[]) => page.evaluate((l) => {
@@ -64,7 +65,7 @@ test('clicking an area, a MultiPolygon part, a line or its arrowhead selects the
   const panel = page.getByTestId('event-panel');
   const click = async (lngLat: [number, number]) => {
     await page.evaluate((c) => (window as unknown as W).__map.jumpTo({ center: c, zoom: 9.5 }), lngLat);
-    await page.waitForFunction(() => (window as unknown as W).__map.loaded());
+    await mapSettled(page);
     await expect.poll(() => page.evaluate((c) => { const m = (window as unknown as W).__map; return m.queryRenderedFeatures(m.project(c)).map((f) => f.properties?.id).filter(Boolean)[0] ?? null; }, lngLat)).not.toBeNull();
     const p = await page.evaluate((c) => { const m = (window as unknown as W).__map; const pt = m.project(c); const r = m.getCanvas().getBoundingClientRect(); return { x: r.left + pt.x, y: r.top + pt.y }; }, lngLat);
     if (isMobile) await page.touchscreen.tap(p.x, p.y); else await page.mouse.click(p.x, p.y);
@@ -126,7 +127,7 @@ test('shapes survive a theme switch and an imagery basemap; screenshots', async 
   await page.getByRole('button', { name: /dark/i }).first().click();
   await page.waitForFunction(() => (window as unknown as W).__mapReady === true);
   await expect.poll(() => rendered(page, ['events-arrow'])).toEqual(['fx-axis']);
-  await page.waitForFunction(() => (window as unknown as W).__map.loaded());
+  await mapSettled(page);
   await page.screenshot({ path: info.outputPath(`dark-satellite-${info.project.name}.png`) });
   expect(errors).toEqual([]);
 });

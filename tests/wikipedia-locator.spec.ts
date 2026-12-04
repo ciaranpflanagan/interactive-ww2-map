@@ -1,5 +1,5 @@
 import { readdirSync, readFileSync } from 'node:fs';
-import { test, expect } from '@playwright/test';
+import { test, expect } from './helpers/base';
 import { parseWikipediaLocator, wikipediaUrl } from '../src/wikipedia';
 
 // Pure-function tests; no browser needed, so run them once.

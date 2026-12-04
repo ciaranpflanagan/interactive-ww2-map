@@ -1,11 +1,11 @@
-import { test, expect, type Page } from '@playwright/test';
+import { test, expect, type Page } from './helpers/base';
 import { routeEvents } from './helpers/data-route';
 
 type W = { __mapReady?: boolean; __map: import('maplibre-gl').Map; __selectEvent: (id: string) => void };
 const ready = (page: Page) => page.waitForFunction(() => (window as unknown as W).__mapReady === true, null, { timeout: 20_000 });
 const idle = (page: Page) => page.evaluate(() => new Promise<void>((res) => {
   const m = (window as unknown as W).__map;
-  const done = () => (m.isMoving() || !m.loaded() ? requestAnimationFrame(done) : res());
+  const done = () => (m.isMoving() || !m.isSourceLoaded('events') ? requestAnimationFrame(done) : res());
   done();
 }));
 
@@ -15,9 +15,9 @@ const CENTRE: [number, number] = [-1.0, 49.2];
 async function fixture(page: Page) {
   await routeEvents(page, async (route) => {
     const real = (await (await route.fetch()).json()) as Record<string, any>[];
-    const tpl = real.find((e) => e.geometry.type === 'Point')!;
+    const tpl = real.find((e) => e.geometry.type === 'Point' && e.theatre === 'western-europe')!;
     const make = (id: string, i: number, start: string, end: string) => ({
-      ...tpl, id, name: `Fixture ${id}`, parent: undefined, images: undefined, facts: undefined, participants: undefined, modern: undefined,
+      ...tpl, theatre: 'western-europe', id, name: `Fixture ${id}`, parent: undefined, images: undefined, facts: undefined, participants: undefined, modern: undefined,
       time: { ...tpl.time, start, end }, zoom: { min: 4 },
       geometry: { ...tpl.geometry, type: 'Point', coordinates: [CENTRE[0] + (i % 4) * 0.01, CENTRE[1] + Math.floor(i / 4) * 0.01] },
     });

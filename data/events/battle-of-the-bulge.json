@@ -1,6 +1,6 @@
 {
   "id": "battle-of-the-bulge",
-  "name": "Battle of the Bulge",
+  "name": "Battle of the Bulge (Ardennes Offensive)",
   "kind": "operation",
   "theatre": "western-europe",
   "wikidata": "Q151018",
@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. Dates: the article's lead gives 16 December 1944 to 25 January 1945 (citing the US Holocaust Memorial Museum) and its infobox gives 28 January 1945; the lead date is used as the end and the infobox date is recorded here. Geometry: the Wikidata coordinate (near Monschau/Elsenborn area on the northern shoulder) is kept as a single representative point; the article's own coordinate is Bastogne. Neither marks 'the' battle, which covered the Ardennes of Belgium, Luxembourg and Germany; no outline of the salient is drawn because no fetched source gives coordinates for one. Casualties are recorded as disputed ranges: sources differ in what they count (battle vs the wider Ardennes-Alsace campaign; divisions only vs all units). Not done (follow-ups): Wereth, Stavelot/Stoumont, Peiper's route, Operation Greif, Hürtgen, Wiltz/Clervaux and later phases, Operation Bodenplatte and Nordwind (out of scope), museums and memorials (e.g. Mardasson Memorial). Source check (PR #144): an independent check-sources session re-fetched every pinned Wikipedia revision, the cited Wikidata coordinates and the Commons file pages, and verified each cite and quote; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-12-16",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q151018 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § lead",
+        "quote": "taking place from 16 December 1944 to 25 January 1945"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § infobox (Date)",
+        "quote": "16 December 1944 – 28 January 1945"
       }
     ]
   },
@@ -34,16 +40,200 @@
       {
         "source": "wikidata",
         "locator": "Q151018 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § infobox (Location)",
+        "quote": "The Ardennes: Belgium, Luxembourg, Germany"
       }
     ]
   },
   "summary": {
-    "text": "1944-1945 World War II battle.",
+    "text": "A German offensive on the Western Front, launched on 16 December 1944 through the forested Ardennes of eastern Belgium and northern Luxembourg. It aimed to stop Allied use of the port of Antwerp and to split the Allied lines. The Germans achieved surprise against thinly held American positions, helped by cloud that grounded Allied aircraft. American resistance on the northern shoulder around Elsenborn Ridge, and in the south around Bastogne, blocked key roads and threw the advance behind schedule. The furthest German penetration was reached on 24 December near Dinant; the siege of Bastogne was ended on 26 December, and the fighting continued for about another month until the front was largely restored to its earlier line.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q151018 description"
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § lead",
+        "quote": "to stop Allied use of the Belgian port of Antwerp and to split the Allied lines"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § lead",
+        "quote": "The Germans achieved total surprise in their attack on the morning of 16 December 1944"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § lead",
+        "quote": "blocked German access to key roads to the northwest and west"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § lead",
+        "quote": "On 26 December the lead element of General George S. Patton's U.S. Third Army reached Bastogne from the south, ending the siege"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § lead",
+        "quote": "the battle continued for another month before the front line was effectively restored to its pre-attack position"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German forces committed",
+      "value": "Over 410,000 men",
+      "low": 410000,
+      "high": 410000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § lead",
+          "quote": "The Germans committed over 410,000 men"
+        }
+      ]
+    },
+    {
+      "label": "Allied strength at start (16 December)",
+      "value": "228,741 men (infobox; counts First Army, V and VIII Corps and the listed divisions, not all forces)",
+      "low": 228741,
+      "high": 228741,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § infobox (Strength)",
+          "quote": "228,741 men"
+        }
+      ]
+    },
+    {
+      "label": "American casualties",
+      "value": "75,482 (preliminary First and Third Army report: 8,407 killed, 46,170 wounded, 20,905 missing) to 81,000 (MacDonald); the broader Ardennes-Alsace campaign total is 105,102, which includes other fronts and is not a Bulge-only figure",
+      "low": 75482,
+      "high": 81000,
+      "side": "American",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Casualties › Allied",
+          "quote": "A preliminary Army report restricted to the First and Third US Armies listed 75,482 casualties (8,407 killed, 46,170 wounded and 20,905 missing)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Casualties › Allied",
+          "quote": "Historian Charles B. MacDonald lists 81,000 American casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Casualties › Allied",
+          "quote": "lists 105,102 casualties for the entire \"Ardennes-Alsace\" campaign"
+        }
+      ]
+    },
+    {
+      "label": "British casualties (XXX Corps)",
+      "value": "1,408 to 1,462",
+      "low": 1408,
+      "high": 1462,
+      "side": "British",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Casualties › Allied",
+          "quote": "British XXX Corps losses to 17 January 1945 were recorded as 1,408"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Casualties › Allied",
+          "quote": "list battle casualties for XXX Corps combat units as 1,462"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "Roughly 63,000 to 104,000 killed, missing, wounded or captured depending on source; some authors give up to 125,000",
+      "low": 63000,
+      "high": 104000,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § lead",
+          "quote": "Between 63,000 and 104,000 of these men were killed, missing, wounded in action, or captured"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Casualties › German",
+          "quote": "Allied estimates on German casualties range from 81,000 to 103,900"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Casualties › German",
+          "quote": "Some authors have estimated German casualties as high as 125,000"
+        }
+      ]
+    },
+    {
+      "label": "Civilians killed",
+      "value": "Approximately 3,000",
+      "low": 3000,
+      "high": 3000,
+      "side": "Civilian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § infobox (Casualties)",
+          "quote": "Approximately 3,000 civilians killed"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Allied command: Dwight D. Eisenhower, Bernard Montgomery, Omar Bradley, Courtney Hodges, George S. Patton",
+      "side": "allied",
+      "role": "Senior commanders listed in the article's infobox",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § infobox (Commander)",
+          "quote": "Dwight D. Eisenhower"
+        }
+      ]
+    },
+    {
+      "name": "German command: Gerd von Rundstedt, Walter Model, Sepp Dietrich, Hasso von Manteuffel, Erich Brandenberger",
+      "side": "axis",
+      "role": "Senior commanders listed in the article's infobox (Army Group B, 5th and 6th Panzer Armies, 7th Army)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § infobox (Commander)",
+          "quote": "Hasso von Manteuffel"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/117th_Infantry_North_Carolina_NG_at_St._Vith_1945.jpg",
+      "alt": "American soldiers in winter clothing walk along a snowy road past a destroyed light tank.",
+      "caption": "Men of the US 117th Infantry Regiment, 30th Infantry Division, pass a destroyed American M5 Stuart tank on the advance to retake St. Vith, January 1945.",
+      "credit": "U.S. Army",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:117th_Infantry_North_Carolina_NG_at_St._Vith_1945.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:117th Infantry North Carolina NG at St. Vith 1945.jpg, file description and date (1945-01) (revision 1234188122)",
+          "quote": "move past a destroyed American M5 \"Stuart\" tank on their march to capture the town of St. Vith"
+        }
+      ]
+    }
+  ]
 }

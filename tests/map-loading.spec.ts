@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from './helpers/base';
 
 // The map chunk is held back so the loading state can be observed, then released.
 for (const scheme of ['light', 'dark'] as const) {

@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from './helpers/base';
 
 test('loads, scrubs the timeline and opens a sourced event', async ({ page }) => {
   const errors: string[] = [];

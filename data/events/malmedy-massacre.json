@@ -1,0 +1,123 @@
+{
+  "id": "malmedy-massacre",
+  "name": "Malmedy massacre",
+  "kind": "atrocity",
+  "theatre": "western-europe",
+  "parent": "battle-of-the-bulge",
+  "wikidata": "Q162228",
+  "wikipedia": "https://en.wikipedia.org/wiki/Malmedy_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. New record. Recorded neutrally as a war crime against prisoners of war. Numbers: the article gives 84 prisoners from the 285th Field Artillery Observation Battalion killed at the Baugnez crossroads; the Bulge article says 'at least 84' and that accounts vary. Wider killings of prisoners and civilians by the same unit (Büllingen, Ligneuville, Stavelot and others) are not listed here and need their own sourced records. The trial and its later controversies are summarised only to the extent the article states. Geometry: the article's coordinate for the crossroads (Baugnez, about 4 km south-east of Malmedy), approximate. A shape for the field is not drawn. Source check (PR #144): an independent check-sources session re-fetched every pinned Wikipedia revision, the cited Wikidata coordinates and the Commons file pages, and verified each cite and quote; see the PR comment for the verification table and fixes."
+  },
+  "time": {
+    "start": "1944-12-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Malmedy massacre (revision 1389452101) § lead",
+        "quote": "on 17 December 1944 at the Baugnez crossroads near the city of Malmedy, Belgium"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.06619444,
+      50.40388889
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Malmedy massacre (revision 1389452101) § page coordinates (MediaWiki API coordinates prop; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Malmedy massacre (revision 1389452101) § lead",
+        "quote": "at the Baugnez crossroads near the city of Malmedy"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 17 December 1944, during the Battle of the Bulge, soldiers of Kampfgruppe Peiper of the 1st SS Panzer Division killed American prisoners of war at the Baugnez crossroads near Malmedy, Belgium. The prisoners, men of the 285th Field Artillery Observation Battalion and other Americans captured earlier, had surrendered after a brief skirmish and were held in a field; the article states that at least 84 were murdered, that some survived, and that accounts of the killing vary. Members of the unit, including Joachim Peiper and the general Sepp Dietrich, were later tried at the Malmedy massacre trial (May-July 1946), part of the Dachau trials. The same term is also used for other killings of prisoners and civilians by the unit in nearby Belgian villages.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Malmedy massacre (revision 1389452101) § lead",
+        "quote": "summarily executed 84 U.S. Army prisoners of war (POWs) who had surrendered to them following a brief skirmish"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § Attack on the northern shoulder › Malmedy massacres",
+        "quote": "Accounts of the killing vary, but at least 84 of the POWs were murdered. Others survived"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § Attack on the northern shoulder › Malmedy massacres",
+        "quote": "including Peiper and SS general Dietrich, were tried for the incident at the Malmedy massacre trial"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Malmedy massacre (revision 1389452101) § lead",
+        "quote": "massacres of civilians and POWs in Belgian villages and towns in the time after their first massacre of U.S. POWs at Malmedy"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § Attack on the northern shoulder › Malmedy massacres",
+        "quote": "with some other Americans captured earlier (approximately 150 men)"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "US prisoners of war killed",
+      "value": "At least 84 (the article's infobox gives 84); accounts of the killing vary and some prisoners survived",
+      "low": 84,
+      "high": 84,
+      "side": "American",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Malmedy massacre (revision 1389452101) § infobox (Deaths)",
+          "quote": "84 U.S. POWs of the 285th Field Artillery Observation Battalion"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Attack on the northern shoulder › Malmedy massacres",
+          "quote": "Accounts of the killing vary, but at least 84 of the POWs were murdered"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "285th Field Artillery Observation Battalion, 7th Armored Division (US)",
+      "side": "allied",
+      "role": "Victims: prisoners of war",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Attack on the northern shoulder › Malmedy massacres",
+          "quote": "they encountered elements of the 285th Field Artillery Observation Battalion, U.S. 7th Armored Division"
+        }
+      ]
+    },
+    {
+      "name": "Kampfgruppe Peiper, 1st SS Panzer Division Leibstandarte SS Adolf Hitler (Joachim Peiper)",
+      "side": "axis",
+      "role": "Perpetrators",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Malmedy massacre (revision 1389452101) § infobox (perpetrators)",
+          "quote": "1st SS Panzer Division Leibstandarte SS Adolf Hitler"
+        }
+      ]
+    }
+  ]
+}

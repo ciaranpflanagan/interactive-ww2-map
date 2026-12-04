@@ -1,0 +1,101 @@
+{
+  "id": "meuse-high-water-mark",
+  "name": "German high-water mark near the Meuse (Celles and Foy-Notre-Dame)",
+  "kind": "action",
+  "theatre": "western-europe",
+  "parent": "battle-of-the-bulge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Bulge",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the MediaWiki API at the pinned revisions in each locator; quotes were checked against the fetched wikitext. No official history (Cole, 'The Ardennes: Battle of the Bulge') was read: history.army.mil returns HTTP 403 to automated requests here, so every historical cite is tertiary. Upgrade to Cole (and MacDonald, 'A Time for Trumpets') when readable. New record. There is no Wikipedia article for the action itself, so the cites are to the Battle of the Bulge article's section on the Meuse bridges; no Wikidata id is given (the village of Celles, Houyet, is Q2373653, but the action has none). The point is the village of Celles (Wikipedia page coordinates); the article's furthest point, Foy-Notre-Dame, has no Wikipedia page with a coordinate, so it is not placed. The lead says 2nd Armored Division stopped the advance at Foy-Notre-Dame on 24 December and the Meuse-bridges section says the 29th Armoured Brigade ambushed the Germans there; both are recorded and the forces involved are not reconciled further. Only the date of the furthest penetration (24 December) is given as a point in time. Source check (PR #144): an independent check-sources session re-fetched every pinned Wikipedia revision, the cited Wikidata coordinates and the Commons file pages, and verified each cite and quote; see the PR comment for the verification table and fixes."
+  },
+  "time": {
+    "start": "1944-12-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § Attack in the center › Meuse River bridges",
+        "quote": "On 24 December, German forces made their furthest penetration west"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.008,
+      50.23
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Celles, Houyet (revision 1376812149) § page coordinates (MediaWiki API coordinates prop; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § Attack in the center › Meuse River bridges",
+        "quote": "The Panzer Lehr Division took the town of Celles"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The furthest westward penetration of the German offensive, reached on 24 December 1944 in the Dinant sector of the Meuse. Panzer Lehr Division took the town of Celles, while part of 2nd Panzer Division came within sight of the Meuse near Dinant at Foy-Notre-Dame. A hastily assembled British blocking force on the east bank of the river kept the German battlegroup from the Dinant bridge, and the British 29th Armoured Brigade ambushed the Germans at Foy-Notre-Dame. By late Christmas Eve the advance in this sector was stopped.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § Attack in the center › Meuse River bridges",
+        "quote": "The Panzer Lehr Division took the town of Celles"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § Attack in the center › Meuse River bridges",
+        "quote": "A hastily assembled British blocking force on the east side of the river prevented the German Battlegroup Böhm from approaching the Dinant bridge"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § Attack in the center › Meuse River bridges",
+        "quote": "By late Christmas Eve the advance in this sector was stopped"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bulge (revision 1387917969) § lead",
+        "quote": "The farthest west the offensive reached was the village of Foy-Notre-Dame, south east of Dinant"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "2nd Panzer Division and Panzer Lehr Division (XLVII Panzer Corps, Heinrich von Lüttwitz)",
+      "side": "axis",
+      "role": "Furthest German advance",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Attack in the center › Meuse River bridges",
+          "quote": "The Fifth Panzer Army was spearheaded by the 2nd Panzer Division"
+        }
+      ]
+    },
+    {
+      "name": "British 29th Armoured Brigade and the US 2nd Armored Division",
+      "side": "allied",
+      "role": "Halted the advance (per different passages of the article)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § Attack in the center › Meuse River bridges",
+          "quote": "The 29th Armoured Brigade ambushed the Germans knocking out three Panthers"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bulge (revision 1387917969) § lead",
+          "quote": "where they were stopped by the U.S. 2nd Armored Division on 24 December 1944"
+        }
+      ]
+    }
+  ]
+}

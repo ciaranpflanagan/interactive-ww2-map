@@ -1,0 +1,97 @@
+{
+  "id": "market-battle-of-best",
+  "name": "Market Garden: Battle of Best, 18–19 September 1944",
+  "kind": "battle",
+  "theatre": "western-europe",
+  "parent": "market-101st-airborne",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Geometry: one point, the Wikipedia coordinate of Best (village/municipality), standing in for the fighting around the Best bridge site and the Zonsche Forest (representative); no source read locates the bridge or the forest. The prisoner and German-dead figures are given by the article as ranges; they are recorded as ranges and flagged disputed pending a better source. End date: the article places the defeat of the German defenders in its 19 September section. Sources: English Wikipedia only (plain-text extract read via the Action API at the pinned revision in each locator); no official history or named historian was read directly, so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
+  },
+  "time": {
+    "start": "1944-09-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 2: Monday 18 September › 101st Airborne zone",
+        "quote": "a 101st attempt to capture a similar bridge a few kilometres away at Best found the approach blocked"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+        "quote": "defeated the Germans defending the Best bridge site and the Zonsche Forest"
+      }
+    ],
+    "end": "1944-09-19"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.4,
+      51.51666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Best, Netherlands (revision 1378236622) § page coordinates (action API prop=coordinates; primary)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "After the loss of the bridge at Son, a 101st Airborne attempt on 18 September to capture a similar bridge at Best found the approach blocked. The fighting there continued on 19 September and drew in the division's reserves. A squadron of Cromwell tanks of the 15th/19th Hussars and two battalions of the 327th Glider Infantry Regiment reinforced the 502nd Parachute Infantry Regiment and defeated the Germans defending the Best bridge site and the Zonsche Forest.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 2: Monday 18 September › 101st Airborne zone",
+        "quote": "Faced with the loss of the bridge at Son, a 101st attempt to capture a similar bridge a few kilometres away at Best found the approach blocked"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+        "quote": "the battle at Best continued to rage and sucked in the 101st's reserves"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+        "quote": "A squadron of Cromwells and two battalions of the 327th Glider Infantry Regiment reinforced the 502nd Parachute Infantry Regiment"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "German prisoners taken",
+      "value": "1,100–1,400",
+      "low": 1100,
+      "high": 1400,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+          "quote": "defeated the Germans defending the Best bridge site and the Zonsche Forest, taking 1,100-1,400 prisoners and counting 300–600 German dead"
+        }
+      ]
+    },
+    {
+      "label": "German dead counted",
+      "value": "300–600",
+      "low": 300,
+      "high": 600,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Eindhoven–Veghel",
+          "quote": "defeated the Germans defending the Best bridge site and the Zonsche Forest, taking 1,100-1,400 prisoners and counting 300–600 German dead"
+        }
+      ]
+    }
+  ]
+}

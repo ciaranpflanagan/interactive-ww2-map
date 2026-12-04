@@ -1,5 +1,5 @@
 // Unit-style tests for the Wikidata importer's pure logic (theatre assignment, dedupe, parents). Fixtures only, no network.
-import { test, expect } from '@playwright/test';
+import { test, expect } from './helpers/base';
 import { assignTheatre, collapse, plan, pointErrors, theatreByRegion, type PartGraph, type Row } from '../scripts/wikidata-lib.ts';
 
 const v = (value: string) => ({ value });

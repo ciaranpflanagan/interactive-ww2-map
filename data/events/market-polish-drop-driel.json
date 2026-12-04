@@ -1,0 +1,95 @@
+{
+  "id": "market-polish-drop-driel",
+  "name": "Polish 1st Independent Parachute Brigade drops at Driel, 21 September 1944",
+  "kind": "airborne",
+  "theatre": "western-europe",
+  "parent": "operation-market-garden",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Geometry: one point, the Wikipedia coordinate of Driel; the article places the drop zone south of the Rhine near Driel but no source read locates it, so no area is drawn. The third Polish battalion dropped later near Grave and is not part of this point. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
+  },
+  "time": {
+    "start": "1944-09-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
+        "quote": "entered the battle on the afternoon of 21 September"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.81666667,
+      51.96666667
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Driel (revision 1375801516) § page coordinates (action API prop=coordinates; primary)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
+        "quote": "on a new drop zone south of the Rhine near the village of Driel"
+      }
+    ]
+  },
+  "summary": {
+    "text": "After two days of weather delay, two battalions of Major General Stanisław Sosabowski's Polish brigade dropped on the afternoon of 21 September on a new drop zone south of the Rhine near Driel, under heavy German fire. They found the Heveadorp ferry missing and the far bank held by the enemy, so they could not reinforce the British at Oosterbeek and organised a defence at Driel for the night.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
+        "quote": "delivered at about 17:15 by 114 C-47s of the U.S. 61st and 314th Troop Carrier Groups"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
+        "quote": "the ferry was missing"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
+        "quote": "the Polish withdrew to Driel for the night and organised defence there"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
+        "quote": "After two days of delay due to the weather"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
+        "quote": "Two of the brigade's three battalions were dropped amidst heavy German fire"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
+        "quote": "the opposite bank was dominated by the enemy"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Polish troops arrived, 21 September",
+      "value": "1,003 men arrived; five killed and 25 wounded in the drop and later that day",
+      "low": 1003,
+      "high": 1003,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Remainder of Polish paratroopers enter the battle",
+          "quote": "1,003 men had arrived, with casualties during the drop and later that day amounting to five killed and 25 wounded"
+        }
+      ]
+    }
+  ]
+}

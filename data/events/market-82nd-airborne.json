@@ -112,5 +112,31 @@
         }
       ]
     }
+  ],
+  "modern": [
+    {
+      "name": "Freedom Museum (Vrijheidsmuseum), Groesbeek",
+      "kind": "museum",
+      "coordinates": [
+        5.93694,
+        51.78556
+      ],
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q1869397 P625"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Freedom Museum (revision 1341479195) § intro",
+          "quote": "is located in Groesbeek, close to the German border"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Commemoration › Memorials and remembrance",
+          "quote": "Several museums in the Netherlands are dedicated to Operation Market Garden, including the Freedom Museum in Groesbeek, Wings of Liberation Museum Park in Best (near Eindhoven) and Airborne Museum Hartenstein in Oosterbeek"
+        }
+      ]
+    }
   ]
 }

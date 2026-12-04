@@ -1,0 +1,149 @@
+{
+  "id": "market-oosterbeek-perimeter",
+  "name": "Oosterbeek perimeter, 19–25 September 1944",
+  "kind": "action",
+  "theatre": "western-europe",
+  "parent": "operation-market-garden",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Geometry: one point, the Wikipedia coordinate of Oosterbeek. The perimeter is described only in words; no map was read, so no outline is drawn. Start 19 September: the article's Day 3 section says the 1st Airborne's remaining soldiers attempted to withdraw into a defensive pocket at Oosterbeek; Day 5 (Thursday 21 September) gives the survivor count. The 3,584 (Market Garden article, Day 5) and about 3,600 (Battle of Arnhem article) are two statements of the same strength, not a dispute. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
+  },
+  "time": {
+    "start": "1944-09-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Oosterbeek",
+        "quote": "the remaining soldiers attempted to withdraw into a defensive pocket at Oosterbeek"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 9: Monday 25 September",
+        "quote": "the 1st Airborne Division began its withdrawal at 22:00"
+      }
+    ],
+    "end": "1944-09-25"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.85,
+      51.98333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Oosterbeek (revision 1376958755) § page coordinates (action API prop=coordinates; primary)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "After attempts to reach Frost at the bridge failed, the survivors of the British 1st Airborne Division withdrew into a defensive pocket around Oosterbeek, with divisional headquarters at the Hotel Hartenstein. About 3,600 men held a perimeter of roughly three miles, attacked on all sides, intending to hold a bridgehead north of the Rhine until XXX Corps could arrive; the division withdrew across the river on the night of 25 September.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 3: Tuesday 19 September › Oosterbeek",
+        "quote": "the remaining soldiers attempted to withdraw into a defensive pocket at Oosterbeek"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Arnhem (revision 1388893166) § Fighting at Oosterbeek (perimeter)",
+        "quote": "with the divisional headquarters at the Hotel Hartenstein at its centre"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Oosterbeek",
+        "quote": "Throughout the day their position was heavily attacked on all sides"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 9: Monday 25 September",
+        "quote": "the 1st Airborne Division began its withdrawal at 22:00"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Oosterbeek",
+        "quote": "with the intention of holding a bridgehead on the north side of the Rhine until XXX Corps could arrive"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 9: Monday 25 September",
+        "quote": "British and Canadian engineer units ferried the troops across the Rhine"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Survivors holding the perimeter, 21 September",
+      "value": "About 3,584",
+      "low": 3584,
+      "high": 3584,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Battle › Day 5: Thursday 21 September › Oosterbeek",
+          "quote": "Approximately 3,584 survivors of the 1st Airborne Division"
+        }
+      ]
+    },
+    {
+      "label": "Perimeter length",
+      "value": "About 3 miles (4.8 km)",
+      "low": 3,
+      "high": 3,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Arnhem (revision 1388893166) § Fighting at Oosterbeek (perimeter)",
+          "quote": "The perimeter was roughly 3 mi (4.8 km) round and was defended by about 3,600 men"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Airborne Museum 'Hartenstein'",
+      "kind": "museum",
+      "coordinates": [
+        5.8325,
+        51.988056
+      ],
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q408081 P625"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Airborne Museum 'Hartenstein' (revision 1363274596) § intro",
+          "quote": "Hartenstein served as the headquarters of the British 1st Airborne Division"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Market Garden (revision 1389450602) § Commemoration › Memorials and remembrance",
+          "quote": "Several museums in the Netherlands are dedicated to Operation Market Garden, including the Freedom Museum in Groesbeek, Wings of Liberation Museum Park in Best (near Eindhoven) and Airborne Museum Hartenstein in Oosterbeek"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Opened as a museum",
+          "value": "11 May 1978",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Airborne Museum 'Hartenstein' (revision 1363274596) § The museum",
+              "quote": "On 11 May 1978, Major General Roy Urquhart officially opened the Airborne Museum"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

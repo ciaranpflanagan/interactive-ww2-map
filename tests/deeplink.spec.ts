@@ -1,4 +1,4 @@
-import { test, expect, type Page } from '@playwright/test';
+import { test, expect, type Page } from './helpers/base';
 
 type W = { __mapReady?: boolean; __map: import('maplibre-gl').Map; __selectEvent: (id: string) => void };
 const ready = (page: Page) => page.waitForFunction(() => (window as unknown as W).__mapReady === true, null, { timeout: 20_000 });
@@ -36,14 +36,14 @@ test('the URL follows selection, date and view; Back returns to the previous eve
   const historyLen = await page.evaluate(() => history.length);
   await page.evaluate(() => (window as unknown as W).__selectEvent('utah-beach'));
   await expect.poll(() => params(page).get('event')).toBe('utah-beach');
-  expect(await page.evaluate(() => history.length)).toBe(historyLen + 1);
+  await expect.poll(() => page.evaluate(() => history.length)).toBe(historyLen + 1);
   await expect(page.getByTestId('event-panel').getByRole('heading', { name: 'Utah Beach' })).toBeVisible();
 
   await page.evaluate(() => (window as unknown as W).__map.jumpTo({ center: [-1.2, 49.1], zoom: 9 }));
   await expect.poll(() => params(page).get('z')).toBe('9');
   expect(params(page).get('lat')).toBe('49.1');
   expect(params(page).get('lon')).toBe('-1.2');
-  expect(await page.evaluate(() => history.length)).toBe(historyLen + 1); // panning replaces, never pushes
+  await expect.poll(() => page.evaluate(() => history.length)).toBe(historyLen + 1); // panning replaces, never pushes
 
   await page.goBack();
   await expect(page.getByTestId('event-panel').getByRole('heading', { name: 'Omaha Beach' })).toBeVisible();
