@@ -1,0 +1,399 @@
+{
+  "id": "atlantic-losses",
+  "theatre": "atlantic",
+  "title": "Allied merchant shipping lost to enemy action",
+  "review": {
+    "status": "unreviewed",
+    "notes": "Months before January 1942 are left empty: the HyperWar transcription of Roskill vol. I, Appendix R (1939-41) is an empty stub. Months after May 1943 are not in vol. II. U-boats lost per month not yet entered (follow-up data issue)."
+  },
+  "series": [
+    {
+      "id": "tonnage-sunk-submarines",
+      "label": "Merchant tonnage sunk by submarines",
+      "unit": "tons",
+      "points": [
+        {
+          "month": "1942-01",
+          "value": 327357,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, January row, Submarines column (printed p. 485)",
+              "quote": "January 327,357 (62)"
+            }
+          ]
+        },
+        {
+          "month": "1942-02",
+          "value": 476451,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, February row, Submarines column (printed p. 485)",
+              "quote": "February 476,451 (85)"
+            }
+          ]
+        },
+        {
+          "month": "1942-03",
+          "value": 537980,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, March row, Submarines column (printed p. 485)",
+              "quote": "March 537,980 (95)"
+            }
+          ]
+        },
+        {
+          "month": "1942-04",
+          "value": 431664,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, April row, Submarines column (printed p. 485)",
+              "quote": "April 431,664 (74)"
+            }
+          ]
+        },
+        {
+          "month": "1942-05",
+          "value": 607247,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, May row, Submarines column (printed p. 485)",
+              "quote": "May 607,247 (125)"
+            }
+          ]
+        },
+        {
+          "month": "1942-06",
+          "value": 700235,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, June row, Submarines column (printed p. 485)",
+              "quote": "June 700,235 (144)"
+            }
+          ]
+        },
+        {
+          "month": "1942-07",
+          "value": 476065,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, July row, Submarines column (printed p. 485)",
+              "quote": "July 476,065 (96)"
+            }
+          ]
+        },
+        {
+          "month": "1942-08",
+          "value": 544410,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, August row, Submarines column (printed p. 485)",
+              "quote": "August 544,410 (108)"
+            }
+          ]
+        },
+        {
+          "month": "1942-09",
+          "value": 485413,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, September row, Submarines column (printed p. 485)",
+              "quote": "September 485,413 (98)"
+            }
+          ]
+        },
+        {
+          "month": "1942-10",
+          "value": 619417,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, October row, Submarines column (printed p. 485)",
+              "quote": "October 619,417 (94)"
+            }
+          ]
+        },
+        {
+          "month": "1942-11",
+          "value": 729160,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, November row, Submarines column (printed p. 485)",
+              "quote": "November 729,160 (119)"
+            }
+          ]
+        },
+        {
+          "month": "1942-12",
+          "value": 330816,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, December row, Submarines column (printed p. 485)",
+              "quote": "December 330,816 (60)"
+            }
+          ]
+        },
+        {
+          "month": "1943-01",
+          "value": 203128,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1943 table, January row, Submarines column (printed p. 485)",
+              "quote": "January 203,128 (37)"
+            }
+          ]
+        },
+        {
+          "month": "1943-02",
+          "value": 359328,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1943 table, February row, Submarines column (printed p. 485)",
+              "quote": "February 359,328 (63)"
+            }
+          ]
+        },
+        {
+          "month": "1943-03",
+          "value": 627377,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1943 table, March row, Submarines column (printed p. 485)",
+              "quote": "March 627,377 (108)"
+            }
+          ]
+        },
+        {
+          "month": "1943-04",
+          "value": 327943,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1943 table, April row, Submarines column (printed p. 485)",
+              "quote": "April 327,943 (56)"
+            }
+          ]
+        },
+        {
+          "month": "1943-05",
+          "value": 264852,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1943 table, May row, Submarines column (printed p. 485)",
+              "quote": "May 264,852 (50)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tonnage-sunk-all-causes",
+      "label": "Merchant tonnage sunk, all enemy action",
+      "unit": "tons",
+      "points": [
+        {
+          "month": "1942-01",
+          "value": 419907,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, January row, TOTAL column (printed p. 485)",
+              "quote": "January 419,907 (106)"
+            }
+          ]
+        },
+        {
+          "month": "1942-02",
+          "value": 679632,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, February row, TOTAL column (printed p. 485)",
+              "quote": "February 679,632 (154)"
+            }
+          ]
+        },
+        {
+          "month": "1942-03",
+          "value": 834164,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, March row, TOTAL column (printed p. 485)",
+              "quote": "March 834,164 (273)"
+            }
+          ]
+        },
+        {
+          "month": "1942-04",
+          "value": 674457,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, April row, TOTAL column (printed p. 485)",
+              "quote": "April 674,457 (132)"
+            }
+          ]
+        },
+        {
+          "month": "1942-05",
+          "value": 705050,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, May row, TOTAL column (printed p. 485)",
+              "quote": "May 705,050 (151)"
+            }
+          ]
+        },
+        {
+          "month": "1942-06",
+          "value": 834196,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, June row, TOTAL column (printed p. 485)",
+              "quote": "June 834,196 (173)"
+            }
+          ]
+        },
+        {
+          "month": "1942-07",
+          "value": 618113,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, July row, TOTAL column (printed p. 485)",
+              "quote": "July 618,113 (128)"
+            }
+          ]
+        },
+        {
+          "month": "1942-08",
+          "value": 661133,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, August row, TOTAL column (printed p. 485)",
+              "quote": "August 661,133 (123)"
+            }
+          ]
+        },
+        {
+          "month": "1942-09",
+          "value": 567327,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, September row, TOTAL column (printed p. 485)",
+              "quote": "September 567,327 (114)"
+            }
+          ]
+        },
+        {
+          "month": "1942-10",
+          "value": 637833,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, October row, TOTAL column (printed p. 485)",
+              "quote": "October 637,833 (101)"
+            }
+          ]
+        },
+        {
+          "month": "1942-11",
+          "value": 807754,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, November row, TOTAL column (printed p. 485)",
+              "quote": "November 807,754 (134)"
+            }
+          ]
+        },
+        {
+          "month": "1942-12",
+          "value": 348902,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1942 table, December row, TOTAL column (printed p. 485)",
+              "quote": "December 348,902 (73)"
+            }
+          ]
+        },
+        {
+          "month": "1943-01",
+          "value": 261359,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1943 table, January row, TOTAL column (printed p. 485)",
+              "quote": "January 261,359 (50)"
+            }
+          ]
+        },
+        {
+          "month": "1943-02",
+          "value": 403062,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1943 table, February row, TOTAL column (printed p. 485)",
+              "quote": "February 403,062 (73)"
+            }
+          ]
+        },
+        {
+          "month": "1943-03",
+          "value": 693389,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1943 table, March row, TOTAL column (printed p. 485)",
+              "quote": "March 693,389 (120)"
+            }
+          ]
+        },
+        {
+          "month": "1943-04",
+          "value": 344680,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1943 table, April row, TOTAL column (printed p. 485)",
+              "quote": "April 344,680 (64)"
+            }
+          ]
+        },
+        {
+          "month": "1943-05",
+          "value": 299428,
+          "cite": [
+            {
+              "source": "roskill-war-at-sea-ii",
+              "locator": "Appendix O, Table I, 1943 table, May row, TOTAL column (printed p. 485)",
+              "quote": "May 299,428 (58)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
