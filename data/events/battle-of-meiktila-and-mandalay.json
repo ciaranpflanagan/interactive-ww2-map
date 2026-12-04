@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-meiktila-and-mandalay",
+  "name": "Battle of Meiktila and Mandalay",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "burma-campaign",
+  "wikidata": "Q371298",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Meiktila_and_Mandalay",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-01-01",
+    "end": "1945-03-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q371298 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      95.859148436,
+      20.880110146
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q371298 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Conflict.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q371298 description"
+      }
+    ]
+  }
+}

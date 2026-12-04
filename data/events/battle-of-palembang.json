@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-palembang",
+  "name": "Battle of Palembang",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q2583233",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Palembang",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-02-13",
+    "end": "1942-02-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2583233 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      104.755555555,
+      -2.986111111
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2583233 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle of World War II near Palembang, on Sumatra, on 13–15 February 1942.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2583233 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "actions-along-the-matanikau",
+  "name": "Actions along the Matanikau",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "guadalcanal-campaign",
+  "wikidata": "Q1646284",
+  "wikipedia": "https://en.wikipedia.org/wiki/Actions_along_the_Matanikau",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-09-23",
+    "end": "1942-10-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1646284 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      160.34888889,
+      -9.41055556
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1646284 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battles during the Guadalcanal campaign in WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1646284 description"
+      }
+    ]
+  }
+}

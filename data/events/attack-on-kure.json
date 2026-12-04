@@ -1,0 +1,48 @@
+{
+  "id": "attack-on-kure",
+  "name": "Attack on Kure",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q60790653",
+  "wikipedia": "https://en.wikipedia.org/wiki/Attack_on_Kure_(March_1945)",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-03-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q60790653 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      132.55,
+      34.23
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q60790653 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 airstrike.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q60790653 description"
+      }
+    ]
+  }
+}

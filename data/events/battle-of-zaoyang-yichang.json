@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-zaoyang-yichang",
+  "name": "Battle of Zaoyang–Yichang",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q717963",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Zaoyang%E2%80%93Yichang",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-05-01",
+    "end": "1940-06-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q717963 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      112.751,
+      32.1252
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q717963 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 battle of the Second Sino-Japanese War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q717963 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "battle-of-tjiater-pass",
+  "name": "Battle of Tjiater Pass",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "south-east-asian-theater-of-world-war-ii",
+  "wikidata": "Q83834887",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tjiater_Pass",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-03-05",
+    "end": "1942-03-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q83834887 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      107.633333333,
+      -6.766666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q83834887 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q83834887 description"
+      }
+    ]
+  }
+}

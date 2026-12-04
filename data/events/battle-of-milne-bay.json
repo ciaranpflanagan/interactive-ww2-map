@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-milne-bay",
+  "name": "Battle of Milne Bay",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q113621",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Milne_Bay",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-08-25",
+    "end": "1942-09-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q113621 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      150.48,
+      -10.32
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q113621 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q113621 description"
+      }
+    ]
+  }
+}

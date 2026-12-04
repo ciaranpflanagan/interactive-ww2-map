@@ -1,0 +1,48 @@
+{
+  "id": "operation-cottage",
+  "name": "Operation Cottage",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q2033079",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Cottage",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-08-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2033079 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      177.43,
+      51.96
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2033079 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 Allied military campaign during World War 2.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2033079 description"
+      }
+    ]
+  }
+}

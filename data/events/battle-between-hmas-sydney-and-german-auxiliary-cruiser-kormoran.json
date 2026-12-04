@@ -1,0 +1,48 @@
+{
+  "id": "battle-between-hmas-sydney-and-german-auxiliary-cruiser-kormoran",
+  "name": "Battle between HMAS Sydney and German auxiliary cruiser Kormoran",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q58459",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sinking_of_HMAS_Sydney",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-11-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q58459 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      111.073611,
+      -26.163889
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q58459 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 naval battle during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q58459 description"
+      }
+    ]
+  }
+}

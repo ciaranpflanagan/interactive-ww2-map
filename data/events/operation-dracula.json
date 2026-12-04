@@ -1,0 +1,49 @@
+{
+  "id": "operation-dracula",
+  "name": "Operation Dracula",
+  "kind": "operation",
+  "theatre": "pacific",
+  "parent": "burma-campaign",
+  "wikidata": "Q7097003",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Dracula",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-05-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7097003 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      96.166666666,
+      16.85
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7097003 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "May 1945 military operation.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7097003 description"
+      }
+    ]
+  }
+}

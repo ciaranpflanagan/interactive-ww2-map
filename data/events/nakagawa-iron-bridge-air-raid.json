@@ -1,0 +1,47 @@
+{
+  "id": "nakagawa-iron-bridge-air-raid",
+  "name": "Nakagawa iron bridge air raid",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q11642865",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-07-30",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11642865 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      134.6671486,
+      33.9362228
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11642865 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 airstrike.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q11642865 description"
+      }
+    ]
+  }
+}

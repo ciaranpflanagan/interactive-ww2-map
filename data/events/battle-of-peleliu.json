@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-peleliu",
+  "name": "Battle of Peleliu",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q609030",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Peleliu",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-09-15",
+    "end": "1944-11-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q609030 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      134.25,
+      7.01666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q609030 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle between the United States and the Empire of Japan in the Pacific Theater of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q609030 description"
+      }
+    ]
+  }
+}

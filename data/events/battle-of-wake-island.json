@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-wake-island",
+  "name": "Battle of Wake Island",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q1141380",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wake_Island",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-08",
+    "end": "1941-12-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1141380 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      166.601,
+      19.29
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1141380 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1141380 description"
+      }
+    ]
+  }
+}

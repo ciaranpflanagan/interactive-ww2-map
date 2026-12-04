@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-shanggao",
+  "name": "Battle of Shanggao",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q709830",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Shanggao",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-03-14",
+    "end": "1941-04-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709830 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      114.883,
+      28.1833
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709830 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1941 battle of the Second Sino-Japanese War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709830 description"
+      }
+    ]
+  }
+}

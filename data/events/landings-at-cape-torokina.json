@@ -1,0 +1,48 @@
+{
+  "id": "landings-at-cape-torokina",
+  "name": "Landings at Cape Torokina",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q3951255",
+  "wikipedia": "https://en.wikipedia.org/wiki/Landings_at_Cape_Torokina",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-11-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3951255 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      155.035,
+      -6.235
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3951255 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 landing on the Solomon Islands.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3951255 description"
+      }
+    ]
+  }
+}

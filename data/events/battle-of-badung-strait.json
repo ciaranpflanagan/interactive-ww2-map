@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-badung-strait",
+  "name": "Battle of Badung Strait",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q2117492",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Badung_Strait",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-02-18",
+    "end": "1942-02-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2117492 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      115.388055555,
+      -8.630555555
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2117492 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 navel battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2117492 description"
+      }
+    ]
+  }
+}

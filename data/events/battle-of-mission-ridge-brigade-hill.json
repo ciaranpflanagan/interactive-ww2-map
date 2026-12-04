@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-mission-ridge-brigade-hill",
+  "name": "Battle of Mission Ridge – Brigade Hill",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q24883851",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mission_Ridge%E2%80%93Brigade_Hill",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-09-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q24883851 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      147.66247222,
+      -9.15744444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q24883851 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q24883851 description"
+      }
+    ]
+  }
+}

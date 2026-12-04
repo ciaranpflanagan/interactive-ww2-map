@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-pegu",
+  "name": "Battle of Pegu",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "burma-campaign",
+  "wikidata": "Q2237206",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pegu",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-03-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237206 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      96.215740766,
+      17.095933103
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237206 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 conflict.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2237206 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-empress-augusta-bay",
+  "name": "Battle of Empress Augusta Bay",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q2165486",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Empress_Augusta_Bay",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-11-01",
+    "end": "1943-11-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2165486 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      155.15,
+      -6.4
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2165486 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 naval battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2165486 description"
+      }
+    ]
+  }
+}

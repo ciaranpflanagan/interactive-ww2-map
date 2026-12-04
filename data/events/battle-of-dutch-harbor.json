@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-dutch-harbor",
+  "name": "Battle of Dutch Harbor",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q543075",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Dutch_Harbor",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-06-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q543075 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -166.54222222,
+      53.8875
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q543075 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q543075 description"
+      }
+    ]
+  }
+}

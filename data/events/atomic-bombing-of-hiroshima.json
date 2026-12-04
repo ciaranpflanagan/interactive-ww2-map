@@ -1,0 +1,49 @@
+{
+  "id": "atomic-bombing-of-hiroshima",
+  "name": "atomic bombing of Hiroshima",
+  "kind": "other",
+  "theatre": "pacific",
+  "parent": "atomic-bombings-of-hiroshima-and-nagasaki",
+  "wikidata": "Q703203",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atomic_bombing_of_Hiroshima",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-08-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q703203 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      132.4581,
+      34.3914
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q703203 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Bombardment of Hiroshima in Japan carried out by the United States using an atomic bomb at the end of the Second World War on 6 August 1945.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q703203 description"
+      }
+    ]
+  }
+}

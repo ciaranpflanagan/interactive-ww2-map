@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-the-green-islands",
+  "name": "Battle of the Green Islands",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q4391729",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Green_Islands",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-01-29",
+    "end": "1944-02-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4391729 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      154.16666667,
+      -4.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4391729 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4391729 description"
+      }
+    ]
+  }
+}

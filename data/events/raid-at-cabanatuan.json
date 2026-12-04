@@ -1,0 +1,48 @@
+{
+  "id": "raid-at-cabanatuan",
+  "name": "Raid at Cabanatuan",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q705083",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raid_at_Cabanatuan",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-01-30",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q705083 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      121.04444444,
+      15.50944444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q705083 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Rescue of Allied prisoners of World War II in Cabanatuan, Philippines.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q705083 description"
+      }
+    ]
+  }
+}

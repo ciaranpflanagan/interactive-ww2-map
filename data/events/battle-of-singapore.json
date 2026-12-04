@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-singapore",
+  "name": "Battle of Singapore",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q296754",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fall_of_Singapore",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-02-08",
+    "end": "1942-02-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q296754 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      103.768888888,
+      1.3525
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q296754 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 World War II battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q296754 description"
+      }
+    ]
+  }
+}

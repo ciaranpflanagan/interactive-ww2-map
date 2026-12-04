@@ -1,0 +1,49 @@
+{
+  "id": "defense-of-hengyang",
+  "name": "Defense of Hengyang",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q5251446",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hengyang",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-06-22",
+    "end": "1944-08-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5251446 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      112.57,
+      26.89
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5251446 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle in mainland China.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5251446 description"
+      }
+    ]
+  }
+}

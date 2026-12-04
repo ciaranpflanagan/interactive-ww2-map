@@ -1,0 +1,49 @@
+{
+  "id": "atomic-bombing-of-nagasaki",
+  "name": "atomic bombing of Nagasaki",
+  "kind": "other",
+  "theatre": "pacific",
+  "parent": "atomic-bombings-of-hiroshima-and-nagasaki",
+  "wikidata": "Q4382340",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atomic_bombing_of_Nagasaki",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-08-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4382340 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      129.86322222,
+      32.77372222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4382340 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Bombardment of Nagasaki in Japan carried out by the United States using an atomic bomb at the end of the Second World War on 9 August 1945.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4382340 description"
+      }
+    ]
+  }
+}

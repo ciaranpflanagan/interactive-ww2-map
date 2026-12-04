@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-labuan",
+  "name": "Battle of Labuan",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q18920234",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Labuan",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-06-10",
+    "end": "1945-06-21",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q18920234 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      115.211,
+      5.32028
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q18920234 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 engagement in Borneo.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q18920234 description"
+      }
+    ]
+  }
+}

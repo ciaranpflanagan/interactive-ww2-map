@@ -1,0 +1,49 @@
+{
+  "id": "guadalcanal-campaign",
+  "name": "Guadalcanal campaign",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q217145",
+  "wikipedia": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-08-07",
+    "end": "1943-02-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q217145 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      160,
+      -9.416666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q217145 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942-1943 series of battles fought on and around Guadalcanal as part of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q217145 description"
+      }
+    ]
+  }
+}

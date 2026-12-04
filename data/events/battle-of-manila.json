@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-manila",
+  "name": "Battle of Manila",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q696931",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1945)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-02-03",
+    "end": "1945-03-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696931 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      120.96666667,
+      14.58333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696931 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Battle in 1945 during World War II fought between Japan and the United States with the Commonwealth of the Philippines.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696931 description"
+      }
+    ]
+  }
+}

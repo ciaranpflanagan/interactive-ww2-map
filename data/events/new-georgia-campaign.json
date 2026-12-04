@@ -1,0 +1,49 @@
+{
+  "id": "new-georgia-campaign",
+  "name": "New Georgia Campaign",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q1970470",
+  "wikipedia": "https://en.wikipedia.org/wiki/New_Georgia_campaign",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-06-20",
+    "end": "1943-10-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1970470 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      157.333,
+      -8.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1970470 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 series of land and naval battles of the Pacific campaign of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1970470 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-balikpapan-q4271928",
+  "name": "Battle of Balikpapan",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q4271928",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Balikpapan_(1945)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-07-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4271928 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      116.849,
+      -1.273
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4271928 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1945 battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4271928 description"
+      }
+    ]
+  }
+}

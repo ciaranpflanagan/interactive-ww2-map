@@ -1,0 +1,48 @@
+{
+  "id": "first-bombardment-of-midway",
+  "name": "First Bombardment of Midway",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q5452562",
+  "wikipedia": "https://en.wikipedia.org/wiki/First_Bombardment_of_Midway",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-07",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5452562 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -177.379,
+      28.206
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5452562 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "World War II engagement.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5452562 description"
+      }
+    ]
+  }
+}

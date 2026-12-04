@@ -1,0 +1,48 @@
+{
+  "id": "bombing-of-tokyo",
+  "name": "Bombing of Tokyo",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q59886",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bombing_of_Tokyo",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-04-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q59886 P580"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      139.8,
+      35.65
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q59886 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940s air raids by the United States Air Force in WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q59886 description"
+      }
+    ]
+  }
+}

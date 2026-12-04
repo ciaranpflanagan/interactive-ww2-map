@@ -1,0 +1,49 @@
+{
+  "id": "toyohashi-air-raid",
+  "name": "Toyohashi Air Raid",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q7830654",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bombing_of_Toyohashi",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1945-06-19",
+    "end": "1945-06-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7830654 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      137.383,
+      34.766
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7830654 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Allied air raid of Toyohashi, Japan.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7830654 description"
+      }
+    ]
+  }
+}

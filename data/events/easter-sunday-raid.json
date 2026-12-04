@@ -1,0 +1,49 @@
+{
+  "id": "easter-sunday-raid",
+  "name": "Easter Sunday Raid",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q5329907",
+  "wikipedia": "https://en.wikipedia.org/wiki/Air_raid_on_Ceylon_(5_April_1942)",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-04-05",
+    "end": "1942-04-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5329907 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      79.845277777,
+      6.934444444
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5329907 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "WWII battle in Ceylon between Britain and Japan.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5329907 description"
+      }
+    ]
+  }
+}

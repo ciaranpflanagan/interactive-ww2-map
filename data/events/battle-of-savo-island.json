@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-savo-island",
+  "name": "Battle of Savo Island",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q700032",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Savo_Island",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-08-08",
+    "end": "1942-08-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q700032 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      159.816666666,
+      -9.133333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q700032 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q700032 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-makassar-strait",
+  "name": "Battle of Makassar Strait",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q80264",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Makassar_Strait",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-02-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q80264 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      115.5,
+      -7.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q80264 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 conflict.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q80264 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "raid-on-darwin",
+  "name": "Raid on Darwin",
+  "kind": "other",
+  "theatre": "pacific",
+  "wikidata": "Q1740133",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raid_on_Darwin_(2_May_1943)",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-05-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1740133 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      130.83333,
+      -12.45
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1740133 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle in the North Western Area Campaign of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1740133 description"
+      }
+    ]
+  }
+}

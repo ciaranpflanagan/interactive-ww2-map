@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-wareo",
+  "name": "Battle of Wareo",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q4872710",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wareo",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-11-27",
+    "end": "1943-12-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872710 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      147.783333,
+      -6.45
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872710 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 battle fought by Australian and Japanese forces in New Guinea during the Huon Peninsula campaign of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872710 description"
+      }
+    ]
+  }
+}

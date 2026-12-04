@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-south-guangxi",
+  "name": "Battle of South Guangxi",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q709704",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_South_Guangxi",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-11-15",
+    "end": "1940-11-30",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709704 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      108.984,
+      23.8055
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709704 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q709704 description"
+      }
+    ]
+  }
+}

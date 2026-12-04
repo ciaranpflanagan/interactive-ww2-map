@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-wide-bay",
+  "name": "Battle of Wide Bay",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q4872734",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wide_Bay%E2%80%93Open_Bay",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-12-01",
+    "end": "1945-04-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872734 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      152.083,
+      -5.083
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872734 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4872734 description"
+      }
+    ]
+  }
+}

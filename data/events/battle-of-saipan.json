@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-saipan",
+  "name": "Battle of Saipan",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q700705",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Saipan",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-06-15",
+    "end": "1944-07-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q700705 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      145.75,
+      15.18333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q700705 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 battle of the Pacific campaign of World War II on the island of Saipan in the Mariana Islands.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q700705 description"
+      }
+    ]
+  }
+}

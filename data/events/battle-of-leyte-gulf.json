@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-leyte-gulf",
+  "name": "Battle of Leyte Gulf",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q308999",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-23",
+    "end": "1944-10-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q308999 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      125.355,
+      10.37
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q308999 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 the largest naval battle of World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q308999 description"
+      }
+    ]
+  }
+}

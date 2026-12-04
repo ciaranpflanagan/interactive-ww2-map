@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-kolombangara",
+  "name": "Battle of Kolombangara",
+  "kind": "naval",
+  "theatre": "pacific",
+  "wikidata": "Q1668495",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kolombangara",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-07-12",
+    "end": "1943-07-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1668495 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      157.35,
+      -7.83333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1668495 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Naval battle of the Pacific campaign of WWII on the night of 12/13 July 1943, off Kolombangara in the Solomon Islands.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1668495 description"
+      }
+    ]
+  }
+}

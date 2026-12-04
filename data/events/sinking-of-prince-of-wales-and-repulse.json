@@ -1,0 +1,49 @@
+{
+  "id": "sinking-of-prince-of-wales-and-repulse",
+  "name": "Sinking of Prince of Wales and Repulse",
+  "kind": "naval",
+  "theatre": "pacific",
+  "parent": "south-east-asian-theater-of-world-war-ii",
+  "wikidata": "Q700569",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sinking_of_Prince_of_Wales_and_Repulse",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-12-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q700569 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      104.478333333,
+      3.56
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q700569 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Naval engagement in World War II, part of the war in the Pacific.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q700569 description"
+      }
+    ]
+  }
+}

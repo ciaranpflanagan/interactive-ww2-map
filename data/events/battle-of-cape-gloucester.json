@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-cape-gloucester",
+  "name": "Battle of Cape Gloucester",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q3293566",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cape_Gloucester",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-12-26",
+    "end": "1944-04-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3293566 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      148.416666666,
+      -5.45
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3293566 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 WWII battle in the Pacific Theater.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3293566 description"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "gilbert-and-marshall-islands-campaign",
+  "name": "Gilbert and Marshall Islands Campaign",
+  "kind": "operation",
+  "theatre": "pacific",
+  "wikidata": "Q2238546",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-11-01",
+    "end": "1944-02-23",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2238546 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      168.662,
+      6.926
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2238546 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1943 strategic operations of the United States against Imperial Japan during World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2238546 description"
+      }
+    ]
+  }
+}
