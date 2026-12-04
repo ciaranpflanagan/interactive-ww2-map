@@ -9,8 +9,8 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Sources: English Wikipedia (Operation Bodenplatte § Brussels-Melsbroek, revision 1386846375) only; the article's own sources were not read. Geometry: Wikidata coordinate of the present-day Melsbroek Air Base (Q651419), taken as the airfield's position; no wartime map was read, so 'approximate'. The article's table gives aircraft sent, lost and pilots lost per airfield; those totals are not recorded here because the table text was not taken as quotes. Not done: Allied loss totals beyond the squadron figures quoted."
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia (Operation Bodenplatte § Brussels-Melsbroek, revision 1386846375) only; the article's own sources were not read. Geometry: Wikidata coordinate of the present-day Melsbroek Air Base (Q651419), taken as the airfield's position; no wartime map was read, so 'approximate'. The article's table gives aircraft sent, lost and pilots lost per airfield; those totals are not recorded here because the table text was not taken as quotes. Not done: Allied loss totals beyond the squadron figures quoted. Source check (PR #157): an independent check-sources session re-fetched the pinned Wikipedia revisions and the cited Wikidata items and verified each cite and quote; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1945-01-01",
@@ -38,12 +38,22 @@
     ]
   },
   "summary": {
-    "text": "German fighters of Jagdgeschwader 27 and IV./Jagdgeschwader 54 attacked Melsbroek airfield near Brussels. The article describes it as one of the most successful attacks of the day: anti-aircraft positions were not manned and Allied aircraft were parked closely together, and several RAF squadrons lost machines. JG 27 suffered heavy losses, including 11 pilots killed.",
+    "text": "German fighters of Jagdgeschwader 27 and IV./Jagdgeschwader 54 attacked Melsbroek airfield near Brussels. The article calls the attack a great success: according to Emil Clade, who led III./JG 27, the anti-aircraft positions were not manned and Allied aircraft were parked close together, and several RAF squadrons lost machines. JG 27 suffered heavy losses, including 11 pilots killed.",
     "cite": [
       {
         "source": "wikipedia",
         "locator": "Operation Bodenplatte (revision 1386846375) § Brussels-Melsbroek",
         "quote": "The Germans hit Melsbroek hard."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § Brussels-Melsbroek",
+        "quote": "was a great success"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bodenplatte (revision 1386846375) § Brussels-Melsbroek",
+        "quote": "Emil Clade"
       },
       {
         "source": "wikipedia",

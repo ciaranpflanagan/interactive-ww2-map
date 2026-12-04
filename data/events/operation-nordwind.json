@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Wikipedia's article is titled 'Operation Northwind (1944)'; 'Operation Nordwind' redirects to it. Source: English Wikipedia only, read in this session via the MediaWiki API at the pinned revision in each locator. No official history was read (history.army.mil is not fetched here), so the cites are tertiary; upgrade to Clarke and Smith, 'Riviera to the Rhine' / Cole, 'The Ardennes' when readable. Parent: the article's infobox lists it as part of the Western Front and lists the Battle of the Bulge only in a campaign box, so no parent is asserted. Geometry: no coordinate exists for the operation; a single representative point is the Wikidata coordinate of Haguenau, near which the article says the offensive was halted. The area was Alsace and Lorraine and part of Rhineland-Palatinate. Casualty figures come from the infobox only (it attributes them to Clarke and Smith p. 527, Cirillo 2003 and a French history); they are not independently confirmed and may count different periods and units. Not done: other actions (Colmar Pocket and Strasbourg have their own unreviewed records and are not edited here)."
+    "status": "agent-checked",
+    "notes": "Wikipedia's article is titled 'Operation Northwind (1944)'; 'Operation Nordwind' redirects to it. Source: English Wikipedia only, read in this session via the MediaWiki API at the pinned revision in each locator. No official history was read (history.army.mil is not fetched here), so the cites are tertiary; upgrade to Clarke and Smith, 'Riviera to the Rhine' / Cole, 'The Ardennes' when readable. Parent: the article's infobox lists it as part of the Western Front and lists the Battle of the Bulge only in a campaign box, so no parent is asserted. Geometry: no coordinate exists for the operation; a single representative point is the Wikidata coordinate of Haguenau, near which the article says the offensive was halted. The area was Alsace and Lorraine and part of Rhineland-Palatinate. Checked by check-sources (PR #157): summary wording tightened to the article (the 21 January withdrawal was ordered for the 79th Infantry and 14th Armored Divisions, not the whole army). Casualty figures come from the infobox only (it attributes them to Clarke and Smith p. 527, Cirillo 2003 and a French history); they are not independently confirmed and may count different periods and units. Not done: other actions (Colmar Pocket and Strasbourg have their own unreviewed records and are not edited here). Source check (PR #157): an independent check-sources session re-fetched the pinned Wikipedia revisions and the cited Wikidata items and verified each cite and quote; see the PR comment for the verification table and fixes."
   },
   "time": {
     "start": "1944-12-31",
@@ -49,12 +49,17 @@
     ]
   },
   "summary": {
-    "text": "The last major German offensive on the Western Front, launched on 31 December 1944 against the US Seventh Army and the French First Army in Alsace, Lorraine and the adjoining part of Germany. It was meant to relieve pressure on German forces in the Ardennes and, according to the article, to seize Strasbourg. Seventh Army's line was thinly stretched after troops and supplies were sent north to the Ardennes. German units pushed forward until Seventh Army fell back to the Moder River on 21 January, and the offensive was halted near Haguenau on 25 January. It failed to reach its main objectives; the Colmar Pocket remained in German hands.",
+    "text": "The last major German offensive on the Western Front, launched on 31 December 1944 against the US Seventh Army and the French First Army in Alsace, Lorraine and the adjoining part of Germany. It was meant to relieve pressure on German forces in the Ardennes, and its goals included seizing Strasbourg. Seventh Army's line was thinly stretched after troops and supplies were sent north to the Ardennes. On 21 January Seventh Army ordered two depleted divisions to fall back to the Moder River, and on 25 January the offensive was halted near Haguenau. It failed to achieve its main objectives; Strasbourg was held, but the Colmar Pocket remained in German hands.",
     "cite": [
       {
         "source": "wikipedia",
         "locator": "Operation Northwind (1944) (revision 1376837722) § lead",
         "quote": "was the last major"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § lead",
+        "quote": "with its main objectives not achieved"
       },
       {
         "source": "wikipedia",
@@ -85,6 +90,11 @@
         "source": "wikipedia",
         "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
         "quote": "the Colmar Pocket was still in German hands"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Northwind (1944) (revision 1376837722) § Offensive",
+        "quote": "the Allies had successfully defended Strasbourg"
       }
     ]
   },
