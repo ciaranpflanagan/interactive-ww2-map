@@ -13,7 +13,7 @@
     "changelog:build": "tsx scripts/build-changelog.ts",
     "data:import-wikidata": "tsx scripts/import-wikidata.ts",
     "test:e2e": "playwright test --trace off",
-    "test:unit": "tsx scripts/test-geometry.ts && tsx scripts/test-changelog.ts && tsx scripts/test-time.ts",
+    "test:unit": "tsx scripts/test-geometry.ts && tsx scripts/test-changelog.ts && tsx scripts/test-time.ts && tsx scripts/test-series.ts",
     "check": "npm run test:unit && npm run data:validate && npm run typecheck && npm run build"
   },
   "dependencies": {

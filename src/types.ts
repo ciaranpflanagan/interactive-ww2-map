@@ -20,3 +20,10 @@ export interface EventImage {
   filePage: string; hero?: boolean; cite: Cite[];
 }
 export interface Source { id: string; title: string; type: string; license: string; url?: string; author?: string; publisher?: string; year?: number; notes?: string }
+
+// Mirrors schema/series.schema.json.
+export interface SeriesPoint { month: string; value: number; low?: number; high?: number; disputed?: boolean; cite: { source: string; locator?: string; quote: string }[] }
+export interface SeriesFile {
+  id: string; theatre: string; title: string; review: { status: ReviewStatus; notes?: string };
+  series: { id: string; label: string; unit: string; points: SeriesPoint[] }[];
+}
