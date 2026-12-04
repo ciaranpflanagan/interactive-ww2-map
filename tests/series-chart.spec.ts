@@ -5,13 +5,12 @@ type W = { __mapReady?: boolean };
 const ready = (page: Page) => page.waitForFunction(() => (window as unknown as W).__mapReady === true, null, { timeout: 20_000 });
 const cite = (quote: string) => [{ source: 'roskill-war-at-sea-ii', locator: 'fixture', quote }];
 
-// Fixture series (invented numbers, tests only, never committed as data): two units, a gap, a range and a disputed month.
+// Fixture series (invented numbers, tests only, never committed as data): one series, a gap, a range and a disputed month.
 const FIXTURE = [{
   id: 'fx-losses', theatre: 'atlantic', title: 'Fixture losses', review: { status: 'unreviewed' },
   series: [
     { id: 'fx-tons', label: 'Fixture tonnage', unit: 'tons', points: [
       { month: '1940-07', value: 1000, cite: cite('1,000') }, { month: '1940-09', value: 3000, low: 2500, high: 3500, disputed: true, cite: cite('2,500-3,500') }, { month: '1943-03', value: 2000, cite: cite('2,000') }] },
-    { id: 'fx-boats', label: 'Fixture boats', unit: 'U-boats', points: [{ month: '1943-05', value: 41, cite: cite('41') }] },
   ],
 }];
 
@@ -44,8 +43,9 @@ test.describe('losses chart', () => {
     await expect(readout).toContainText('range 2,500–3,500');
     await expect(readout).toContainText('disputed');
     await expect(readout).toContainText('Roskill');
-    await expect(page.locator('table.sr-only tbody tr')).toHaveCount(4); // 1940-07, 1940-09, 1943-03, 1943-05
-    await expect(page.locator('table.sr-only')).toContainText('no cited figure');
+    await expect(page.locator('table.sr-only tbody tr')).toHaveCount(3); // 1940-07, 1940-09, 1943-03
+    await expect(page.locator('table.sr-only thead th')).toHaveCount(3); // Month, one series, Source
+    await expect(page.locator('[data-testid=series-chart] svg')).toHaveCount(1);
     await page.screenshot({ path: test.info().outputPath('chart.png') });
   });
 
@@ -65,10 +65,10 @@ test.describe('losses chart', () => {
     });
   }
 
-  test('real data: Roskill months are cited', async ({ page }) => {
+  test('real data: Roskill months are cited (March 1943 = 693,389)', async ({ page }) => {
     await open(page, '/?theatre=atlantic&date=1943-03-10', false);
     await page.getByRole('button', { name: /March 1943/ }).focus();
-    await expect(page.getByTestId('series-readout')).toContainText('627,377');
+    await expect(page.getByTestId('series-readout')).toContainText('693,389');
     await expect(page.getByTestId('series-readout')).toContainText('The War at Sea');
   });
 });

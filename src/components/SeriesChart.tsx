@@ -10,7 +10,7 @@ const N = LAST - FIRST + 1;
 const idx = (month: string) => +month.slice(0, 4) * 12 + (+month.slice(5, 7) - 1) - FIRST;
 const monthLabel = (m: string) => new Date(Date.UTC(+m.slice(0, 4), +m.slice(5, 7) - 1, 1)).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 const fmtNum = (n: number) => n.toLocaleString('en-GB');
-const ROW = 34;
+const ROW = 90; // one row fills the panel (the two old rows were 2 x 34 + gap, and the readout wraps to two lines)
 
 /**
  * Monthly figures for the chosen theatre, one small row per series on a shared time axis, with the timeline's date marked.
@@ -69,7 +69,7 @@ export default function SeriesChart({ files, day, sources, onPick }: Props) {
         <span className="series-now" style={{ left: `${nowFrac * 100}%` }} data-testid="series-now" aria-hidden />
       </div>
       <div className="series-axis" aria-hidden>
-        {[1939, 1940, 1941, 1942, 1943, 1944, 1945].map((y) => <span key={y} style={{ left: `${(Math.max(0, y * 12 - FIRST) / N) * 100}%` }}>{y}</span>)}
+        {[1940, 1941, 1942, 1943, 1944, 1945].map((y) => <span key={y} style={{ left: `${((y * 12 - FIRST) / N) * 100}%` }}>{y}</span>)}
       </div>
       <p className="series-readout small" data-testid="series-readout">
         {shown ? <><strong>{monthLabel(shown)}</strong> · {describe(shown)} · <span className="muted">{[...new Set(rows.flatMap((r) => r.byMonth.get(shown)?.cite ?? []).map((c) => `${sourceName(c.source)}${c.locator && c.locator !== 'fixture' ? `, ${c.locator.replace(/,? ?(\d{4} table|[A-Z][a-z]+ row).*$/, '')}` : ''}`))].join('; ')}</span></>
