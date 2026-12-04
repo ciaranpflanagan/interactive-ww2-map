@@ -46,6 +46,24 @@
         "cite": { "$ref": "#/$defs/cites" }
       }
     },
+    "track": {
+      "type": "object", "additionalProperties": false, "required": ["accuracy", "points"],
+      "description": "A timed route (a convoy crossing, a raider's cruise): the map draws it up to the timeline's current time. Each position is a claim, so each point carries its own cite. `at` must increase along the track (checked by npm run data:validate).",
+      "properties": {
+        "accuracy": { "enum": ["precise", "approximate", "representative"], "description": "As for geometry.accuracy." },
+        "points": {
+          "type": "array", "minItems": 2,
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["at", "coordinates", "cite"],
+            "properties": {
+              "at": { "$ref": "#/$defs/isoTime", "description": "Date or datetime the source gives for this position; a bare date is read as 00:00 UTC." },
+              "coordinates": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2, "description": "[longitude, latitude]." },
+              "cite": { "$ref": "#/$defs/cites" }
+            }
+          }
+        }
+      }
+    },
     "summary": {
       "type": "object", "additionalProperties": false, "required": ["text", "cite"],
       "properties": { "text": { "type": "string", "minLength": 1 }, "cite": { "$ref": "#/$defs/cites" } }

@@ -41,6 +41,13 @@ export default function AboutDialog({ sources, counts, onClose }: { sources: Rec
       </p>
       <h3>Map</h3>
       <p className="small">Basemap by OpenFreeMap. Map data © OpenMapTiles, © OpenStreetMap contributors. The basemap shows present-day geography.</p>
+      <p className="small">
+        The Ocean basemap is shaded relief of the GEBCO_2026 Grid, served by the <a href="https://www.gebco.net/data-products/gebco-web-services/web-map-service" target="_blank" rel="noopener">GEBCO web map service</a>:
+        “Imagery reproduced from the GEBCO_2026 Grid, GEBCO Compilation Group (2026) GEBCO 2026 Grid (doi:10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa)”.
+        GEBCO places the grid in the public domain under its <a href="https://www.gebco.net/data-products/gridded-bathymetry/terms-of-use" target="_blank" rel="noopener">terms of use</a>;
+        this site is not endorsed by GEBCO, the IHO or the IOC, and the imagery must not be used for navigation or safety at sea.
+        It is the default basemap for the Atlantic theatre unless you choose another.
+      </p>
     </dialog>
   );
 }

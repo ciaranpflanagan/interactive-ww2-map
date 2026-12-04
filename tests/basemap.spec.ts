@@ -72,8 +72,8 @@ test('keyboard use, persistence, theme switch, selection and clickable markers',
   await picker(page).focus();
   await expect(picker(page)).toBeFocused();
   await page.keyboard.press('ArrowDown');
-  await expect(picker(page)).toHaveValue('satellite');
-  await expect(map).toHaveAttribute('data-basemap', 'satellite');
+  await expect(picker(page)).toHaveValue('ocean');
+  await expect(map).toHaveAttribute('data-basemap', 'ocean');
   await expect(page.getByTestId('event-panel')).toBeVisible(); // selection kept
   const after = await page.evaluate(() => { const m = (window as unknown as W).__map; return { z: m.getZoom(), c: m.getCenter().lng }; });
   expect(after.z).toBeCloseTo(view.z, 1);
