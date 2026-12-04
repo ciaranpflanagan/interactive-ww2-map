@@ -1,0 +1,79 @@
+{
+  "id": "operation-supercharge",
+  "name": "Operation Supercharge",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "second-battle-of-el-alamein",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New for #163. Date from Maughan ch. 15 (running head '1-2 Nov', map caption 'Supercharge, 2nd November', start-line time on the 2nd). Point is the parent's representative coordinate; Supercharge was launched west of Tel el Eisa and Kidney Ridge but no coordinate was sourced."
+  },
+  "time": {
+    "start": "1942-11-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 15, p. 730",
+        "quote": "moved from the start-line on time at 1.5 a.m. on the 2nd"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.943055555,
+      30.841388888
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q153376 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The second great British assault of the battle, launched in the early hours of 2 November 1942. The 151st and 152nd Infantry Brigades attacked behind a heavy barrage, and the 9th Armoured Brigade and 1st Armoured Division then passed through to break out. Maughan describes the day's armoured battles as not great field victories but the finally decisive engagements of the offensive.",
+    "cite": [
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 15, pp. 727, 729–731",
+        "quote": "The battles fought that day by the armoured regiments debouching from the SUPERCHARGE bridgehead were not great field victories, but they were the finally decisive engagements"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "British tanks for the break-out (1st Armoured Division and 9th Armoured Brigade)",
+      "value": "403",
+      "low": 403,
+      "high": 403,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "maughan-tobruk-and-el-alamein",
+          "locator": "ch. 15, p. 730",
+          "quote": "the 403 tanks of the 1st Armoured Division and 9th Armoured Brigade"
+        }
+      ]
+    },
+    {
+      "label": "Axis tanks available, 1 Nov (German records)",
+      "value": "105 German + 189 Italian",
+      "low": 294,
+      "high": 294,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "maughan-tobruk-and-el-alamein",
+          "locator": "ch. 15, p. 730",
+          "quote": "The enemy therefore had 105 German tanks and 189 Italian"
+        }
+      ]
+    }
+  ]
+}

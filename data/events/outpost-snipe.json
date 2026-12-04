@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Summary and tank claim from Maughan ch. 15 (updated for #163). Dates and coordinate are still the Wikidata import (unverified against an official source); Maughan's running head for the passage is '26-27 Oct'. Maughan notes the 2/Rifle Brigade was in this position owing to a map-misreading, and withdrew that night."
   },
   "time": {
     "start": "1942-10-26",
@@ -39,12 +39,30 @@
     ]
   },
   "summary": {
-    "text": "World War II location in the Second Battle of El Alamein.",
+    "text": "A position (Snipe) near Kidney Ridge held by the 2nd Battalion, Rifle Brigade, with 19 six-pounder anti-tank guns, which beat off repeated German armoured attacks on 26–27 October 1942 and was littered with destroyed tanks. The battalion withdrew that night.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7112857 description"
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 15, p. 697",
+        "quote": "outpost (appropriately named Snipe) was littered with tanks destroyed by them"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Axis tanks and self-propelled guns knocked out in the day",
+      "value": "60–70 (at least 32 irrecoverable)",
+      "low": 60,
+      "high": 70,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "maughan-tobruk-and-el-alamein",
+          "locator": "ch. 15, p. 697",
+          "quote": "knocking out in the day some 60 or 70 tanks and self-propelled guns, of which at least 32 were irrecoverable"
+        }
+      ]
+    }
+  ]
 }

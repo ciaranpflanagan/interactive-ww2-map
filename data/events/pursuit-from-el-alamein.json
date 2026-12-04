@@ -1,0 +1,49 @@
+{
+  "id": "pursuit-from-el-alamein",
+  "name": "Pursuit from El Alamein",
+  "kind": "action",
+  "theatre": "mediterranean-north-africa",
+  "parent": "western-desert-campaign",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New for #163. Start from Maughan ch. 15 pp. 741–742. The pursuit's end (arrival at El Agheila, Dec 1942) is NOT sourced here: Playfair vol. IV was not readable. The existing Battle of El Agheila record is untouched. Point is the parent battle's representative coordinate (start of the retreat)."
+  },
+  "time": {
+    "start": "1942-11-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 15, p. 741",
+        "quote": "4-5 Nov AXIS TRAFFIC IN CONFUSION"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.943055555,
+      30.841388888
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q153376 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Following the break-out, Rommel ordered a withdrawal to Mersa Matruh on 4–5 November 1942 after Hitler's intervention had delayed it. Maughan judges that Eighth Army's pursuit lacked the drive needed to cut off the retreating army, and later rain slowed it further. British tanks entered Matruh on 8 November.",
+    "cite": [
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 15, pp. 741–742",
+        "quote": "British tanks entered Matruh on 8th November"
+      }
+    ]
+  }
+}

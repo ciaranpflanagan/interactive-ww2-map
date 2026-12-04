@@ -1,0 +1,62 @@
+{
+  "id": "operation-lightfoot",
+  "name": "Operation Lightfoot",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "second-battle-of-el-alamein",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New for #163. Start date and plan from Maughan ch. 14. No end date: Maughan describes the plan giving way to the 'dogfight' and then Supercharge without a single closing date. Point is the parent's representative coordinate; the attack spanned the northern sector between the sea and Miteiriya Ridge."
+  },
+  "time": {
+    "start": "1942-10-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 14, p. 665",
+        "quote": "at the stroke of 9.40 p.m., flashes from hundreds of guns"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.943055555,
+      30.841388888
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q153376 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The opening plan of the Second Battle of El Alamein. XXX Corps (9th Australian, 51st Highland, 2nd New Zealand and 1st South African Divisions, with the 23rd Armoured Brigade) was to break into the Axis defences between the sea and Miteiriya Ridge by moonlight under a heavy artillery barrage, while X Corps' armour passed through the lanes cleared in the minefields and XIII Corps made a diversionary attack in the south.",
+    "cite": [
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 14, pp. 644–645",
+        "quote": "The operation was to be called \"Lightfoot\""
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Opening bombardment",
+      "value": "9.40 p.m., 23 Oct 1942",
+      "cite": [
+        {
+          "source": "maughan-tobruk-and-el-alamein",
+          "locator": "ch. 14, p. 665",
+          "quote": "at the stroke of 9.40 p.m."
+        }
+      ]
+    }
+  ]
+}

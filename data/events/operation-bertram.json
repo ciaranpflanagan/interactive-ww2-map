@@ -1,0 +1,54 @@
+{
+  "id": "operation-bertram",
+  "name": "Operation Bertram",
+  "kind": "operation",
+  "theatre": "mediterranean-north-africa",
+  "parent": "second-battle-of-el-alamein",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New for #163. The name 'Bertram' and the September dating come from Wikipedia (revision 1388849872); Maughan describes the same cover plan (ch. 14, p. 648) without using the name. Representative point only; the deception was spread across the front, with dummy installations in the south."
+  },
+  "time": {
+    "start": "1942-09-01",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Second Battle of El Alamein (revision 1388849872) § Operation Bertram",
+        "quote": "In September, they dumped waste materials"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.943055555,
+      30.841388888
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q153376 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Eighth Army's deception plan before the battle. It aimed to make the Axis believe the attack would come later, in November, and in the south. Measures included a dummy pipeline built at a pace implying it would not be finished until after the October moon, dummy vehicles and tanks, and real tanks disguised as lorries in the north.",
+    "cite": [
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 14, p. 648",
+        "quote": "the main attack would then be made in the south"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Second Battle of El Alamein (revision 1388849872) § Operation Bertram",
+        "quote": "Operation Bertram"
+      }
+    ]
+  }
+}
