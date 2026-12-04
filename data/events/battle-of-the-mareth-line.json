@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Re-sourced from Howe. Start 20 Mar is the first major attack (the Wikidata 16 Mar start was not supported); end 29 Mar is when El Hamma and Gabès were in Allied hands. Geometry is still the Wikidata point (Mareth)."
+    "status": "agent-checked",
+    "notes": "Re-sourced from Howe. Start 20 Mar is the first major attack (the Wikidata 16 Mar start was not supported); end 29 Mar is when El Hamma and Gabès were in Allied hands. Geometry is still the Wikidata point (Mareth). Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
   },
   "time": {
     "start": "1943-03-20",
@@ -54,6 +54,11 @@
       },
       {
         "source": "cmh-northwest-africa",
+        "locator": "Ch. XXVII, p. 534",
+        "quote": "support of General Freyberg's outflanking maneuver"
+      },
+      {
+        "source": "cmh-northwest-africa",
         "locator": "Ch. XXVII, p. 537",
         "quote": "The battle of the Mareth Position had been won."
       }
@@ -61,7 +66,7 @@
   },
   "facts": [
     {
-      "label": "Prisoners taken by the British Eighth Army",
+      "label": "Prisoners taken by the British Empire forces",
       "value": "about 7,000",
       "side": "axis",
       "cite": [

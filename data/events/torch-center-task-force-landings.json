@@ -8,8 +8,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Point is Oran city (Wikidata), standing in for landings at Arzew and on beaches either side of Oran. End date is the Oran cease-fire (10 Nov)."
+    "status": "agent-checked",
+    "notes": "Point is Oran city (Wikidata), standing in for landings at Arzew and on beaches either side of Oran. End date is the Oran cease-fire (10 Nov). Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
   },
   "time": {
     "start": "1942-11-08",
@@ -70,8 +70,8 @@
   "facts": [
     {
       "label": "French killed at Oran",
-      "value": "165 (cited from a 1948 publication; Howe notes reliable statistics are lacking)",
-      "side": "axis",
+      "value": "165 (as listed in a 1948 Paris publication; Howe notes reliable statistics are lacking)",
+      "side": "French",
       "cite": [
         {
           "source": "cmh-northwest-africa",

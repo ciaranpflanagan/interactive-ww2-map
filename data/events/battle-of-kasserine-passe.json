@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Re-sourced from Howe. Start 19 Feb is when Group Rommel began probing Sbiba and Kasserine passes; end 23 Feb is the completed Axis withdrawal northwest of Kasserine pass (Wikidata gave 19–25 Feb). Sidi Bou Zid (14 Feb) is a separate event. The prisoner range compares Axis claims (14–22 Feb) with a later Axis consolidated report (16–24 Feb), which cover different periods, so it is flagged disputed. Geometry is still the Wikidata point."
+    "status": "agent-checked",
+    "notes": "Re-sourced from Howe. Start 19 Feb is when Group Rommel began probing Sbiba and Kasserine passes; end 23 Feb is the completed Axis withdrawal northwest of Kasserine pass (Wikidata gave 19–25 Feb). Sidi Bou Zid (14 Feb) is a separate event. The prisoner range compares Axis claims (14–22 Feb) with a later Axis consolidated report (16–24 Feb), which cover different periods, so it is flagged disputed. Geometry is still the Wikidata point. Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
   },
   "time": {
     "start": "1943-02-19",
@@ -59,6 +59,16 @@
       },
       {
         "source": "cmh-northwest-africa",
+        "locator": "Ch. XXIV, p. 464",
+        "quote": "Thala Narrowly Escapes Capture"
+      },
+      {
+        "source": "cmh-northwest-africa",
+        "locator": "Ch. XXIV, p. 466",
+        "quote": "General Irwin's arrival with the American artillery at Thala was highly encouraging"
+      },
+      {
+        "source": "cmh-northwest-africa",
         "locator": "Ch. XXIV, p. 478",
         "quote": "the Axis had achieved a tactical success rather than a major victory influencing the strategy of the campaign"
       }
@@ -66,7 +76,7 @@
   },
   "facts": [
     {
-      "label": "Allied prisoners taken by the Axis (Feb 1943 battles)",
+      "label": "Allied prisoners claimed by the Axis (February 1943 battles, 14–24 Feb)",
       "value": "3,721–4,026",
       "low": 3721,
       "high": 4026,
@@ -86,7 +96,7 @@
       ]
     },
     {
-      "label": "German personnel losses, 16–24 Feb",
+      "label": "German personnel losses, 16–24 Feb (as reported by the Axis)",
       "value": "989 (201 killed, 536 wounded, 252 missing)",
       "low": 989,
       "high": 989,
@@ -95,7 +105,7 @@
         {
           "source": "cmh-northwest-africa",
           "locator": "Ch. XXIV, p. 477 (as reported by the Axis)",
-          "quote": "Total 989 Individual weapons: 47 Killed 201"
+          "quote": "Total 989 Individual weapons: 47 Killed 201 Light machine guns: 11 Wounded 536 20-mm. antiaircraft guns: 3 Missing 252"
         }
       ]
     }

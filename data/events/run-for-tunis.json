@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Re-sourced from Howe. Start 11 Nov is the first British landing at Bougie (the eastward move); Axis airlift into Tunisia began 9 Nov. End 24 Dec is the decision to defer the main attack indefinitely; fighting at Longstop Hill continued into 25 Dec. Wikidata gave 10 Nov–25 Dec. Geometry moved from the Tunisia-wide point to Tunis (representative), the objective."
+    "status": "agent-checked",
+    "notes": "Re-sourced from Howe. Start 11 Nov is the first British landing at Bougie (the eastward move); Axis airlift into Tunisia began 9 Nov. End 24 Dec is the decision to defer the main attack indefinitely; fighting at Longstop Hill continued into 25 Dec. Wikidata gave 10 Nov–25 Dec. Geometry moved from the Tunisia-wide point to Tunis (representative), the objective. Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
   },
   "time": {
     "start": "1942-11-11",

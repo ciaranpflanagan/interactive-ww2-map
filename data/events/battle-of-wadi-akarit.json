@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Howe covers this British battle briefly as part of the Eighth Army's advance (Ch. XXVII); Playfair and the New Zealand official history were not reachable. Geometry unchanged from the #148 Wikidata import (single representative point). End date is the Axis withdrawal on the night of 6–7 April."
+    "status": "agent-checked",
+    "notes": "Howe covers this British battle briefly as part of the Eighth Army's advance (Ch. XXVII); Playfair and the New Zealand official history were not reachable. Geometry unchanged from the #148 Wikidata import (single representative point). End date is the Axis withdrawal on the night of 6–7 April. Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
   },
   "time": {
     "start": "1943-04-06",

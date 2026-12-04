@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Dates, summary and casualty facts re-sourced from Howe (US Army CMH, Northwest Africa). Coordinate is still the single Wikidata point (representative); the three landing areas are separate child events. End date 11 Nov is the cease-fire in Morocco; Wikidata gave 16 Nov and no official-history source for that date was read. Allied casualty figures differ between the preliminary 1945 table and the 1953 final report, both given by Howe, so they are recorded as a disputed range."
+    "status": "agent-checked",
+    "notes": "Dates, summary and casualty facts re-sourced from Howe (US Army CMH, Northwest Africa). Coordinate is still the single Wikidata point (representative); the three landing areas are separate child events. End date 11 Nov is the cease-fire in Morocco; Wikidata gave 16 Nov and no official-history source for that date was read. U.S. killed differ between the preliminary 1945 table (526) and the 1953 final report (449), both given by Howe, so they are recorded as a disputed range. check-sources: the 449 figure is in note a to the U.S. Forces row, so the range was corrected from 449–530 (530 is the Allied total including British Commandos) to 449–526, and 'ground' was dropped because the table includes the Twelfth Air Force. Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
   },
   "time": {
     "start": "1942-11-08",
@@ -70,29 +70,29 @@
   },
   "facts": [
     {
-      "label": "Allied ground battle deaths",
-      "value": "449–530 killed",
+      "label": "U.S. forces killed, 8–11 November (preliminary and final Army casualty reports)",
+      "value": "449–526 killed",
       "low": 449,
-      "high": 530,
+      "high": 526,
       "side": "allied",
       "disputed": true,
       "cite": [
         {
           "source": "cmh-northwest-africa",
-          "locator": "Ch. IX, p. 173, Table 4 (preliminary data, April 1945)",
-          "quote": "Total 1,469 530 887 52"
+          "locator": "Ch. IX, p. 173, Table 4, U.S. Forces row (preliminary data, April 1945)",
+          "quote": "U.S. Forces a 1,404 526 837 41"
         },
         {
           "source": "cmh-northwest-africa",
-          "locator": "Ch. IX, p. 173, Table 4 note a (Final Report, June 1953)",
+          "locator": "Ch. IX, p. 173, Table 4 note a to the U.S. Forces row (Final Report, June 1953)",
           "quote": "totaling 449 killed in action, 720 wounded, and 85 captured or missing"
         }
       ]
     },
     {
       "label": "French killed (Casablanca, Oran, Algiers)",
-      "value": "475 at Casablanca, 165 at Oran, 11 at Algiers (cited from a 1948 German-French publication; Howe notes reliable statistics are lacking)",
-      "side": "axis",
+      "value": "475 at Casablanca, 165 at Oran, 11 at Algiers (as listed in a 1948 Paris publication; Howe notes reliable statistics are lacking)",
+      "side": "French",
       "cite": [
         {
           "source": "cmh-northwest-africa",

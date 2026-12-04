@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Dates and summary re-sourced. Start date from Wikipedia lead (revision 1388908312); Howe's volume does not state a start date for the campaign as a whole that was checked here. Prisoner totals: Howe gives about 275,000 for the last week only; Playfair's 238,243 'unwounded prisoners' is reported via Wikipedia (Playfair p. 460 was not read directly). The two are not strictly the same measure, so the range is flagged disputed. Wikipedia also cites Facchini for 'over 170,000' surrendering; that figure was not used. Geometry is still the Wikidata point for Tunisia as a whole."
+    "status": "agent-checked",
+    "notes": "Dates and summary re-sourced. Start date from Wikipedia lead (revision 1388908312); Howe's volume does not state a start date for the campaign as a whole that was checked here. Prisoner totals: Howe gives about 275,000 for the last week only; Playfair's 238,243 'unwounded prisoners' is reported via Wikipedia (Playfair p. 460 was not read directly). The two are not strictly the same measure, so the range is flagged disputed. Wikipedia also cites Facchini for 'over 170,000' surrendering; that figure was not used. Geometry is still the Wikidata point for Tunisia as a whole. Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
   },
   "time": {
     "start": "1942-11-17",
@@ -45,12 +45,17 @@
     ]
   },
   "summary": {
-    "text": "Series of battles in Tunisia between Allied forces (advancing from Algeria and, later, Libya) and Axis forces holding the Tunisian bridgehead, which ended in the surrender of the Axis forces in mid-May 1943.",
+    "text": "Series of battles in Tunisia between Allied forces (attacking from the west and from the east) and Axis forces holding the Tunisian bridgehead, which ended in the surrender of the Axis forces in mid-May 1943.",
     "cite": [
       {
         "source": "wikipedia",
         "locator": "Tunisian campaign (revision 1388908312) § Lead",
         "quote": "between Axis and Allied forces from 17 November 1942 to 13 May 1943"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Tunisian campaign (revision 1388908312) § Lead",
+        "quote": "Allied assaults from east and west led to the decisive defeat of the Axis"
       },
       {
         "source": "cmh-northwest-africa",
@@ -81,7 +86,7 @@
       ]
     },
     {
-      "label": "Allied casualties",
+      "label": "Allied casualties (First Army from 8 Nov 1942, Eighth Army from 9 Feb 1943)",
       "value": "76,020",
       "low": 76020,
       "high": 76020,

@@ -8,8 +8,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Point is Fedala (Mohammedia) from Wikidata, a representative point for three landing areas (Safi, Fedala, Mehdia–Port-Lyautey) along about 250 km of coast. Naval Battle of Casablanca (existing record) not edited here. Howe's 337/637/122/71 figure is for U.S. Army and Navy losses in the Moroccan fighting."
+    "status": "agent-checked",
+    "notes": "Point is Fedala (Mohammedia) from Wikidata, a representative point for three landing areas (Safi, Fedala, Mehdia–Port-Lyautey) along about 250 km of coast. Naval Battle of Casablanca (existing record) not edited here. Howe's 337/637/122/71 figure is for U.S. Army and Navy losses in the Moroccan fighting. Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
   },
   "time": {
     "start": "1942-11-08",

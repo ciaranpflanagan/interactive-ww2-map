@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Start date from Howe; end date not set (the Axis advance continued toward Sbeïtla, Gafsa and Kasserine). Geometry unchanged from the #148 Wikidata import (single representative point). The imported end date 17 Feb (Wikidata) was dropped because Howe pages read do not state it."
+    "status": "agent-checked",
+    "notes": "Start date from Howe; end date not set (the Axis advance continued toward Sbeïtla, Gafsa and Kasserine). Geometry unchanged from the #148 Wikidata import (single representative point). The imported end date 17 Feb (Wikidata) was dropped because Howe pages read do not state it. Source check (PR #172): every Howe cite verified by an independent check-sources session against the HyperWar transcription (quote found on the cited printed page and read in context); Wikipedia cites verified against revision 1388908312 as Wikipedia claims only (Playfair not read); Wikidata coordinates match P625. See the PR comment."
   },
   "time": {
     "start": "1943-02-14",
