@@ -91,6 +91,8 @@ test('the then map ignores the pointer, so markers stay clickable on both sides 
       const f = m.queryRenderedFeatures({ layers: ['events-point'] })[0];
       m.jumpTo({ center: (f.geometry as GeoJSON.Point).coordinates as [number, number] });
     });
+    await divider(page).focus();
+    await page.keyboard.press('Home'); // park the divider at the edge: at 50% it covers the centred marker
     await expect.poll(pointAt, { timeout: 15_000 }).not.toBeNull();
     const pt = (await pointAt())!;
     await divider(page).focus();
