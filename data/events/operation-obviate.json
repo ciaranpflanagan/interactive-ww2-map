@@ -1,0 +1,48 @@
+{
+  "id": "operation-obviate",
+  "name": "Operation Obviate",
+  "kind": "operation",
+  "theatre": "atlantic",
+  "wikidata": "Q7097348",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Obviate",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1944-10-29",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7097348 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      18.95,
+      69.66666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7097348 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1944 unsuccessful British air raid in World War II.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q7097348 description"
+      }
+    ]
+  }
+}

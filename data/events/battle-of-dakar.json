@@ -1,0 +1,49 @@
+{
+  "id": "battle-of-dakar",
+  "name": "Battle of Dakar",
+  "kind": "battle",
+  "theatre": "atlantic",
+  "wikidata": "Q696829",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Dakar",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-09-23",
+    "end": "1940-09-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696829 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -17.420724,
+      14.67862
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696829 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1940 WWII battle.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q696829 description"
+      }
+    ]
+  }
+}

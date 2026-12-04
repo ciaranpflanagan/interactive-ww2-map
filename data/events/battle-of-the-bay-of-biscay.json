@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-the-bay-of-biscay",
+  "name": "Battle of the Bay of Biscay",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "wikidata": "Q18326240",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Bay_of_Biscay",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1943-12-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q18326240 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -12,
+      45
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q18326240 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Naval action that took place on 28 December 1943.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q18326240 description"
+      }
+    ]
+  }
+}

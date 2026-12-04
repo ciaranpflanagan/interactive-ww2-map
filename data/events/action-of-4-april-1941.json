@@ -1,0 +1,48 @@
+{
+  "id": "action-of-4-april-1941",
+  "name": "Action of 4 April 1941",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "wikidata": "Q4677364",
+  "wikipedia": "https://en.wikipedia.org/wiki/Action_of_4_April_1941",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-04-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4677364 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -40.5,
+      14.5
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4677364 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Naval battle of WWII.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4677364 description"
+      }
+    ]
+  }
+}

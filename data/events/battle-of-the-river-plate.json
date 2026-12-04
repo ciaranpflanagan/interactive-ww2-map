@@ -1,0 +1,48 @@
+{
+  "id": "battle-of-the-river-plate",
+  "name": "Battle of the River Plate",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "wikidata": "Q713529",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_River_Plate",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1939-12-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q713529 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -49,
+      -34
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q713529 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1939 first naval battle of the Second World War.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q713529 description"
+      }
+    ]
+  }
+}

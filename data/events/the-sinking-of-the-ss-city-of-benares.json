@@ -1,0 +1,48 @@
+{
+  "id": "the-sinking-of-the-ss-city-of-benares",
+  "name": "The Sinking of the SS City of Benares",
+  "kind": "other",
+  "theatre": "atlantic",
+  "wikidata": "Q111170179",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sinking_of_the_SS_City_of_Benares",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1940-09-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q111170179 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -21.25,
+      56.716666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q111170179 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "British transport sinking by Germany in 1940.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q111170179 description"
+      }
+    ]
+  }
+}

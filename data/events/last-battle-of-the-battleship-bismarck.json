@@ -1,0 +1,50 @@
+{
+  "id": "last-battle-of-the-battleship-bismarck",
+  "name": "Last battle of the battleship Bismarck",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "parent": "operation-rheinubung",
+  "wikidata": "Q6497833",
+  "wikipedia": "https://en.wikipedia.org/wiki/Last_battle_of_Bismarck",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1941-05-26",
+    "end": "1941-05-27",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6497833 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -16.2,
+      48.166666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6497833 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Sinking of the battleship Bismarck.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6497833 description"
+      }
+    ]
+  }
+}

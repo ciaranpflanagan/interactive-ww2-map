@@ -1,0 +1,48 @@
+{
+  "id": "st-nazaire-raid",
+  "name": "St Nazaire Raid",
+  "kind": "operation",
+  "theatre": "atlantic",
+  "wikidata": "Q572676",
+  "wikipedia": "https://en.wikipedia.org/wiki/St_Nazaire_Raid",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+  },
+  "time": {
+    "start": "1942-03-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q572676 P585"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -2.1966,
+      47.2748
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q572676 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "1942 marine operation during ww2.",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q572676 description"
+      }
+    ]
+  }
+}
