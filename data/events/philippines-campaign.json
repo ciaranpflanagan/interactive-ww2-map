@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. check-sources (PR #155): the start, 7 December 1941, is the date east of the International Date Line; in the Philippines the attacks began on 8 December 1941 local time (English Wikipedia), so the start is likely one day early."
   },
   "time": {
     "start": "1941-12-07",

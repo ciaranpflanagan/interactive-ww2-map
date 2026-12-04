@@ -11,16 +11,15 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. check-sources (PR #155): end date dropped; Wikidata gives the end only to the month (February 1942), so 1942-02-01 was not a sourced day."
   },
   "time": {
     "start": "1942-01-23",
-    "end": "1942-02-01",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1572785 P580 / P582"
+        "locator": "Q1572785 P580"
       }
     ]
   },
