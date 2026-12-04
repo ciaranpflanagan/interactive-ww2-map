@@ -8,8 +8,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "New for #163. Start date and plan from Maughan ch. 14. No end date: Maughan describes the plan giving way to the 'dogfight' and then Supercharge without a single closing date. Point is the parent's representative coordinate; the attack spanned the northern sector between the sea and Miteiriya Ridge."
+    "status": "agent-checked",
+    "notes": "New for #163. Start date and plan from Maughan ch. 14. No end date: Maughan describes the plan giving way to the 'dogfight' and then Supercharge without a single closing date. Point is the parent's representative coordinate; the attack spanned the northern sector between the sea and Miteiriya Ridge. Checked by check-sources for PR #171."
   },
   "time": {
     "start": "1942-10-23",
@@ -33,6 +33,11 @@
       {
         "source": "wikidata",
         "locator": "Q153376 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Second Battle of El Alamein (revision 1388849872) § Infobox (coordinates)",
+        "quote": "30|50|29|N|28|56|35|E"
       }
     ]
   },

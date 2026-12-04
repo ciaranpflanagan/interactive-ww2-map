@@ -8,8 +8,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "New for #163. Date from Maughan ch. 15 (running head '1-2 Nov', map caption 'Supercharge, 2nd November', start-line time on the 2nd). Point is the parent's representative coordinate; Supercharge was launched west of Tel el Eisa and Kidney Ridge but no coordinate was sourced."
+    "status": "agent-checked",
+    "notes": "New for #163. Date from Maughan ch. 15 (running head '1-2 Nov', map caption 'Supercharge, 2nd November', start-line time on the 2nd). Point is the parent's representative coordinate; Supercharge was launched west of Tel el Eisa and Kidney Ridge but no coordinate was sourced. Checked by check-sources for PR #171."
   },
   "time": {
     "start": "1942-11-02",
@@ -33,6 +33,11 @@
       {
         "source": "wikidata",
         "locator": "Q153376 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Second Battle of El Alamein (revision 1388849872) § Infobox (coordinates)",
+        "quote": "30|50|29|N|28|56|35|E"
       }
     ]
   },

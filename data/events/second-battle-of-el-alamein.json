@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Researched for #163 from Maughan (Australian official history, AWM) with Wikipedia (pinned revision 1388849872) as a lead. Playfair vol. IV and the NZ official history could not be read in this environment, so Axis casualty and prisoner totals rest on Wikipedia alone. END DATE: Wikipedia gives 4 Nov 1942 (end of the battle proper, Axis retreat from 4–5 Nov); the earlier Wikidata import said 11 Nov. Maughan counts the 9th Division's battle as 23 Oct–5 Nov. 11 Nov is not supported by anything read, so 4 Nov is used. Coordinate is Wikidata's single representative point; the battle covered a front of roughly 40 miles, so no area geometry is drawn."
+    "status": "agent-checked",
+    "notes": "Researched for #163 from Maughan (Australian official history, AWM) with Wikipedia (pinned revision 1388849872) as a lead. Playfair vol. IV and the NZ official history could not be read in this environment, so Axis casualty and prisoner totals rest on Wikipedia alone. END DATE: Wikipedia gives 4 Nov 1942 (end of the battle proper, Axis retreat from 4–5 Nov); the earlier Wikidata import said 11 Nov. Maughan counts the 9th Division's battle as 23 Oct–5 Nov. 11 Nov is not supported by anything read, so 4 Nov is used. Coordinate is Wikidata's single representative point; the battle covered a front of roughly 40 miles, so no area geometry is drawn. Checked by check-sources for PR #171: Maughan cites read in the AWM chapter PDFs; Wikipedia cites read in revision 1388849872; the Wikidata coordinate matches the Wikipedia infobox coordinate (El Alamein)."
   },
   "time": {
     "start": "1942-10-23",
@@ -41,6 +41,11 @@
       {
         "source": "wikidata",
         "locator": "Q153376 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Second Battle of El Alamein (revision 1388849872) § Infobox (coordinates)",
+        "quote": "30|50|29|N|28|56|35|E"
       }
     ]
   },
@@ -49,7 +54,7 @@
     "cite": [
       {
         "source": "maughan-tobruk-and-el-alamein",
-        "locator": "ch. 15, p. 742",
+        "locator": "ch. 15, pp. 742–743",
         "quote": "The Battle of El Alamein was fought in three phases"
       },
       {
@@ -59,8 +64,13 @@
       },
       {
         "source": "maughan-tobruk-and-el-alamein",
-        "locator": "ch. 15, p. 741",
-        "quote": "Rommel ordered withdrawal to Matruh"
+        "locator": "ch. 15, p. 677",
+        "quote": "judged only in terms of the objectives prescribed, the attack had not succeeded"
+      },
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 15, pp. 740–741",
+        "quote": "He ordered withdrawal to Matruh"
       },
       {
         "source": "maughan-tobruk-and-el-alamein",
@@ -114,7 +124,7 @@
     },
     {
       "label": "Axis casualties",
-      "value": "41,800–73,000 (reported range; includes prisoners)",
+      "value": "41,800–73,000 (reported range)",
       "low": 41800,
       "high": 73000,
       "side": "axis",
@@ -124,11 +134,6 @@
           "source": "wikipedia",
           "locator": "Second Battle of El Alamein (revision 1388849872) § Infobox (casualties2, citing Clodfelter 2017 p. 455)",
           "quote": "41,800–73,000 casualties"
-        },
-        {
-          "source": "maughan-tobruk-and-el-alamein",
-          "locator": "ch. 15, p. 742",
-          "quote": "about twice as many of the enemy were captured"
         }
       ]
     },

@@ -8,8 +8,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "New for #163. The name 'Bertram' and the September dating come from Wikipedia (revision 1388849872); Maughan describes the same cover plan (ch. 14, p. 648) without using the name. Representative point only; the deception was spread across the front, with dummy installations in the south."
+    "status": "agent-checked",
+    "notes": "New for #163. The name 'Bertram' and the September dating come from Wikipedia (revision 1388849872); Maughan describes the same cover plan (ch. 14, p. 648) without using the name. Representative point only; the deception was spread across the front, with dummy installations in the south. Checked by check-sources for PR #171."
   },
   "time": {
     "start": "1942-09-01",
@@ -33,6 +33,11 @@
       {
         "source": "wikidata",
         "locator": "Q153376 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Second Battle of El Alamein (revision 1388849872) § Infobox (coordinates)",
+        "quote": "30|50|29|N|28|56|35|E"
       }
     ]
   },
@@ -41,7 +46,7 @@
     "cite": [
       {
         "source": "maughan-tobruk-and-el-alamein",
-        "locator": "ch. 14, p. 648",
+        "locator": "ch. 14, pp. 648–649",
         "quote": "the main attack would then be made in the south"
       },
       {

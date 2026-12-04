@@ -8,8 +8,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "New for #163. Start from Maughan ch. 15 pp. 741–742. The pursuit's end (arrival at El Agheila, Dec 1942) is NOT sourced here: Playfair vol. IV was not readable. The existing Battle of El Agheila record is untouched. Point is the parent battle's representative coordinate (start of the retreat)."
+    "status": "agent-checked",
+    "notes": "New for #163. Start from Maughan ch. 15 pp. 741–742. The pursuit's end (arrival at El Agheila, Dec 1942) is NOT sourced here: Playfair vol. IV was not readable. The existing Battle of El Agheila record is untouched. Point is the parent battle's representative coordinate (start of the retreat). Checked by check-sources for PR #171."
   },
   "time": {
     "start": "1942-11-04",
@@ -17,8 +17,8 @@
     "cite": [
       {
         "source": "maughan-tobruk-and-el-alamein",
-        "locator": "ch. 15, p. 741",
-        "quote": "4-5 Nov AXIS TRAFFIC IN CONFUSION"
+        "locator": "ch. 15, p. 740",
+        "quote": "At 5.30 Rommel ordered a general withdrawal to Fuka"
       }
     ]
   },
@@ -33,12 +33,22 @@
       {
         "source": "wikidata",
         "locator": "Q153376 P625"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Second Battle of El Alamein (revision 1388849872) § Infobox (coordinates)",
+        "quote": "30|50|29|N|28|56|35|E"
       }
     ]
   },
   "summary": {
     "text": "Following the break-out, Rommel ordered a withdrawal to Mersa Matruh on 4–5 November 1942 after Hitler's intervention had delayed it. Maughan judges that Eighth Army's pursuit lacked the drive needed to cut off the retreating army, and later rain slowed it further. British tanks entered Matruh on 8 November.",
     "cite": [
+      {
+        "source": "maughan-tobruk-and-el-alamein",
+        "locator": "ch. 15, p. 741",
+        "quote": "whose withdrawal had been unduly delayed by Hitler's intervention"
+      },
       {
         "source": "maughan-tobruk-and-el-alamein",
         "locator": "ch. 15, pp. 741–742",
