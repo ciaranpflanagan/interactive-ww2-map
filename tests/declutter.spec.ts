@@ -26,7 +26,13 @@ async function fixture(page: Page) {
     await route.fulfill({ json: [...past, make('fx-active', 13, DATE, DATE)] });
   });
 }
-const open = async (page: Page, query = '') => { await fixture(page); await page.goto(`/?date=${DATE}&z=5&lat=${CENTRE[1]}&lon=${CENTRE[0]}${query}`); await ready(page); await idle(page); };
+const open = async (page: Page, query = '') => { await fixture(page); await page.goto(`/?date=${DATE}&z=5&lat=${CENTRE[1]}&lon=${CENTRE[0]}${query}`); await ready(page); await loaded(page); await idle(page); };
+// `__mapReady` and `isSourceLoaded` are already true for the empty sources, before the events fetch resolves and setData runs (the cause of the rendered-0 flake).
+// So wait until the fixture itself is drawn: the active point, and the clustered past points.
+const loaded = (page: Page) => expect.poll(async () => {
+  const [active, past] = await Promise.all([rendered(page, 'events-point'), page.evaluate(() => (window as unknown as W).__map.querySourceFeatures('events-clustered').length)]);
+  return active.some((p) => p!.id === 'fx-active') && past > 0;
+}, { timeout: 20_000 }).toBe(true);
 const rendered = (page: Page, layer: string) => page.evaluate((l) => (window as unknown as W).__map.queryRenderedFeatures({ layers: [l] }).map((f) => f.properties), layer);
 
 test('overlapping past points cluster at low zoom, show their count, and a click zooms in', async ({ page }) => {
