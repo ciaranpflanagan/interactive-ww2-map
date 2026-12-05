@@ -31,7 +31,24 @@ You coordinate; you do not write features or data yourself. Each round is bounde
 | Maintainer left review comments | Dispatch the original worker type with "address review on PR #N" |
 | Stale (no activity 7+ days, not waiting on the maintainer) | Comment asking why; close it if it's abandoned |
 
-## 3. Keep the backlog stocked
+## 3. Done means done: no dropped work
+
+A merged PR is not the same as a finished item. Gaps that only live in a comment, a PR's "not done" list or a roadmap note
+get lost. Every round:
+- **Closing an issue** (or seeing one auto-closed by `Closes #N`): check every acceptance item against what merged. Each
+  item not done gets a follow-up issue in this round (or is added to an open issue), linked from the closed one. A
+  "remaining" list in a comment is not enough.
+- **Scan `ROADMAP.md`** for notes like "still open", "not yet", "stops at", "facts only" or "no shape yet". Each one must
+  name an open issue. File any that are missing. A deferred step ("draw it once feature X merges") becomes an issue as
+  soon as X merges.
+- **Ticking a roadmap item:** only when its whole description is true. Otherwise leave it unticked with a note naming the
+  open issue.
+- **Before calling a visual milestone (or a theatre) done:** open the deployed site, or `npm run dev` with the data
+  built, take screenshots of that theatre at a few timeline dates, and compare them with the milestone's goals (for
+  example: are tracks moving, are areas drawn, are there images). Anything missing becomes an issue. Don't report
+  "done" from PR titles alone.
+
+## 4. Keep the backlog stocked
 
 If fewer than 3 issues are labelled `agent:ready`, take the first unfinished milestone in `ROADMAP.md` and split it into
 issues. Each issue gets:
@@ -39,13 +56,16 @@ issues. Each issue gets:
 - **Context**: why it matters, and links to the roadmap item and related issues
 - **Acceptance criteria**: a checklist a reviewer can verify
 - **For data issues**: which events and fields to cover, and the preferred sources from CLAUDE.md
+- **For map geometry (tracks, areas, routes)**: say plainly that a cited position is best, but a vertex or shape placed
+  from a cited *described* location ("in the Denmark Strait", "about 400 miles west of Brest") is allowed as
+  `approximate` (CLAUDE.md, geometry). "No exact positions" is not a reason to draw nothing. Only an invented position is.
 - Size: about one PR, a few hours of agent work. Split anything bigger.
 
 If a decision is genuinely the maintainer's (scope, tone, licensing, money), open an issue labelled `needs-human` instead of guessing.
 
-## 4. Dispatch workers
+## 5. Dispatch workers
 
-Workers are cloud sessions. If you have no tool to start sessions (for example, you're running locally), do steps 1–3,
+Workers are cloud sessions. If you have no tool to start sessions (for example, you're running locally), do steps 1–4,
 then stop and say so in your report: the maintainer can run the round from a cloud session instead.
 
 For each free worker slot, pick the oldest `agent:ready` issue (corrections and bugs first) and start a new session:
@@ -59,7 +79,7 @@ For each free worker slot, pick the oldest `agent:ready` issue (corrections and 
 - Workers that touch the same file must be told which fields each may change, or run one after the other.
 - Swap the issue's `agent:ready` label for `agent:in-progress` and comment with the session link.
 
-## 5. Report
+## 6. Report
 
 Everything that needs the maintainer must carry the `needs-human` label, so that one filter is their whole to-do list.
 End with a short report for the maintainer:
