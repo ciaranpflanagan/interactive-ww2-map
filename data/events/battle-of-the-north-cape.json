@@ -9,7 +9,7 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #202 from Admiral Fraser's despatch (London Gazette 38038, HyperWar PDF), the British commander's own account. POINT: Fraser's 'approximate position' of the sunk ship (72°16'N 28°41'E), p. 3710; Wikidata's own point (72.5167N 28.25E) differs by about 17 nautical miles and was not used. No track: Fraser gives timed positions for the British forces only (Force 1 at 0400 73°52'N 27°12'E, 0840 73°35'N 23°21'E, 1045 73°49'N 21°58'E; Force 2 at 0400 71°07'N 10°48'E) and none for Scharnhorst before her sinking, so a track would depict the wrong ships; these are left out rather than drawn as the event's route. Times are Zone minus one. Not sourced and left out: Scharnhorst's crew total and German-side accounts, damage and casualties to British ships beyond what the despatch says."
   },
   "time": {
@@ -39,12 +39,22 @@
     ]
   },
   "summary": {
-    "text": "On 26 December 1943 the German battlecruiser Scharnhorst, which Admiral Fraser expected to attack convoy JW 55B, was engaged first by the cruisers of Force 1 and then by the battleship Duke of York and the cruisers and destroyers of Force 2. She was sunk that evening off the northern coast of Norway; destroyers picked up 36 survivors.",
+    "text": "On 26 December 1943 the German battlecruiser Scharnhorst, which Admiral Fraser expected to attack convoy JW 55B, was engaged first by the cruisers of Force 1 and then by Force 2: the battleship Duke of York, the cruiser Jamaica and the destroyers Savage, Scorpion, Saumarez and Stord. She was sunk that evening off the northern coast of Norway; destroyers picked up 36 survivors.",
     "cite": [
       {
         "source": "london-gazette-38038-north-cape",
         "locator": "p. 3703, para 3",
         "quote": "SCHARNHORST would come out and endeavour to attack J.W.55B"
+      },
+      {
+        "source": "london-gazette-38038-north-cape",
+        "locator": "p. 3705, para 26",
+        "quote": "NORFOLK opened fire at a range of 9,800 yards"
+      },
+      {
+        "source": "london-gazette-38038-north-cape",
+        "locator": "p. 3704, para 17(d)",
+        "quote": "JAMAICA"
       },
       {
         "source": "london-gazette-38038-north-cape",

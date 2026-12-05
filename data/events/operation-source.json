@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #202 from the three Admiral (Submarines) despatches printed in London Gazette 38204 (HyperWar PDF). POINT: Wikidata Q433737 (Altafjord) coordinate, a representative point for the whole Alten/Kaafjord anchorage; the Gazette gives no coordinates for the berth, so none was invented. The Gazette's text is OCR: '1' appears as 'i' in the 1945 report's '1 killed, about 40 wounded'. DISPUTES recorded: explosion time (0830 in the 1944 despatch, 0812 per Tirpitz's log in the 1945 final report) and German casualties (1 killed per the ship's first damage report vs 50-60 dead per a report quoted in 1944). Not sourced and left out: X-10's aborted attack beyond what the despatch says, Wikipedia's wider account, German-side totals. No track: positions of the X-craft at timed points are not cited here."
   },
   "time": {
@@ -43,7 +43,7 @@
     ]
   },
   "summary": {
-    "text": "On 22 September 1943 British X-class midget submarines entered Kaafjord, in the Alten Fjord area of northern Norway, and laid explosive charges under and beside the German battleship Tirpitz. The charges went off and damaged her hull, machinery and armament; the crew of X-6 and two men of X-7 were taken prisoner, and X-5 was lost with no known survivor.",
+    "text": "On 22 September 1943 British X-class midget submarines entered Kaafjord, in the Alten Fjord area of northern Norway, and laid explosive charges under and beside the German battleship Tirpitz. The charges went off and damaged her hull, machinery and armament; the crew of X-6 and two men of X-7 were picked up and brought aboard Tirpitz, and X-5 was lost with no known survivor.",
     "cite": [
       {
         "source": "london-gazette-38204-source",
@@ -59,6 +59,16 @@
         "source": "london-gazette-38204-source",
         "locator": "Creasy final report of 26 Jul 1945, p. 1007",
         "quote": "Both Lieutenant Place and Sub-Lieutenant Aitken were brought on board TIRPITZ"
+      },
+      {
+        "source": "london-gazette-38204-source",
+        "locator": "Barry despatch of 2 Feb 1944, para 22, p. 1004",
+        "quote": "considerable damage to the hull, machinery and armament"
+      },
+      {
+        "source": "london-gazette-38204-source",
+        "locator": "Barry despatch of 2 Feb 1944, para 10, p. 1003",
+        "quote": "were picked up and taken on board"
       }
     ]
   },
@@ -73,7 +83,7 @@
         {
           "source": "london-gazette-38204-source",
           "locator": "Barry despatch of 2 Feb 1944, para 3, p. 1003",
-          "quote": "failed to return as a result of the operation"
+          "quote": "Three X-craft, X-5"
         }
       ]
     },
@@ -104,8 +114,8 @@
       "cite": [
         {
           "source": "london-gazette-38204-source",
-          "locator": "Creasy final report of 26 Jul 1945, p. 1008 (OCR prints the numeral as \"i\")",
-          "quote": "killed, about 40 wounded"
+          "locator": "Creasy final report of 26 Jul 1945, p. 1008 (quoting Tirpitz's first damage report; the scan prints an old-style numeral 1, which the OCR text reads as \"i\")",
+          "quote": "1 killed, about 40 wounded"
         },
         {
           "source": "london-gazette-38204-source",
@@ -155,8 +165,13 @@
     {
       "name": "X-5 (Lt H. Henty-Creer, RNVR)",
       "side": "allied",
-      "role": "midget submarine; destroyed outside the nets",
+      "role": "midget submarine; sighted outside the nets, fired on and claimed sunk by Tirpitz",
       "cite": [
+        {
+          "source": "london-gazette-38204-source",
+          "locator": "Creasy final report of 26 Jul 1945, p. 1008",
+          "quote": "claims to have hit and sunk this X-craft"
+        },
         {
           "source": "london-gazette-38204-source",
           "locator": "Creasy final report of 26 Jul 1945, p. 1008",
