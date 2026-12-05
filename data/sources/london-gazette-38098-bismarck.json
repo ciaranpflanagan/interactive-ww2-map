@@ -1,0 +1,12 @@
+{
+  "id": "london-gazette-38098-bismarck",
+  "title": "Sinking of the German Battleship Bismarck on 27th May, 1941 (despatch of Admiral Sir John C. Tovey, 8 July 1941, with the appended report of Vice-Admiral Sir James Somerville, Flag Officer Commanding Force H), Supplement to The London Gazette no. 38098, 16 October 1947, pp. 4847-4867",
+  "author": "Admiral Sir John C. Tovey, Commander-in-Chief, Home Fleet (with Vice-Admiral Sir James F. Somerville, Force H)",
+  "publisher": "The London Gazette (HyperWar copy, PDF)",
+  "year": 1947,
+  "url": "https://www.ibiblio.org/hyperwar/UN/UK/LondonGazette/38098.pdf",
+  "type": "primary",
+  "license": "Crown copyright (facts cited, no text reused)",
+  "accessed": "2026-12-05",
+  "notes": "PDF of 22 pages fetched from the HyperWar mirror (the URL is the one Wikipedia's Bismarck article cites; the Gazette's own site is not reachable through the agent proxy) and read as text extracted from the scan (OCR, so some characters are misread: '0' printed as 'o', 'noon' as 'noo', '1' as 'i' or 'n'). Quotes give the figures as printed; where OCR garbled a figure it was checked against the scan image or the neighbouring text. Locators give the printed Gazette page (pdf page 1 = p. 4847) and Tovey's paragraph numbers; the Force H report appended after Tovey's own paragraphs has its own numbering, so its locators say 'Force H report, para N'. Tovey states 'All times are zone minus 2' (two hours ahead of GMT); the Force H report states no zone but gives the same events at the same clock times. The despatch refers to a strategical plot ('Plan 1') that the HyperWar PDF does not contain, so no position is read off a chart. The PDF lacks the plans."
+}
