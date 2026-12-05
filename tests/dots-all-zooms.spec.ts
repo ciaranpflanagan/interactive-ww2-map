@@ -11,7 +11,7 @@ async function fixture(page: Page) {
     const real = (await (await route.fetch()).json()) as Record<string, any>[];
     const tpl = real.find((e) => e.geometry.type === 'Point')!;
     const events = THEATRES.flatMap((t) => [0, 1].map((i) => ({
-      ...tpl, id: `fx-${t.id}-${i}`, name: `Fixture ${t.id} ${i}`, kind: 'battle', theatre: t.id, parent: undefined, images: undefined, facts: undefined, modern: undefined,
+      ...tpl, id: `fx-${t.id}-${i}`, name: `Fixture ${t.id} ${i}`, kind: 'battle', theatre: t.id, parent: undefined, images: undefined, facts: undefined, modern: undefined, track: undefined, areas: undefined,
       time: { ...tpl.time, start: DATE, end: DATE }, zoom: { min: 12 },
       geometry: { ...tpl.geometry, type: 'Point', coordinates: [t.center[0] + i * 0.01, t.center[1]] },
     })));
