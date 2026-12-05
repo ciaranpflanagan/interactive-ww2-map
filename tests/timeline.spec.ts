@@ -29,8 +29,17 @@ test.describe('timeline follows the selected event', () => {
     const page = await ctx.newPage();
     await page.goto('/?date=1944-06-06');
     await ready(page);
+    // Record every date the timeline shows, so "instant" means "no intermediate day was ever rendered" rather than "fast enough".
+    await page.evaluate(() => {
+      const el = document.querySelector('[data-testid="current-date"]')!;
+      const seen: string[] = [el.textContent ?? ''];
+      (window as unknown as { __dates: string[] }).__dates = seen;
+      new MutationObserver(() => seen.push(el.textContent ?? '')).observe(el, { childList: true, characterData: true, subtree: true });
+    });
     await select(page, 'operation-cobra');
-    await expect(date(page)).toHaveText('25 July 1944', { timeout: 250 });
+    await expect(date(page)).toHaveText('25 July 1944');
+    const seen = await page.evaluate(() => (window as unknown as { __dates: string[] }).__dates);
+    expect([...new Set(seen)]).toEqual(['6 June 1944', '25 July 1944']);
     await ctx.close();
   });
 });
