@@ -9,40 +9,321 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Re-cited for issue #200 against Roskill, The War at Sea vol. II, ch. VI (HyperWar). The imported Wikidata point (a representative coordinate off Calais) is replaced by a line through the places Roskill names. TRACK: every vertex is a place Roskill gives with a clock time; the coordinate is Wikidata's for that named place (Brest, Ushant, Alderney, Baie de Somme, the Scheldt's sea end, Terschelling, the Elbe's mouth), so the line is accuracy 'approximate' and the straight segments between vertices are NOT the ships' course. Three simplifications are flagged: (1) 'just after midnight' at Ushant is stored as 00:00; (2) the 14:31 vertex is where Roskill places the Scharnhorst when she struck a mine 'to the north of the Scheldt estuary', used here for the squadron, and the Scheldt vertex is Wikidata's point for the estuary; (3) Roskill's clock times carry no stated time zone, so they are stored without one. The Scharnhorst limped separately to Wilhelmshaven after the 9:34 p.m. mine, so the 13 February vertex is the Elbe mouth reached by the other two ships. Summary and facts paraphrase Roskill; no German-side source was read. CHECK (PR #207, check-sources): every Roskill quote was found on the cited printed page of the HyperWar chapters 4-6, Wikidata P625 values were re-fetched and match, and missing cites for summary sentences were added; no claims were added."
   },
   "time": {
-    "start": "1942-02-13",
+    "start": "1942-02-11",
+    "end": "1942-02-13",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q859612 P585"
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 115",
+        "quote": "escape back to its home waters up the Channel between the 11th and 13th of February"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 158",
+        "quote": "The other two ships reached the mouth of the Elbe at 7 a.m. that day."
       }
     ]
   },
   "geometry": {
-    "type": "Point",
+    "type": "LineString",
     "coordinates": [
-      1.735833333,
-      50.979166666
+      [
+        -4.486111111,
+        48.390555556
+      ],
+      [
+        -5.1,
+        48.46
+      ],
+      [
+        -2.1975,
+        49.715
+      ],
+      [
+        1.62694444,
+        50.20138889
+      ],
+      [
+        3.545,
+        51.4228
+      ],
+      [
+        5.3314,
+        53.4011
+      ],
+      [
+        8.722222222,
+        53.922222222
+      ]
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 154",
+        "quote": "They passed the island of Alderney at 5:30 a.m. on the 12th"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 158",
+        "quote": "The other two ships reached the mouth of the Elbe at 7 a.m. that day."
+      },
+      {
         "source": "wikidata",
-        "locator": "Q859612 P625"
+        "locator": "Q12193 P625"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q1644 P625"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q16685979 P625"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q179313 P625"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q1741383 P625"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q37620 P625"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q204412 P625"
+      }
+    ]
+  },
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1942-02-11T22:45",
+        "coordinates": [
+          -4.486111111,
+          48.390555556
+        ],
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. VI, p. 154",
+            "quote": "a British air raid caused a postponement until 10:45 p.m."
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q12193 P625"
+          }
+        ]
+      },
+      {
+        "at": "1942-02-12T00:00",
+        "coordinates": [
+          -5.1,
+          48.46
+        ],
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. VI, p. 154",
+            "quote": "Just after midnight the three ships, steaming at twenty-seven knots, rounded Ushant"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q16685979 P625"
+          }
+        ]
+      },
+      {
+        "at": "1942-02-12T05:30",
+        "coordinates": [
+          -2.1975,
+          49.715
+        ],
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. VI, p. 154",
+            "quote": "They passed the island of Alderney at 5:30 a.m. on the 12th"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q179313 P625"
+          }
+        ]
+      },
+      {
+        "at": "1942-02-12T10:30",
+        "coordinates": [
+          1.62694444,
+          50.20138889
+        ],
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. VI, p. 154",
+            "quote": "the enemy squadron had reached the mouth of the Somme at about 10:30 a.m."
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q1741383 P625"
+          }
+        ]
+      },
+      {
+        "at": "1942-02-12T14:31",
+        "coordinates": [
+          3.545,
+          51.4228
+        ],
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. VI, p. 157",
+            "quote": "at 2:31 p.m., while the destroyers were closing to the attack, the enemy received his first check"
+          },
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. VI, p. 158",
+            "quote": "had hit one early in the afternoon when to the north of the Scheldt estuary"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q37620 P625"
+          }
+        ]
+      },
+      {
+        "at": "1942-02-12T19:55",
+        "coordinates": [
+          5.3314,
+          53.4011
+        ],
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. VI, p. 158",
+            "quote": "At 7:55 p.m. the Gneisenau was mined off Terschelling"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q204412 P625"
+          }
+        ]
+      },
+      {
+        "at": "1942-02-13T07:00",
+        "coordinates": [
+          8.722222222,
+          53.922222222
+        ],
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. VI, p. 158",
+            "quote": "The other two ships reached the mouth of the Elbe at 7 a.m. that day."
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q1644 P625"
+          }
+        ]
       }
     ]
   },
   "summary": {
-    "text": "1942 German naval operation during the Second World War.",
+    "text": "The German battle cruisers Scharnhorst and Gneisenau and the heavy cruiser Prinz Eugen, under Vice-Admiral Ciliax, left Brest at night on 11 February 1942 and ran up the English Channel to German waters. British air, destroyer and coastal-force attacks on 12 February failed to stop them; the Scharnhorst and Gneisenau were damaged by mines. Roskill records that the squadron's escape caused a wave of indignation in Britain.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q859612 description"
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 150",
+        "quote": "The detailed plans for the movement of the two battle cruisers and the Prinz Eugen were worked out by Vice-Admiral Ciliax"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 154",
+        "quote": "Admiral Ciliax had intended to sail from Brest at 7:30 p.m. on the 11th, but a British air raid caused a postponement until 10:45 p.m."
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 154",
+        "quote": "rounded Ushant and shaped course up-Channel"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 158",
+        "quote": "While all these brave, but ineffective, air and surface actions were in progress"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 158",
+        "quote": "At 7:55 p.m. the Gneisenau was mined off Terschelling"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 158",
+        "quote": "the Scharnhorst hit a second mine, and this time she was seriously hurt"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 158",
+        "quote": "caused a wave of indignation to pass over the country"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "RAF bombers lost, 12 February",
+      "value": "15 of 242 sent out",
+      "low": 15,
+      "high": 15,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. VI, p. 158",
+          "quote": "Of the 242 bombers which set out during the afternoon thirty-nine are believed to have attacked some enemy warship; fifteen were lost"
+        }
+      ]
+    },
+    {
+      "label": "Fighter Command aircraft lost, 12 February",
+      "value": "17 of 398 sent out",
+      "low": 17,
+      "high": 17,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. VI, p. 158",
+          "quote": "Of the 398 aircraft sent out seventeen were lost."
+        }
+      ]
+    },
+    {
+      "label": "Scharnhorst mined (second time)",
+      "value": "9:34 p.m., 12 February; reached Wilhelmshaven early on 13 February",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. VI, p. 158",
+          "quote": "At 9:34 p.m. in nearly the same position"
+        },
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. VI, p. 158",
+          "quote": "She limped into Wilhelmshaven in the early hours of the 13th."
+        }
+      ]
+    }
+  ]
 }
