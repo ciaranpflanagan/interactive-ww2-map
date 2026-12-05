@@ -8,8 +8,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "No fetched source gives where the two strikes took place. The point is Wikidata's coordinate for the final action (Bismarck's sinking position), used only as a rough stand-in for the area of the 26 May strike; the 24-25 May strike near the Denmark Strait is not shown at its own place. Torpedo-hit counts: NHHC says 'at least two' on 26 May; Wikipedia's Rheinübung text says two or three. Not independently confirmed. TRACK (issue #233): Force H (Renown, Ark Royal, Sheffield) from the eight positions its commander's report gives: 25 May 0330 and noon, 26 May 0835 (first search flown off), 1330, 1450 (first strike), 1915 (second strike), 2345, and 27 May 0926. Each is as printed in the Gazette (Force H report, paras 2, 10, 21, 22, 32, 47, 58; Tovey para 59 for 25 May noon). The line joins them directly; routes between are not sourced. Force H's report states no time zone, but gives the same events at the same clock times as Tovey's despatch (Zone minus 2), so +02:00 is used. This is the carrier force's track, not the position of the strikes, which the despatch does not give."
+    "status": "agent-checked",
+    "notes": "No fetched source gives where the two strikes took place. The point is Wikidata's coordinate for the final action (Bismarck's sinking position), used only as a rough stand-in for the area of the 26 May strike; the 24-25 May strike near the Denmark Strait is not shown at its own place. Torpedo-hit counts: NHHC says 'at least two' on 26 May; Wikipedia's Rheinübung text says two or three. Not independently confirmed. TRACK (issue #233): Force H (Renown, Ark Royal, Sheffield) from the eight positions its commander's report gives: 25 May 0330 and 1100, 26 May 0835 (first search flown off), 1330, 1450 (first strike), 1915 (second strike), 2345, and 27 May 0926. Each is as printed in the Gazette (Force H report, paras 2, 10, 21, 22, 32, 47, 58; Tovey para 59 for 25 May 1100). The line joins them directly; routes between are not sourced. Force H's report states no time zone, but gives the same events at the same clock times as Tovey's despatch (Zone minus 2), so +02:00 is used. This is the carrier force's track, not the position of the strikes, which the despatch does not give. check-sources (PR #239): the 25 May position is timed 1100, not noon (scan of Tovey para 59 and Force H report para 4: 'At 1100'); corrected. The zone assumption is supported by that same pair: Tovey (Zone minus 2) and the Force H report give the same position at the same clock time."
   },
   "time": {
     "start": "1941-05-24",
@@ -120,7 +120,7 @@
         ]
       },
       {
-        "at": "1941-05-25T12:00+02:00",
+        "at": "1941-05-25T11:00+02:00",
         "coordinates": [
           -17.1667,
           41.5
@@ -167,7 +167,7 @@
           {
             "source": "london-gazette-38098-bismarck",
             "locator": "Force H report, para 21, p. 4862",
-            "quote": "in position 49° 39' N 18° 58' W. at 1330"
+            "quote": "in position 49° 39' N. 18° 58' W. at 1330"
           },
           {
             "source": "london-gazette-38098-bismarck",
@@ -186,7 +186,7 @@
           {
             "source": "london-gazette-38098-bismarck",
             "locator": "Force H report, para 22, p. 4862",
-            "quote": "at 1450 in position 49° 35' N 18° 30' W."
+            "quote": "at 1450 in position 49° 35' N. 18° 30' W."
           },
           {
             "source": "london-gazette-38098-bismarck",
@@ -224,7 +224,7 @@
           {
             "source": "london-gazette-38098-bismarck",
             "locator": "Force H report, para 47, p. 4864",
-            "quote": "my position (48° 42' N 15° 17' W.)"
+            "quote": "my position (48° 42' N. 15° 17' W.)"
           },
           {
             "source": "london-gazette-38098-bismarck",
