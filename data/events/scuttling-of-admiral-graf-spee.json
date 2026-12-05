@@ -9,7 +9,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Point is the 17.12.39 mark on Roskill's Map 11, read by eye (+/-3 deg at best); Roskill does not give a position. The present-day wreck is not yet recorded as a modern entry (no fetched source)."
+    "notes": "Point is the 17.12.39 mark on Roskill's Map 11, read by eye (+/-3 deg at best); Roskill does not give a position. Modern entry: Graf Spee wreck position is Wikipedia's page coordinate for the ship article (a lead; the text does not state the position). Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment). CHECK (PR #219, check-sources): the wreck's page coordinate and the 11 m depth quote match Wikipedia rev 1389287677, and the coordinate is identical to Wikidata Q154115 P625; neither states in prose that the coordinate marks the wreck, so it remains a lead."
   },
   "time": {
     "start": "1939-12-17",
@@ -65,6 +65,27 @@
           "source": "roskill-war-at-sea-i",
           "locator": "p. 120",
           "quote": "At 6.15 p.m. on the 17th of December Captain Langsdorff sailed down river"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Wreck of Admiral Graf Spee, Rio de la Plata",
+      "kind": "other",
+      "coordinates": [
+        -56.29833333,
+        -34.97166667
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "German cruiser Admiral Graf Spee, page coordinates 34°58′18″S 56°17′54″W (revision 1389287677)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "German cruiser Admiral Graf Spee § Wreck (revision 1389287677)",
+          "quote": "the wreck lies at a depth of only 11 m"
         }
       ]
     }
