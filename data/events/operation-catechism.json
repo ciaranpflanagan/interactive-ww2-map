@@ -119,5 +119,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Battlehip_Tirpitz_capsized_at_Tromso_c1944.jpg",
+      "alt": "Aerial photograph of the capsized hull of the battleship Tirpitz lying in a fjord, with small salvage vessels alongside.",
+      "caption": "The capsized battleship Tirpitz in the Tromsø fjord near Håkøya, attended by salvage vessels, after the RAF attack of 12 November 1944.",
+      "credit": "Sqn.Ldr. F.L. Dodd, and P/O A. Hill, No. 544 Squadron RAF",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Battlehip_Tirpitz_capsized_at_Tromso_c1944.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Battlehip Tirpitz capsized at Tromso c1944.jpg, file description (revision 1185718232)",
+          "quote": "showing the capsized German battleship Tirpitz, lying in the Tromsø fjord near isle of Håkøya, attended by salvage vessels"
+        }
+      ]
+    }
   ]
 }
