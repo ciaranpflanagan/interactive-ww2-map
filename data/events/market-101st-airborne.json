@@ -8,8 +8,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia coordinate of Son en Breugel (Veghel's coordinate is also cited); the division used two drop areas and no source read locates them, so no area is drawn. The article names the division commander as Maxwell D. Taylor. | Areas added (issue #224): outlines hand-traced from the red 'drop and landing zones' ovals on MacDonald's Map V and placed by an affine fit to Wikidata coordinates of nearby towns (control points ~0.5 km residual, rounded-coordinate towns excluded where possible), so every shape is 'approximate' (about 1 km). Map V draws ONE outline around the 502d and 506th symbols; it does not separate their drop zones from the glider landing zone, so they are one area. The 501st and Kasteel outlines are open arcs on the map, closed here with a straight edge. Valid 17 Sep only: later glider lifts on these zones are not claimed. Status reset to unreviewed until the new cites are checked."
+    "status": "agent-checked",
+    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia coordinate of Son en Breugel (Veghel's coordinate is also cited); the division used two drop areas and no source read locates them, so no area is drawn. The article names the division commander as Maxwell D. Taylor. | Areas added (issue #224): outlines hand-traced from the red 'drop and landing zones' ovals on MacDonald's Map V and placed by an affine fit to Wikidata coordinates of nearby towns (control points ~0.5 km residual, rounded-coordinate towns excluded where possible), so every shape is 'approximate' (about 1 km). Map V draws ONE outline around the 502d and 506th symbols; it does not separate their drop zones from the glider landing zone, so they are one area. The 501st and Kasteel outlines are open arcs on the map, closed here with a straight edge. Valid 17 Sep only: later glider lifts on these zones are not claimed. | check-sources (PR #228): every area quote found verbatim on the stated printed page of MacDonald on HyperWar; Wikidata control-point coordinates and labels confirmed; each traced shape projected back onto Map V with an independent fit and matched to its red outline within about 0.5 km. The Kasteel outline as first drawn sat about 1 km north-east of the map's C and missed the chateau; it was re-traced from the red C, which encloses the map's 'Kasteel' dot (Heeswijk Castle, Wikidata Q1341673, falls inside it under the same fit)."
   },
   "time": {
     "start": "1944-09-17",
@@ -281,55 +281,75 @@
         "coordinates": [
           [
             [
-              5.45371,
-              51.66702
+              5.44608,
+              51.65954
             ],
             [
-              5.44978,
-              51.66787
+              5.44359,
+              51.66028
             ],
             [
-              5.44544,
-              51.66755
+              5.4392,
+              51.6604
             ],
             [
-              5.44243,
-              51.66548
+              5.43582,
+              51.66002
             ],
             [
-              5.44162,
-              51.66197
+              5.43394,
+              51.65914
             ],
             [
-              5.44211,
-              51.65905
+              5.43305,
+              51.65802
             ],
             [
-              5.44476,
-              51.65673
+              5.43269,
+              51.65637
             ],
             [
-              5.44999,
-              51.65572
+              5.43282,
+              51.65473
             ],
             [
-              5.45607,
-              51.65623
+              5.43343,
+              51.65311
             ],
             [
-              5.46039,
-              51.65772
+              5.43404,
+              51.65149
             ],
             [
-              5.45371,
-              51.66702
+              5.43509,
+              51.65043
+            ],
+            [
+              5.43661,
+              51.64967
+            ],
+            [
+              5.44003,
+              51.64951
+            ],
+            [
+              5.44489,
+              51.64967
+            ],
+            [
+              5.44875,
+              51.65007
+            ],
+            [
+              5.44608,
+              51.65954
             ]
           ]
         ],
         "cite": [
           {
             "source": "macdonald-siegfried-line",
-            "locator": "Map V, 'Invasion From the Sky: Operation Market-Garden, 17-26 September 1944' (red oval 'Drop and landing zones'), C-shaped outline around '1 501' beside the Kasteel, north-west of Veghel"
+            "locator": "Map V, 'Invasion From the Sky: Operation Market-Garden, 17-26 September 1944' (red oval 'Drop and landing zones'), C-shaped outline enclosing the 'Kasteel' dot, just west of the '1 501' symbol, north-west of Veghel"
           },
           {
             "source": "macdonald-siegfried-line",
