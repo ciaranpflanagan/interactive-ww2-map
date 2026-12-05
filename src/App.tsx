@@ -1,6 +1,6 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import type { Source, WW2Event } from './types';
-import { fetchIndex, fetchSources, fetchTheatre, type DataIndex } from './data';
+import type { SeriesFile, Source, WW2Event } from './types';
+import { fetchIndex, fetchSeries, fetchSources, fetchTheatre, type DataIndex } from './data';
 import { DAY, inWar, span, toDay, WAR_END, WAR_START, type Level } from './time';
 import { DEFAULT_THEATRE, inTheatre, isTheatreChoice, scopeLabel, theatreView, type TheatreChoice } from './theatres';
 import DataLoading from './components/DataLoading';
@@ -8,6 +8,7 @@ import TheatrePicker from './components/TheatrePicker';
 import { buildSearch, parseLink, type LinkState } from './deeplink';
 import MapLoading from './components/MapLoading';
 import Timeline from './components/Timeline';
+import SeriesChart from './components/SeriesChart';
 import EventPanel from './components/EventPanel';
 import AboutDialog from './components/AboutDialog';
 import ChangelogDialog from './components/ChangelogDialog';
@@ -59,6 +60,15 @@ export default function App() {
       .then(([i, s]) => { setIndex(i); setSources(s); })
       .catch((e) => setError(String(e)));
   }, []);
+
+  // Monthly series for the chosen theatre (only the Atlantic has any so far); the chart renders once they arrive.
+  const [seriesByTheatre, setSeriesByTheatre] = useState<Record<string, SeriesFile[]>>({});
+  const seriesFile = theatre === 'all' ? undefined : index?.series?.[theatre];
+  useEffect(() => {
+    if (!seriesFile || theatre in seriesByTheatre) return;
+    const t = theatre;
+    fetchSeries(seriesFile).then((list) => setSeriesByTheatre((m) => ({ ...m, [t]: list }))).catch(() => { /* the chart is optional: the map works without it */ });
+  }, [seriesFile, theatre, seriesByTheatre]);
 
   // Fetches the named theatre files once each. Ids with no file (a theatre that holds no events) are no-ops.
   const loadTheatres = useCallback((ids: string[]) => {
@@ -259,6 +269,7 @@ export default function App() {
           <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => { setSelectedId(null); document.querySelector<HTMLElement>('.search-input')?.focus(); }} onOpenMethod={() => setAboutOpen(true)} onCopyLink={copyLink} />
         )}
       </main>
+      {seriesByTheatre[theatre] && <SeriesChart files={seriesByTheatre[theatre]} day={day} sources={sources} onPick={changeDay} />}
       <Timeline events={mapEvents} day={day} onChange={changeDay} level={level} onLevel={pickLevel} />
       {changelogOpen && <ChangelogDialog onClose={() => { setChangelogOpen(false); document.querySelector<HTMLElement>('.topbar-actions .link')?.focus(); }} />}
       {aboutOpen && <AboutDialog sources={sources} counts={index?.review ?? {}} onClose={() => setAboutOpen(false)} />}

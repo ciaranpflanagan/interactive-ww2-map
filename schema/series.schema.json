@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Series",
+  "description": "Monthly numbers for one theatre (e.g. merchant tonnage sunk), shown as a chart beside the timeline. One file per theatre-series group in data/series/<id>.json. Same sourcing rules as events: every point carries a `cite` with a `quote`; a month that cannot be cited is left out, never interpolated.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "theatre", "title", "review", "series"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Slug; must equal the file name." },
+    "theatre": { "enum": ["western-europe", "eastern-front", "mediterranean-north-africa", "pacific", "atlantic", "other"], "description": "The chart shows when this theatre is selected." },
+    "title": { "type": "string", "minLength": 1 },
+    "review": {
+      "type": "object", "additionalProperties": false, "required": ["status"],
+      "properties": {
+        "status": { "enum": ["unreviewed", "agent-checked", "approved"] },
+        "by": { "type": "string" },
+        "date": { "type": "string", "format": "date" },
+        "notes": { "type": "string" }
+      }
+    },
+    "series": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["id", "label", "unit", "points"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "label": { "type": "string", "minLength": 1 },
+          "unit": { "type": "string", "minLength": 1, "description": "e.g. 'tons', 'U-boats'." },
+          "points": {
+            "type": "array", "minItems": 1,
+            "items": {
+              "type": "object", "additionalProperties": false, "required": ["month", "value", "cite"],
+              "properties": {
+                "month": { "type": "string", "pattern": "^19(39-(09|1[0-2])|4[0-4]-(0[1-9]|1[0-2])|45-0[1-9])$", "description": "YYYY-MM, September 1939 to September 1945." },
+                "value": { "type": "number", "minimum": 0, "description": "The figure to plot. For a range, the midpoint is not invented: give `low` and `high` and set `value` to the source's headline figure." },
+                "low": { "type": "number", "minimum": 0 },
+                "high": { "type": "number", "minimum": 0 },
+                "disputed": { "type": "boolean", "description": "true when reputable sources disagree; the chart flags it." },
+                "cite": {
+                  "type": "array", "minItems": 1,
+                  "items": {
+                    "type": "object", "additionalProperties": false, "required": ["source", "quote"],
+                    "properties": {
+                      "source": { "type": "string", "description": "id of a file in data/sources/" },
+                      "locator": { "type": "string" },
+                      "quote": { "type": "string", "minLength": 1, "description": "Short excerpt containing the number." }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
