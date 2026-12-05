@@ -34,7 +34,7 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose,
   const key = (c: Cite) => `${c.source}|${c.locator ?? ''}|${c.quote ?? ''}`;
   const add = (c: Cite) => { if (!list.some((x) => key(x) === key(c))) list.push(c); };
   [...(hero ? [hero.cite] : []), e.time.cite, e.summary.cite, ...(e.facts ?? []).map((f) => f.cite), ...(e.participants ?? []).map((p) => p.cite),
-    ...gallery.map((i) => i.cite), ...(e.modern ?? []).flatMap((m) => [m.cite, ...(m.facts ?? []).map((f) => f.cite)]), e.geometry.cite].forEach((cs) => cs.forEach(add));
+    ...gallery.map((i) => i.cite), ...(e.modern ?? []).flatMap((m) => [m.cite, ...(m.facts ?? []).map((f) => f.cite), ...(m.images ?? []).map((i) => i.cite)]), e.geometry.cite].forEach((cs) => cs.forEach(add));
   // Every field rendered with marks() below must be in this walk, or its markers would read [0].
   const index = (c: Cite) => list.findIndex((x) => key(x) === key(c)) + 1;
 
@@ -122,6 +122,7 @@ export default function EventPanel({ event: e, sources, byId, onSelect, onClose,
                     ))}
                   </dl>
                 )}
+                {m.images?.map((im) => <Figure key={im.src} im={im} marks={marks} onOpen={(i, el) => setOpen({ im: i, el })} />)}
               </li>
             ))}
           </ul>
