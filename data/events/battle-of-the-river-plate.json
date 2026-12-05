@@ -9,7 +9,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Replaced Wikidata-only cites with Roskill vol. I ch. VII. Wikidata's point (-49,-34) was close; replaced with a point read off the 'Action fought 6.14-7.40 a.m.' box on Map 12's inset (about 34 deg 25' S, 49 deg 25' W, by eye, +/-0.5 deg). Casualties of the battle (Exeter, Graf Spee) are not in Roskill ch. VII and are left out pending a source."
   },
   "time": {
@@ -44,11 +44,17 @@
     ]
   },
   "summary": {
-    "text": "Three British cruisers under Commodore Harwood engaged the pocket-battleship Admiral Graf Spee off the River Plate on 13 December 1939. Exeter and Ajax were heavily damaged; the German ship put into Montevideo and was scuttled on 17 December.",
+    "text": "Three British cruisers under Commodore Harwood engaged the pocket-battleship Admiral Graf Spee off the River Plate on 13 December 1939. Exeter was heavily hit and Ajax lost both her after turrets; the German ship put into Montevideo and blew herself up on 17 December.",
     "cite": [
       {
         "source": "roskill-war-at-sea-i",
-        "locator": "p. 117-118"
+        "locator": "p. 117-118",
+        "quote": "The Exeter was soon heavily hit"
+      },
+      {
+        "source": "roskill-war-at-sea-i",
+        "locator": "p. 118",
+        "quote": "lost both her after turrets"
       },
       {
         "source": "roskill-war-at-sea-i",

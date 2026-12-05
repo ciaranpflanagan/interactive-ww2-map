@@ -8,7 +8,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Point is the 17.12.39 mark on Roskill's Map 11, read by eye (+/-3 deg at best); Roskill does not give a position. The present-day wreck is not yet recorded as a modern entry (no fetched source)."
   },
   "time": {
@@ -37,12 +37,17 @@
     ]
   },
   "summary": {
-    "text": "After the extended stay in Montevideo expired, Captain Langsdorff sailed Graf Spee out on 17 December 1939 and she was blown up in the estuary; he took his own life three days later.",
+    "text": "Shortly before the extended stay in Montevideo expired, Captain Langsdorff sailed Graf Spee down river on 17 December 1939 and she blew herself up in the estuary; he took his own life three days later.",
     "cite": [
       {
         "source": "roskill-war-at-sea-i",
         "locator": "p. 119-120",
         "quote": "The seventy-two-hour extension expired at 8.0 p.m. on the 17th of December"
+      },
+      {
+        "source": "roskill-war-at-sea-i",
+        "locator": "p. 120",
+        "quote": "At 6.15 p.m. on the 17th of December Captain Langsdorff sailed down river"
       },
       {
         "source": "roskill-war-at-sea-i",

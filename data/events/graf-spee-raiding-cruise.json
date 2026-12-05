@@ -7,8 +7,8 @@
     "min": 4
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Track points are read by eye from the dated position marks on Roskill's Map 11, calibrated on its graticule and checked against two fixed places (the 30 Sep mark lands on Recife, the 17 Dec mark on Montevideo); expect +/-3 degrees. Only marks that carry a date label are used. The date 28 Aug is the label '28.8' on Graf Spee's solid track. Straight lines between marks are NOT her real course (e.g. 20 Nov to 2 Dec passes close to the South African/Namibian coast; the real route is on the map but undated). The cruise before 28 Aug (sailing 21 Aug) is not plotted. Casualty and tonnage figures other than those cited were left out."
+    "status": "agent-checked",
+    "notes": "Track points are read by eye from the dated position marks on Roskill's Map 11, calibrated on its graticule and checked against two fixed places (the 30 Sep mark lands on Recife, the 17 Dec mark on Montevideo); expect +/-3 degrees. Only marks that carry a date label are used. The date 28 Aug is the label '28.8' on Graf Spee's solid track. Straight lines between marks are NOT her real course (e.g. 20 Nov to 2 Dec passes close to the South African/Namibian coast; the real route is on the map but undated). The cruise before 28 Aug (sailing 21 Aug) is not plotted. Casualty and tonnage figures other than those cited were left out. check-sources: the '28.8' mark was re-read against Map 11's graticule, which is Mercator (checked on Iceland, Ireland and Cape Finisterre): about 45.5 N 33.5 W, not 49.3 N 36.3 W."
   },
   "time": {
     "start": "1939-08-21",
@@ -48,8 +48,8 @@
       {
         "at": "1939-08-28",
         "coordinates": [
-          -36.3,
-          49.3
+          -33.5,
+          45.5
         ],
         "cite": [
           {
@@ -337,6 +337,11 @@
         "source": "roskill-war-at-sea-i",
         "locator": "p. 120",
         "quote": "a cruise lasting from the 26th of September until the 13th of December"
+      },
+      {
+        "source": "roskill-war-at-sea-i",
+        "locator": "p. 115",
+        "quote": "steered east around the Cape into the Indian Ocean"
       }
     ]
   },
