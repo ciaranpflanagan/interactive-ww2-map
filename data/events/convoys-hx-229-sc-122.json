@@ -9,8 +9,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Corrected from the Wikidata import. Dates now follow Roskill (U-boats in touch with HX 229 by noon on 16 March; attacks ended on the 20th) rather than Wikidata's 16-19 March. Position is still Wikidata's single representative coordinate, which Roskill's Map 38 (a chart, not text) could not be checked against; The track follows HX 229 only (an event has one track; SC 122 ran about 120 miles ahead and is not drawn): points are the 8 a.m. positions printed on Roskill's Map 38, read by eye (see below). Morison vol. X (The Atlantic Battle Won) is not transcribed on HyperWar and was not used. Roskill's claims figure and actual losses differ because the U-boat commanders over-claimed; both are recorded. Track: read by eye from the dated 8 a.m. marks on the dashed HX.229 line of Map 38 (https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/maps/map38.jpg, fetched 2026-12-05). Longitude and latitude were calibrated on the printed graticule ticks at the map's edges (Mercator) and checked against Cape Race, Cape Cod, Halifax and Cape Clear: expect +/-1 degree (about 60 nautical miles) and more where the two convoys' lines cross (18 March, left out because the dashed and solid marks could not be told apart). The 23 March arrival is not a dated mark and is not plotted. Straight lines between marks are not the real course."
+    "status": "agent-checked",
+    "notes": "Corrected from the Wikidata import. Dates now follow Roskill (U-boats in touch with HX 229 by noon on 16 March; attacks ended on the 20th) rather than Wikidata's 16-19 March. Position is still Wikidata's single representative coordinate. The track follows HX 229 only (an event has one track; SC 122 ran about 120 miles ahead and is not drawn): points are the 8 a.m. positions printed on Roskill's Map 38, read by eye (see below). Morison vol. X (The Atlantic Battle Won) is not transcribed on HyperWar and was not used. Roskill's claims figure and actual losses differ because the U-boat commanders over-claimed; both are recorded. Track: read by eye from the dated 8 a.m. marks on the dashed HX.229 line of Map 38 (https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/maps/map38.jpg, fetched 2026-12-05). Longitude and latitude were calibrated on the printed graticule ticks at the map's edges (Mercator) and checked against Cape Race, Cape Cod, Halifax and Cape Clear: expect +/-1 degree (about 60 nautical miles) and more where the two convoys' lines cross (18 March, left out because the dashed and solid marks could not be told apart). The 23 March arrival is not a dated mark and is not plotted. Straight lines between marks are not the real course."
   },
   "time": {
     "start": "1943-03-16",
@@ -55,7 +55,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '9th' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '9th' on the dashed track of HX.229"
           }
         ]
       },
@@ -68,7 +68,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '10th' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '10th' on the dashed track of HX.229"
           }
         ]
       },
@@ -81,7 +81,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '11th' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '11th' on the dashed track of HX.229"
           }
         ]
       },
@@ -94,7 +94,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '12th' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '12th' on the dashed track of HX.229"
           }
         ]
       },
@@ -107,7 +107,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '13th' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '13th' on the dashed track of HX.229"
           }
         ]
       },
@@ -120,7 +120,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '14th' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '14th' on the dashed track of HX.229"
           }
         ]
       },
@@ -133,7 +133,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '15th' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '15th' on the dashed track of HX.229"
           }
         ]
       },
@@ -146,7 +146,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '16th' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '16th' on the dashed track of HX.229"
           }
         ]
       },
@@ -159,7 +159,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '17th' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '17th' on the dashed track of HX.229"
           }
         ]
       },
@@ -172,7 +172,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '19th' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '19th' on the dashed track of HX.229"
           }
         ]
       },
@@ -185,7 +185,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '20th' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '20th' on the dashed track of HX.229"
           }
         ]
       },
@@ -198,7 +198,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '21st' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '21st' on the dashed track of HX.229"
           }
         ]
       },
@@ -211,7 +211,7 @@
         "cite": [
           {
             "source": "roskill-war-at-sea-ii",
-            "locator": "Map 38 (ch. XIV, beside pp. 364-365), 8 a.m. position labelled '22nd' on the dashed track of HX.229"
+            "locator": "Map 38 (ch. XIV, p. 364), 8 a.m. position labelled '22nd' on the dashed track of HX.229"
           }
         ]
       }
