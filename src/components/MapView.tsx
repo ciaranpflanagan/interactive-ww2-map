@@ -75,7 +75,9 @@ function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: s
     type: 'FeatureCollection',
     features: events.flatMap((e) => {
       const p = phase(e, day);
-      if (!shownOnMap(e, p, zoom, selectedId)) return [];
+      // Points (dots and clusters) have no zoom limit: they show at every zoom. Only shapes and tracks follow their event's zoom range.
+      const isDot = !e.track && e.geometry.type === 'Point';
+      if (isDot ? p === 'future' && e.id !== selectedId : !shownOnMap(e, p, zoom, selectedId)) return [];
       const properties = { id: e.id, name: e.name, phase: p, review: e.review.status, accuracy: e.track?.accuracy ?? e.geometry.accuracy, selected: e.id === selectedId };
       // A timed track replaces the event's own geometry: only the part travelled by the timeline's time is drawn (and gets the arrowhead).
       if (e.track) {
