@@ -289,5 +289,23 @@
         ]
       }
     ]
-  }
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/German_Battleship_Bismarck_in_the_Grimstadfjord.jpg",
+      "alt": "Black-and-white photograph taken from a warship's deck past two gun barrels, showing a camouflaged battleship with a tall superstructure lying in a calm fjord with hills behind.",
+      "caption": "The battleship Bismarck in a Norwegian fjord, probably Grimstadfjord near Bergen, 21 May 1941, shortly before her Atlantic sortie; photographed from Prinz Eugen.",
+      "credit": "Paul S. Schmalenbach",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:German_Battleship_Bismarck_in_the_Grimstadfjord.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:German Battleship Bismarck in the Grimstadfjord.jpg, file description (revision 1271707342)",
+          "quote": "Bismarck in a Norwegian fjord, 21 May 1941, shortly before departing for her Atlantic sortie"
+        }
+      ]
+    }
+  ]
 }
