@@ -6,6 +6,39 @@
   "zoom": {
     "min": 4
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Graf_Spee_Fahrten.jpg",
+      "alt": "Colour map of the Atlantic and Indian Ocean margins with blue tracks for Admiral Graf Spee and red tracks for Deutschland in 1939, dated positions, and a legend at the foot.",
+      "caption": "Map from Roskill's official history of the cruises of Admiral Graf Spee and Deutschland, 1939.",
+      "credit": "S. W. Roskill",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Graf_Spee_Fahrten.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Graf Spee Fahrten.jpg, file description (revision 1293046982)",
+          "quote": "The Cruises of the Admiral Graf Spee and Deutschland, 1939"
+        }
+      ]
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Altmark_und_Huntsman.jpg",
+      "alt": "Photograph taken from on board Admiral Graf Spee; the file description says it shows the Altmark and the Huntsman.",
+      "caption": "The supply ship Altmark and the steamer Huntsman as seen from on board Admiral Graf Spee, 1939.",
+      "credit": "Planet News press agency",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Altmark_und_Huntsman.jpg",
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Altmark und Huntsman.jpg, file description (revision 1305099694)",
+          "quote": "\"Altmark\" and \"Huntsman\" as seen from board of the \"Graf Spee\", 1939"
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Track points are read by eye from the dated position marks on Roskill's Map 11, calibrated on its graticule and checked against two fixed places (the 30 Sep mark lands on Recife, the 17 Dec mark on Montevideo); expect +/-3 degrees. Only marks that carry a date label are used. The date 28 Aug is the label '28.8' on Graf Spee's solid track. Straight lines between marks are NOT her real course (e.g. 20 Nov to 2 Dec passes close to the South African/Namibian coast; the real route is on the map but undated). The cruise before 28 Aug (sailing 21 Aug) is not plotted. Casualty and tonnage figures other than those cited were left out. check-sources: the '28.8' mark was re-read against Map 11's graticule, which is Mercator (checked on Iceland, Ireland and Cape Finisterre): about 45.5 N 33.5 W, not 49.3 N 36.3 W."

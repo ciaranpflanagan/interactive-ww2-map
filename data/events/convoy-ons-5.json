@@ -8,6 +8,24 @@
   "zoom": {
     "min": 8
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/A_British_Convoy_Under_the_Protection_of_Royal_Air_Force_Coastal_Command%2C_1943_C2644.jpg",
+      "alt": "Black-and-white photograph of a convoy at sea, as described in the Imperial War Museums caption.",
+      "caption": "A British convoy at sea under the protection of RAF Coastal Command, 1943 (generic photograph, not taken during ONS 5).",
+      "credit": "Royal Air Force official photographer",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:A_British_Convoy_Under_the_Protection_of_Royal_Air_Force_Coastal_Command,_1943_C2644.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:A British Convoy Under the Protection of Royal Air Force Coastal Command, 1943 C2644.jpg, file description (revision 1167636100)",
+          "quote": "A British Convoy Under the Protection of Royal Air Force Coastal Command, 1943"
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Single representative point: Roskill places first contact (29 April) 'some 500 miles east of Cape Farewell'; the point is that distance due east of Cape Farewell's Wikidata coordinate (59.77 N, 43.92 W), taking the miles as nautical, so it is a hand placement at the start of the action, not a track. Roskill's text gives 12 ships lost from the convoy while his Table 32 (pp. 380-382) lists 11 in convoy plus 2 stragglers, so the count is recorded as 12-13 and flagged disputed. Dates 29 April-6 May cover contact to the last U-boat loss; the table gives the whole passage as 21 April-12 May. Morison vol. X is not transcribed on HyperWar and was not used. Wikidata has no coordinate for this convoy."

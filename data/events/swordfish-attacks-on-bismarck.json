@@ -7,6 +7,24 @@
   "zoom": {
     "min": 7
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/HMS_Ark_Royal_Swordfish.jpg",
+      "alt": "Black-and-white photograph of a single biplane flying low over a rough sea under a grey sky, seen head-on.",
+      "caption": "A Fairey Swordfish from HMS Ark Royal returning at low level over the sea after a torpedo attack on the Bismarck, May 1941.",
+      "credit": "Beadell, S J (Lt) Royal Navy official photographer",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:HMS_Ark_Royal_Swordfish.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:HMS Ark Royal Swordfish.jpg, file description (revision 1290098020)",
+          "quote": "A Fairey Swordfish from the aircraft carrier HMS Ark Royal returns at low level over the sea after making a torpedo attack on the German battleship Bismarck."
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "No fetched source gives where the two strikes took place. The point is Wikidata's coordinate for the final action (Bismarck's sinking position), used only as a rough stand-in for the area of the 26 May strike; the 24-25 May strike near the Denmark Strait is not shown at its own place. Torpedo-hit counts: NHHC says 'at least two' on 26 May; Wikipedia's Rheinübung text says two or three. Not independently confirmed."

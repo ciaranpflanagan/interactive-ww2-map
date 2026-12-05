@@ -8,6 +8,29 @@
   "zoom": {
     "min": 7
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/JervisBayatDakar1940.jpg",
+      "alt": "Photograph of the armed merchant cruiser HMS Jervis Bay at Dakar, as described in the file.",
+      "caption": "HMS Jervis Bay at Dakar, Senegal, in early 1940, the armed merchant cruiser that escorted HX 84 (generic photograph, not taken during the convoy).",
+      "credit": "Photo by JF Aylard, survivor.",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:JervisBayatDakar1940.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:JervisBayatDakar1940.jpg, file description (revision 1304565858)",
+          "quote": "HMS Jervis Bay at Dakar, Senegal, which has to have been taken in either January or April, 1940"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Convoy HX 84 § lead (revision 1370613008)",
+          "quote": "Thirty-eight ships escorted by the armed merchant cruiser HMS Jervis Bay"
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Extended from the Wikidata import using Wikipedia only (Roskill vol. I ch. XIV is an unreadable stub on HyperWar). Point replaced: the old representative point (32 W 50.5 N) was Wikidata's; the new one is the position the Admiral Scheer's seaplane reported for the convoy at 12:05 on 5 November, about 90 nautical miles from the raider, so it is where the convoy was shortly before the action, not the action itself. The Beaverford story is contested in the article and is left out. No track."
