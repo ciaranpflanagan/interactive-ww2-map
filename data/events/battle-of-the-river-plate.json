@@ -143,5 +143,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Exeter%27sDamage1939.jpg",
+      "alt": "Black-and-white photograph of a cruiser's forward gun turret and bridge structure, the steel pitted with shell-splinter holes, with rocky shore in the background.",
+      "caption": "Damage received by HMS Exeter during the Battle of the River Plate, 13 December 1939.",
+      "credit": "Commander R.D. Ross",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Exeter'sDamage1939.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Exeter'sDamage1939.jpg, file description (revision 1250886490)",
+          "quote": "Damage received by HMS Exeter during the Battle of the River Plate, 13 December 1939"
+        }
+      ]
+    }
   ]
 }

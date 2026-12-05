@@ -282,5 +282,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Convoy_PQ_17_sailing_in_Hvalfjord.jpg",
+      "alt": "Black-and-white photograph from a warship's deck, with sailors in caps lined up on the forecastle, looking over a fjord with a destroyer, several merchant ships and a vessel under way ahead, below hills.",
+      "caption": "Escorts and merchant ships at Hvalfjord, Iceland, before the sailing of Convoy PQ 17, May 1942.",
+      "credit": "RN official photographer, Ware C J (Lt)",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Convoy_PQ_17_sailing_in_Hvalfjord.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Convoy PQ 17 sailing in Hvalfjord.jpg, file description (revision 931127228)",
+          "quote": "Escorts and merchant ships at Hvalfjord before the sailing of Convoy PQ-17"
+        }
+      ]
+    }
   ]
 }

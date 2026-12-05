@@ -140,5 +140,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Survivors_of_the_SCHARNHORST_under_guard_on_the_catapult_deck_of_HMS_DUKE_OF_YORK_at_Scapa_Flow_after_the_sinking_of_the_German_warship_on_26_December_1943..jpg",
+      "alt": "Black-and-white photograph of survivors of the German battleship Scharnhorst on the catapult deck of HMS Duke of York, guarded by naval personnel.",
+      "caption": "Survivors of the Scharnhorst under guard on the catapult deck of HMS Duke of York at Scapa Flow after the German ship was sunk on 26 December 1943.",
+      "credit": "Royal Navy official photographer",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Survivors_of_the_SCHARNHORST_under_guard_on_the_catapult_deck_of_HMS_DUKE_OF_YORK_at_Scapa_Flow_after_the_sinking_of_the_German_warship_on_26_December_1943..jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Survivors of the SCHARNHORST under guard on the catapult deck of HMS DUKE OF YORK at Scapa Flow after the sinking of the German warship on 26 December 1943..jpg, file description (revision 1138387240)",
+          "quote": "Survivors of the SCHARNHORST under guard on the catapult deck of HMS DUKE OF YORK at Scapa Flow after the sinking of the German warship on 26 December 1943."
+        }
+      ]
+    }
   ]
 }

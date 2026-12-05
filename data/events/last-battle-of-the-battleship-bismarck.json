@@ -180,5 +180,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/HMS_Dorsetshire_Bismarck_survivors.jpg",
+      "alt": "Black-and-white photograph looking down from a ship's side at many men in the water, some gripping ropes hanging down to them, others in lifejackets on a raft.",
+      "caption": "Survivors from the Bismarck being pulled aboard HMS Dorsetshire, 27 May 1941.",
+      "credit": "Royal Navy official photographer",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:HMS_Dorsetshire_Bismarck_survivors.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:HMS Dorsetshire Bismarck survivors.jpg, file description (revision 1177903830)",
+          "quote": "Survivors from the Bismarck are pulled aboard HMS Dorsetshire (40) on 27 May 1941."
+        }
+      ]
+    }
   ]
 }

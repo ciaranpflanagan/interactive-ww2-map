@@ -367,5 +367,23 @@
         ]
       }
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_Operations_Room_at_Derby_House_in_Liverpool%2C_the_headquarters_of_the_Commander-in-Chief_Western_Approaches%2C_September_1944._A25746.jpg",
+      "alt": "Black-and-white photograph of a Wren on a ladder altering a large wall-mounted map in the operations room at Derby House, Liverpool.",
+      "caption": "A Wren alters one of the large wall-mounted maps in the operations room at Derby House, Liverpool, headquarters of the Commander-in-Chief Western Approaches, September 1944.",
+      "credit": "Parnall, C H (Lt), Royal Navy official photographer",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:The_Operations_Room_at_Derby_House_in_Liverpool,_the_headquarters_of_the_Commander-in-Chief_Western_Approaches,_September_1944._A25746.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:The Operations Room at Derby House in Liverpool, the headquarters of the Commander-in-Chief Western Approaches, September 1944. A25746.jpg, file description (revision 996140163)",
+          "quote": "a Wren can be seen up a ladder making an alteration to an indicator on one of the large, wall mounted maps"
+        }
+      ]
+    }
   ]
 }
