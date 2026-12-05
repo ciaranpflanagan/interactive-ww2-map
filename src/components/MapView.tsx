@@ -10,6 +10,7 @@ import type { WW2Event } from '../types';
 import type { LinkState } from '../deeplink';
 import { phase } from '../time';
 import { endOfDay, trackProgress } from '../track';
+import { areaValidOn } from '../areas';
 import type { Theme } from '../theme';
 import { basemapOption, type Basemap, type Swipe } from '../basemap';
 import SwipeDivider from './SwipeDivider';
@@ -100,6 +101,21 @@ function toTrackExtras(events: WW2Event[], day: number, zoom: number, selectedId
   return { rest: { type: 'FeatureCollection', features: rest }, marker: { type: 'FeatureCollection', features: marker } };
 }
 
+/** Timed areas valid on `day`, one polygon feature each. Only the zoom gate applies: an area follows its own dates, not its event's. Keyed by event and index. */
+function toTimedAreas(events: WW2Event[], day: number, zoom: number): Map<string, GeoJSON.Feature> {
+  const out = new Map<string, GeoJSON.Feature>();
+  for (const e of events) {
+    if (!e.areas || zoom < e.zoom.min - 0.5 || (e.zoom.max !== undefined && zoom > e.zoom.max)) continue;
+    e.areas.forEach((a, i) => {
+      if (!areaValidOn(a, day)) return;
+      out.set(`${e.id}#${i}`, { type: 'Feature', geometry: { type: a.shape.type, coordinates: a.shape.coordinates } as GeoJSON.Geometry, properties: { id: e.id, name: a.label ?? e.name, accuracy: a.accuracy } });
+    });
+  }
+  return out;
+}
+
+const AREA_FADE_MS = 250;
+
 /** Sources, images and layers for the events. Called for the main map and, in the swipe, for the "then" map, which draws the same markers under the divider. */
 function addEventLayers(m: MLMap) {
     const active = token('--map-active'), past = token('--map-past'), stroke = token('--map-stroke'), selStroke = token('--map-selected-stroke');
@@ -108,6 +124,7 @@ function addEventLayers(m: MLMap) {
     m.addSource('events-arrows', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
     m.addSource('events-track-rest', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
     m.addSource('events-track-marker', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    m.addSource('events-timed-areas', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
     // A style swap may keep images that were added at runtime; replace it so the arrow takes the new theme's colours.
     if (m.hasImage('arrow')) m.removeImage('arrow');
     m.addImage('arrow', arrowImage(active, stroke));
@@ -115,6 +132,20 @@ function addEventLayers(m: MLMap) {
     const isArea: ExpressionSpecification = ['match', ['geometry-type'], ['Polygon', 'MultiPolygon'], true, false];
     const isShape: ExpressionSpecification = ['!=', ['geometry-type'], 'Point'];
     const active_ = ['==', ['get', 'phase'], 'active'] as ExpressionSpecification;
+    // Timed areas sit beneath everything else the app draws. `fade` (0..1) is set per feature as an area appears or goes.
+    const timed = token('--map-timed-area');
+    m.addLayer({
+      id: 'events-timed-area', type: 'fill', source: 'events-timed-areas',
+      paint: { 'fill-color': timed, 'fill-opacity': ['*', ['get', 'fade'], ['case', approx, 0.2, 0.32]] },
+    });
+    m.addLayer({
+      id: 'events-timed-area-line', type: 'line', source: 'events-timed-areas', filter: ['!', approx],
+      layout: { 'line-join': 'round' }, paint: { 'line-color': timed, 'line-width': 2, 'line-opacity': ['*', ['get', 'fade'], 0.9] },
+    });
+    m.addLayer({
+      id: 'events-timed-area-line-approx', type: 'line', source: 'events-timed-areas', filter: approx,
+      layout: { 'line-join': 'round' }, paint: { 'line-color': timed, 'line-width': 2, 'line-opacity': ['*', ['get', 'fade'], 0.9], 'line-dasharray': [2, 2] },
+    });
     // Areas: lighter fill when approximate; the selected event is stronger.
     m.addLayer({
       id: 'events-area', type: 'fill', source: 'events', filter: isArea,
@@ -236,7 +267,7 @@ export default function MapView({ initialView, home, onViewChange, theme, basema
     const reportView = () => { const c = m.getCenter(); onViewRef.current?.({ z: m.getZoom(), lat: c.lat, lon: c.lng }); };
     m.on('moveend', reportView);
     // Handlers are registered once: layer-scoped listeners also fire for layers added later, after a style swap.
-    for (const layer of ['events-point', 'events-past-point', 'events-area', 'events-line', 'events-line-approx', 'events-arrow', 'events-track-marker']) {
+    for (const layer of ['events-point', 'events-past-point', 'events-timed-area', 'events-area', 'events-line', 'events-line-approx', 'events-arrow', 'events-track-marker']) {
       m.on('click', layer, (ev: MapLayerMouseEvent) => onSelectRef.current(String(ev.features?.[0]?.properties?.id)));
       m.on('mouseenter', layer, () => (m.getCanvas().style.cursor = 'pointer'));
       m.on('mouseleave', layer, () => (m.getCanvas().style.cursor = ''));
@@ -304,6 +335,45 @@ export default function MapView({ initialView, home, onViewChange, theme, basema
   useEffect(() => {
     if (ready) applyBasemap(map.current!, basemap);
   }, [basemap, ready]);
+
+  // Timed areas fade in and out as the timeline crosses their dates (instantly with reduced motion). `fades` holds every area still on screen.
+  const fades = useRef(new Map<string, { feature: GeoJSON.Feature; o: number; goal: 0 | 1 }>());
+  const fadeFrame = useRef(0);
+  const fadeLast = useRef(0);
+  const pushAreas = (maps: (MLMap | null)[]) => {
+    const features = [...fades.current].map(([key, f]) => ({ ...f.feature, properties: { ...f.feature.properties, key, fade: f.o } }));
+    for (const m of maps) (m?.getSource('events-timed-areas') as GeoJSONSource | undefined)?.setData({ type: 'FeatureCollection', features });
+  };
+  useEffect(() => {
+    if (!ready) return;
+    const maps = [map.current!, thenMap];
+    const wanted = toTimedAreas(events, day, zoom);
+    for (const [key, f] of fades.current) if (!wanted.has(key)) f.goal = 0;
+    for (const [key, feature] of wanted) {
+      const f = fades.current.get(key);
+      if (f) { f.feature = feature; f.goal = 1; } else fades.current.set(key, { feature, o: 0, goal: 1 });
+    }
+    window.cancelAnimationFrame(fadeFrame.current);
+    if (reducedMotion()) {
+      for (const [key, f] of fades.current) { if (f.goal === 0) fades.current.delete(key); else f.o = 1; }
+      pushAreas(maps);
+      return;
+    }
+    fadeLast.current = performance.now();
+    const step = (now: number) => {
+      const dt = (now - fadeLast.current) / AREA_FADE_MS;
+      fadeLast.current = now;
+      let moving = false;
+      for (const [key, f] of fades.current) {
+        f.o = f.goal ? Math.min(1, f.o + dt) : Math.max(0, f.o - dt);
+        if (f.goal === 0 && f.o === 0) fades.current.delete(key); else if (f.o !== f.goal) moving = true;
+      }
+      pushAreas(maps);
+      if (moving) fadeFrame.current = window.requestAnimationFrame(step);
+    };
+    step(fadeLast.current + 1);
+  }, [styleVersion, thenMap, events, day, zoom]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => () => window.cancelAnimationFrame(fadeFrame.current), []);
 
   useEffect(() => {
     if (!ready) return;
