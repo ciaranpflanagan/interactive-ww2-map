@@ -7,8 +7,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #200 from Roskill, The War at Sea vol. II, ch. V (the HyperWar page prints the chapter heading as 'CHAPTER IV'; it is the chapter 'Home Waters and the Arctic', pp. 114 ff.). TRACK: two cited positions only. 1 July: 73°N 3°E is Roskill's own figure, where PQ 17 and the homeward QP 13 passed (no hour is given, so the date alone is stored). 3 July, 10:15 p.m.: Roskill says the convoy was 'thirty miles north of Bear Island'; the vertex is Wikidata's point for Bear Island moved 0.5° of latitude north (30 nautical miles, taking Roskill's miles as nautical), so it is approximate. No position is given in the text for the scatter order of 4 July or the later movements; Roskill's maps 13 and 14 were not digitised, so the track stops there and the convoy's later fate is told in the facts. Roskill's own counts are used: 36 merchantmen and three rescue ships set out from Iceland; two merchantmen turned back; thirteen of the convoy and a rescue ship fell to air attack, ten to U-boats; eleven of the convoy and two rescue ships survived. END DATE: the last survivors reached harbour on the 24th, and the Winston Salem four days later. Other sources and the German side were not read."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #200 from Roskill, The War at Sea vol. II, ch. V (the HyperWar page prints the chapter heading as 'CHAPTER IV'; it is the chapter 'Home Waters and the Arctic', pp. 114 ff.). TRACK: two cited positions only. 1 July: 73°N 3°E is Roskill's own figure, where PQ 17 and the homeward QP 13 passed (no hour is given, so the date alone is stored). 3 July, 10:15 p.m.: Roskill says the convoy was 'thirty miles north of Bear Island'; the vertex is Wikidata's point for Bear Island moved 0.5° of latitude north (30 nautical miles, taking Roskill's miles as nautical), so it is approximate. No position is given in the text for the scatter order of 4 July or the later movements; Roskill's maps 13 and 14 were not digitised, so the track stops there and the convoy's later fate is told in the facts. Roskill's own counts are used: 36 merchantmen and three rescue ships set out from Iceland; two merchantmen turned back; thirteen of the convoy and a rescue ship fell to air attack, ten to U-boats; eleven of the convoy and two rescue ships survived. END DATE: the last survivors reached harbour on the 24th, and the Winston Salem four days later. Other sources and the German side were not read. CHECK (PR #207, check-sources): every Roskill quote was found on the cited printed page of the HyperWar chapters 4-6, Wikidata P625 values were re-fetched and match, and missing cites for summary sentences were added; no claims were added."
   },
   "time": {
     "start": "1942-06-27",
@@ -104,8 +104,38 @@
       },
       {
         "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 137",
+        "quote": "All the merchantmen were destined for Archangel"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 136",
+        "quote": "were to provide close cover as far as Bear Island"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 136",
+        "quote": "formed the distant covering force"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 139",
+        "quote": "Cruiser force withdraw to westward at high speed"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 139",
+        "quote": "Owing to threat of surface ships"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
         "locator": "ch. V, p. 139",
         "quote": "My 9:23 of the 4th. Convoy is to scatter"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 141",
+        "quote": "Commander Broome took what he described as the hardest decision of his life - to leave the convoy"
       },
       {
         "source": "roskill-war-at-sea-ii",
@@ -116,6 +146,11 @@
         "source": "roskill-war-at-sea-ii",
         "locator": "ch. V, p. 140",
         "quote": "A decision, the wisdom of which was doubtful from the start, was thus made disastrous when translated into action."
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 143",
+        "quote": "Of the thirty-six merchantmen and three rescue ships which had set out from Iceland"
       }
     ]
   },
@@ -182,7 +217,7 @@
         {
           "source": "roskill-war-at-sea-ii",
           "locator": "ch. V, p. 139",
-          "quote": "My 9:23 of the 4th. Convoy is to scatter"
+          "quote": "at 9:36, by 'Most Immediate. My 9:23 of the 4th. Convoy is to scatter'"
         },
         {
           "source": "roskill-war-at-sea-ii",

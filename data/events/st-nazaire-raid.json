@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Re-cited for issue #200 against Roskill, The War at Sea vol. II, ch. VI (HyperWar). Placement unchanged: the Wikidata point is in St Nazaire and is only representative; no map was read, so no shape for the Normandie lock or the estuary approach is drawn. CASUALTIES: Roskill gives 'killed and missing' (85 Navy + 59 Army; the sum, 144, is the editor's); the English Wikipedia infobox (pinned revision) gives 169 British dead, a different count whose basis the infobox does not state here. The range 144–169 is flagged disputed for that reason; neither is a verified exact figure. German losses are left out: Roskill says only that they were 'certainly far higher' and that many hundreds died in the confusion after the explosions, and no second source was read. The force total of 621 matches the 353 naval and 268 Commando figures Roskill gives (62 + 291 and 44 + 224)."
+    "status": "agent-checked",
+    "notes": "Re-cited for issue #200 against Roskill, The War at Sea vol. II, ch. VI (HyperWar). Placement unchanged: the Wikidata point is in St Nazaire and is only representative; no map was read, so no shape for the Normandie lock or the estuary approach is drawn. CASUALTIES: Roskill gives 'killed and missing' (85 Navy + 59 Army; the sum, 144, is the editor's); the English Wikipedia infobox (pinned revision) gives 169 British dead, a different count whose basis the infobox does not state here. The range 144–169 is flagged disputed for that reason; neither is a verified exact figure. German losses are left out: Roskill says only that they were 'certainly far higher' and that many hundreds died in the confusion after the explosions, and no second source was read. The force total of 621 matches the 353 naval and 268 Commando figures Roskill gives (62 + 291 and 44 + 224). CHECK (PR #207, check-sources): every Roskill quote was found on the cited printed page of the HyperWar chapters 4-6, Wikidata P625 values were re-fetched and match, and missing cites for summary sentences were added; no claims were added."
   },
   "time": {
     "start": "1942-03-28",
@@ -52,6 +52,16 @@
       },
       {
         "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 168",
+        "quote": "there was only one place where she could be docked"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 168",
+        "quote": "Meanwhile Commandos would land from motor launches"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
         "locator": "ch. VI, p. 171",
         "quote": "At 1:34 a.m. on the 28th of March (four minutes late on the scheduled time) she rammed the lock gates"
       },
@@ -59,13 +69,23 @@
         "source": "roskill-war-at-sea-ii",
         "locator": "ch. VI, p. 173",
         "quote": "the gates of the giant lock, had been totally destroyed"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 173",
+        "quote": "The Commandos lost nearly all the officers and men who landed"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. VI, p. 173",
+        "quote": "We lost, in all, fourteen coastal craft, and thirty-four officers and 157 men of their crews"
       }
     ]
   },
   "facts": [
     {
       "label": "Raiding force",
-      "value": "621 men (353 naval, 268 Commandos)",
+      "value": "621 men (62 naval officers and 291 ratings; 44 Commando officers and 224 other ranks)",
       "low": 621,
       "high": 621,
       "side": "allied",
@@ -73,7 +93,7 @@
         {
           "source": "roskill-war-at-sea-ii",
           "locator": "ch. VI, p. 170",
-          "quote": "a total of 621 men proceeding to attack one of the most heavily defended bases in Europe"
+          "quote": "sixty-two naval officers and 291 ratings, and forty-four officers and 224 other ranks of the Commandos - a total of 621 men"
         }
       ]
     },
@@ -125,6 +145,11 @@
           "source": "roskill-war-at-sea-ii",
           "locator": "ch. VI, p. 172",
           "quote": "only four motor launches got home safely"
+        },
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. VI, p. 170",
+          "quote": "The eighteen coastal force boats and the Campbeltown"
         }
       ]
     }
