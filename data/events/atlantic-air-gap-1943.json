@@ -8,7 +8,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Recorded as cited facts only: no area geometry (waits on PR #205). Roskill gives no single date on which the gap 'closed'; he says it had narrowed by 1 May 1943 (Map 40) and credits support groups, escort carriers and very long range (VLR) aircraft. The end date is therefore the latest dated statement, not a closing date, and the means are listed as separate cited facts. Point is Cape Farewell (Wikidata), the southern tip of Greenland, standing for the 'Greenland air gap'. Only Roskill (1956) was read; Morison vol. X is not transcribed on HyperWar and Hinsley/Blair were not consulted, so aircraft numbers could be disputed by later works."
+    "notes": "Recorded as cited facts only: no area geometry (waits on PR #205). Roskill gives no single date on which the gap 'closed'; he says it had narrowed by 1 May 1943 (Map 40) and credits support groups, escort carriers and very long range (VLR) aircraft. The end date is therefore the latest dated statement, not a closing date, and the means are listed as separate cited facts. Point is Cape Farewell (Wikidata), the southern tip of Greenland, standing for the 'Greenland air gap'. Only Roskill (1956) was read; Morison vol. X is not transcribed on HyperWar and Hinsley/Blair were not consulted, so aircraft numbers could be disputed by later works. Modern entry: Western Approaches HQ is attached to this event as the Atlantic convoy command; no fetched source ties it to this event specifically, so a more suitable parent may exist. Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment)."
   },
   "time": {
     "start": "1943-01-31",
@@ -188,6 +188,51 @@
           "source": "roskill-war-at-sea-ii",
           "locator": "ch. XIV, p. 376",
           "quote": "only two ships were sunk in convoy in the Atlantic while an air anti-submarine escort was present"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Western Approaches HQ, Derby House (Western Approaches Museum)",
+      "kind": "museum",
+      "coordinates": [
+        -2.9930017,
+        53.407612
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Western Approaches Museum § infobox coordinates (revision 1363422318)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Western Approaches Museum § lead (revision 1363422318)",
+          "quote": "Set in the restored former Second World War command centre"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Headquarters established at Derby House",
+          "value": "7 February 1941",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Western Approaches Command § Liverpool (revision 1345868791)",
+              "quote": "On 7 February 1941, the headquarters was established at Derby House"
+            }
+          ]
+        },
+        {
+          "label": "Museum opened",
+          "value": "1993",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Western Approaches Museum § Postwar (revision 1363422318)",
+              "quote": "It was opened in 1993."
+            }
+          ]
         }
       ]
     }

@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. Modern entry: La Pallice U-boat base. Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment)."
   },
   "time": {
     "start": "1944-09-01",
@@ -45,5 +45,39 @@
         "locator": "Q3392944 description"
       }
     ]
-  }
+  },
+  "modern": [
+    {
+      "name": "La Pallice submarine base (La Rochelle)",
+      "kind": "fortification",
+      "coordinates": [
+        -1.22777778,
+        46.15833333
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "La Pallice § page coordinates, 'German submarine base in La Pallice' (revision 1360118197)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "La Pallice § lead (revision 1360118197)",
+          "quote": "The large submarine base built at that time still stands but is largely not in use."
+        }
+      ],
+      "facts": [
+        {
+          "label": "Wartime use",
+          "value": "U-boat base from October 1941, home of the 3rd U-boat Flotilla",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "La Pallice § lead (revision 1360118197)",
+              "quote": "used as a U-boat base"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
