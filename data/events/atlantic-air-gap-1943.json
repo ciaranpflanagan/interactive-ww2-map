@@ -8,7 +8,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Recorded as cited facts only: no area geometry (waits on PR #205). Roskill gives no single date on which the gap 'closed'; he says it had narrowed by 1 May 1943 (Map 40) and credits support groups, escort carriers and very long range (VLR) aircraft. The end date is therefore the latest dated statement, not a closing date, and the means are listed as separate cited facts. Point is Cape Farewell (Wikidata), the southern tip of Greenland, standing for the 'Greenland air gap'. Only Roskill (1956) was read; Morison vol. X is not transcribed on HyperWar and Hinsley/Blair were not consulted, so aircraft numbers could be disputed by later works. Modern entry: Western Approaches HQ is attached to this event as the Atlantic convoy command; no fetched source ties it to this event specifically, so a more suitable parent may exist. Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment). CHECK (PR #219, check-sources): the modern entry's quotes and infobox coordinate were found in the pinned Wikipedia revisions (Western Approaches Museum 1363422318, Western Approaches Command 1345868791); the Derby House locator was corrected from a non-existent '§ Liverpool' to '§ History'. AREAS (issue #232): one phase only. Map 40 of Roskill vol. II (the HyperWar image https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/maps/map40.jpg) draws the 'limit of effective shore-based air cover' as two lines, one from the Labrador coast round Newfoundland and south-west of the Azores, one from Greenland past Iceland and Biscay to Madeira, and the text (ch. XIV, p. 373) says the map 'shows how the air gap had narrowed'. The polygon is the ocean between those two lines. It was traced by eye from the printed map, georeferenced to its labelled 50 degrees W meridian, the 0 and 40 degrees N parallels and the Mercator spacing (about +/-4 degrees), so it is approximate. The southern edge (a straight line at 30.5 N, the latitude of Madeira, where the map's eastern line breaks off) and the closing edge across the Labrador Sea to Greenland are NOT on the map: the map's lines continue to the South Atlantic and Africa, which are left out. The dates are the map's own month, May 1943. Earlier phases (1940-41, 1942, early 1943) are left out: no fetched map or text gives the extent of cover for them (Map 37 shows only squadron stations and group boundaries; Map 39 shows Biscay patrols). CHECK (PR #235, check-sources): Map 40 (maps/map40.jpg) re-fetched and viewed; the title 'MAY 1943' and legend 'LIMIT OF EFFECTIVE SHORE-BASED AIR COVER' are on it. The polygon was projected back onto the image (Mercator, georeferenced to the 50 W and 0 meridians, the 40 N and 0 parallels, the 15 px gap at the spine) with Cape Farewell and Madeira as control points: both traced lines lie within about 1 degree of the printed lines. The two closing edges are not on the map, so the label now says the area is the North Atlantic part only. The map locator was changed from 'opp. p. 372' to 'between pp. 372 and 373' (the transcription places it there; the text on p. 373 calls it 'Map 40 (opp.)'). Maps 37 and 39 were viewed and match the descriptions above."
+    "notes": "Recorded as cited facts only: no area geometry (waits on PR #205). Roskill gives no single date on which the gap 'closed'; he says it had narrowed by 1 May 1943 (Map 40) and credits support groups, escort carriers and very long range (VLR) aircraft. The end date is therefore the latest dated statement, not a closing date, and the means are listed as separate cited facts. Point is Cape Farewell (Wikidata), the southern tip of Greenland, standing for the 'Greenland air gap'. Only Roskill (1956) was read; Morison vol. X is not transcribed on HyperWar and Hinsley/Blair were not consulted, so aircraft numbers could be disputed by later works. Modern entry: Western Approaches HQ is attached to this event as the Atlantic convoy command; no fetched source ties it to this event specifically, so a more suitable parent may exist. Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment). CHECK (PR #219, check-sources): the modern entry's quotes and infobox coordinate were found in the pinned Wikipedia revisions (Western Approaches Museum 1363422318, Western Approaches Command 1345868791); the Derby House locator was corrected from a non-existent '§ Liverpool' to '§ History'. AREAS (issue #232): one phase only. Map 40 of Roskill vol. II (the HyperWar image https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/maps/map40.jpg) draws the 'limit of effective shore-based air cover' as two lines, one from the Labrador coast round Newfoundland and south-west of the Azores, one from Greenland past Iceland and Biscay to Madeira, and the text (ch. XIV, p. 373) says the map 'shows how the air gap had narrowed'. The polygon is the ocean between those two lines. It was traced by eye from the printed map, georeferenced to its labelled 50 degrees W meridian, the 0 and 40 degrees N parallels and the Mercator spacing (about +/-4 degrees), so it is approximate. The southern edge (a straight line at 30.5 N, the latitude of Madeira, where the map's eastern line breaks off) and the closing edge across the Labrador Sea to Greenland are NOT on the map: the map's lines continue to the South Atlantic and Africa, which are left out. The dates are the map's own month, May 1943. Earlier phases (1940-41, 1942, early 1943) are left out: no fetched map or text gives the extent of cover for them (Map 37 shows only squadron stations and group boundaries; Map 39 shows Biscay patrols). CHECK (PR #235, check-sources): Map 40 (maps/map40.jpg) re-fetched and viewed; the title 'MAY 1943' and legend 'LIMIT OF EFFECTIVE SHORE-BASED AIR COVER' are on it. The polygon was projected back onto the image (Mercator, georeferenced to the 50 W and 0 meridians, the 40 N and 0 parallels, the 15 px gap at the spine) with Cape Farewell and Madeira as control points: both traced lines lie within about 1 degree of the printed lines. The two closing edges are not on the map, so the label now says the area is the North Atlantic part only. The map locator was changed from 'opp. p. 372' to 'between pp. 372 and 373' (the transcription places it there; the text on p. 373 calls it 'Map 40 (opp.)'). Maps 37 and 39 were viewed and match the descriptions above. AREAS, 1942 (issue #232, second PR): a second phase, Aug-Dec 1942, derived not traced. Roskill ch. VIII p. 207 gives the NORMAL range of air cover as 'about 450 miles from the shore bases' (exceptionally 800 miles, p. 206, with one squadron of Liberators). The polygon is the part of the North Atlantic (clipped to 40-60 N, 57-8 W, clip edges NOT from any source) more than 450 miles from six base points: Reykjavik, Derry (stands for Northern Ireland), Halifax, Sydney NS, Gander and Argentia. The bases are those Roskill names for the previous phase (ch. IV pp. 109-110: Ireland, west of Scotland, Iceland, Yarmouth, Halifax, Sydney, Gander, Argentia); the text gives no air-base list for Aug-Dec 1942 itself. Base coordinates are Wikidata town/city points, not airfields; 'miles' is read as statute miles (Roskill does not say) so the edge could be ~13% nearer if nautical. West of Scotland and Yarmouth are omitted (inside other circles). The gap east of the Azores ('black pit', p. 207) and off the Canaries are described but not drawn: no source gives their extent. Not drawn for lack of a source: 1940-41 and early 1943 phases (Vol. I ch. IX onward are stubs on HyperWar; ch. XIV gives no extent before Map 40) and all U-boat operating areas (Roskill p. 202 gives only group locations, e.g. 'twelve U-boats to the south of Greenland', with no extent; Drumbeat's 'between Cape Sable and Key West' has no stated width). Remaining work stays in #232. CHECK (PR #245, check-sources): the two Roskill quotes and locators were found in the HyperWar text (p. 207 follows the '--206--' marker; the ch. IV sentence runs over pp. 109-110), and the six Wikidata P625 values (Q1764, Q163584, Q2141, Q932261, Q745257, Q2860953) were fetched and match the places named. Recomputed: every traced vertex lies 447-453 statute miles from its nearest base, and a 0.5-degree grid found no point inside the area within 430 miles of a base or outside it beyond 470 miles. FIX: as submitted, the area ran east to 8 W and covered the Bay of Biscay approaches and the sea off Portugal. Roskill's same chapter names air cover there in this phase: No. 19 Group (HQ Plymouth) acting against U-boat traffic to and from the Biscay bases (p. 206), a Liberator 'from Cornwall' meeting SL 118 (p. 210) and Gibraltar-based aircraft covering SL and OS convoys 'within their range' (p. 210). By the record's own 450-mile rule, Plymouth (Wikidata Q43382) and Gibraltar (Q1410) reach into that part, as far west as about 14 W. The area east of 16.9 W was therefore removed, and the eastern edge is now a straight line down 16.9 W from the Derry arc (51.8 N) to 40 N. That line is a clip edge NOT from any source; it was chosen to keep at least 550 miles from Plymouth, allowing for Cornish airfields further west. A researcher may redraw the eastern side with cited 19 Group and Gibraltar bases. The 'valid' quote now includes the chapter's printed dates."
   },
   "time": {
     "start": "1943-01-31",
@@ -238,6 +238,148 @@
     }
   ],
   "areas": [
+    {
+      "label": "Beyond the normal 450-mile range of shore-based air cover, Aug-Dec 1942 (North Atlantic part only)",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -16.9,
+              40.0
+            ],
+            [
+              -57.0,
+              40.0
+            ],
+            [
+              -55.0,
+              40.8
+            ],
+            [
+              -51.0,
+              41.1
+            ],
+            [
+              -47.7,
+              42.5
+            ],
+            [
+              -45.4,
+              44.7
+            ],
+            [
+              -44.4,
+              47.5
+            ],
+            [
+              -45.1,
+              51.3
+            ],
+            [
+              -47.5,
+              53.7
+            ],
+            [
+              -51.7,
+              55.2
+            ],
+            [
+              -57.0,
+              55.3
+            ],
+            [
+              -57.0,
+              60.0
+            ],
+            [
+              -32.7,
+              60.0
+            ],
+            [
+              -26.1,
+              58.0
+            ],
+            [
+              -21.9,
+              57.6
+            ],
+            [
+              -17.9,
+              57.9
+            ],
+            [
+              -18.5,
+              56.7
+            ],
+            [
+              -18.7,
+              55.0
+            ],
+            [
+              -18.1,
+              53.4
+            ],
+            [
+              -16.9,
+              51.8
+            ],
+            [
+              -16.9,
+              40.0
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. VIII, p. 207",
+            "quote": "The normal range of air cover was still only about 450 miles from the shore bases."
+          },
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. IV, pp. 109-110",
+            "quote": "aircraft of the R.C.A.F.'s No. 1 Group were based on Yarmouth (Nova Scotia), Halifax, Sydney and"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q1764 P625 (Reykjavik)"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q163584 P625 (Derry)"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q2141 P625 (Halifax)"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q932261 P625 (Sydney, Nova Scotia)"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q745257 P625 (Gander)"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q2860953 P625 (Argentia)"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1942-08-01",
+        "to": "1942-12-31",
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. VIII, chapter heading",
+            "quote": "The Second Campaign on the Convoy Routes 1st August - 31st December, 1942"
+          }
+        ]
+      }
+    },
     {
       "label": "Beyond effective shore-based air cover, May 1943: North Atlantic part only (Roskill Map 40)",
       "accuracy": "approximate",
