@@ -1,4 +1,5 @@
 import type { Track } from './track';
+import type { TimedArea } from './areas';
 // Mirrors schema/event.schema.json. The schema is the source of truth.
 export interface Cite { source: string; locator?: string; quote?: string }
 export interface Fact { label: string; value: string; low?: number; high?: number; side?: string; disputed?: boolean; cite: Cite[] }
@@ -10,6 +11,7 @@ export interface WW2Event {
   time: { start: string; end?: string; precision: string; cite: Cite[] };
   geometry: { type: 'Point' | 'LineString' | 'Polygon' | 'MultiPolygon'; coordinates: unknown; accuracy: string; cite: Cite[] };
   track?: Track;
+  areas?: TimedArea[];
   summary: { text: string; cite: Cite[] };
   facts?: Fact[];
   participants?: { name: string; side: string; role?: string; cite: Cite[] }[];

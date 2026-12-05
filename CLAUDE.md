@@ -44,6 +44,7 @@ HTTP 429 wait and retry a few times instead of switching to memory.
 - `theatre` (optional) places an event in a theatre of war (`western-europe`, `eastern-front`, `mediterranean-north-africa`, `pacific`, `atlantic`, `other`) for the map's theatre picker. It is a classification, not a historical claim, so it needs no `cite`.
 - `track` (optional) is a timed route: `{ accuracy, points: [{ at, coordinates, cite }] }`, at least two points, each position a cited claim, `at` strictly increasing
   (an ISO date or datetime; a bare date is 00:00 UTC). The map draws it up to the timeline's time and moves a marker along it, so use it for convoys and cruises, not static axes.
+- `areas` (optional) are shapes that exist only for a time (an operating area, the Atlantic air gap): a list of `{ label?, accuracy, shape: { type: Polygon|MultiPolygon, coordinates, cite }, valid: { from, to, cite } }`. The shape and its dates are separate cited claims; `from` ≤ `to`, bare dates inclusive. The map draws an area only while the timeline day is inside `valid`, beneath all other layers; use one entry per phase of an area that grows, shrinks or moves.
 - `data/sources/<id>.json`: the source register, validated by `schema/source.schema.json`.
 - Events form a tree via `parent` (Overlord → Normandy landings → Omaha Beach → Easy Red). `zoom.min` sets
   the level of detail: campaign ~4, operation ~5, battle ~7, beach ~8–9, sector or strongpoint ~11–13.
