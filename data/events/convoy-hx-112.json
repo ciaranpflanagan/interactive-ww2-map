@@ -101,5 +101,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/HMS_Vanoc.jpg",
+      "alt": "Black-and-white photograph of a two-funnelled destroyer with the pennant number H33 on her side, moving across calm water.",
+      "caption": "HMS Vanoc in March 1939, two years before she rammed and sank U-100 during convoy HX 112 (generic photograph, not taken during the convoy).",
+      "credit": "British Official Photo",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:HMS_Vanoc.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:HMS Vanoc.jpg, file description (revision 1251712372)",
+          "quote": "HMS Vanoc, pictured in March 1939"
+        }
+      ]
+    }
   ]
 }
