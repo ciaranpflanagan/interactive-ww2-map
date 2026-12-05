@@ -25,8 +25,8 @@
     },
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Altmark_und_Huntsman.jpg",
-      "alt": "Photograph taken from on board Admiral Graf Spee; the file description says it shows the Altmark and the Huntsman.",
-      "caption": "The supply ship Altmark and the steamer Huntsman as seen from on board Admiral Graf Spee, 1939.",
+      "alt": "Black-and-white photograph of two merchant ships on open sea: a smaller vessel at left and a larger single-funnelled steamer at right with a small boat alongside.",
+      "caption": "The supply ship Altmark and the captured Huntsman as seen from on board Admiral Graf Spee, 1939.",
       "credit": "Planet News press agency",
       "license": "Public domain",
       "filePage": "https://commons.wikimedia.org/wiki/File:Altmark_und_Huntsman.jpg",
@@ -35,6 +35,11 @@
           "source": "wikimedia-commons",
           "locator": "File:Altmark und Huntsman.jpg, file description (revision 1305099694)",
           "quote": "\"Altmark\" and \"Huntsman\" as seen from board of the \"Graf Spee\", 1939"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Altmark und Huntsman.jpg, file description, German text (revision 1305099694)",
+          "quote": "Troßschiff \"Altmark\" und Prise \"Huntsman\""
         }
       ]
     }
