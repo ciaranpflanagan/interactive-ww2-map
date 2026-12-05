@@ -9,7 +9,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "The point is Wikidata's coordinate for the strait (its centre), standing in for the action; no fetched source gives the battle position. Times are as printed by NHHC. The Hood crew figure combines NHHC ('over 1400') with Wikipedia's 1,418; Wikipedia is a lead and the figure needs a primary or official source. Modern entry: Hood wreck position is Wikipedia's page coordinate for the ship article (a lead; the text does not state the position). Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment)."
+    "notes": "The point is Wikidata's coordinate for the strait (its centre), standing in for the action; no fetched source gives the battle position. Times are as printed by NHHC. The Hood crew figure combines NHHC ('over 1400') with Wikipedia's 1,418; Wikipedia is a lead and the figure needs a primary or official source. Modern entry: Hood wreck position is Wikipedia's page coordinate for the ship article (a lead; the text does not state the position). Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment). CHECK (PR #219, check-sources): the page coordinate and the 2,800 m depth quote match Wikipedia rev 1385753037 (§ Wreck). Wikidata Q220239 gives a coarser point (63°20′N 31°50′W) about 15 km away; neither states in prose that the coordinate marks the wreck, so it remains a lead."
   },
   "time": {
     "start": "1941-05-24",

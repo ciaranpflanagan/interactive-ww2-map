@@ -9,7 +9,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Point is the 17.12.39 mark on Roskill's Map 11, read by eye (+/-3 deg at best); Roskill does not give a position. Modern entry: Graf Spee wreck position is Wikipedia's page coordinate for the ship article (a lead; the text does not state the position). Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment)."
+    "notes": "Point is the 17.12.39 mark on Roskill's Map 11, read by eye (+/-3 deg at best); Roskill does not give a position. Modern entry: Graf Spee wreck position is Wikipedia's page coordinate for the ship article (a lead; the text does not state the position). Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment). CHECK (PR #219, check-sources): the wreck's page coordinate and the 11 m depth quote match Wikipedia rev 1389287677, and the coordinate is identical to Wikidata Q154115 P625; neither states in prose that the coordinate marks the wreck, so it remains a lead."
   },
   "time": {
     "start": "1939-12-17",

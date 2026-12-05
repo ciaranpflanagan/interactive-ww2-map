@@ -8,7 +8,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Recorded as cited facts only: no area geometry (waits on PR #205). Roskill gives no single date on which the gap 'closed'; he says it had narrowed by 1 May 1943 (Map 40) and credits support groups, escort carriers and very long range (VLR) aircraft. The end date is therefore the latest dated statement, not a closing date, and the means are listed as separate cited facts. Point is Cape Farewell (Wikidata), the southern tip of Greenland, standing for the 'Greenland air gap'. Only Roskill (1956) was read; Morison vol. X is not transcribed on HyperWar and Hinsley/Blair were not consulted, so aircraft numbers could be disputed by later works. Modern entry: Western Approaches HQ is attached to this event as the Atlantic convoy command; no fetched source ties it to this event specifically, so a more suitable parent may exist. Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment)."
+    "notes": "Recorded as cited facts only: no area geometry (waits on PR #205). Roskill gives no single date on which the gap 'closed'; he says it had narrowed by 1 May 1943 (Map 40) and credits support groups, escort carriers and very long range (VLR) aircraft. The end date is therefore the latest dated statement, not a closing date, and the means are listed as separate cited facts. Point is Cape Farewell (Wikidata), the southern tip of Greenland, standing for the 'Greenland air gap'. Only Roskill (1956) was read; Morison vol. X is not transcribed on HyperWar and Hinsley/Blair were not consulted, so aircraft numbers could be disputed by later works. Modern entry: Western Approaches HQ is attached to this event as the Atlantic convoy command; no fetched source ties it to this event specifically, so a more suitable parent may exist. Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment). CHECK (PR #219, check-sources): the modern entry's quotes and infobox coordinate were found in the pinned Wikipedia revisions (Western Approaches Museum 1363422318, Western Approaches Command 1345868791); the Derby House locator was corrected from a non-existent '§ Liverpool' to '§ History'."
   },
   "time": {
     "start": "1943-01-31",
@@ -218,7 +218,7 @@
           "cite": [
             {
               "source": "wikipedia",
-              "locator": "Western Approaches Command § Liverpool (revision 1345868791)",
+              "locator": "Western Approaches Command § History (revision 1345868791)",
               "quote": "On 7 February 1941, the headquarters was established at Derby House"
             }
           ]

@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Re-cited for issue #200 against Roskill, The War at Sea vol. II, ch. VI (HyperWar). Placement unchanged: the Wikidata point is in St Nazaire and is only representative; no map was read, so no shape for the Normandie lock or the estuary approach is drawn. CASUALTIES: Roskill gives 'killed and missing' (85 Navy + 59 Army; the sum, 144, is the editor's); the English Wikipedia infobox (pinned revision) gives 169 British dead, a different count whose basis the infobox does not state here. The range 144–169 is flagged disputed for that reason; neither is a verified exact figure. German losses are left out: Roskill says only that they were 'certainly far higher' and that many hundreds died in the confusion after the explosions, and no second source was read. The force total of 621 matches the 353 naval and 268 Commando figures Roskill gives (62 + 291 and 44 + 224). CHECK (PR #207, check-sources): every Roskill quote was found on the cited printed page of the HyperWar chapters 4-6, Wikidata P625 values were re-fetched and match, and missing cites for summary sentences were added; no claims were added. Modern entry: Saint-Nazaire U-boat base. Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment)."
+    "notes": "Re-cited for issue #200 against Roskill, The War at Sea vol. II, ch. VI (HyperWar). Placement unchanged: the Wikidata point is in St Nazaire and is only representative; no map was read, so no shape for the Normandie lock or the estuary approach is drawn. CASUALTIES: Roskill gives 'killed and missing' (85 Navy + 59 Army; the sum, 144, is the editor's); the English Wikipedia infobox (pinned revision) gives 169 British dead, a different count whose basis the infobox does not state here. The range 144–169 is flagged disputed for that reason; neither is a verified exact figure. German losses are left out: Roskill says only that they were 'certainly far higher' and that many hundreds died in the confusion after the explosions, and no second source was read. The force total of 621 matches the 353 naval and 268 Commando figures Roskill gives (62 + 291 and 44 + 224). CHECK (PR #207, check-sources): every Roskill quote was found on the cited printed page of the HyperWar chapters 4-6, Wikidata P625 values were re-fetched and match, and missing cites for summary sentences were added; no claims were added. Modern entry: Saint-Nazaire U-boat base. Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment). CHECK (PR #219, check-sources): the modern entry's page coordinate and quotes match Wikipedia rev 1365015702 (the coordinate also matches Wikidata Q347251 P625). A quote containing '1994' and one naming the Espadon were added for the present-day-use fact."
   },
   "time": {
     "start": "1942-03-28",
@@ -192,7 +192,12 @@
             {
               "source": "wikipedia",
               "locator": "Saint-Nazaire submarine base § The Ville-Port (revision 1365015702)",
-              "quote": "The base now features several museums"
+              "quote": "In 1994, the municipality of Saint-Nazaire decided to re-urbanise the base"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Saint-Nazaire submarine base § The Ville-Port (revision 1365015702)",
+              "quote": "The base now features several museums, including a mockup of a transatlantic liner called the Escal'Atlantic, and the French submarine Espadon"
             }
           ]
         }
