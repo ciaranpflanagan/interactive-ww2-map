@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Replaced Wikidata-only cites for time and summary. Position is still Wikidata's single representative coordinate; Wikipedia gives only 'approximately 300 nautical miles west of Brest'. Survivor and crew figures are from Wikipedia only (tertiary lead); better sources (Müllenheim-Rechberg, Kennedy, official histories) could not be fetched. The 110 / 109 / 114 figures are consistent, not conflicting: the British rescued 110 (one died), a U-boat and a weather ship picked up five more. No track: no fetched source gives positions."
+    "status": "agent-checked",
+    "notes": "Replaced Wikidata-only cites for time and summary. Position is still Wikidata's single representative coordinate; Wikipedia gives only 'approximately 300 nautical miles west of Brest'. Survivor and crew figures are from Wikipedia only (tertiary lead); better sources (Müllenheim-Rechberg, Kennedy, official histories) could not be fetched. The 110 / 109 / 114 figures are consistent, not conflicting: the British rescued 110 (one died), a U-boat and a weather ship picked up five more. No track: no fetched source gives positions. check-sources: the Wikidata point (16.2°W) lies further from Brest than the summary's 'approximately 300 nautical miles' (Wikipedia); both are cited as given and the point is only representative."
   },
   "time": {
     "start": "1941-05-26",
@@ -102,6 +102,11 @@
           "source": "wikipedia",
           "locator": "Last battle of Bismarck (revision 1388687692) § Survivors",
           "quote": "Dorsetshire and Maori picked up 85 and 25 survivors respectively"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Last battle of Bismarck (revision 1388687692) § Survivors",
+          "quote": "one survivor (Gerhard Lüttich) had died of his wounds the day after his rescue"
         }
       ]
     },
@@ -160,13 +165,18 @@
       ]
     },
     {
-      "name": "Two heavy cruisers (Norfolk and Dorsetshire per Wikipedia)",
+      "name": "Heavy cruisers HMS Norfolk and HMS Dorsetshire",
       "side": "allied",
       "cite": [
         {
           "source": "nhhc-bismarck-sortie",
           "locator": "introduction",
           "quote": "two heavy cruisers arrived"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Last battle of Bismarck (revision 1388687692) § lead",
+          "quote": "supported by the heavy cruisers Norfolk and Dorsetshire"
         }
       ]
     }

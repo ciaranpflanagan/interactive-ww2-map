@@ -9,7 +9,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Replaced Wikidata-only cites for time and summary. The representative point is still Wikidata's (it is the sinking position, not the whole operation). Track: only the route stages for which a fetched source names the place and day are drawn, with Wikidata's coordinate for the named place; the sea route between them is not sourced. Bismarck's course after the Denmark Strait battle (24 May) is NOT drawn: no fetched source gives positions (Roskill ch. XVIII-XIX are stubs on HyperWar; history.navy.mil pages are blocked by the proxy). Prinz Eugen's separate track is not drawn."
   },
   "time": {

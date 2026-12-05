@@ -8,7 +8,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "No fetched source gives where the two strikes took place. The point is Wikidata's coordinate for the final action (Bismarck's sinking position), used only as a rough stand-in for the area of the 26 May strike; the 24-25 May strike near the Denmark Strait is not shown at its own place. Torpedo-hit counts: NHHC says 'at least two' on 26 May; Wikipedia's Rheinübung text says two or three. Not independently confirmed."
   },
   "time": {
@@ -59,6 +59,16 @@
         "source": "raf-fight-at-odds",
         "locator": "p. 225",
         "quote": "'Homed' on to the target by a shadowing cruiser, which they first attacked in error, Swordfish from the Ark Royal settled the matter when a well-aimed torpedo crippled the Bismarck's steering gear"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Rheinübung (revision 1371905734) § Rheinübung",
+        "quote": "At 10 p.m., Victorious was 120 miles (190 km) away and launched an air attack with nine Fairey Swordfish torpedo bombers"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Rheinübung (revision 1371905734) § Rheinübung",
+        "quote": "her aircrew were unaware of Sheffield's proximity to Bismarck, mistook the British cruiser for the German battleship"
       }
     ]
   },

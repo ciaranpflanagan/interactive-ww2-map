@@ -8,7 +8,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "The point is Wikidata's coordinate for the strait (its centre), standing in for the action; no fetched source gives the battle position (the Hood wreck position was not found in a fetched source). Times are as printed by NHHC. The Hood crew figure combines NHHC ('over 1400') with Wikipedia's 1,418; Wikipedia is a lead and the figure needs a primary or official source."
   },
   "time": {
