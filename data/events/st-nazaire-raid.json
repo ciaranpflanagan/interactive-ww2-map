@@ -203,5 +203,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Operation_Chariot-_the_Raid_on_St_Nazaire%2C_27-28_March_1942_C3317A.jpg",
+      "alt": "Black-and-white vertical aerial photograph of a harbour with docks, quays and buildings, a large dry dock on the right and open water at upper left.",
+      "caption": "RAF aerial reconnaissance photograph of the St Nazaire docks taken after HMS Campbeltown exploded in the raid of 27–28 March 1942; her remains lie in the dry dock.",
+      "credit": "Royal Air Force official photographer",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Operation_Chariot-_the_Raid_on_St_Nazaire,_27-28_March_1942_C3317A.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Operation Chariot- the Raid on St Nazaire, 27-28 March 1942 C3317A.jpg, file description (revision 1239905448)",
+          "quote": "Aerial reconnaissance photograph taken after HMS CAMPBELTOWN had exploded"
+        }
+      ]
+    }
   ]
 }
