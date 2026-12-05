@@ -26,7 +26,7 @@ async function fixture(page: Page) {
     const tpl = real.find((e) => e.geometry.type === 'Point')!;
     await route.fulfill({
       json: defs.map((d) => ({
-        ...tpl, id: d.id, name: d.name, kind: 'battle', theatre: d.theatre, parent: undefined, images: undefined, facts: undefined, modern: undefined,
+        ...tpl, id: d.id, name: d.name, kind: 'battle', theatre: d.theatre, parent: undefined, images: undefined, facts: undefined, modern: undefined, track: undefined, areas: undefined,
         time: { ...tpl.time, start: DATE, end: DATE }, zoom: { min: 1 }, geometry: { ...tpl.geometry, type: 'Point', coordinates: d.at },
       })),
     });
