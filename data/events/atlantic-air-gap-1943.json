@@ -7,7 +7,7 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Recorded as cited facts only: no area geometry (waits on PR #205). Roskill gives no single date on which the gap 'closed'; he says it had narrowed by 1 May 1943 (Map 40) and credits support groups, escort carriers and very long range (VLR) aircraft. The end date is therefore the latest dated statement, not a closing date, and the means are listed as separate cited facts. Point is Cape Farewell (Wikidata), the southern tip of Greenland, standing for the 'Greenland air gap'. Only Roskill (1956) was read; Morison vol. X is not transcribed on HyperWar and Hinsley/Blair were not consulted, so aircraft numbers could be disputed by later works."
   },
   "time": {
@@ -47,8 +47,23 @@
     ]
   },
   "summary": {
-    "text": "The Greenland or mid-Atlantic air gap was the stretch of the North Atlantic convoy routes beyond the range of shore-based aircraft. In early 1943 the Allies had few very long range aircraft and shortages of escort carriers; by 1 May 1943 Roskill records that the gap had narrowed, through the arrival of VLR Liberators, escort carriers and support groups. He judges that a shortage of two more VLR squadrons would have been the main cause had the Atlantic been lost.",
+    "text": "The Greenland or mid-Atlantic air gap was the stretch of the North Atlantic convoy routes beyond the range of shore-based aircraft. In early 1943 the Allies had few very long range (VLR) aircraft, and the long-awaited escort carriers reached the convoy routes only in March, together with the new support groups. By 1 May 1943 Roskill records that the gap had narrowed, with more VLR aircraft, five support groups and two escort carriers at work in April. He judges that a shortage of two more VLR squadrons would have been the main cause had the Atlantic been lost.",
     "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 364",
+        "quote": "not one V.L.R. aircraft was to be found at any Allied air base west of Iceland"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 366",
+        "quote": "the appearance of the long-awaited escort carriers on the Atlantic convoy routes coincided with the introduction of support groups"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 373",
+        "quote": "five support groups working in the Atlantic during the month, two of them with their own escort carrier"
+      },
       {
         "source": "roskill-war-at-sea-ii",
         "locator": "ch. XIV, p. 373",
@@ -119,7 +134,7 @@
       ]
     },
     {
-      "label": "Allied VLR aircraft operational, end of March 1943",
+      "label": "VLR aircraft operational, end of March 1943 (all British-crewed)",
       "value": "20",
       "low": 20,
       "high": 20,
@@ -133,7 +148,7 @@
       ]
     },
     {
-      "label": "VLR aircraft in May 1943",
+      "label": "VLR aircraft by the end of April 1943",
       "value": "over 30",
       "low": 30,
       "side": "Allied",

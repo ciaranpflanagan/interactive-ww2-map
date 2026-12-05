@@ -7,8 +7,8 @@
     "min": 4
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "The label 'Black May' comes from the issue; Roskill's chapter does not use it, so it is a name, not a cited claim. One representative point at Cape Farewell (Wikidata coordinate) stands for the North Atlantic convoy routes off Greenland; the area shape waits on the areas-over-time feature (PR #205). Only Roskill (1956) was read, and the 41-boat figure was not compared with later works that revised U-boat loss counts; add a disputed range if a second source is read. Morison vol. X is not transcribed on HyperWar and was not used."
+    "status": "agent-checked",
+    "notes": "The label 'Black May' comes from the issue; Roskill's chapter does not use it, so it is a name, not a cited claim. One representative point at Cape Farewell (Wikidata coordinate) stands for the North Atlantic convoy routes off Greenland; the area shape waits on the areas-over-time feature (PR #205). Only Roskill (1956) was read, and the 41-boat figure was not compared with later works that revised U-boat loss counts; add a disputed range if a second source is read. Morison vol. X is not transcribed on HyperWar and was not used. Check-sources note: Roskill's Table 31 (p. 378) lists 28 + 19 = 47 Axis U-boats sunk in May 1943 in all theatres, against the text's forty-one; the table counts all Axis (including Italian) boats and the fact keeps the text figure."
   },
   "time": {
     "start": "1943-05-01",
@@ -42,8 +42,13 @@
     ]
   },
   "summary": {
-    "text": "In May 1943 the German U-boat force suffered heavy losses in a series of convoy battles on the North Atlantic routes (ONS 5, HX 237, SC 129, SC 130 and HX 239 among them). On 22 May the Germans accepted defeat and withdrew the survivors from the North Atlantic. Roskill treats the month as the decisive turn of the Battle of the Atlantic, although Dönitz described the withdrawal as temporary.",
+    "text": "In May 1943 the German U-boat force suffered heavy losses in a series of convoy battles on the North Atlantic routes (ONS 5, HX 237, SC 129, SC 130 and HX 239 among them). On 22 May the Germans accepted defeat and withdrew the survivors from the North Atlantic. Roskill judges the victory one of the decisive stages of the war, although Dönitz described the withdrawal as temporary.",
     "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 376",
+        "quote": "Thus did the enemy fail, and fail most expensively, in a whole series of convoy battles"
+      },
       {
         "source": "roskill-war-at-sea-ii",
         "locator": "ch. XIV, p. 377",
@@ -53,6 +58,11 @@
         "source": "roskill-war-at-sea-ii",
         "locator": "ch. XIV, p. 377",
         "quote": "the withdrawal was only temporary"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 377",
+        "quote": "the victory here recounted marked one of the decisive stages of the war"
       }
     ]
   },

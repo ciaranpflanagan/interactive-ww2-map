@@ -9,8 +9,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Single representative point: Roskill places first contact (29 April) 'some 500 miles east of Cape Farewell'; the point is that distance due east of Cape Farewell's Wikidata coordinate (59.77 N, 43.92 W), taking the miles as nautical, so it is a hand placement at the start of the action, not a track. Roskill's text gives 12 ships lost from the convoy while his Table 32 lists 11 in convoy plus 2 stragglers, so the count is recorded as 12-13 and flagged disputed. Dates 29 April-6 May cover contact to the last U-boat loss; the table gives the whole passage as 21 April-12 May. Morison vol. X is not transcribed on HyperWar and was not used. Wikidata has no coordinate for this convoy."
+    "status": "agent-checked",
+    "notes": "Single representative point: Roskill places first contact (29 April) 'some 500 miles east of Cape Farewell'; the point is that distance due east of Cape Farewell's Wikidata coordinate (59.77 N, 43.92 W), taking the miles as nautical, so it is a hand placement at the start of the action, not a track. Roskill's text gives 12 ships lost from the convoy while his Table 32 (pp. 380-382) lists 11 in convoy plus 2 stragglers, so the count is recorded as 12-13 and flagged disputed. Dates 29 April-6 May cover contact to the last U-boat loss; the table gives the whole passage as 21 April-12 May. Morison vol. X is not transcribed on HyperWar and was not used. Wikidata has no coordinate for this convoy."
   },
   "time": {
     "start": "1943-04-29",
@@ -49,12 +49,17 @@
     ]
   },
   "summary": {
-    "text": "Outward-bound convoy ONS 5 was shadowed from 29 April 1943 by a large concentration of U-boats in stormy weather south-east of Greenland. Its escort group, reinforced by support groups, fought a confused battle on the nights of 4-6 May. The convoy lost a dozen or so merchant ships, but the escorts and aircraft sank seven U-boats. Roskill credits the surface escorts and their radar for the outcome.",
+    "text": "Outward-bound convoy ONS 5 was shadowed from 29 April 1943 by a large concentration of U-boats in stormy weather south-east of Greenland. Its escort group, reinforced by support groups, fought a confused battle on the nights of 4-6 May. The convoy lost a dozen or so merchant ships, but the escorts and aircraft sank seven U-boats. Roskill notes that the surface escorts alone inflicted grave losses on an exceptionally strong concentration of U-boats, and that the Germans attributed the Allied success, with some reason, to radar.",
     "cite": [
       {
         "source": "roskill-war-at-sea-ii",
         "locator": "ch. XIV, p. 374",
         "quote": "The total cost of the operation to the enemy was therefore seven U-boats"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 375",
+        "quote": "Surface escorts alone had inflicted grave losses on an exceptionally strong concentration of attackers"
       },
       {
         "source": "roskill-war-at-sea-ii",
@@ -73,7 +78,7 @@
       "cite": [
         {
           "source": "roskill-war-at-sea-ii",
-          "locator": "ch. XIV, Table 32, p. 380",
+          "locator": "ch. XIV, Table 32, pp. 380-382",
           "quote": "ONS 5 42 ships"
         }
       ]
@@ -93,7 +98,7 @@
         },
         {
           "source": "roskill-war-at-sea-ii",
-          "locator": "ch. XIV, Table 32, p. 380",
+          "locator": "ch. XIV, Table 32, pp. 380-382",
           "quote": "11 in convoy (52,587) 2 stragglers (9,372)"
         }
       ]

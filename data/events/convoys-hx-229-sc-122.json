@@ -9,7 +9,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Corrected from the Wikidata import. Dates now follow Roskill (U-boats in touch with HX 229 by noon on 16 March; attacks ended on the 20th) rather than Wikidata's 16-19 March. Position is still Wikidata's single representative coordinate, which Roskill's Map 38 (a chart, not text) could not be checked against; no track is given because no cited positions were read. Morison vol. X (The Atlantic Battle Won) is not transcribed on HyperWar and was not used. Roskill's claims figure and actual losses differ because the U-boat commanders over-claimed; both are recorded."
   },
   "time": {
@@ -44,12 +44,22 @@
     ]
   },
   "summary": {
-    "text": "Two Allied convoys, the fast HX 229 and the slower SC 122, were attacked by a concentration of about forty U-boats in the North Atlantic in mid-March 1943. The convoys drew gradually together, and the attacks continued over several nights until growing air support forced the U-boats off on the 20th. Roskill calls it one of the biggest convoy battles of the whole war and a serious disaster for the Allied cause.",
+    "text": "Two Allied convoys, the fast HX 229 and the slower SC 122, were attacked by a concentration of forty U-boats in the North Atlantic in mid-March 1943. The convoys drew gradually together, and the attacks continued over several nights until growing air support forced the U-boats off on the 20th. Roskill calls it one of the biggest convoy battles of the whole war and a serious disaster for the Allied cause.",
     "cite": [
       {
         "source": "roskill-war-at-sea-ii",
-        "locator": "ch. XIV, pp. 365-366",
+        "locator": "ch. XIV, p. 365",
         "quote": "one of the biggest convoy battles of the whole war"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 365",
+        "quote": "the two convoys were gradually closing each other"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 365",
+        "quote": "Not till the 20th did the increasing air support force the attackers to desist"
       },
       {
         "source": "roskill-war-at-sea-ii",
