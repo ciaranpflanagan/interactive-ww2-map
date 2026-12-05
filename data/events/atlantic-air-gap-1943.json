@@ -4,11 +4,11 @@
   "kind": "other",
   "theatre": "atlantic",
   "zoom": {
-    "min": 6
+    "min": 3.5
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Recorded as cited facts only: no area geometry (waits on PR #205). Roskill gives no single date on which the gap 'closed'; he says it had narrowed by 1 May 1943 (Map 40) and credits support groups, escort carriers and very long range (VLR) aircraft. The end date is therefore the latest dated statement, not a closing date, and the means are listed as separate cited facts. Point is Cape Farewell (Wikidata), the southern tip of Greenland, standing for the 'Greenland air gap'. Only Roskill (1956) was read; Morison vol. X is not transcribed on HyperWar and Hinsley/Blair were not consulted, so aircraft numbers could be disputed by later works. Modern entry: Western Approaches HQ is attached to this event as the Atlantic convoy command; no fetched source ties it to this event specifically, so a more suitable parent may exist. Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment). CHECK (PR #219, check-sources): the modern entry's quotes and infobox coordinate were found in the pinned Wikipedia revisions (Western Approaches Museum 1363422318, Western Approaches Command 1345868791); the Derby House locator was corrected from a non-existent '§ Liverpool' to '§ History'."
+    "status": "unreviewed",
+    "notes": "Recorded as cited facts only: no area geometry (waits on PR #205). Roskill gives no single date on which the gap 'closed'; he says it had narrowed by 1 May 1943 (Map 40) and credits support groups, escort carriers and very long range (VLR) aircraft. The end date is therefore the latest dated statement, not a closing date, and the means are listed as separate cited facts. Point is Cape Farewell (Wikidata), the southern tip of Greenland, standing for the 'Greenland air gap'. Only Roskill (1956) was read; Morison vol. X is not transcribed on HyperWar and Hinsley/Blair were not consulted, so aircraft numbers could be disputed by later works. Modern entry: Western Approaches HQ is attached to this event as the Atlantic convoy command; no fetched source ties it to this event specifically, so a more suitable parent may exist. Coordinates are Wikipedia page coordinates (unreviewed leads; OSM could not be fetched from this environment). CHECK (PR #219, check-sources): the modern entry's quotes and infobox coordinate were found in the pinned Wikipedia revisions (Western Approaches Museum 1363422318, Western Approaches Command 1345868791); the Derby House locator was corrected from a non-existent '§ Liverpool' to '§ History'. AREAS (issue #232): one phase only. Map 40 of Roskill vol. II (the HyperWar image https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/maps/map40.jpg) draws the 'limit of effective shore-based air cover' as two lines, one from the Labrador coast round Newfoundland and south-west of the Azores, one from Greenland past Iceland and Biscay to Madeira, and the text (ch. XIV, p. 373) says the map 'shows how the air gap had narrowed'. The polygon is the ocean between those two lines. It was traced by eye from the printed map, georeferenced to its labelled 50 degrees W meridian, the 0 and 40 degrees N parallels and the Mercator spacing (about +/-4 degrees), so it is approximate. The southern edge (a straight line at about 30.6 N) and the closing edge across the Labrador Sea to Greenland are NOT on the map: the map's lines continue to the South Atlantic and Africa, which are left out. The dates are the map's own month, May 1943. Earlier phases (1940-41, 1942, early 1943) are left out: no fetched map or text gives the extent of cover for them (Map 37 shows only squadron stations and group boundaries; Map 39 shows Biscay patrols)."
   },
   "time": {
     "start": "1943-01-31",
@@ -235,6 +235,137 @@
           ]
         }
       ]
+    }
+  ],
+  "areas": [
+    {
+      "label": "Beyond effective shore-based air cover, May 1943 (Roskill Map 40)",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.2,
+              57.1
+            ],
+            [
+              -55.2,
+              57.4
+            ],
+            [
+              -49.9,
+              56.0
+            ],
+            [
+              -44.3,
+              53.9
+            ],
+            [
+              -41.8,
+              51.4
+            ],
+            [
+              -40.6,
+              48.4
+            ],
+            [
+              -42.4,
+              44.4
+            ],
+            [
+              -47.8,
+              41.8
+            ],
+            [
+              -54.3,
+              39.4
+            ],
+            [
+              -57.8,
+              36.4
+            ],
+            [
+              -57.8,
+              33.1
+            ],
+            [
+              -57.8,
+              30.5
+            ],
+            [
+              -19.3,
+              30.5
+            ],
+            [
+              -17.0,
+              32.5
+            ],
+            [
+              -16.3,
+              40.1
+            ],
+            [
+              -17.8,
+              42.9
+            ],
+            [
+              -19.3,
+              45.8
+            ],
+            [
+              -23.0,
+              46.6
+            ],
+            [
+              -26.4,
+              50.0
+            ],
+            [
+              -27.9,
+              52.0
+            ],
+            [
+              -32.8,
+              53.9
+            ],
+            [
+              -36.9,
+              55.1
+            ],
+            [
+              -39.6,
+              57.5
+            ],
+            [
+              -43.1,
+              60.1
+            ],
+            [
+              -61.2,
+              57.1
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. XIV, Map 40 (opp. p. 372), legend 'Limit of effective shore-based air cover'",
+            "quote": "LIMIT OF EFFECTIVE SHORE-BASED AIR COVER"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1943-05-01",
+        "to": "1943-05-31",
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. XIV, Map 40 title",
+            "quote": "MAY 1943"
+          }
+        ]
+      }
     }
   ]
 }
