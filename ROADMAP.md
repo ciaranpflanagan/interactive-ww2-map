@@ -72,7 +72,7 @@ volumes, the official histories of Australia, New Zealand, Canada and South Afri
 - [x] Sicily: Operation Husky (Jul–Aug 1943) (#175)
 - [x] Mainland Italy: Salerno (Avalanche) and the Volturno line (Sep–Oct 1943) (#176)
 - [x] Anzio and Monte Cassino (Jan–May 1944) (#182)
-- [ ] Rome to the Gothic Line, and the final offensive in Italy (1944–45) (#180, open)
+- [x] Rome to the Gothic Line, and the final offensive in Italy (1944–45) (#180, #188)
 - [x] Civilian toll and atrocities in the theatre, with the same care as battles (e.g. bombing of Naples, Marzabotto) (#181)
 
 ## M8 The Battle of the Atlantic (and the war at sea), made visual
@@ -80,20 +80,21 @@ Chosen by the maintainer. The sea war is the longest campaign of the war, but on
 to make it readable *as a map*: movement over time, the areas that mattered, and the scale of losses, all cited.
 
 ### Map features (build first; data slices use them)
-- [ ] **Timed tracks:** a route whose vertices carry times (a convoy's passage, the Bismarck chase, a raider's cruise), drawn
-  progressively as the timeline moves, with the current position marked. Schema change (`schema/` is protected: the maintainer merges)
-- [ ] **Areas that change over time:** e.g. the mid-Atlantic "air gap" shrinking as long-range aircraft and escort carriers arrive,
+- [x] **Timed tracks** (#197): a route whose vertices carry times (a convoy's passage, the Bismarck chase, a raider's cruise), drawn
+  progressively as the timeline moves, with the current position marked. Schema change (`schema/` is protected: the maintainer merged it)
+- [x] **Areas that change over time** (#205): e.g. the mid-Atlantic "air gap" shrinking as long-range aircraft and escort carriers arrive,
   or the U-boat operating areas by phase. Polygons with cited validity dates, shown only while valid
-- [ ] **Losses over time:** a small chart beside the timeline (Allied merchant tonnage sunk and U-boats lost per month, from the
-  official histories), so the reader sees the Happy Times, Drumbeat and Black May as shapes, not just text
-- [ ] **A sea-friendly basemap option:** bathymetry or an ocean style, so the Atlantic is not a blank page. Licence decision for the maintainer
+- [ ] **Losses over time** (chart built, #194; data partly done): a small chart beside the timeline (Allied merchant tonnage sunk and U-boats lost per month, from the
+  official histories), so the reader sees the Happy Times, Drumbeat and Black May as shapes, not just text.
+  Done: the chart and monthly Allied merchant tonnage sunk, Jan 1942–May 1943 (Roskill vol. II, Appendix O). Still open: tonnage before 1942 and after May 1943 (#195; the vol. I appendix on HyperWar is an empty stub), and U-boats lost per month (no cited series yet)
+- [x] **A sea-friendly basemap option** (#198): a GEBCO ocean basemap, the default for the Atlantic theatre, so the Atlantic is not a blank page
 
 ### Data, in chronological order
-- [ ] 1939–41: Graf Spee and the River Plate, the first "Happy Time", the Bismarck chase (with tracks)
-- [ ] 1942: Operation Drumbeat off the US coast, the Channel Dash, the St Nazaire raid, Arctic convoy PQ 17
-- [ ] 1943: the convoy battles that turned the campaign (HX 229 / SC 122, ONS 5), "Black May", the closing of the air gap
-- [ ] 1943–45: the Battle of the North Cape, the Tirpitz raids, the last U-boat offensive
-- [ ] Present-day places: U-boat pens (Lorient, St Nazaire, Brest, La Rochelle), Western Approaches HQ in Liverpool, notable wrecks and memorials
+- [ ] 1939–41: Graf Spee and the River Plate with her cruise track (#204) and the Bismarck chase (#208) are done; the Bismarck track stops at 24 May (no fetched source gives later positions). Still open: the first "Happy Time"
+- [x] 1942: Operation Drumbeat off the US coast, the Channel Dash, the St Nazaire raid, Arctic convoy PQ 17 (#207)
+- [x] 1943: the convoy battles that turned the campaign (HX 229 / SC 122, ONS 5), "Black May", the closing of the air gap (#206; the air gap is cited facts only, no area shape yet)
+- [ ] 1943–45: Operation Source and the Battle of the North Cape done (#218). Still open: the later Tirpitz raids (Tungsten, the Lancaster attacks) and the last U-boat offensive
+- [x] Present-day places (#219): U-boat pens (Lorient, St Nazaire, Brest, La Rochelle), Western Approaches HQ in Liverpool, notable wrecks and memorials (Lorient, Saint-Nazaire, La Pallice, Western Approaches HQ, Graf Spee and Hood wrecks done; Brest pens and memorials still open)
 - [ ] Deepen the imported Atlantic skeleton (#161) rather than duplicating it
 
 Preferred sources: Roskill, *The War at Sea* (UK official history); Morison, *History of United States Naval Operations
