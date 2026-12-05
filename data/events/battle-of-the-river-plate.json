@@ -10,39 +10,132 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Replaced Wikidata-only cites with Roskill vol. I ch. VII. Wikidata's point (-49,-34) was close; replaced with a point read off the 'Action fought 6.14-7.40 a.m.' box on Map 12's inset (about 34 deg 25' S, 49 deg 25' W, by eye, +/-0.5 deg). Casualties of the battle (Exeter, Graf Spee) are not in Roskill ch. VII and are left out pending a source."
   },
   "time": {
     "start": "1939-12-13",
+    "end": "1939-12-17",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q713529 P585"
+        "source": "roskill-war-at-sea-i",
+        "locator": "p. 117",
+        "quote": "at 6.8 a.m. on the 13th of December, the Ajax reported smoke to the north-west"
+      },
+      {
+        "source": "roskill-war-at-sea-i",
+        "locator": "p. 120",
+        "quote": "At 7.56 the Graf Spee blew herself up"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -49,
-      -34
+      -49.4,
+      -34.4
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q713529 P625"
+        "source": "roskill-war-at-sea-i",
+        "locator": "Map 12 (facing p. 118), inset 'The Pursuit of the Graf Spee to Montevideo', box 'Action fought 6.14-7.40 a.m.'"
       }
     ]
   },
   "summary": {
-    "text": "1939 first naval battle of the Second World War.",
+    "text": "Three British cruisers under Commodore Harwood engaged the pocket-battleship Admiral Graf Spee off the River Plate on 13 December 1939. Exeter and Ajax were heavily damaged; the German ship put into Montevideo and was scuttled on 17 December.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q713529 description"
+        "source": "roskill-war-at-sea-i",
+        "locator": "p. 117-118"
+      },
+      {
+        "source": "roskill-war-at-sea-i",
+        "locator": "p. 118",
+        "quote": "she intended to enter Montevideo"
+      },
+      {
+        "source": "roskill-war-at-sea-i",
+        "locator": "p. 120",
+        "quote": "At 7.56 the Graf Spee blew herself up"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "First phase of the action",
+      "value": "6.14 a.m. to 7.40 a.m., 13 December",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-i",
+          "locator": "p. 117",
+          "quote": "The first phase of the battle lasted from 6.14 a.m. to 7.40 a.m."
+        }
+      ]
+    },
+    {
+      "label": "Opening range (Ajax and Achilles)",
+      "value": "about 19,000 yards",
+      "low": 19000,
+      "high": 19000,
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-i",
+          "locator": "p. 117",
+          "quote": "opening fire at about 19,000 yards range"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "HMS Exeter (Captain F. S. Bell)",
+      "side": "allied",
+      "role": "cruiser",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-i",
+          "locator": "p. 115",
+          "quote": "Exeter (Captain F. S. Bell)"
+        }
+      ]
+    },
+    {
+      "name": "HMS Ajax (Captain C. H. L. Woodhouse), Commodore H. Harwood's flagship",
+      "side": "allied",
+      "role": "cruiser",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-i",
+          "locator": "p. 115",
+          "quote": "transferred to the Ajax (Captain C. H. L. Woodhouse)"
+        }
+      ]
+    },
+    {
+      "name": "HMNZS Achilles (Captain W. E. Parry)",
+      "side": "allied",
+      "role": "cruiser",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-i",
+          "locator": "p. 115",
+          "quote": "Achilles (Captain W. E. Parry)"
+        }
+      ]
+    },
+    {
+      "name": "Admiral Graf Spee (Captain Langsdorff)",
+      "side": "axis",
+      "role": "pocket-battleship",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-i",
+          "locator": "p. 119",
+          "quote": "Captain Langsdorff"
+        }
+      ]
+    }
+  ]
 }

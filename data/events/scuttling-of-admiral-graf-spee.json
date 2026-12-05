@@ -1,0 +1,67 @@
+{
+  "id": "scuttling-of-admiral-graf-spee",
+  "name": "Scuttling of the Admiral Graf Spee",
+  "kind": "action",
+  "theatre": "atlantic",
+  "parent": "battle-of-the-river-plate",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Point is the 17.12.39 mark on Roskill's Map 11, read by eye (+/-3 deg at best); Roskill does not give a position. The present-day wreck is not yet recorded as a modern entry (no fetched source)."
+  },
+  "time": {
+    "start": "1939-12-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-i",
+        "locator": "p. 120",
+        "quote": "At 7.56 the Graf Spee blew herself up"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -55.5,
+      -35.0
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-i",
+        "locator": "Map 11 (facing p. 114), mark '17.12.39 (defeated & scuttled)'"
+      }
+    ]
+  },
+  "summary": {
+    "text": "After the extended stay in Montevideo expired, Captain Langsdorff sailed Graf Spee out on 17 December 1939 and she was blown up in the estuary; he took his own life three days later.",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-i",
+        "locator": "p. 119-120",
+        "quote": "The seventy-two-hour extension expired at 8.0 p.m. on the 17th of December"
+      },
+      {
+        "source": "roskill-war-at-sea-i",
+        "locator": "p. 120",
+        "quote": "Three days later Captain Langsdorff shot himself"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Sailed from Montevideo",
+      "value": "6.15 p.m., 17 December",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-i",
+          "locator": "p. 120",
+          "quote": "At 6.15 p.m. on the 17th of December Captain Langsdorff sailed down river"
+        }
+      ]
+    }
+  ]
+}
