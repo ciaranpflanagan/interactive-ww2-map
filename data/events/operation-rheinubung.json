@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Replaced Wikidata-only cites for time and summary. The representative point is still Wikidata's (it is the sinking position, not the whole operation). Track: only the route stages for which a fetched source names the place and day are drawn, with Wikidata's coordinate for the named place; the sea route between them is not sourced. Bismarck's course after the Denmark Strait battle (24 May) is NOT drawn: no fetched source gives positions (Roskill ch. XVIII-XIX are stubs on HyperWar; history.navy.mil pages are blocked by the proxy). Prinz Eugen's separate track is not drawn."
   },
   "time": {
     "start": "1941-05-18",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q154164 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Rheinübung (revision 1371905734) § lead, Bismarck sails",
+        "quote": "Operation Rheinübung (German: Unternehmen Rheinübung) was the sortie into the Atlantic by the new German battleship Bismarck and heavy cruiser Prinz Eugen on 18–27 May 1941"
+      },
+      {
+        "source": "nhhc-bismarck-sortie",
+        "locator": "introduction",
+        "quote": "After many delays, these ships left the Baltic Sea on 19-20 May."
       }
     ]
   },
@@ -38,11 +44,168 @@
     ]
   },
   "summary": {
-    "text": "1941 battle.",
+    "text": "The sortie of the new German battleship Bismarck and heavy cruiser Prinz Eugen into the Atlantic in May 1941, intended to attack Allied shipping. It ran through the Battle of the Denmark Strait, where Bismarck sank HMS Hood and was damaged, to Bismarck's loss on 27 May.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q154164 description"
+        "source": "nhhc-bismarck-sortie",
+        "locator": "introduction",
+        "quote": "another German Navy raiding expedition into the Atlantic was undertaken, employing the new battleship Bismarck and heavy cruiser Prinz Eugen"
+      },
+      {
+        "source": "nhhc-bismarck-sortie",
+        "locator": "introduction",
+        "quote": "the German battleship rolled over and sank somewhat after 10:30 AM on 27 May 1941"
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "Battleship Bismarck",
+      "side": "axis",
+      "role": "raider",
+      "cite": [
+        {
+          "source": "nhhc-bismarck-sortie",
+          "locator": "introduction",
+          "quote": "the new battleship Bismarck and heavy cruiser Prinz Eugen"
+        }
+      ]
+    },
+    {
+      "name": "Heavy cruiser Prinz Eugen",
+      "side": "axis",
+      "role": "raider",
+      "cite": [
+        {
+          "source": "nhhc-bismarck-sortie",
+          "locator": "introduction",
+          "quote": "the new battleship Bismarck and heavy cruiser Prinz Eugen"
+        }
+      ]
+    },
+    {
+      "name": "HMS Hood",
+      "side": "allied",
+      "role": "battlecruiser, lost 24 May",
+      "cite": [
+        {
+          "source": "nhhc-denmark-strait",
+          "locator": "introduction",
+          "quote": "the Royal Navy's battlecruiser Hood"
+        }
+      ]
+    },
+    {
+      "name": "HMS Prince of Wales",
+      "side": "allied",
+      "role": "battleship",
+      "cite": [
+        {
+          "source": "nhhc-denmark-strait",
+          "locator": "introduction",
+          "quote": "battleship Prince of Wales"
+        }
+      ]
+    },
+    {
+      "name": "HMS Norfolk and HMS Suffolk",
+      "side": "allied",
+      "role": "heavy cruisers shadowing",
+      "cite": [
+        {
+          "source": "nhhc-denmark-strait",
+          "locator": "introduction",
+          "quote": "shadowed by the British heavy cruisers Suffolk and Norfolk"
+        }
+      ]
+    },
+    {
+      "name": "HMS Rodney and HMS King George V",
+      "side": "allied",
+      "role": "battleships, final action 27 May",
+      "cite": [
+        {
+          "source": "nhhc-bismarck-sortie",
+          "locator": "introduction",
+          "quote": "two Royal Navy battleships, Rodney and King George V"
+        }
+      ]
+    }
+  ],
+  "track": {
+    "accuracy": "representative",
+    "points": [
+      {
+        "at": "1941-05-19",
+        "coordinates": [
+          18.54,
+          54.5175
+        ],
+        "cite": [
+          {
+            "source": "wikipedia",
+            "locator": "Operation Rheinübung (revision 1371905734) § Bismarck sails",
+            "quote": "followed at 2:00 a.m., 19 May, by Bismarck"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q385 P625 (Gdynia, Gotenhafen)"
+          }
+        ]
+      },
+      {
+        "at": "1941-05-20",
+        "coordinates": [
+          11.428055555556,
+          56.928333333333
+        ],
+        "cite": [
+          {
+            "source": "wikipedia",
+            "locator": "Operation Rheinübung (revision 1371905734) § Bismarck sails",
+            "quote": "Entering the Kattegat on 20 May"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q131716 P625 (Kattegat, centre of the sea area)"
+          }
+        ]
+      },
+      {
+        "at": "1941-05-21",
+        "coordinates": [
+          5.23155278,
+          60.32626944
+        ],
+        "cite": [
+          {
+            "source": "nhhc-bismarck-sortie",
+            "locator": "photo NH 69720",
+            "quote": "Location is probably Grimstadfjord, just south of Bergen"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q1810399 P625 (Grimstadfjord)"
+          }
+        ]
+      },
+      {
+        "at": "1941-05-24",
+        "coordinates": [
+          -24,
+          67
+        ],
+        "cite": [
+          {
+            "source": "nhhc-denmark-strait",
+            "locator": "introduction",
+            "quote": "steamed southwesterly through the Denmark Strait"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q152058 P625 (Denmark Strait, centre of the strait)"
+          }
+        ]
       }
     ]
   }
