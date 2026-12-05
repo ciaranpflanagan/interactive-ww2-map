@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Replaced Wikidata-only cites for time and summary. Position is still Wikidata's single representative coordinate; Wikipedia gives only 'approximately 300 nautical miles west of Brest'. Survivor and crew figures are from Wikipedia only (tertiary lead); better sources (Müllenheim-Rechberg, Kennedy, official histories) could not be fetched. The 110 / 109 / 114 figures are consistent, not conflicting: the British rescued 110 (one died), a U-boat and a weather ship picked up five more. No track: no fetched source gives positions. check-sources: the Wikidata point (16.2°W) lies further from Brest than the summary's 'approximately 300 nautical miles' (Wikipedia); both are cited as given and the point is only representative."
+    "status": "unreviewed",
+    "notes": "Replaced Wikidata-only cites for time and summary. Position is still Wikidata's single representative coordinate; Wikipedia gives only 'approximately 300 nautical miles west of Brest'. Survivor and crew figures are from Wikipedia only (tertiary lead); better sources (Müllenheim-Rechberg, Kennedy, official histories) could not be fetched. The 110 / 109 / 114 figures are consistent, not conflicting: the British rescued 110 (one died), a U-boat and a weather ship picked up five more. No track: no fetched source gives positions. check-sources: the Wikidata point (16.2°W) lies further from Brest than the summary's 'approximately 300 nautical miles' (Wikipedia); both are cited as given and the point is only representative. TRACK (issue #233): King George V, flagship of the Commander-in-Chief, Home Fleet, from his own stated positions: approximate 60°20'N 13°W when the first sighting report was received (23 May ~2032, Tovey para 28), then four reported positions on 26 May (noon, 1551, 1800, 2215) from the Force H report. Positions are as printed; the line between 23 May and 26 May is a straight interpolation, not a sourced route (the despatch says only that the Bismarck had crossed about 100 miles astern of King George V at 0800 on 25 May). Rodney is not drawn: the despatch gives her bearing and distance from King George V once (26 May 1551, 100°, 11 miles) and no position of her own. The final action position of King George V is not stated, so the track ends the evening before. Times Zone minus 2, written +02:00. This is the flagship's track, not the position of the event."
   },
   "time": {
     "start": "1941-05-26",
@@ -180,5 +180,105 @@
         }
       ]
     }
-  ]
+  ],
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1941-05-23T20:32+02:00",
+        "coordinates": [
+          -13.0,
+          60.3333
+        ],
+        "cite": [
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "Tovey despatch, para 28, p. 4852",
+            "quote": "approximate position 60° 20' N. 13° W."
+          },
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "p. 4847, opening note",
+            "quote": "minus 2"
+          }
+        ]
+      },
+      {
+        "at": "1941-05-26T12:00+02:00",
+        "coordinates": [
+          -20.7167,
+          51.55
+        ],
+        "cite": [
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "Force H report, para 19, p. 4862",
+            "quote": "51° 33' N. 20° 43' W., course 150°"
+          },
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "p. 4847, opening note",
+            "quote": "minus 2"
+          }
+        ]
+      },
+      {
+        "at": "1941-05-26T15:51+02:00",
+        "coordinates": [
+          -18.75,
+          50.3
+        ],
+        "cite": [
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "Force H report, para 26, p. 4862",
+            "quote": "as 50° 18' N. 18° 45' W., 128°, 26 knots"
+          },
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "p. 4847, opening note",
+            "quote": "minus 2"
+          }
+        ]
+      },
+      {
+        "at": "1941-05-26T18:00+02:00",
+        "coordinates": [
+          -17.55,
+          49.8
+        ],
+        "cite": [
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "Force H report, para 39, p. 4863",
+            "quote": "1800 as 49° 48' N. 17° 33' W., 100°, 22 knots"
+          },
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "p. 4847, opening note",
+            "quote": "minus 2"
+          }
+        ]
+      },
+      {
+        "at": "1941-05-26T22:15+02:00",
+        "coordinates": [
+          -15.4833,
+          49.1667
+        ],
+        "cite": [
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "Force H report, para 46, p. 4864",
+            "quote": "2215 as 49° 10' N. 15° 29' W., 170°, 21 knots"
+          },
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "p. 4847, opening note",
+            "quote": "minus 2"
+          }
+        ]
+      }
+    ]
+  }
 }

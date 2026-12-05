@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Replaced Wikidata-only cites for time and summary. The representative point is still Wikidata's (it is the sinking position, not the whole operation). Track: only the route stages for which a fetched source names the place and day are drawn, with Wikidata's coordinate for the named place; the sea route between them is not sourced. Bismarck's course after the Denmark Strait battle (24 May) is NOT drawn: no fetched source gives positions (Roskill ch. XVIII-XIX are stubs on HyperWar; history.navy.mil pages are blocked by the proxy). Prinz Eugen's separate track is not drawn."
+    "status": "unreviewed",
+    "notes": "Replaced Wikidata-only cites for time and summary. The representative point is still Wikidata's (it is the sinking position, not the whole operation). Track: only the route stages for which a fetched source names the place and day are drawn, with Wikidata's coordinate for the named place; the sea route between them is not sourced. Bismarck's course after the Denmark Strait battle (24 May) is NOT drawn: no fetched source gives positions (Roskill ch. XVIII-XIX are stubs on HyperWar; history.navy.mil pages are blocked by the proxy). Prinz Eugen's separate track is not drawn. TRACK EXTENDED (issue #233): after the Bergen point, four vertices from Tovey's despatch (London Gazette 38098) are added: Bismarck last located 56°30'N 36°00'W at 0306 on 25 May (Force H report, para 2); two points computed from a stated bearing and distance (26 May 1330: 'some 40 miles south-west' of Renown at 49°39'N 18°58'W; 26 May 1915: bearing 167°, 38 miles from 48°35'N 16°54'W), both subject to the despatch's own warning that the aircraft and Catalina positions differed by tens of miles; and the sinking position 48°09'N 16°07'W, 27 May 1037. Times are printed Zone minus 2 and written with +02:00. The track is drawn in straight segments, so the legs between fixes (Denmark Strait to 56°30'N 36°00'W; that point to 26 May) are NOT sourced routes. NOT drawn for lack of a stated position: the 23 May 1922 Suffolk sighting and Hood's loss at 0600 on 24 May (the Denmark Strait centre point, Wikidata's, stands for both), the 24 May Prinz Eugen detachment, the 26 May 1030 Catalina sighting (the Catalina's own report is a coded grid reference and Renown's position at that time is not stated), and the Swordfish strike positions. Plan 1 (Tovey's strategic plot) is not in the HyperWar PDF. Track accuracy stays 'representative' because the first points are place centres. Pursuers: King George V is on last-battle-of-the-battleship-bismarck and Force H on swordfish-attacks-on-bismarck. No sourced positions or sailing dates were found for Hood, Prince of Wales or Rodney, so they have no track; Tovey para 4(a)/8(c) say only that Hood and Prince of Wales were sailed from Scapa for Hvalfiord."
   },
   "time": {
     "start": "1941-05-18",
@@ -204,6 +204,87 @@
           {
             "source": "wikidata",
             "locator": "Q152058 P625 (Denmark Strait, centre of the strait)"
+          }
+        ]
+      },
+      {
+        "at": "1941-05-25T03:06+02:00",
+        "coordinates": [
+          -36.0,
+          56.5
+        ],
+        "cite": [
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "Force H report (appended to the despatch), para 2, p. 4860",
+            "quote": "56° 30' N. 36° 00' W. at 0306 when SUFFOLK lost touch"
+          },
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "p. 4847, opening note",
+            "quote": "minus 2"
+          }
+        ]
+      },
+      {
+        "at": "1941-05-26T13:30+02:00",
+        "coordinates": [
+          -19.6913,
+          49.1786
+        ],
+        "cite": [
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "Force H report, para 21, p. 4862 (bearing/distance from Renown's stated position; point computed)",
+            "quote": "some 40 miles south-west of RENOWN who was in position 49° 39' N 18° 58' W. at 1330"
+          },
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "p. 4847, opening note",
+            "quote": "minus 2"
+          }
+        ]
+      },
+      {
+        "at": "1941-05-26T19:15+02:00",
+        "coordinates": [
+          -16.6859,
+          47.9662
+        ],
+        "cite": [
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "Force H report, para 32, p. 4862 (bearing/distance from the stated position; point computed)",
+            "quote": "48° 35' N. 16° 54"
+          },
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "Force H report, para 32, p. 4862",
+            "quote": "the enemy bore 167°, 38 miles"
+          },
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "p. 4847, opening note",
+            "quote": "minus 2"
+          }
+        ]
+      },
+      {
+        "at": "1941-05-27T10:37+02:00",
+        "coordinates": [
+          -16.1167,
+          48.15
+        ],
+        "cite": [
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "Tovey despatch, para 86, p. 4859",
+            "quote": "she sank at 1037 in position 48° 09' N. 16° 07' W."
+          },
+          {
+            "source": "london-gazette-38098-bismarck",
+            "locator": "p. 4847, opening note",
+            "quote": "minus 2"
           }
         ]
       }
