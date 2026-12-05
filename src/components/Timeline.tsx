@@ -1,26 +1,25 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { WW2Event } from '../types';
-import type { Campaign } from '../campaigns';
 import { DAY, fmtDay, LEVELS, span, WAR_END, WAR_START, windowFor, type Level } from '../time';
 
-interface Props { events: WW2Event[]; day: number; onChange: (d: number) => void; level: Level; onLevel: (l: Level) => void; campaigns: Campaign[]; campaign: Campaign | null; onCampaign: (id: string) => void }
+interface Props { events: WW2Event[]; day: number; onChange: (d: number) => void; level: Level; onLevel: (l: Level) => void }
 
-const fmtWindow = (level: Level, day: number, c: Campaign | null) => {
-  if (level === 'campaign') return c ? `${fmtDay(c.start)} – ${fmtDay(c.end)}` : '1939–45';
+const fmtWindow = (level: Level, day: number) => {
+  if (level === 'war') return '1939–45';
   const d = new Date(day);
   return level === 'year' ? String(d.getUTCFullYear()) : d.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 };
 
 /**
  * The slider covers one window of the war (all of it, a calendar year or a calendar month) so day-by-day
- * scrubbing stays easy in a campaign while the whole 1939–45 range is one click away. The window follows the date.
+ * scrubbing stays easy in a month while the whole 1939–45 range is one click away. The window follows the date.
  */
-export default function Timeline({ events, day, onChange, level, onLevel, campaigns, campaign, onCampaign }: Props) {
+export default function Timeline({ events, day, onChange, level, onLevel }: Props) {
   const [playing, setPlaying] = useState(false);
-  const [lo, hi] = useMemo(() => windowFor(level, day, campaign ? [campaign.start, campaign.end] : undefined), [level, day, campaign]);
+  const [lo, hi] = useMemo(() => windowFor(level, day), [level, day]);
   const days = Math.round((hi - lo) / DAY);
-  // Inside a chosen campaign the date stays within it; otherwise it runs the whole war.
-  const [loLimit, hiLimit] = level === 'campaign' ? [lo, hi] : [WAR_START, WAR_END];
+  // The date always runs the whole war; the window only sets how much of it the slider shows.
+  const [loLimit, hiLimit] = [WAR_START, WAR_END];
 
   // Histogram: how many events are active on each day of the window.
   const counts = useMemo(() => {
@@ -74,13 +73,7 @@ export default function Timeline({ events, day, onChange, level, onLevel, campai
             <button key={l.id} aria-pressed={level === l.id} onClick={() => onLevel(l.id)}>{l.label}</button>
           ))}
         </div>
-        {level === 'campaign' && (
-          <select className="campaign-select" aria-label="Campaign" value={campaign?.id ?? ''} onChange={(e) => e.target.value && onCampaign(e.target.value)}>
-            <option value="">Choose a campaign…</option>
-            {campaigns.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
-          </select>
-        )}
-        <span className="window" data-testid="timeline-window">{fmtWindow(level, day, campaign)}</span>
+        <span className="window" data-testid="timeline-window">{fmtWindow(level, day)}</span>
       </div>
       <output className="date" data-testid="current-date">{fmtDay(day)}</output>
     </footer>

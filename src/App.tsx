@@ -7,7 +7,6 @@ import DataLoading from './components/DataLoading';
 import TheatrePicker from './components/TheatrePicker';
 import { buildSearch, parseLink, type LinkState } from './deeplink';
 import MapLoading from './components/MapLoading';
-import { deriveCampaigns } from './campaigns';
 import Timeline from './components/Timeline';
 import EventPanel from './components/EventPanel';
 import AboutDialog from './components/AboutDialog';
@@ -41,8 +40,7 @@ export default function App() {
   const [day, setDay] = useState(toDay(initial.date ?? DEFAULT_DATE));
   const [selectedId, setSelectedId] = useState<string | null>(initial.event ?? null);
   const [theatre, setTheatre] = useState<TheatreChoice>(initial.theatre ?? DEFAULT_THEATRE);
-  const [campaignId, setCampaignId] = useState<string | null>(null);
-  const [level, setLevel] = useState<Level>('month'); // day-by-day scrubbing, as in a single campaign
+  const [level, setLevel] = useState<Level>('month'); // day-by-day scrubbing, the default scale
   // Bumps when the user picks a theatre, so the map flies to that theatre's default view (not on first load).
   const [home, setHome] = useState(() => ({ ...theatreView(initial.theatre ?? DEFAULT_THEATRE), key: 0 }));
   const [filters, setFilters] = useState<Filters>({ kind: initial.kind ?? [], side: initial.side ?? [], status: initial.status ?? [] });
@@ -231,20 +229,7 @@ export default function App() {
     const sel = events?.find((e) => e.id === selectedId);
     if (sel && !inTheatre(sel, t)) setSelectedId(null);
   }, [events, selectedId]);
-  // Campaigns come from every loaded event, whatever the theatre; the tab loads the rest.
-  const campaigns = useMemo(() => deriveCampaigns(events ?? []), [events]);
-  const campaign = useMemo(() => campaigns.find((c) => c.id === campaignId) ?? null, [campaigns, campaignId]);
-  const pickLevel = useCallback((l: Level) => { setLevel(l); if (l === 'campaign') loadAll(); }, [loadAll]);
-  const pickCampaign = useCallback((id: string) => {
-    const c = campaigns.find((x) => x.id === id);
-    if (!c) return;
-    setCampaignId(id);
-    changeDay(Math.min(WAR_END, Math.max(WAR_START, c.start)));
-    setHome((h) => ({ label: c.name, center: [(c.bounds[0] + c.bounds[2]) / 2, (c.bounds[1] + c.bounds[3]) / 2], zoom: 7, bounds: c.bounds, key: h.key + 1 }));
-    // Any theatre filter that would hide the campaign gives way to "all", so the campaign's events are on the map.
-    const ev = events?.find((e) => e.id === id);
-    if (ev && !inTheatre(ev, theatre)) setTheatre(ev.theatre && isTheatreChoice(ev.theatre) ? ev.theatre : 'all');
-  }, [campaigns, changeDay, events, theatre]);
+  const pickLevel = useCallback((l: Level) => { setLevel(l); if (l === 'war') loadAll(); }, [loadAll]);
   const byId = useMemo(() => new Map(events?.map((e) => [e.id, e]) ?? []), [events]);
 
   return (
@@ -274,7 +259,7 @@ export default function App() {
           <EventPanel event={selected} sources={sources} byId={byId} onSelect={setSelectedId} onClose={() => { setSelectedId(null); document.querySelector<HTMLElement>('.search-input')?.focus(); }} onOpenMethod={() => setAboutOpen(true)} onCopyLink={copyLink} />
         )}
       </main>
-      <Timeline events={mapEvents} day={day} onChange={changeDay} level={level} onLevel={pickLevel} campaigns={campaigns} campaign={campaign} onCampaign={pickCampaign} />
+      <Timeline events={mapEvents} day={day} onChange={changeDay} level={level} onLevel={pickLevel} />
       {changelogOpen && <ChangelogDialog onClose={() => { setChangelogOpen(false); document.querySelector<HTMLElement>('.topbar-actions .link')?.focus(); }} />}
       {aboutOpen && <AboutDialog sources={sources} counts={index?.review ?? {}} onClose={() => setAboutOpen(false)} />}
     </div>
