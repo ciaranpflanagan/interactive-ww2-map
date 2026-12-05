@@ -97,7 +97,9 @@ test('keyboard use, persistence, theme switch, selection and clickable markers',
     const r = m.getCanvas().getBoundingClientRect();
     const pts = m.queryRenderedFeatures({ layers: ['events-point'] }).map((f) => {
       const p = m.project((f.geometry as GeoJSON.Point).coordinates as [number, number]);
-      return { x: r.left + p.x, y: r.top + p.y, ok: p.x > 40 && p.x < r.width - 90 && p.y > 70 && p.y < r.height - 40 };
+      const x = r.left + p.x, y = r.top + p.y;
+      // Skip points under an overlay (the imagery note, panels): only a point the canvas itself receives the click for is clickable.
+      return { x, y, ok: p.x > 40 && p.x < r.width - 90 && p.y > 70 && p.y < r.height - 40 && document.elementFromPoint(x, y) === m.getCanvas() };
     });
     return pts.find((p) => p.ok) ?? null;
   });
