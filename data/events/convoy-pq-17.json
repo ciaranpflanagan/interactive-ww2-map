@@ -1,0 +1,251 @@
+{
+  "id": "convoy-pq-17",
+  "name": "Convoy PQ 17",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #200 from Roskill, The War at Sea vol. II, ch. V (the HyperWar page prints the chapter heading as 'CHAPTER IV'; it is the chapter 'Home Waters and the Arctic', pp. 114 ff.). TRACK: two cited positions only. 1 July: 73°N 3°E is Roskill's own figure, where PQ 17 and the homeward QP 13 passed (no hour is given, so the date alone is stored). 3 July, 10:15 p.m.: Roskill says the convoy was 'thirty miles north of Bear Island'; the vertex is Wikidata's point for Bear Island moved 0.5° of latitude north (30 nautical miles, taking Roskill's miles as nautical), so it is approximate. No position is given in the text for the scatter order of 4 July or the later movements; Roskill's maps 13 and 14 were not digitised, so the track stops there and the convoy's later fate is told in the facts. Roskill's own counts are used: 36 merchantmen and three rescue ships set out from Iceland; two merchantmen turned back; thirteen of the convoy and a rescue ship fell to air attack, ten to U-boats; eleven of the convoy and two rescue ships survived. END DATE: the last survivors reached harbour on the 24th, and the Winston Salem four days later. Other sources and the German side were not read."
+  },
+  "time": {
+    "start": "1942-06-27",
+    "end": "1942-07-28",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 134",
+        "quote": "PQ 17 and QP 13, of thirty-six and thirty-five ships respectively, sailed on the 27th of June"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 143",
+        "quote": "Four days later the American ship Winston Salem"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        3.0,
+        73.0
+      ],
+      [
+        19.0475,
+        74.94
+      ]
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 137",
+        "quote": "The outward and homeward convoys passed each other that after noon in 73° North 3° East"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 137",
+        "quote": "By 10-15 that evening, the 3rd, the convoy was thirty miles north of Bear Island."
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q194364 P625"
+      }
+    ]
+  },
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1942-07-01",
+        "coordinates": [
+          3.0,
+          73.0
+        ],
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. V, p. 137",
+            "quote": "The outward and homeward convoys passed each other that after noon in 73° North 3° East"
+          }
+        ]
+      },
+      {
+        "at": "1942-07-03T22:15",
+        "coordinates": [
+          19.0475,
+          74.94
+        ],
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. V, p. 137",
+            "quote": "By 10-15 that evening, the 3rd, the convoy was thirty miles north of Bear Island."
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q194364 P625"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "text": "An Allied convoy of merchant ships carrying supplies from Iceland to Archangel in north Russia, sailed in late June 1942 with a close escort and cruiser and battle-fleet cover. On the evening of 4 July the Admiralty, fearing an attack by German surface ships, ordered the cruiser force to withdraw and the convoy to scatter; the escorts left, and the scattered merchantmen were attacked by U-boats and aircraft. Roskill records that only eleven of the convoy's ships arrived and that the Admiralty's order was a decision of doubtful wisdom.",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 134",
+        "quote": "PQ 17 and QP 13, of thirty-six and thirty-five ships respectively, sailed on the 27th of June"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 139",
+        "quote": "My 9:23 of the 4th. Convoy is to scatter"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 143",
+        "quote": "Only thirteen ships (eleven of the convoy and two rescue ships) survived the ordeal."
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. V, p. 140",
+        "quote": "A decision, the wisdom of which was doubtful from the start, was thus made disastrous when translated into action."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Merchant ships and rescue ships that set out",
+      "value": "36 merchantmen and 3 rescue ships (two merchantmen turned back early)",
+      "low": 36,
+      "high": 36,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. V, p. 143",
+          "quote": "Of the thirty-six merchantmen and three rescue ships which had set out from Iceland, two of the former had returned to the starting point early in the passage"
+        }
+      ]
+    },
+    {
+      "label": "Sunk by air attack",
+      "value": "13 of the convoy and a rescue ship",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. V, p. 143",
+          "quote": "thirteen of the convoy and a rescue ship were sunk by air attack, and ten by U-boats"
+        }
+      ]
+    },
+    {
+      "label": "Sunk by U-boats",
+      "value": "10",
+      "low": 10,
+      "high": 10,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. V, p. 143",
+          "quote": "thirteen of the convoy and a rescue ship were sunk by air attack, and ten by U-boats"
+        }
+      ]
+    },
+    {
+      "label": "Ships that survived",
+      "value": "13 (11 of the convoy and 2 rescue ships)",
+      "low": 13,
+      "high": 13,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. V, p. 143",
+          "quote": "Only thirteen ships (eleven of the convoy and two rescue ships) survived the ordeal."
+        }
+      ]
+    },
+    {
+      "label": "Order to scatter",
+      "value": "Signalled 9:36 p.m., 4 July; passed to the Commodore 10:15 p.m.",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. V, p. 139",
+          "quote": "My 9:23 of the 4th. Convoy is to scatter"
+        },
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. V, p. 141",
+          "quote": "At 10:15 p.m. the order to scatter was passed to the Commodore"
+        }
+      ]
+    },
+    {
+      "label": "Vehicles lost / delivered",
+      "value": "3,350 lost; 896 delivered",
+      "low": 3350,
+      "high": 3350,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. V, p. 143",
+          "quote": "Vehicles 896 3,350"
+        }
+      ]
+    },
+    {
+      "label": "Tanks lost / delivered",
+      "value": "430 lost; 164 delivered",
+      "low": 430,
+      "high": 430,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. V, p. 143",
+          "quote": "Tanks 164 430"
+        }
+      ]
+    },
+    {
+      "label": "Aircraft lost / delivered",
+      "value": "210 lost; 87 delivered",
+      "low": 210,
+      "high": 210,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. V, p. 143",
+          "quote": "Aircraft 87 210"
+        }
+      ]
+    },
+    {
+      "label": "Other cargo lost / delivered",
+      "value": "99,316 tons lost; 57,176 tons delivered",
+      "low": 99316,
+      "high": 99316,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. V, p. 143",
+          "quote": "Other Cargo 57,176 tons 99,316 tons"
+        }
+      ]
+    }
+  ]
+}

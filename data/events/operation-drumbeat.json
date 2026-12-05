@@ -1,0 +1,168 @@
+{
+  "id": "operation-drumbeat",
+  "name": "Operation Drumbeat (Paukenschlag)",
+  "kind": "operation",
+  "theatre": "atlantic",
+  "zoom": {
+    "min": 4
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #200 from Roskill, The War at Sea vol. II (HyperWar transcription). Morison vol. I was not read, so US-side figures are not included. TIME: Roskill's chapter IV is titled 'The Campaign in American Waters, 1st January - 31st July, 1942', so the month-precision span follows that chapter heading, not a dated order of battle; the decision to send boats was taken on 12 December 1941 and attacks began in earnest in mid-January. GEOMETRY: a hand-placed line from Cape Sable Island, Nova Scotia to Key West, Florida, taken from Roskill's 'between Cape Sable and Key West' (p. 102); the Florida headland also called Cape Sable is not meant (it lies close to Key West and would not make a range). Vertices are Wikidata coordinates for Cape Sable Island and Key West. The line stands for the operating area, not a route; it omits the Caribbean and Gulf of Mexico, where Roskill records separate sinkings. Figures are the author's, quoted as printed; the 'Eastern Sea Frontier' and 'Canadian Coastal Area' are the commands' names in the text."
+  },
+  "time": {
+    "start": "1942-01-01",
+    "end": "1942-07-31",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. IV, p. 91",
+        "quote": "The Campaign in American Waters"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -65.605491,
+        43.458915
+      ],
+      [
+        -81.783611111,
+        24.559722222
+      ]
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. IV, p. 102",
+        "quote": "between Cape Sable and Key West"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q2937147 P625"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q485186 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The German U-boat offensive against shipping off the North American east coast and in the Caribbean in the first half of 1942, code-named Paukenschlag ('Roll on the drums'). Roskill records heavy sinkings in the first months, never more than about twelve boats on station at once in the opening weeks, and a partial convoy system only from 1 April.",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. IV, p. 94",
+        "quote": "'Paukenschlag' (Roll on the drums)"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. IV, p. 95",
+        "quote": "Not until the 1st of April was even a partial convoy system started"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Decision to send U-boats to American waters",
+      "value": "12 December 1941",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. IV, p. 94",
+          "quote": "The decision to send U-boats to the American seaboard was taken on the 12th of December"
+        }
+      ]
+    },
+    {
+      "label": "Ships sunk in the Canadian Coastal Area, January–February 1942",
+      "value": "44",
+      "low": 44,
+      "high": 44,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. IV, p. 95",
+          "quote": "forty-four ships were sunk in the Canadian Coastal Area in January and February"
+        }
+      ]
+    },
+    {
+      "label": "Ships sunk in the first two weeks of the campaign",
+      "value": "13 (nearly 100,000 tons)",
+      "low": 13,
+      "high": 13,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. IV, p. 96",
+          "quote": "in the first two weeks of the new campaign they sank 13 ships of nearly 100,000 tons"
+        }
+      ]
+    },
+    {
+      "label": "Ships sunk in the Eastern Sea Frontier, March 1942",
+      "value": "28 (159,340 tons)",
+      "low": 28,
+      "high": 28,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. IV, p. 96",
+          "quote": "twenty-eight ships of 159,340 tons were sunk in the Eastern Sea Frontier"
+        }
+      ]
+    },
+    {
+      "label": "Ships sunk in the Gulf and Caribbean commands, March 1942",
+      "value": "15 (92,321 tons)",
+      "low": 15,
+      "high": 15,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. IV, p. 96",
+          "quote": "fifteen more of 92,321 tons in the Gulf and Caribbean commands"
+        }
+      ]
+    },
+    {
+      "label": "U-boats working off the American coast at one time",
+      "value": "Never more than about 12 in the opening weeks; 16–18 at the peak in early May",
+      "low": 12,
+      "high": 18,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. IV, p. 96",
+          "quote": "never more than about twelve U-boats working in those waters at any one time"
+        },
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. IV, p. 102",
+          "quote": "the enemy's strength reached a peak of some sixteen to eighteen boats operating between Cape Sable and Key West"
+        }
+      ]
+    },
+    {
+      "label": "First partial coastal convoy system",
+      "value": "1 April 1942",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. IV, p. 95",
+          "quote": "Not until the 1st of April was even a partial convoy system started"
+        }
+      ]
+    }
+  ]
+}
