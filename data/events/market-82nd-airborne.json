@@ -8,8 +8,8 @@
     "min": 8
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia coordinate of Groesbeek (the heights the division chose to hold); Grave's coordinate is cited too. No source read locates the drop zones, so no area is drawn. The article's heading for the Waal crossing is 'Day 4: Wednesday 20 September › Nijmegen'."
+    "status": "unreviewed",
+    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia coordinate of Groesbeek (the heights the division chose to hold); Grave's coordinate is cited too. No source read locates the drop zones, so no area is drawn. The article's heading for the Waal crossing is 'Day 4: Wednesday 20 September › Nijmegen'. | Area added (issue #224): the 504th PIR drop zone, an oval on Map V traced and georeferenced as for the 101st (accuracy 'approximate'). Left out: the 508th and 505th drop zones and the two Groesbeek glider landing zones. Map V draws red outlines there but they run into German counterattack arrows and cannot be separated by eye; MacDonald's text only places them as 'on the high ground north of Groesbeek', 'south of Groesbeek' and 'southeast of Groesbeek', not precisely enough to draw. Status reset to unreviewed until the new cites are checked."
   },
   "time": {
     "start": "1944-09-17",
@@ -49,6 +49,165 @@
       }
     ]
   },
+  "areas": [
+    {
+      "label": "504th PIR drop zone, between the Maas and the Maas-Waal Canal",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.79096,
+              51.80161
+            ],
+            [
+              5.78185,
+              51.8008
+            ],
+            [
+              5.77159,
+              51.79907
+            ],
+            [
+              5.76129,
+              51.79629
+            ],
+            [
+              5.75323,
+              51.79173
+            ],
+            [
+              5.7485,
+              51.78468
+            ],
+            [
+              5.74722,
+              51.77903
+            ],
+            [
+              5.74763,
+              51.77267
+            ],
+            [
+              5.74917,
+              51.7663
+            ],
+            [
+              5.75359,
+              51.76134
+            ],
+            [
+              5.76258,
+              51.75776
+            ],
+            [
+              5.77278,
+              51.75666
+            ],
+            [
+              5.78416,
+              51.75767
+            ],
+            [
+              5.79557,
+              51.75953
+            ],
+            [
+              5.80581,
+              51.76027
+            ],
+            [
+              5.81491,
+              51.76108
+            ],
+            [
+              5.82405,
+              51.76316
+            ],
+            [
+              5.82982,
+              51.76667
+            ],
+            [
+              5.83334,
+              51.77089
+            ],
+            [
+              5.8346,
+              51.77584
+            ],
+            [
+              5.83474,
+              51.78149
+            ],
+            [
+              5.83263,
+              51.78786
+            ],
+            [
+              5.82823,
+              51.79353
+            ],
+            [
+              5.82265,
+              51.79709
+            ],
+            [
+              5.81589,
+              51.79924
+            ],
+            [
+              5.80911,
+              51.80068
+            ],
+            [
+              5.80004,
+              51.80157
+            ],
+            [
+              5.79096,
+              51.80161
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Map V, 'Invasion From the Sky: Operation Market-Garden, 17-26 September 1944' (red oval 'Drop and landing zones'), outline around the '504 82' symbol between Grave and Heumen"
+          },
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 158",
+            "quote": "The rest of the regiment was to drop between the Maas and the Maas-Waal Canal"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q932155 P625 (Heumen), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q9839 P625 (Grave), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q47887 P625 (Nijmegen), map control point"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1944-09-17",
+        "to": "1944-09-17",
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 159",
+            "quote": "The flight, drops, and landings of the 82d Airborne Division on D-Day, 17 September"
+          }
+        ]
+      }
+    }
+  ],
   "summary": {
     "text": "The US 82nd Airborne Division, under Brig Gen James M. Gavin, was to drop north-east of the 101st and take the bridges at Grave and Nijmegen. On 17 September it landed accurately (89% of troops on or within 1,000 metres of their drop zones), secured the Grave bridge and one Maas–Waal canal lock-bridge at Heumen, and concentrated on holding the Groesbeek Heights. The 508th Parachute Infantry Regiment, which jumped from 13:28, reached the Nijmegen road bridge only that evening, after German reinforcements had arrived, and the attack failed. All its troops were dropped south of the Waal, so the bridge was finally taken on 20 September by a river crossing and a combined assault with XXX Corps.",
     "cite": [

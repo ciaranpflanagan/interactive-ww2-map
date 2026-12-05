@@ -8,8 +8,8 @@
     "min": 9
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Geometry: one point, the Wikipedia coordinate of Driel; the article places the drop zone south of the Rhine near Driel but no source read locates it, so no area is drawn. The third Polish battalion dropped later near Grave and is not part of this point. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable."
+    "status": "unreviewed",
+    "notes": "Geometry: one point, the Wikipedia coordinate of Driel; the article places the drop zone south of the Rhine near Driel but no source read locates it, so no area is drawn. The third Polish battalion dropped later near Grave and is not part of this point. Sources: English Wikipedia only, read in this session via the Action API (plain-text extract) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil and openstreetmap.org are not reachable from this environment), so every historical cite is tertiary. Upgrade to MacDonald's Green Book 'The Siegfried Line Campaign' when readable. | Area added (issue #224): the Polish drop zone oval on MacDonald's Map V south of Driel, traced and georeferenced to Wikidata coordinates of Driel, Oosterbeek and Elst (accuracy 'approximate'). Replaces the earlier note that no source located it; the point geometry is unchanged. The third Polish battalion, which dropped near Grave on 23 September, is not drawn. Status reset to unreviewed until the new cites are checked."
   },
   "time": {
     "start": "1944-09-21",
@@ -41,6 +41,105 @@
       }
     ]
   },
+  "areas": [
+    {
+      "label": "1st Polish Parachute Brigade drop zone near Driel",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.83623,
+              51.96184
+            ],
+            [
+              5.84274,
+              51.96193
+            ],
+            [
+              5.84915,
+              51.95969
+            ],
+            [
+              5.85304,
+              51.95555
+            ],
+            [
+              5.85365,
+              51.95089
+            ],
+            [
+              5.85019,
+              51.94617
+            ],
+            [
+              5.84113,
+              51.9437
+            ],
+            [
+              5.83061,
+              51.94495
+            ],
+            [
+              5.82426,
+              51.94859
+            ],
+            [
+              5.82361,
+              51.95232
+            ],
+            [
+              5.82624,
+              51.95656
+            ],
+            [
+              5.83129,
+              51.96036
+            ],
+            [
+              5.83623,
+              51.96184
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Map V, 'Invasion From the Sky: Operation Market-Garden, 17-26 September 1944' (red oval 'Drop and landing zones'), outline around the 'POLISH' symbol south of Driel"
+          },
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VIII, p. 186",
+            "quote": "Under a new plan, the Poles were to drop close to the village of Driel"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q1614971 P625 (Driel), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q2218481 P625 (Oosterbeek), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q130580 P625 (Elst), map control point"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1944-09-21",
+        "to": "1944-09-21",
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VIII, p. 186",
+            "quote": "on 21 September. By 1400 cloud above air bases in England at last had cleared sufficiently to enable parachutists of the 1st Polish Parachute Brigade to take to the air"
+          }
+        ]
+      }
+    }
+  ],
   "summary": {
     "text": "After two days of weather delay, two battalions of Major General Stanisław Sosabowski's Polish brigade dropped on the afternoon of 21 September on a new drop zone south of the Rhine near Driel, under heavy German fire. They found the Heveadorp ferry missing and the far bank held by the enemy, so they could not reinforce the British at Oosterbeek and organised a defence at Driel for the night.",
     "cite": [

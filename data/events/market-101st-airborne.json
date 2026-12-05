@@ -8,8 +8,8 @@
     "min": 8
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia coordinate of Son en Breugel (Veghel's coordinate is also cited); the division used two drop areas and no source read locates them, so no area is drawn. The article names the division commander as Maxwell D. Taylor."
+    "status": "unreviewed",
+    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia coordinate of Son en Breugel (Veghel's coordinate is also cited); the division used two drop areas and no source read locates them, so no area is drawn. The article names the division commander as Maxwell D. Taylor. | Areas added (issue #224): outlines hand-traced from the red 'drop and landing zones' ovals on MacDonald's Map V and placed by an affine fit to Wikidata coordinates of nearby towns (control points ~0.5 km residual, rounded-coordinate towns excluded where possible), so every shape is 'approximate' (about 1 km). Map V draws ONE outline around the 502d and 506th symbols; it does not separate their drop zones from the glider landing zone, so they are one area. The 501st and Kasteel outlines are open arcs on the map, closed here with a straight edge. Valid 17 Sep only: later glider lifts on these zones are not claimed. Status reset to unreviewed until the new cites are checked."
   },
   "time": {
     "start": "1944-09-17",
@@ -49,6 +49,324 @@
       }
     ]
   },
+  "areas": [
+    {
+      "label": "502nd and 506th PIR drop zones and glider landing zone, near Zon",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.47343,
+              51.55671
+            ],
+            [
+              5.46126,
+              51.55616
+            ],
+            [
+              5.44739,
+              51.5536
+            ],
+            [
+              5.43439,
+              51.551
+            ],
+            [
+              5.42359,
+              51.54672
+            ],
+            [
+              5.41843,
+              51.54388
+            ],
+            [
+              5.41878,
+              51.53862
+            ],
+            [
+              5.42169,
+              51.53104
+            ],
+            [
+              5.4244,
+              51.52493
+            ],
+            [
+              5.43156,
+              51.513
+            ],
+            [
+              5.44805,
+              51.51486
+            ],
+            [
+              5.4758,
+              51.51944
+            ],
+            [
+              5.48533,
+              51.52155
+            ],
+            [
+              5.49096,
+              51.52305
+            ],
+            [
+              5.49178,
+              51.52569
+            ],
+            [
+              5.48858,
+              51.53501
+            ],
+            [
+              5.48227,
+              51.54783
+            ],
+            [
+              5.47737,
+              51.5551
+            ],
+            [
+              5.47343,
+              51.55671
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Map V, 'Invasion From the Sky: Operation Market-Garden, 17-26 September 1944' (red oval 'Drop and landing zones'), outline enclosing the '502 101' and '506 101' symbols west of Zon"
+          },
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 144",
+            "quote": "Two regimental drop zones and the division landing zone were located near the center of the division sector, west of Hell's Highway in a triangle marked by the villages of Zon, St. Oedenrode, and Best"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q12557060 P625 (Veghel), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q9869 P625 (Son en Breugel), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q9867 P625 (Sint-Oedenrode), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q9816 P625 (Best), map control point"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1944-09-17",
+        "to": "1944-09-17",
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 140",
+            "quote": "the sky in early afternoon of 17 September grew dark with a fecund cloud of planes and gliders"
+          },
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 145",
+            "quote": "6,769 men made the jump"
+          }
+        ]
+      }
+    },
+    {
+      "label": "501st PIR drop zone, west of Veghel",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.52132,
+              51.61402
+            ],
+            [
+              5.5159,
+              51.61573
+            ],
+            [
+              5.50896,
+              51.61481
+            ],
+            [
+              5.50335,
+              51.61214
+            ],
+            [
+              5.50209,
+              51.6095
+            ],
+            [
+              5.50405,
+              51.60688
+            ],
+            [
+              5.50741,
+              51.60369
+            ],
+            [
+              5.51093,
+              51.60121
+            ],
+            [
+              5.51613,
+              51.602
+            ],
+            [
+              5.52147,
+              51.60496
+            ],
+            [
+              5.52132,
+              51.61402
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Map V, 'Invasion From the Sky: Operation Market-Garden, 17-26 September 1944' (red oval 'Drop and landing zones'), small outline around the '501 101' symbol west of Veghel"
+          },
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 145",
+            "quote": "to drop a few miles farther north near Veghel to seize rail and road bridges over the Willems Canal and the Aa River"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q12557060 P625 (Veghel), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q9869 P625 (Son en Breugel), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q9867 P625 (Sint-Oedenrode), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q9816 P625 (Best), map control point"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1944-09-17",
+        "to": "1944-09-17",
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 140",
+            "quote": "the sky in early afternoon of 17 September grew dark with a fecund cloud of planes and gliders"
+          }
+        ]
+      }
+    },
+    {
+      "label": "Where 1st Bn, 501st PIR landed, near the Kasteel",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.45371,
+              51.66702
+            ],
+            [
+              5.44978,
+              51.66787
+            ],
+            [
+              5.44544,
+              51.66755
+            ],
+            [
+              5.44243,
+              51.66548
+            ],
+            [
+              5.44162,
+              51.66197
+            ],
+            [
+              5.44211,
+              51.65905
+            ],
+            [
+              5.44476,
+              51.65673
+            ],
+            [
+              5.44999,
+              51.65572
+            ],
+            [
+              5.45607,
+              51.65623
+            ],
+            [
+              5.46039,
+              51.65772
+            ],
+            [
+              5.45371,
+              51.66702
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Map V, 'Invasion From the Sky: Operation Market-Garden, 17-26 September 1944' (red oval 'Drop and landing zones'), C-shaped outline around '1 501' beside the Kasteel, north-west of Veghel"
+          },
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 145",
+            "quote": "instead came to earth three miles to the northwest"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q12557060 P625 (Veghel), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q9869 P625 (Son en Breugel), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q9867 P625 (Sint-Oedenrode), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q9816 P625 (Best), map control point"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1944-09-17",
+        "to": "1944-09-17",
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 140",
+            "quote": "the sky in early afternoon of 17 September grew dark with a fecund cloud of planes and gliders"
+          }
+        ]
+      }
+    }
+  ],
   "summary": {
     "text": "The US 101st Airborne Division, under Maj Gen Maxwell D. Taylor, was to drop in two places just north of the XXX Corps start line and take the bridges north of Eindhoven at Son and Veghel. On 17 September it met little resistance and captured four of its five assigned bridges; the Germans blew the bridge at Son as the Americans approached, after a brief delay caused by 88 mm guns and a machine gun post. German 59th Infantry Division attacks that day were beaten off, and small units moved south towards Eindhoven. Later the division also had to fight German troops retreating from the XXX Corps advance.",
     "cite": [
