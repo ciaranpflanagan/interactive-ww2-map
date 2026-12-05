@@ -17,7 +17,7 @@ async function fixture(page: Page) {
     const real = (await (await route.fetch()).json()) as Record<string, any>[];
     const tpl = real.find((e) => e.geometry.type === 'Point' && e.theatre === 'western-europe')!;
     const make = (id: string, i: number, start: string, end: string) => ({
-      ...tpl, theatre: 'western-europe', id, name: `Fixture ${id}`, parent: undefined, images: undefined, facts: undefined, participants: undefined, modern: undefined,
+      ...tpl, theatre: 'western-europe', id, name: `Fixture ${id}`, parent: undefined, images: undefined, facts: undefined, participants: undefined, modern: undefined, track: undefined, areas: undefined,
       time: { ...tpl.time, start, end }, zoom: { min: 4 },
       geometry: { ...tpl.geometry, type: 'Point', coordinates: [CENTRE[0] + (i % 4) * 0.01, CENTRE[1] + Math.floor(i / 4) * 0.01] },
     });

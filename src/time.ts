@@ -39,12 +39,12 @@ export const WAR_START = toDay('1939-09-01');
 export const WAR_END = toDay('1945-09-02');
 export const inWar = (d: number) => d >= WAR_START && d <= WAR_END;
 
-export type Level = 'campaign' | 'year' | 'month';
-export const LEVELS: { id: Level; label: string }[] = [{ id: 'campaign', label: 'Campaigns' }, { id: 'year', label: 'Year' }, { id: 'month', label: 'Month' }];
+export type Level = 'war' | 'year' | 'month';
+export const LEVELS: { id: Level; label: string }[] = [{ id: 'war', label: 'Full war' }, { id: 'year', label: 'Year' }, { id: 'month', label: 'Month' }];
 
-/** The slice of the war the slider covers: the chosen campaign (or all of it), the calendar year or the calendar month containing `day`, clipped to the war. */
-export function windowFor(level: Level, day: number, campaign?: [number, number]): [number, number] {
-  if (level === 'campaign') return campaign ? [Math.max(campaign[0], WAR_START), Math.min(campaign[1], WAR_END)] : [WAR_START, WAR_END]; // no campaign chosen: the whole war
+/** The slice of the war the slider covers: all of it, the calendar year or the calendar month containing `day`, clipped to the war. */
+export function windowFor(level: Level, day: number): [number, number] {
+  if (level === 'war') return [WAR_START, WAR_END];
   const d = new Date(Math.min(WAR_END, Math.max(WAR_START, day))); // a not-yet-corrected out-of-war date still gets a valid window
   const y = d.getUTCFullYear(), m = d.getUTCMonth();
   const [lo, hi] = level === 'year' ? [Date.UTC(y, 0, 1), Date.UTC(y, 11, 31)] : [Date.UTC(y, m, 1), Date.UTC(y, m + 1, 0)];
