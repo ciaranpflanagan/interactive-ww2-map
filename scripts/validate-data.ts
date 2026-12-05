@@ -55,15 +55,19 @@ for (const { file, data } of events) {
   if (data.review.status === 'approved' && (!data.review.by || !data.review.date)) err(f, `approved records need review.by and review.date`);
   if (data.zoom.max !== undefined && data.zoom.max < data.zoom.min) err(f, `zoom.max < zoom.min`);
 
-  const images = (data as { images?: { src: string; license: string; filePage: string; hero?: boolean }[] }).images ?? [];
-  if (images.filter((im) => im.hero).length > 1) err(f, `images: at most one image may have hero: true`);
-  images.forEach((im, i) => {
-    let host = '';
-    try { host = new URL(im.src).host; } catch { /* reported below */ }
-    if (host !== 'upload.wikimedia.org') err(f, `images[${i}].src must be on upload.wikimedia.org`);
-    if (!IMAGE_LICENSES.includes(im.license)) err(f, `images[${i}].license "${im.license}" is not allowed (${IMAGE_LICENSES.join(', ')})`);
-    try { if (new URL(im.filePage).host !== 'commons.wikimedia.org') throw 0; } catch { err(f, `images[${i}].filePage must be a commons.wikimedia.org file page`); }
-  });
+  type Img = { src: string; license: string; filePage: string; hero?: boolean };
+  const imageErrors = (images: Img[], at: string) => {
+    if (images.filter((im) => im.hero).length > 1) err(f, `${at}images: at most one image may have hero: true`);
+    images.forEach((im, i) => {
+      let host = '';
+      try { host = new URL(im.src).host; } catch { /* reported below */ }
+      if (host !== 'upload.wikimedia.org') err(f, `${at}images[${i}].src must be on upload.wikimedia.org`);
+      if (!IMAGE_LICENSES.includes(im.license)) err(f, `${at}images[${i}].license "${im.license}" is not allowed (${IMAGE_LICENSES.join(', ')})`);
+      try { if (new URL(im.filePage).host !== 'commons.wikimedia.org') throw 0; } catch { err(f, `${at}images[${i}].filePage must be a commons.wikimedia.org file page`); }
+    });
+  };
+  imageErrors((data as { images?: Img[] }).images ?? [], '');
+  ((data as { modern?: { images?: Img[] }[] }).modern ?? []).forEach((m, i) => imageErrors(m.images ?? [], `modern[${i}].`));
 
   geometryErrors(data.geometry).forEach((m) => err(f, `geometry.${m}`));
   if (data.track) trackErrors(data.track).forEach((m) => err(f, `track.${m}`));

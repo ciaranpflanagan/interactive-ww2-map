@@ -16,7 +16,7 @@ export interface WW2Event {
   facts?: Fact[];
   participants?: { name: string; side: string; role?: string; cite: Cite[] }[];
   images?: EventImage[];
-  modern?: { name: string; kind: string; coordinates: [number, number]; osm?: string; url?: string; cite: Cite[]; facts?: Fact[] }[];
+  modern?: { name: string; kind: string; coordinates: [number, number]; osm?: string; url?: string; cite: Cite[]; facts?: Fact[]; images?: EventImage[] }[];
 }
 export const IMAGE_LICENSES = ['Public domain', 'CC0', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY 3.0', 'CC BY-SA 3.0', 'CC BY-SA 2.0'] as const;
 export interface EventImage {
