@@ -1,0 +1,180 @@
+{
+  "id": "operation-source",
+  "name": "Operation Source: the X-craft attack on Tirpitz",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "wikidata": "Q2684105",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Source",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #202 from the three Admiral (Submarines) despatches printed in London Gazette 38204 (HyperWar PDF). POINT: Wikidata Q433737 (Altafjord) coordinate, a representative point for the whole Alten/Kaafjord anchorage; the Gazette gives no coordinates for the berth, so none was invented. The Gazette's text is OCR: '1' appears as 'i' in the 1945 report's '1 killed, about 40 wounded'. DISPUTES recorded: explosion time (0830 in the 1944 despatch, 0812 per Tirpitz's log in the 1945 final report) and German casualties (1 killed per the ship's first damage report vs 50-60 dead per a report quoted in 1944). Not sourced and left out: X-10's aborted attack beyond what the despatch says, Wikipedia's wider account, German-side totals. No track: positions of the X-craft at timed points are not cited here."
+  },
+  "time": {
+    "start": "1943-09-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "london-gazette-38204-source",
+        "locator": "Barry despatch of 2 Feb 1944, para 2, p. 1003",
+        "quote": "on the battleship TIRPITZ on 22nd September, 1943"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.3242,
+      69.99
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q433737 P625"
+      },
+      {
+        "source": "london-gazette-38204-source",
+        "locator": "Barry despatch of 2 Feb 1944, para 4, p. 1003",
+        "quote": "close the entrance to Kaafiord at first light on the morning of the 22nd September"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 22 September 1943 British X-class midget submarines entered Kaafjord, in the Alten Fjord area of northern Norway, and laid explosive charges under and beside the German battleship Tirpitz. The charges went off and damaged her hull, machinery and armament; the crew of X-6 and two men of X-7 were taken prisoner, and X-5 was lost with no known survivor.",
+    "cite": [
+      {
+        "source": "london-gazette-38204-source",
+        "locator": "Barry despatch of 2 Feb 1944, para 16, p. 1004",
+        "quote": "a huge explosion took place"
+      },
+      {
+        "source": "london-gazette-38204-source",
+        "locator": "Barry despatch of 2 Feb 1944, para 14, p. 1004",
+        "quote": "there is no knowledge of any survivors"
+      },
+      {
+        "source": "london-gazette-38204-source",
+        "locator": "Creasy final report of 26 Jul 1945, p. 1007",
+        "quote": "Both Lieutenant Place and Sub-Lieutenant Aitken were brought on board TIRPITZ"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "X-craft that failed to return",
+      "value": "3 (X-5, X-6, X-7)",
+      "low": 3,
+      "high": 3,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "london-gazette-38204-source",
+          "locator": "Barry despatch of 2 Feb 1944, para 3, p. 1003",
+          "quote": "failed to return as a result of the operation"
+        }
+      ]
+    },
+    {
+      "label": "Time of main explosion at Tirpitz (GMT)",
+      "value": "0812 (Tirpitz log, 1945 report) to 0830 (1944 despatch)",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "london-gazette-38204-source",
+          "locator": "Barry despatch of 2 Feb 1944, para 16, p. 1004",
+          "quote": "At 0830 a huge explosion took place"
+        },
+        {
+          "source": "london-gazette-38204-source",
+          "locator": "Creasy final report of 26 Jul 1945, p. 1007",
+          "quote": "log records at 0812"
+        }
+      ]
+    },
+    {
+      "label": "German casualties aboard Tirpitz",
+      "value": "1 killed (ship damage report) to 50-60 dead (report quoted in 1944)",
+      "low": 1,
+      "high": 60,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "london-gazette-38204-source",
+          "locator": "Creasy final report of 26 Jul 1945, p. 1008 (OCR prints the numeral as \"i\")",
+          "quote": "killed, about 40 wounded"
+        },
+        {
+          "source": "london-gazette-38204-source",
+          "locator": "Barry despatch of 2 Feb 1944, para 20, p. 1004",
+          "quote": "a large proportion of the 50-60"
+        }
+      ]
+    },
+    {
+      "label": "Tirpitz next moved from her anchorage",
+      "value": "April 1944",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "london-gazette-38204-source",
+          "locator": "Creasy final report of 26 Jul 1945, p. 1008",
+          "quote": "not until April, 1944"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "X-6 (Lt D. Cameron, RNR)",
+      "side": "allied",
+      "role": "midget submarine; scuttled alongside Tirpitz",
+      "cite": [
+        {
+          "source": "london-gazette-38204-source",
+          "locator": "Barry despatch of 2 Feb 1944, paras 7-10, p. 1003",
+          "quote": "Cameron then saw all his crew"
+        }
+      ]
+    },
+    {
+      "name": "X-7 (Lt B. C. G. Place, RN)",
+      "side": "allied",
+      "role": "midget submarine; sank after its charges were laid",
+      "cite": [
+        {
+          "source": "london-gazette-38204-source",
+          "locator": "Creasy final report of 26 Jul 1945, p. 1007",
+          "quote": "X.7 sank at 0835"
+        }
+      ]
+    },
+    {
+      "name": "X-5 (Lt H. Henty-Creer, RNVR)",
+      "side": "allied",
+      "role": "midget submarine; destroyed outside the nets",
+      "cite": [
+        {
+          "source": "london-gazette-38204-source",
+          "locator": "Creasy final report of 26 Jul 1945, p. 1008",
+          "quote": "This was X.5"
+        }
+      ]
+    },
+    {
+      "name": "Tirpitz",
+      "side": "axis",
+      "role": "battleship, target",
+      "cite": [
+        {
+          "source": "london-gazette-38204-source",
+          "locator": "Barry despatch of 2 Feb 1944, para 2, p. 1003",
+          "quote": "on the battleship TIRPITZ"
+        }
+      ]
+    }
+  ]
+}
