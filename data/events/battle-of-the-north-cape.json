@@ -1,0 +1,144 @@
+{
+  "id": "battle-of-the-north-cape",
+  "name": "Battle of the North Cape (sinking of Scharnhorst)",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "wikidata": "Q715886",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_North_Cape",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #202 from Admiral Fraser's despatch (London Gazette 38038, HyperWar PDF), the British commander's own account. POINT: Fraser's 'approximate position' of the sunk ship (72°16'N 28°41'E), p. 3710; Wikidata's own point (72.5167N 28.25E) differs by about 17 nautical miles and was not used. No track: Fraser gives timed positions for the British forces only (Force 1 at 0400 73°52'N 27°12'E, 0840 73°35'N 23°21'E, 1045 73°49'N 21°58'E; Force 2 at 0400 71°07'N 10°48'E) and none for Scharnhorst before her sinking, so a track would depict the wrong ships; these are left out rather than drawn as the event's route. Times are Zone minus one. Not sourced and left out: Scharnhorst's crew total and German-side accounts, damage and casualties to British ships beyond what the despatch says."
+  },
+  "time": {
+    "start": "1943-12-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "london-gazette-38038-north-cape",
+        "locator": "p. 3703, para 1",
+        "quote": "battle of 26th December, 1943, off the North Cape"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.6833,
+      72.2667
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "london-gazette-38038-north-cape",
+        "locator": "p. 3710, para 76",
+        "quote": "she had definitely sunk in approximate position 72° 16' N. 28° 41' E."
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 26 December 1943 the German battlecruiser Scharnhorst, which Admiral Fraser expected to attack convoy JW 55B, was engaged first by the cruisers of Force 1 and then by Force 2: the battleship Duke of York, the cruiser Jamaica and the destroyers Savage, Scorpion, Saumarez and Stord. She was sunk that evening off the northern coast of Norway; destroyers picked up 36 survivors.",
+    "cite": [
+      {
+        "source": "london-gazette-38038-north-cape",
+        "locator": "p. 3703, para 3",
+        "quote": "SCHARNHORST would come out and endeavour to attack J.W.55B"
+      },
+      {
+        "source": "london-gazette-38038-north-cape",
+        "locator": "p. 3705, para 26",
+        "quote": "NORFOLK opened fire at a range of 9,800 yards"
+      },
+      {
+        "source": "london-gazette-38038-north-cape",
+        "locator": "p. 3704, para 17(d)",
+        "quote": "JAMAICA"
+      },
+      {
+        "source": "london-gazette-38038-north-cape",
+        "locator": "p. 3707, para 51",
+        "quote": "Force 2 opened fire with main armament"
+      },
+      {
+        "source": "london-gazette-38038-north-cape",
+        "locator": "p. 3710, para 77",
+        "quote": "picked up 30 survivors and MATCHLESS six"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Scharnhorst survivors picked up",
+      "value": "36 (30 by Scorpion, 6 by Matchless)",
+      "low": 36,
+      "high": 36,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "london-gazette-38038-north-cape",
+          "locator": "p. 3710, para 77",
+          "quote": "picked up 30 survivors and MATCHLESS six"
+        },
+        {
+          "source": "london-gazette-38038-north-cape",
+          "locator": "p. 3710, para 78",
+          "quote": "36 prisoners"
+        }
+      ]
+    },
+    {
+      "label": "Ships in convoy JW 55B",
+      "value": "19 merchant ships",
+      "low": 19,
+      "high": 19,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "london-gazette-38038-north-cape",
+          "locator": "p. 3704, para 17(a)",
+          "quote": "19 merchant ships"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "HMS Duke of York (Admiral Sir Bruce Fraser)",
+      "side": "allied",
+      "role": "battleship, flagship of the Commander-in-Chief, Home Fleet",
+      "cite": [
+        {
+          "source": "london-gazette-38038-north-cape",
+          "locator": "p. 3704, para 17(d)",
+          "quote": "wearing the flag of the Commander-in-Chief, Home Fleet"
+        }
+      ]
+    },
+    {
+      "name": "Force 1 (Vice Admiral R. L. Burnett): Belfast, Norfolk, Sheffield",
+      "side": "allied",
+      "role": "cruisers",
+      "cite": [
+        {
+          "source": "london-gazette-38038-north-cape",
+          "locator": "p. 3704, para 17(c)",
+          "quote": "wearing the flag of Vice Admiral R. L. Burnett"
+        }
+      ]
+    },
+    {
+      "name": "Scharnhorst",
+      "side": "axis",
+      "role": "battlecruiser",
+      "cite": [
+        {
+          "source": "london-gazette-38038-north-cape",
+          "locator": "p. 3703",
+          "quote": "SINKING OF THE GERMAN BATTLECRUISER SCHARNHORST"
+        }
+      ]
+    }
+  ]
+}
