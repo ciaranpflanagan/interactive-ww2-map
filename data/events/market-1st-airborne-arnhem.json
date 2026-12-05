@@ -9,7 +9,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia coordinate of Oosterbeek, beside the landing area the article places west of the village; the Arnhem bridge is about 8-13 km east (the article says 13 km separated the bridge from divisional HQ in a drop zone). No source read locates the zones, so no area is drawn. The 1,485 dead is the only figure in the article for deaths; the 8,000 'casualties' figure is a different measure and is recorded separately. Rank given for Sosabowski by the article is 'Major General'. Landing time of 13:30 is from the article."
+    "notes": "Sources: English Wikipedia only, read in this session via the REST API (page HTML/summary) at the pinned revisions in each locator; no official history or named historian was read directly (history.army.mil blocked and the Wikipedia API was rate-limited with HTTP 429 back-offs), so every historical cite is tertiary. Upgrade to the Green Book 'The Siegfried Line Campaign' (MacDonald) or the UK/Dutch official accounts when readable. Quotes are checked against the fetched text. Geometry: one representative point, the Wikipedia coordinate of Oosterbeek, beside the landing area the article places west of the village; the Arnhem bridge is about 8-13 km east (the article says 13 km separated the bridge from divisional HQ in a drop zone). No source read locates the zones, so no area is drawn. The 1,485 dead is the only figure in the article for deaths; the 8,000 'casualties' figure is a different measure and is recorded separately. Rank given for Sosabowski by the article is 'Major General'. Landing time of 13:30 is from the article. | Areas added (issue #224): the 1st Parachute Brigade zone at Wolfheze, the 1st Airlanding Brigade zone and the 4th Parachute Brigade zone, traced from Map V and georeferenced to Wikidata coordinates of Driel, Oosterbeek and Elst (accuracy 'approximate'). The airlanding outline is partly open on the map and is closed with a straight edge. Map V does not name Ginkel Heath; the 4th Brigade outline is labelled only by unit and '18 SEP', so no place name is claimed. | check-sources (PR #228): every area quote found verbatim on the stated printed page of MacDonald on HyperWar; Wikidata control-point coordinates and labels confirmed; each traced shape projected back onto Map V with an independent fit and matched to its red outline within about 0.5 km."
   },
   "time": {
     "start": "1944-09-17",
@@ -46,6 +46,325 @@
       }
     ]
   },
+  "areas": [
+    {
+      "label": "1st Parachute Brigade drop zone, Wolfheze",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.75758,
+              52.00456
+            ],
+            [
+              5.76167,
+              52.00509
+            ],
+            [
+              5.76814,
+              52.00425
+            ],
+            [
+              5.77453,
+              52.00154
+            ],
+            [
+              5.77923,
+              51.99741
+            ],
+            [
+              5.78557,
+              51.99377
+            ],
+            [
+              5.78948,
+              51.99009
+            ],
+            [
+              5.78769,
+              51.98633
+            ],
+            [
+              5.78186,
+              51.98345
+            ],
+            [
+              5.77042,
+              51.98216
+            ],
+            [
+              5.75907,
+              51.98311
+            ],
+            [
+              5.75107,
+              51.98626
+            ],
+            [
+              5.74853,
+              51.99136
+            ],
+            [
+              5.75067,
+              51.99559
+            ],
+            [
+              5.75501,
+              52.00172
+            ],
+            [
+              5.75758,
+              52.00456
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Map V, 'Invasion From the Sky: Operation Market-Garden, 17-26 September 1944' (red oval 'Drop and landing zones'), outline above the '1' (1st Airborne) symbol labelled 'Wolfheze'"
+          },
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 170",
+            "quote": "the planning staffs had selected drop zones six to eight miles away, northwest of the suburb of Oosterbeek"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q1614971 P625 (Driel), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q2218481 P625 (Oosterbeek), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q130580 P625 (Elst), map control point"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1944-09-17",
+        "to": "1944-09-17",
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 171",
+            "quote": "When darkness came on D-Day, the two British battalions still were held up, one near Wolfheze Station"
+          },
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 140",
+            "quote": "the sky in early afternoon of 17 September grew dark with a fecund cloud of planes and gliders"
+          }
+        ]
+      }
+    },
+    {
+      "label": "1st Airlanding Brigade landing zone",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.76212,
+              52.01536
+            ],
+            [
+              5.76466,
+              52.01773
+            ],
+            [
+              5.77205,
+              52.01924
+            ],
+            [
+              5.78183,
+              52.01966
+            ],
+            [
+              5.79239,
+              52.01926
+            ],
+            [
+              5.79963,
+              52.01731
+            ],
+            [
+              5.80276,
+              52.01456
+            ],
+            [
+              5.80182,
+              52.01174
+            ],
+            [
+              5.79679,
+              52.0084
+            ],
+            [
+              5.78941,
+              52.00708
+            ],
+            [
+              5.78129,
+              52.00724
+            ],
+            [
+              5.77483,
+              52.00836
+            ],
+            [
+              5.76845,
+              52.01125
+            ],
+            [
+              5.76212,
+              52.01536
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Map V, 'Invasion From the Sky: Operation Market-Garden, 17-26 September 1944' (red oval 'Drop and landing zones'), outline around the 'AIR LDG' (air landing) symbol north of Wolfheze, partly open on the map"
+          },
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 170",
+            "quote": "the planning staffs had selected drop zones six to eight miles away, northwest of the suburb of Oosterbeek"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q1614971 P625 (Driel), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q2218481 P625 (Oosterbeek), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q130580 P625 (Elst), map control point"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1944-09-17",
+        "to": "1944-09-17",
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 140",
+            "quote": "the sky in early afternoon of 17 September grew dark with a fecund cloud of planes and gliders"
+          }
+        ]
+      }
+    },
+    {
+      "label": "4th Parachute Brigade drop zone",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.71164,
+              52.03283
+            ],
+            [
+              5.7206,
+              52.03315
+            ],
+            [
+              5.73357,
+              52.03222
+            ],
+            [
+              5.74082,
+              52.03045
+            ],
+            [
+              5.74442,
+              52.02724
+            ],
+            [
+              5.74448,
+              52.02117
+            ],
+            [
+              5.74189,
+              52.01787
+            ],
+            [
+              5.73124,
+              52.01613
+            ],
+            [
+              5.72152,
+              52.0171
+            ],
+            [
+              5.71594,
+              52.01982
+            ],
+            [
+              5.71375,
+              52.02539
+            ],
+            [
+              5.71233,
+              52.03004
+            ],
+            [
+              5.71164,
+              52.03283
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Map V, 'Invasion From the Sky: Operation Market-Garden, 17-26 September 1944' (red oval 'Drop and landing zones'), outline around the '4' (4th brigade) symbol labelled '18 SEP'"
+          },
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 170",
+            "quote": "the planning staffs had selected drop zones six to eight miles away, northwest of the suburb of Oosterbeek"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q1614971 P625 (Driel), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q2218481 P625 (Oosterbeek), map control point"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q130580 P625 (Elst), map control point"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1944-09-18",
+        "to": "1944-09-18",
+        "cite": [
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Map V, 'Invasion From the Sky: Operation Market-Garden, 17-26 September 1944' (red oval 'Drop and landing zones'), label '18 SEP' inside the outline",
+            "quote": "18 SEP"
+          },
+          {
+            "source": "macdonald-siegfried-line",
+            "locator": "Ch. VII, p. 172",
+            "quote": "the British lift on D plus 1 arrived about 1500. With this lift came the remainder of General Urquhart's division, including the other parachute brigade"
+          }
+        ]
+      }
+    }
+  ],
   "summary": {
     "text": "The British 1st Airborne Division under Maj Gen Roy Urquhart, with the Polish 1st Independent Parachute Brigade attached, was to drop at the far north end of the route and take the Arnhem road bridge and the rail bridge at Oosterbeek. It landed west of Oosterbeek at 13:30 on 17 September, but only half the division arrived in the first lift and only the 1st Parachute Brigade could advance on the bridge. Lt Col John Frost's 2nd Parachute Battalion reached the north end of the bridge that evening; other units were held up, and poor radio communication hampered the division. The Germans quickly organised a defence. The division fought on at Arnhem and in a perimeter at Oosterbeek and, on the night of 25 September, withdrew across the Rhine. Of about 10,600 men who fought north of the river, 1,485 died and 6,414 were taken prisoner.",
     "cite": [
