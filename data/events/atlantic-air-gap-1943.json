@@ -1,0 +1,180 @@
+{
+  "id": "atlantic-air-gap-1943",
+  "name": "The mid-Atlantic air gap, 1943",
+  "kind": "other",
+  "theatre": "atlantic",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Recorded as cited facts only: no area geometry (waits on PR #205). Roskill gives no single date on which the gap 'closed'; he says it had narrowed by 1 May 1943 (Map 40) and credits support groups, escort carriers and very long range (VLR) aircraft. The end date is therefore the latest dated statement, not a closing date, and the means are listed as separate cited facts. Point is Cape Farewell (Wikidata), the southern tip of Greenland, standing for the 'Greenland air gap'. Only Roskill (1956) was read; Morison vol. X is not transcribed on HyperWar and Hinsley/Blair were not consulted, so aircraft numbers could be disputed by later works."
+  },
+  "time": {
+    "start": "1943-01-31",
+    "end": "1943-05-01",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 356",
+        "quote": "by the end of the month there were thirty-seven U-boats waiting on the limits of the 'Greenland air gap'"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 373",
+        "quote": "how the 'air gap' had narrowed since the early days"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -43.9225,
+      59.773055555556
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q128097 P625"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 362",
+        "quote": "cover the Greenland 'air gap'"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Greenland or mid-Atlantic air gap was the stretch of the North Atlantic convoy routes beyond the range of shore-based aircraft. In early 1943 the Allies had few very long range aircraft and shortages of escort carriers; by 1 May 1943 Roskill records that the gap had narrowed, through the arrival of VLR Liberators, escort carriers and support groups. He judges that a shortage of two more VLR squadrons would have been the main cause had the Atlantic been lost.",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 373",
+        "quote": "how the 'air gap' had narrowed since the early days"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 371",
+        "quote": "the lack of two more squadrons of very long range aircraft"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "VLR aircraft recommended for the gap (Casablanca, Jan 1943)",
+      "value": "80",
+      "low": 80,
+      "high": 80,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 362",
+          "quote": "recommended that eighty V.L.R. aircraft should be allocated to cover the Greenland 'air gap'"
+        }
+      ]
+    },
+    {
+      "label": "VLR Liberator squadrons in Coastal Command, Feb 1943",
+      "value": "1 (No. 120 Squadron)",
+      "low": 1,
+      "high": 1,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 362",
+          "quote": "Coastal Command still possessed only one V.L.R. Liberator Squadron (No. 120)"
+        }
+      ]
+    },
+    {
+      "label": "Allied VLR aircraft west of Iceland, March 1943",
+      "value": "none (Allied Anti-Submarine Survey Board)",
+      "low": 0,
+      "high": 0,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 364",
+          "quote": "not one V.L.R. aircraft was to be found at any Allied air base west of Iceland"
+        }
+      ]
+    },
+    {
+      "label": "Liberators the Americans agreed to provide for the North Atlantic",
+      "value": "255",
+      "low": 255,
+      "high": 255,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 364",
+          "quote": "255 Liberators"
+        }
+      ]
+    },
+    {
+      "label": "Allied VLR aircraft operational, end of March 1943",
+      "value": "20",
+      "low": 20,
+      "high": 20,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 364",
+          "quote": "At the end of March we had twenty V.L.R. aircraft operational"
+        }
+      ]
+    },
+    {
+      "label": "VLR aircraft in May 1943",
+      "value": "over 30",
+      "low": 30,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 373",
+          "quote": "the number of V.L.R. aircraft had risen to over thirty"
+        }
+      ]
+    },
+    {
+      "label": "Escort carriers on the convoy routes, March 1943",
+      "value": "Biter and Bogue joined by Archer and Dasher (Dasher lost 27 March to an internal explosion)",
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, pp. 366-367",
+          "quote": "the carriers Archer and Dasher also came to the Western Approaches during the month"
+        },
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 367",
+          "quote": "destroyed by an internal petrol explosion"
+        }
+      ]
+    },
+    {
+      "label": "Ships sunk in convoy while air anti-submarine escort was present",
+      "value": "2 (Roskill, Jan-May 1943 phase)",
+      "low": 2,
+      "high": 2,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 376",
+          "quote": "only two ships were sunk in convoy in the Atlantic while an air anti-submarine escort was present"
+        }
+      ]
+    }
+  ]
+}

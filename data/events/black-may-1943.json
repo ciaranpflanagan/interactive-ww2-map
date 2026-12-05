@@ -1,0 +1,134 @@
+{
+  "id": "black-may-1943",
+  "name": "Black May 1943",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "zoom": {
+    "min": 4
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "The label 'Black May' comes from the issue; Roskill's chapter does not use it, so it is a name, not a cited claim. One representative point at Cape Farewell (Wikidata coordinate) stands for the North Atlantic convoy routes off Greenland; the area shape waits on the areas-over-time feature (PR #205). Only Roskill (1956) was read, and the 41-boat figure was not compared with later works that revised U-boat loss counts; add a disputed range if a second source is read. Morison vol. X is not transcribed on HyperWar and was not used."
+  },
+  "time": {
+    "start": "1943-05-01",
+    "end": "1943-05-31",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 377",
+        "quote": "the toll taken during the whole month was forty-one"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -43.9225,
+      59.773055555556
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q128097 P625"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 373",
+        "quote": "waiting on the limits of the 'Greenland air gap'"
+      }
+    ]
+  },
+  "summary": {
+    "text": "In May 1943 the German U-boat force suffered heavy losses in a series of convoy battles on the North Atlantic routes (ONS 5, HX 237, SC 129, SC 130 and HX 239 among them). On 22 May the Germans accepted defeat and withdrew the survivors from the North Atlantic. Roskill treats the month as the decisive turn of the Battle of the Atlantic, although Dönitz described the withdrawal as temporary.",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 377",
+        "quote": "they must accept defeat and withdraw the survivors from the field of battle"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 377",
+        "quote": "the withdrawal was only temporary"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "U-boats lost in May 1943",
+      "value": "41",
+      "low": 41,
+      "high": 41,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 377",
+          "quote": "the toll taken during the whole month was forty-one"
+        }
+      ]
+    },
+    {
+      "label": "U-boats lost by 22 May",
+      "value": "33",
+      "low": 33,
+      "high": 33,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 377",
+          "quote": "they had already lost thirty-three U-boats"
+        }
+      ]
+    },
+    {
+      "label": "U-boats ready for battle on 1 May",
+      "value": "about 60, in four groups",
+      "low": 60,
+      "high": 60,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 373",
+          "quote": "on the 1st of May the enemy had about sixty U-boats, organised in four groups"
+        }
+      ]
+    },
+    {
+      "label": "Date the Germans decided to withdraw",
+      "value": "22 May 1943",
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 377",
+          "quote": "By the 22nd of May, when the Germans made up their minds"
+        }
+      ]
+    },
+    {
+      "label": "Ships lost from SC 130 (15-20 May)",
+      "value": "none; five U-boats sunk",
+      "low": 0,
+      "high": 0,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, pp. 375-376",
+          "quote": "no ships were lost"
+        },
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 376",
+          "quote": "five U-boats were sunk during the convoy's passage"
+        }
+      ]
+    }
+  ]
+}

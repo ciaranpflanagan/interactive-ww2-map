@@ -1,0 +1,180 @@
+{
+  "id": "convoy-ons-5",
+  "name": "Convoy ONS 5",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "wikidata": "Q2996451",
+  "wikipedia": "https://en.wikipedia.org/wiki/Convoy_ONS_5",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Single representative point: Roskill places first contact (29 April) 'some 500 miles east of Cape Farewell'; the point is that distance due east of Cape Farewell's Wikidata coordinate (59.77 N, 43.92 W), taking the miles as nautical, so it is a hand placement at the start of the action, not a track. Roskill's text gives 12 ships lost from the convoy while his Table 32 lists 11 in convoy plus 2 stragglers, so the count is recorded as 12-13 and flagged disputed. Dates 29 April-6 May cover contact to the last U-boat loss; the table gives the whole passage as 21 April-12 May. Morison vol. X is not transcribed on HyperWar and was not used. Wikidata has no coordinate for this convoy."
+  },
+  "time": {
+    "start": "1943-04-29",
+    "end": "1943-05-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 373",
+        "quote": "On the 29th of April the enemy made contact with ONS-5"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 374",
+        "quote": "no more incidents occurred"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -28.0,
+      60.0
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 373",
+        "quote": "some 500 miles east of Cape Farewell"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q128097 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Outward-bound convoy ONS 5 was shadowed from 29 April 1943 by a large concentration of U-boats in stormy weather south-east of Greenland. Its escort group, reinforced by support groups, fought a confused battle on the nights of 4-6 May. The convoy lost a dozen or so merchant ships, but the escorts and aircraft sank seven U-boats. Roskill credits the surface escorts and their radar for the outcome.",
+    "cite": [
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 374",
+        "quote": "The total cost of the operation to the enemy was therefore seven U-boats"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 375",
+        "quote": "attributed our success, with some reason, to the efficiency of our radar"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Ships in convoy",
+      "value": "42",
+      "low": 42,
+      "high": 42,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, Table 32, p. 380",
+          "quote": "ONS 5 42 ships"
+        }
+      ]
+    },
+    {
+      "label": "Merchant ships lost",
+      "value": "12-13 (text says 12; Table 32 lists 11 in convoy and 2 stragglers)",
+      "low": 12,
+      "high": 13,
+      "side": "Allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 374",
+          "quote": "Twelve ships were lost from the convoy"
+        },
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, Table 32, p. 380",
+          "quote": "11 in convoy (52,587) 2 stragglers (9,372)"
+        }
+      ]
+    },
+    {
+      "label": "U-boats sunk",
+      "value": "7",
+      "low": 7,
+      "high": 7,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 374",
+          "quote": "The total cost of the operation to the enemy was therefore seven U-boats"
+        }
+      ]
+    },
+    {
+      "label": "U-boats placed across the convoy track",
+      "value": "30, about eight miles apart",
+      "low": 30,
+      "high": 30,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 373",
+          "quote": "thirty U-boats, only eight miles apart, right across the convoy"
+        }
+      ]
+    },
+    {
+      "label": "Ocean escort",
+      "value": "B7 Group under Commander P. W. Gretton in HMS Duncan: two destroyers, one frigate, four corvettes, two rescue trawlers",
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 373",
+          "quote": "two destroyers, one frigate, four corvettes and two rescue trawlers"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "B7 Escort Group (HMS Duncan, Cdr P. W. Gretton)",
+      "side": "allied",
+      "role": "ocean escort",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 373",
+          "quote": "led by the destroyer Duncan (Commander P. W. Gretton)"
+        }
+      ]
+    },
+    {
+      "name": "3rd Escort Group (HMS Offa)",
+      "side": "allied",
+      "role": "support group, joined 2 May",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 373",
+          "quote": "3rd Escort Group of five destroyers led by the Offa"
+        }
+      ]
+    },
+    {
+      "name": "1st Escort Group (HMS Pelican)",
+      "side": "allied",
+      "role": "support group, joined 6 May",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 374",
+          "quote": "Commander Brewer's support group did not join until the 6th"
+        }
+      ]
+    }
+  ]
+}
