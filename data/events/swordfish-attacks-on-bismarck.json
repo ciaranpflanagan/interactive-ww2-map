@@ -1,0 +1,90 @@
+{
+  "id": "swordfish-attacks-on-bismarck",
+  "name": "Swordfish attacks on the Bismarck",
+  "kind": "air",
+  "theatre": "atlantic",
+  "parent": "operation-rheinubung",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "No fetched source gives where the two strikes took place. The point is Wikidata's coordinate for the final action (Bismarck's sinking position), used only as a rough stand-in for the area of the 26 May strike; the 24-25 May strike near the Denmark Strait is not shown at its own place. Torpedo-hit counts: NHHC says 'at least two' on 26 May; Wikipedia's Rheinübung text says two or three. Not independently confirmed."
+  },
+  "time": {
+    "start": "1941-05-24",
+    "end": "1941-05-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "nhhc-bismarck-sortie",
+        "locator": "introduction",
+        "quote": "That night, the British hit the German battleship with a carrier plane's torpedo"
+      },
+      {
+        "source": "nhhc-bismarck-sortie",
+        "locator": "introduction",
+        "quote": "Late that day, planes from the carrier Ark Royal scored at least two torpedo hits"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -16.2,
+      48.166666666
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q6497833 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On the night of 24 May a torpedo from a Victorious aircraft hit Bismarck and cost her speed. On 26 May, after a Catalina found her, Swordfish from Ark Royal attacked, first hitting HMS Sheffield by mistake; a later strike scored at least two hits, one of which crippled her steering.",
+    "cite": [
+      {
+        "source": "nhhc-bismarck-sortie",
+        "locator": "introduction",
+        "quote": "That night, the British hit the German battleship with a carrier plane's torpedo, reducing her speed"
+      },
+      {
+        "source": "nhhc-bismarck-sortie",
+        "locator": "introduction",
+        "quote": "planes from the carrier Ark Royal scored at least two torpedo hits, one of which crippled Bismarck's rudders"
+      },
+      {
+        "source": "raf-fight-at-odds",
+        "locator": "p. 225",
+        "quote": "'Homed' on to the target by a shadowing cruiser, which they first attacked in error, Swordfish from the Ark Royal settled the matter when a well-aimed torpedo crippled the Bismarck's steering gear"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Torpedo hits, Ark Royal strike, 26 May",
+      "value": "at least two",
+      "low": 2,
+      "cite": [
+        {
+          "source": "nhhc-bismarck-sortie",
+          "locator": "introduction",
+          "quote": "scored at least two torpedo hits"
+        }
+      ]
+    },
+    {
+      "label": "Bismarck found by Catalina, 26 May",
+      "value": "No. 209 Squadron Catalina (Pilot Officer D. A. Briggs)",
+      "cite": [
+        {
+          "source": "raf-fight-at-odds",
+          "locator": "p. 225",
+          "quote": "Catalina 'Z' for Zebra of No. 209 Squadron, piloted by Pilot Officer D. A. Briggs"
+        }
+      ]
+    }
+  ]
+}

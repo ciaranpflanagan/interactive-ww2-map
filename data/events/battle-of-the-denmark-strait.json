@@ -1,0 +1,182 @@
+{
+  "id": "battle-of-the-denmark-strait",
+  "name": "Battle of the Denmark Strait",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "parent": "operation-rheinubung",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "The point is Wikidata's coordinate for the strait (its centre), standing in for the action; no fetched source gives the battle position (the Hood wreck position was not found in a fetched source). Times are as printed by NHHC. The Hood crew figure combines NHHC ('over 1400') with Wikipedia's 1,418; Wikipedia is a lead and the figure needs a primary or official source."
+  },
+  "time": {
+    "start": "1941-05-24",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "nhhc-denmark-strait",
+        "locator": "introduction",
+        "quote": "In the early morning hours of 24 May 1941"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -24,
+      67
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q152058 P625 (Denmark Strait)"
+      },
+      {
+        "source": "nhhc-denmark-strait",
+        "locator": "introduction",
+        "quote": "steamed southwesterly through the Denmark Strait"
+      }
+    ]
+  },
+  "summary": {
+    "text": "In the early morning of 24 May 1941 HMS Hood and Prince of Wales engaged Bismarck and Prinz Eugen in the Denmark Strait. Hood was destroyed by an explosion of her after magazines with only three survivors; Prince of Wales was damaged and broke off. Bismarck was hit three times and lost fuel, which led the Germans to end the sortie.",
+    "cite": [
+      {
+        "source": "nhhc-denmark-strait",
+        "locator": "introduction",
+        "quote": "the great battlecruiser's after ammunition magazines exploded"
+      },
+      {
+        "source": "nhhc-denmark-strait",
+        "locator": "introduction",
+        "quote": "leaving but three survivors of her crew of over 1400 officers and men"
+      },
+      {
+        "source": "nhhc-denmark-strait",
+        "locator": "introduction",
+        "quote": "caused the Germans to terminate Bismarck's sortie"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Duration",
+      "value": "about 17 minutes from opening shot to cease fire",
+      "low": 17,
+      "high": 17,
+      "cite": [
+        {
+          "source": "nhhc-denmark-strait",
+          "locator": "introduction",
+          "quote": "lasted only about seventeen minutes from opening shot to \"cease fire\""
+        }
+      ]
+    },
+    {
+      "label": "Hood's after magazines exploded",
+      "value": "a minute past 6 a.m., 24 May",
+      "cite": [
+        {
+          "source": "nhhc-denmark-strait",
+          "locator": "introduction",
+          "quote": "at a minute past Six"
+        }
+      ]
+    },
+    {
+      "label": "HMS Hood crew lost",
+      "value": "1,415 of 1,418 (all but three)",
+      "low": 1415,
+      "high": 1415,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "nhhc-denmark-strait",
+          "locator": "introduction",
+          "quote": "leaving but three survivors of her crew of over 1400 officers and men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "HMS Hood (revision 1385753037) § lead",
+          "quote": "with the loss of all but 3 of her crew of 1,418"
+        }
+      ]
+    },
+    {
+      "label": "Hits on HMS Prince of Wales",
+      "value": "three 15-inch and four 8-inch",
+      "cite": [
+        {
+          "source": "nhhc-denmark-strait",
+          "locator": "introduction",
+          "quote": "making three 15\" and four 8\" hits"
+        }
+      ]
+    },
+    {
+      "label": "Hits on Bismarck by Prince of Wales",
+      "value": "three 14-inch shells",
+      "low": 3,
+      "high": 3,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "nhhc-denmark-strait",
+          "locator": "introduction",
+          "quote": "still managed to hit Bismarck with three shells"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "HMS Hood",
+      "side": "allied",
+      "role": "battlecruiser, lost",
+      "cite": [
+        {
+          "source": "nhhc-denmark-strait",
+          "locator": "introduction",
+          "quote": "the Royal Navy's battlecruiser Hood"
+        }
+      ]
+    },
+    {
+      "name": "HMS Prince of Wales",
+      "side": "allied",
+      "role": "battleship, damaged",
+      "cite": [
+        {
+          "source": "nhhc-denmark-strait",
+          "locator": "introduction",
+          "quote": "battleship Prince of Wales"
+        }
+      ]
+    },
+    {
+      "name": "Battleship Bismarck",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "nhhc-denmark-strait",
+          "locator": "introduction",
+          "quote": "German battleship Bismarck and cruiser Prinz Eugen"
+        }
+      ]
+    },
+    {
+      "name": "Heavy cruiser Prinz Eugen",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "nhhc-denmark-strait",
+          "locator": "introduction",
+          "quote": "German battleship Bismarck and cruiser Prinz Eugen"
+        }
+      ]
+    }
+  ]
+}

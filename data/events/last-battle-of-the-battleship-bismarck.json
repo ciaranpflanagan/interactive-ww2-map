@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Replaced Wikidata-only cites for time and summary. Position is still Wikidata's single representative coordinate; Wikipedia gives only 'approximately 300 nautical miles west of Brest'. Survivor and crew figures are from Wikipedia only (tertiary lead); better sources (Müllenheim-Rechberg, Kennedy, official histories) could not be fetched. The 110 / 109 / 114 figures are consistent, not conflicting: the British rescued 110 (one died), a U-boat and a weather ship picked up five more. No track: no fetched source gives positions."
   },
   "time": {
     "start": "1941-05-26",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q6497833 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Last battle of Bismarck (revision 1388687692) § lead",
+        "quote": "took place in the Atlantic Ocean approximately 300 nautical miles (560 km; 350 mi) west of Brest, France, on 26–27 May 1941"
       }
     ]
   },
@@ -39,12 +40,135 @@
     ]
   },
   "summary": {
-    "text": "Sinking of the battleship Bismarck.",
+    "text": "After Swordfish torpedoes from Ark Royal jammed Bismarck's rudders on 26 May, the battleships Rodney and King George V and heavy cruisers engaged her on the morning of 27 May. She was scuttled and sank somewhat after 10:30 a.m., about 300 nautical miles west of Brest.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q6497833 description"
+        "source": "nhhc-bismarck-sortie",
+        "locator": "introduction",
+        "quote": "on the morning of the 27th two Royal Navy battleships, Rodney and King George V, and two heavy cruisers arrived"
+      },
+      {
+        "source": "nhhc-bismarck-sortie",
+        "locator": "introduction",
+        "quote": "the German battleship rolled over and sank somewhat after 10:30 AM on 27 May 1941"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Last battle of Bismarck (revision 1388687692) § lead",
+        "quote": "approximately 300 nautical miles (560 km; 350 mi) west of Brest"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Bismarck crew",
+      "value": "over 2,200",
+      "low": 2200,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Last battle of Bismarck (revision 1388687692) § Survivors",
+          "quote": "Out of a crew of over 2,200 men, only 114 survived."
+        }
+      ]
+    },
+    {
+      "label": "Bismarck survivors",
+      "value": "114",
+      "low": 114,
+      "high": 114,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Last battle of Bismarck (revision 1388687692) § Survivors",
+          "quote": "Out of a crew of over 2,200 men, only 114 survived."
+        }
+      ]
+    },
+    {
+      "label": "Survivors rescued by British ships",
+      "value": "110 (Dorsetshire 85, Maori 25); one died next day",
+      "low": 110,
+      "high": 110,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Last battle of Bismarck (revision 1388687692) § lead",
+          "quote": "British warships rescued 110 survivors from Bismarck"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Last battle of Bismarck (revision 1388687692) § Survivors",
+          "quote": "Dorsetshire and Maori picked up 85 and 25 survivors respectively"
+        }
+      ]
+    },
+    {
+      "label": "Rescued by German vessels",
+      "value": "5 (three by U-74, two by the weather ship Sachsenwald)",
+      "low": 5,
+      "high": 5,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Last battle of Bismarck (revision 1388687692) § Survivors",
+          "quote": "U-74 picked up three survivors from a dinghy"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Last battle of Bismarck (revision 1388687692) § Survivors",
+          "quote": "Sachsenwald picked up two survivors from a raft"
+        }
+      ]
+    },
+    {
+      "label": "Sinking time",
+      "value": "somewhat after 10:30 a.m., 27 May",
+      "cite": [
+        {
+          "source": "nhhc-bismarck-sortie",
+          "locator": "introduction",
+          "quote": "sank somewhat after 10:30 AM on 27 May 1941"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Battleship Bismarck",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "nhhc-bismarck-sortie",
+          "locator": "introduction",
+          "quote": "the German battleship rolled over and sank"
+        }
+      ]
+    },
+    {
+      "name": "HMS Rodney and HMS King George V",
+      "side": "allied",
+      "role": "battleships",
+      "cite": [
+        {
+          "source": "nhhc-bismarck-sortie",
+          "locator": "introduction",
+          "quote": "two Royal Navy battleships, Rodney and King George V"
+        }
+      ]
+    },
+    {
+      "name": "Two heavy cruisers (Norfolk and Dorsetshire per Wikipedia)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "nhhc-bismarck-sortie",
+          "locator": "introduction",
+          "quote": "two heavy cruisers arrived"
+        }
+      ]
+    }
+  ]
 }
