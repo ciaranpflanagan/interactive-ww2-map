@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Single representative point: Roskill places first contact (29 April) 'some 500 miles east of Cape Farewell'; the point is that distance due east of Cape Farewell's Wikidata coordinate (59.77 N, 43.92 W), taking the miles as nautical, so it is a hand placement at the start of the action, not a track. Roskill's text gives 12 ships lost from the convoy while his Table 32 (pp. 380-382) lists 11 in convoy plus 2 stragglers, so the count is recorded as 12-13 and flagged disputed. Dates 29 April-6 May cover contact to the last U-boat loss; the table gives the whole passage as 21 April-12 May. Morison vol. X is not transcribed on HyperWar and was not used. Wikidata has no coordinate for this convoy."
+    "notes": "Single representative point: Roskill places first contact (29 April) 'some 500 miles east of Cape Farewell'; the point is that distance due east of Cape Farewell's Wikidata coordinate (59.77 N, 43.92 W), taking the miles as nautical, so it is a hand placement at the start of the action, not a track. Roskill's text gives 12 ships lost from the convoy while his Table 32 (pp. 380-382) lists 11 in convoy plus 2 stragglers, so the count is recorded as 12-13 and flagged disputed. Dates 29 April-6 May cover contact to the last U-boat loss; the table gives the whole passage as 21 April-12 May. Morison vol. X is not transcribed on HyperWar and was not used. Wikidata has no coordinate for this convoy. Track: four positions with dates or times, none a measured convoy position: 29 Apr from the sinking position of McKeesport (Wikipedia's table; it lies about 400 nautical miles east of Cape Farewell, in line with Roskill's 'some 500 miles'), then three ships sunk in the main attack of 4/5 May (North Britain was straggling 6 nautical miles astern when sunk; its time is Wikipedia's). Roskill gives no other positions in the text and Map 40 does not mark the convoy; the route between 29 Apr and 4 May (and the 6 May end of the action, where the table has U-boat but no ship positions) is not drawn. Straight lines between points are not the real course; the convoy was scattered by gales in this period. Wikipedia (tertiary) was read in the session, revision 1370613124; the Wikipedia data comes from print and uboat.net sources not read. The clock times for 4/5 May are as Wikipedia gives them; the article states no time zone, so the map's reading of them as GMT may be off by a few hours."
   },
   "time": {
     "start": "1943-04-29",
@@ -45,6 +45,87 @@
       {
         "source": "wikidata",
         "locator": "Q128097 P625"
+      }
+    ]
+  },
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1943-04-29",
+        "coordinates": [
+          -30.333,
+          61.367
+        ],
+        "cite": [
+          {
+            "source": "roskill-war-at-sea-ii",
+            "locator": "ch. XIV, p. 373",
+            "quote": "some 500 miles east of Cape Farewell"
+          },
+          {
+            "source": "wikipedia",
+            "locator": "Convoy ONS 5 § Ships sunk in Convoy ONS 5, row McKeesport (29 April 1943) (revision 1370613124)",
+            "quote": "U-258, 61°22′N, 30°20′W"
+          }
+        ]
+      },
+      {
+        "at": "1943-05-04T22:37",
+        "coordinates": [
+          -42.717,
+          55.133
+        ],
+        "cite": [
+          {
+            "source": "wikipedia",
+            "locator": "Convoy ONS 5 § Ships sunk in Convoy ONS 5, row North Britain (4 May 1943) (revision 1370613124)",
+            "quote": "U-707, 55°08′N, 42°43′W"
+          },
+          {
+            "source": "wikipedia",
+            "locator": "Convoy ONS 5 § 4 May (revision 1370613124)",
+            "quote": "sank within two minutes of being torpedoed by U-707 at 10:37 p.m."
+          }
+        ]
+      },
+      {
+        "at": "1943-05-05T00:46",
+        "coordinates": [
+          -42.983,
+          55.017
+        ],
+        "cite": [
+          {
+            "source": "wikipedia",
+            "locator": "Convoy ONS 5 § Ships sunk in Convoy ONS 5, row Harbury (5 May 1943) (revision 1370613124)",
+            "quote": "U-628, U-364 55°01′N, 42°59′W"
+          },
+          {
+            "source": "wikipedia",
+            "locator": "Convoy ONS 5 § 5 May (revision 1370613124)",
+            "quote": "Harbury was hit at 12:46 a.m."
+          }
+        ]
+      },
+      {
+        "at": "1943-05-05T12:40",
+        "coordinates": [
+          -43.583,
+          54.0
+        ],
+        "cite": [
+          {
+            "source": "wikipedia",
+            "locator": "Convoy ONS 5 § Ships sunk in Convoy ONS 5, row Dolius (5 May 1943) (revision 1370613124)",
+            "quote": "U-638, 54°N, 43°35′W"
+          },
+          {
+            "source": "wikipedia",
+            "locator": "Convoy ONS 5 § 5 May (revision 1370613124)",
+            "quote": "U-638 torpedoed Dolius at 12:40 p.m."
+          }
+        ]
       }
     ]
   },
