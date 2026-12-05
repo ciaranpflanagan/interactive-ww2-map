@@ -6,11 +6,11 @@
   "wikidata": "Q717485",
   "wikipedia": "https://en.wikipedia.org/wiki/Convoy_HX_84",
   "zoom": {
-    "min": 8
+    "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Extended from the Wikidata import using Wikipedia only (Roskill vol. I ch. XIV is an unreadable stub on HyperWar). Point replaced: the old representative point (32 W 50.5 N) was Wikidata's; the new one is the position the Admiral Scheer's seaplane reported for the convoy at 12:05 on 5 November, about 90 nautical miles from the raider, so it is where the convoy was shortly before the action, not the action itself. The Beaverford story is contested in the article and is left out. No track."
   },
   "time": {
     "start": "1940-11-05",
@@ -19,30 +19,75 @@
       {
         "source": "wikidata",
         "locator": "Q717485 P585"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy HX 84 § Mopan (revision 1370613008)",
+        "quote": "on 5 November the weather was suitable for Admiral Scheer to utilise its air reconnaissance"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -32,
-      50.5
+      -32.867,
+      52.683
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q717485 P625"
+        "source": "wikipedia",
+        "locator": "Convoy HX 84 § Mopan (revision 1370613008)",
+        "quote": "52°41′N 32°52′W"
       }
     ]
   },
   "summary": {
-    "text": "Convoy during naval battles of the Second World War.",
+    "text": "Eastbound convoy HX 84 left Halifax on 28 October 1940 escorted by the armed merchant cruiser HMS Jervis Bay. On 5 November the German warship Admiral Scheer found it. Jervis Bay turned to attack the raider to delay her while the convoy scattered, and was sunk.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q717485 description"
+        "source": "wikipedia",
+        "locator": "Convoy HX 84 § lead (revision 1370613008)",
+        "quote": "departed from Halifax on 28 October 1940"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy HX 84 § Jervis Bay (revision 1370613008)",
+        "quote": "sailed clear of the convoy and attacked the raider so as to cause as much delay as possible"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy HX 84 § Jervis Bay (revision 1370613008)",
+        "quote": "Jervis Bay was sunk after 20 minutes of fighting"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Ships in convoy",
+      "value": "38 merchant ships, escorted by Jervis Bay",
+      "low": 38,
+      "high": 38,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Convoy HX 84 § lead (revision 1370613008)",
+          "quote": "Thirty-eight ships escorted by the armed merchant cruiser HMS Jervis Bay"
+        }
+      ]
+    },
+    {
+      "label": "Jervis Bay crew lost",
+      "value": "190",
+      "low": 190,
+      "high": 190,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Convoy HX 84 § Jervis Bay (revision 1370613008)",
+          "quote": "with the loss of 190 of her crew"
+        }
+      ]
+    }
+  ]
 }

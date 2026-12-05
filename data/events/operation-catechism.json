@@ -1,6 +1,6 @@
 {
   "id": "operation-catechism",
-  "name": "Operation Catechism",
+  "name": "Operation Catechism (Tirpitz sunk)",
   "kind": "operation",
   "theatre": "atlantic",
   "wikidata": "Q7096876",
@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Corrected for issue #222 from Herington, Air Power over Europe (AWM official history), Ch. 13 pp. 318-319. DATE confirmed (12 Nov 1944). POINT unchanged: Wikidata's representative point; Herington places the ship at 'Tromso' without coordinates, and no map was read. NOT SOURCED, left out: aircraft losses, German casualties, the 15 Sept Russian-base raid details (only mentioned in passing by Herington), Operation Tungsten (Apr 1944), and the 1944-45 inshore U-boat campaign: no fetchable official source for Tungsten or Roskill vol. III/Morison vol. X, and the inshore campaign has no cited coordinates for a map record. The operation names Obviate/Catechism are not used by Herington. Independently checked against Herington Ch. 13 pp. 318-319 by check-sources (PR #226)."
   },
   "time": {
     "start": "1944-11-12",
@@ -19,6 +19,11 @@
       {
         "source": "wikidata",
         "locator": "Q7096876 P585"
+      },
+      {
+        "source": "awm-herington-air-power-over-europe",
+        "locator": "p. 318",
+        "quote": "on 12th November the same squadrons took off before dawn"
       }
     ]
   },
@@ -37,12 +42,82 @@
     ]
   },
   "summary": {
-    "text": "1944 British air raid of World War II.",
+    "text": "On 12 November 1944 Lancasters of Nos. 9 and 617 Squadrons attacked the German battleship Tirpitz in Tromsø Fjord with 12,000-lb bombs. The same squadrons, flying from Kinloss and Lossiemouth in Scotland, had attacked on 29 October, but cloud covered the target and all their bombs fell into the water. On 12 November the battleship caught fire amidships, was engulfed in a large explosion and capsized; a reconnaissance aircraft two hours later reported only her bottom showing.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7096876 description"
+        "source": "awm-herington-air-power-over-europe",
+        "locator": "p. 318",
+        "quote": "on 12th November the same squadrons took off before dawn"
+      },
+      {
+        "source": "awm-herington-air-power-over-europe",
+        "locator": "p. 318",
+        "quote": "the Tirpitz move d south to Tromso Fiord"
+      },
+      {
+        "source": "awm-herington-air-power-over-europe",
+        "locator": "p. 318",
+        "quote": "the Lancasters were on their bombin g runs and all the Tallboys fell harmlessly into the water"
+      },
+      {
+        "source": "awm-herington-air-power-over-europe",
+        "locator": "p. 318",
+        "quote": "the battleship caught fire amidships and wa s engulfed in a large explosion"
+      },
+      {
+        "source": "awm-herington-air-power-over-europe",
+        "locator": "p. 319",
+        "quote": "only the bottom of the ship wa s showing"
+      },
+      {
+        "source": "awm-herington-air-power-over-europe",
+        "locator": "p. 318",
+        "quote": "Nos . 9 and 617 Squadrons took off from Kinloss and Lossiemouth"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "12,000-lb bombs dropped, 12 Nov 1944",
+      "value": "29",
+      "low": 29,
+      "high": 29,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "awm-herington-air-power-over-europe",
+          "locator": "p. 318",
+          "quote": "In all 29 12,000-lb bombs were dropped"
+        }
+      ]
+    },
+    {
+      "label": "Lancasters in the failed raid of 29 Oct 1944",
+      "value": "38 (Nos. 9 and 617 Squadrons)",
+      "low": 38,
+      "high": 38,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "awm-herington-air-power-over-europe",
+          "locator": "p. 318",
+          "quote": "Thirty-eight Lancasters from Nos . 9 and"
+        }
+      ]
+    },
+    {
+      "label": "Round trip flown on 29 Oct 1944 (miles)",
+      "value": "2,250",
+      "low": 2250,
+      "high": 2250,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "awm-herington-air-power-over-europe",
+          "locator": "p. 318",
+          "quote": "round trip of 2,250 miles"
+        }
+      ]
+    }
+  ]
 }

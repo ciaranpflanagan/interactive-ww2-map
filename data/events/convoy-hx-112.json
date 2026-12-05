@@ -1,0 +1,105 @@
+{
+  "id": "convoy-hx-112",
+  "name": "Convoy HX 112 and the loss of Schepke and Kretschmer",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "parent": "first-happy-time",
+  "wikipedia": "https://en.wikipedia.org/wiki/Convoy_HX_112",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted from Wikipedia only. Roskill vol. I chapters XIII, XIV and XVII (the narrative for 1940-41) are unreadable stubs on HyperWar ('under development'), so every cite here is Wikipedia (tertiary), read in the drafting session; Wikipedia in turn cites print works (e.g. Rohwer, Stegemann, Macintyre) that were not read. The point is the place of death given in the Joachim Schepke article's infobox (61 N 12 W, whole degrees), the only coordinate found; U-99 was sunk nearby but no position is given for it. The HX 112 article puts the attacks on the nights of 15/16 and 16/17 March and U-100's ramming 'just after 3am' (17 March); the Kretschmer article's 'On 16 March' sentence is consistent with this. No track."
+  },
+  "time": {
+    "start": "1941-03-15",
+    "end": "1941-03-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Convoy HX 112 § Prelude (revision 1370612912)",
+        "quote": "On 15 March 1941 HX 112 was sighted by U-110"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Joachim Schepke § lead (revision 1360121222)",
+        "quote": "Joachim Schepke (8 March 1912 – 17 March 1941)"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -12,
+      61
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Joachim Schepke, infobox place of death (revision 1360121222)",
+        "quote": "61°N 12°W"
+      }
+    ]
+  },
+  "summary": {
+    "text": "East-bound convoy HX 112, escorted by the 5th Escort Group under Commander Macintyre, was shadowed by five U-boats from 15 March 1941. In the night of 16/17 March the destroyer Vanoc rammed and sank U-100, killing her commander Joachim Schepke, and U-99, damaged by depth charges, was scuttled and her commander Otto Kretschmer captured. The convoy reached Liverpool on 20 March.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Convoy HX 112 § Prelude (revision 1370612912)",
+        "quote": "led by Commander Donald Macintyre of HMS Walker"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy HX 112 § Action (revision 1370612912)",
+        "quote": "rammed by Vanoc just after 3am"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy HX 112 § Action (revision 1370612912)",
+        "quote": "Kretschmer and most of his crew were saved, to be taken prisoner"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy HX 112 § Action (revision 1370612912)",
+        "quote": "the convoy arrived in Liverpool on 20 March"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Otto Kretschmer § Defeat and capture (revision 1386072078)",
+        "quote": "under fire from the British vessels, scuttled his boat"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Merchant vessels in convoy",
+      "value": "41",
+      "low": 41,
+      "high": 41,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Convoy HX 112 § Ships in the convoy (revision 1370612912)",
+          "quote": "A total of 41 merchant vessels joined the convoy"
+        }
+      ]
+    },
+    {
+      "label": "U-boats lost",
+      "value": "2 (U-99 and U-100)",
+      "low": 2,
+      "high": 2,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Convoy HX 112 § lead (revision 1370612912)",
+          "quote": "the loss of U-boats commanded by two of the Kriegsmarine's most celebrated commanders"
+        }
+      ]
+    }
+  ]
+}
