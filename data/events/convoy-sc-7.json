@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted from Wikipedia only. Roskill vol. I chapters XIII, XIV and XVII (the narrative for 1940-41) are unreadable stubs on HyperWar ('under development'), so every cite here is Wikipedia (tertiary), read in the drafting session; Wikipedia in turn cites print works (e.g. Rohwer, Stegemann, Macintyre) that were not read. Point: the Fiscus entry in the article's ship table (a straggler sunk on 18 October); other sinking positions in the same table lie within about 1 degree. No track is drawn: the table gives sinking positions only, not the convoy's route. Sunk count: the article text says 20 of 35, the HX 79 article says 21 including stragglers; recorded as a range."
+    "status": "agent-checked",
+    "notes": "Drafted from Wikipedia only. Roskill vol. I chapters XIII, XIV and XVII (the narrative for 1940-41) are unreadable stubs on HyperWar ('under development'), so every cite here is Wikipedia (tertiary), read in the drafting session; Wikipedia in turn cites print works (e.g. Rohwer, Stegemann, Macintyre) that were not read. Point: the Fiscus entry in the article's ship table (a straggler sunk on 18 October); most other sinking positions in the same table lie within about 1 degree (Languedoc, sunk on 17-18 October, lies well to the west). No track is drawn: the table gives sinking positions only, not the convoy's route. Sunk count: the article text says 20 of 35, the HX 79 article says 21 including stragglers; recorded as a range."
   },
   "time": {
     "start": "1940-10-05",
@@ -71,22 +71,33 @@
         "source": "wikipedia",
         "locator": "Convoy SC 7 § Aftermath",
         "quote": "No U-boats were lost in either engagement"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy SC 7 § Ships of the convoy",
+        "quote": "rather than risk such a slow crossing with a weak escort"
       }
     ]
   },
   "facts": [
     {
       "label": "Merchant ships in convoy",
-      "value": "35",
-      "low": 35,
+      "value": "34–35",
+      "low": 34,
       "high": 35,
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Convoy SC 7 § lead",
           "quote": "comprising 35 merchant ships and six escorts"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Convoy HX 79 § Background, Convoy SC 7",
+          "quote": "bound for Liverpool with 34 ships"
         }
-      ]
+      ],
+      "disputed": true
     },
     {
       "label": "Merchant ships sunk",

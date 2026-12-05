@@ -8,7 +8,7 @@
     "min": 4
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted from Wikipedia only. Roskill vol. I chapters XIII, XIV and XVII (the narrative for 1940-41) are unreadable stubs on HyperWar ('under development'), so every cite here is Wikipedia (tertiary), read in the drafting session; Wikipedia in turn cites print works (e.g. Rohwer, Stegemann, Macintyre) that were not read. The end date is disputed: Wikipedia gives October 1940 for some sources and April 1941 for others; time.end uses the later bound and the range is recorded as a disputed fact. The point is a representative one at the SC 7 attack area (the article gives no coordinate; it says only 'off the north-west approaches to Ireland'). Convoy OB 293 (the loss of Prien) has no source position in the articles read, so it has no event of its own; Prien is covered in facts here. No tracks: no fetched source gives dated positions."
   },
   "time": {
@@ -43,7 +43,7 @@
       },
       {
         "source": "wikipedia",
-        "locator": "Convoy SC 7 § Merchants ships (Fiscus)",
+        "locator": "Convoy SC 7 § Merchant ships (Fiscus)",
         "quote": "57°29′N, 11°10′W"
       }
     ]
@@ -113,6 +113,11 @@
           "source": "wikipedia",
           "locator": "Convoy OB 293 § Aftermath",
           "quote": "No conclusion can be reached about the fate of U-47"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Convoy OB 293 § Aftermath",
+          "quote": "Wolverine was credited with destroying U-47"
         }
       ]
     },
@@ -127,7 +132,7 @@
         },
         {
           "source": "wikipedia",
-          "locator": "Joachim Schepke § lead",
+          "locator": "Joachim Schepke § Career",
           "quote": "rammed by Vanoc"
         }
       ]
@@ -138,13 +143,18 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Otto Kretschmer § Career",
+          "locator": "Otto Kretschmer § infobox, commands",
           "quote": "U-99, 18 April 1940 – 17 March 1941"
         },
         {
           "source": "wikipedia",
-          "locator": "Otto Kretschmer § Career",
+          "locator": "Otto Kretschmer § Defeat and capture",
           "quote": "Kretschmer and the remainder of U-99's crew were captured"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Otto Kretschmer § Defeat and capture",
+          "quote": "under fire from the British vessels, scuttled his boat"
         }
       ]
     }

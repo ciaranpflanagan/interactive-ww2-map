@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted from Wikipedia only. Roskill vol. I chapters XIII, XIV and XVII (the narrative for 1940-41) are unreadable stubs on HyperWar ('under development'), so every cite here is Wikipedia (tertiary), read in the drafting session; Wikipedia in turn cites print works (e.g. Rohwer, Stegemann, Macintyre) that were not read. The point is the place of death given in the Joachim Schepke article's infobox (61 N 12 W, whole degrees), the only coordinate found; U-99 was sunk nearby but no position is given for it. The HX 112 article puts the attacks on the nights of 15/16 and 16/17 March and U-100's ramming 'just after 3am' (17 March); the Kretschmer article's 'On 16 March' sentence is consistent with this. No track."
   },
   "time": {
@@ -66,6 +66,11 @@
         "source": "wikipedia",
         "locator": "Convoy HX 112 § Action",
         "quote": "the convoy arrived in Liverpool on 20 March"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Otto Kretschmer § Defeat and capture",
+        "quote": "under fire from the British vessels, scuttled his boat"
       }
     ]
   },

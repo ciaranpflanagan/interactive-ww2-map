@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Extended from the Wikidata import using Wikipedia only (Roskill vol. I ch. XIV is an unreadable stub on HyperWar). Point replaced: the old representative point (32 W 50.5 N) was Wikidata's; the new one is the position the Admiral Scheer's seaplane reported for the convoy at 12:05 on 5 November, about 90 nautical miles from the raider, so it is where the convoy was shortly before the action, not the action itself. The Beaverford story is contested in the article and is left out. No track."
   },
   "time": {
@@ -43,7 +43,7 @@
     ]
   },
   "summary": {
-    "text": "Eastbound convoy HX 84 left Halifax on 28 October 1940 escorted by the armed merchant cruiser HMS Jervis Bay. On 5 November the German warship Admiral Scheer found it in mid-Atlantic. Jervis Bay turned to attack the raider to delay her while the convoy scattered, and was sunk.",
+    "text": "Eastbound convoy HX 84 left Halifax on 28 October 1940 escorted by the armed merchant cruiser HMS Jervis Bay. On 5 November the German warship Admiral Scheer found it. Jervis Bay turned to attack the raider to delay her while the convoy scattered, and was sunk.",
     "cite": [
       {
         "source": "wikipedia",
@@ -65,7 +65,7 @@
   "facts": [
     {
       "label": "Ships in convoy",
-      "value": "38 (with Jervis Bay as escort)",
+      "value": "38 merchant ships, escorted by Jervis Bay",
       "low": 38,
       "high": 38,
       "cite": [

@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted from Wikipedia only. Roskill vol. I chapters XIII, XIV and XVII (the narrative for 1940-41) are unreadable stubs on HyperWar ('under development'), so every cite here is Wikipedia (tertiary), read in the drafting session; Wikipedia in turn cites print works (e.g. Rohwer, Stegemann, Macintyre) that were not read. The articles read give no position for the HX 79 sinkings, so the point is a representative one at the SC 7 attack area: the HX 79 article says the convoy entered the Western Approaches where SC 7 had been attacked. It is NOT a measured position. No track is drawn. Claimed-vs-actual sinkings recorded as a disputed range."
   },
   "time": {
@@ -19,12 +19,12 @@
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Convoy HX 79 § lead",
+        "locator": "Convoy HX 79 § Background, Convoy HX 79",
         "quote": "Convoy HX 79 was an east-bound convoy which sailed from Halifax on 8 October 1940"
       },
       {
         "source": "wikipedia",
-        "locator": "Convoy HX 79 § Action",
+        "locator": "Convoy HX 79 § lead",
         "quote": "During the night of 19/20 October, U-boats attacked the convoy and sank twelve ships"
       }
     ]
@@ -39,7 +39,7 @@
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Convoy HX 79 § Action",
+        "locator": "Convoy HX 79 § Prelude, Attack on Convoy SC 7",
         "quote": "the 49 ships of Convoy HX 79 entered the Western Approaches, where the slow Convoy SC 7 had been attacked"
       },
       {
@@ -50,27 +50,37 @@
     ]
   },
   "summary": {
-    "text": "East-bound convoy HX 79 sailed from Halifax on 8 October 1940. On 19 October it entered the Western Approaches, where SC 7 had just been attacked, and was reinforced by an escort group. That night several U-boats attacked on the surface and sank twelve ships; the escorts, many of them new corvettes, were not used to working together.",
+    "text": "East-bound convoy HX 79 sailed from Halifax on 8 October 1940. On 19 October it entered the Western Approaches, where SC 7 had just been attacked, and was reinforced by an escort group. That night several U-boats attacked on the surface and sank twelve ships; the escorts, among them four new corvettes, were not used to working together.",
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Convoy HX 79 § lead",
+        "locator": "Convoy HX 79 § Background, Convoy HX 79",
         "quote": "sailed from Halifax on 8 October 1940"
       },
       {
         "source": "wikipedia",
-        "locator": "Convoy HX 79 § Action",
+        "locator": "Convoy HX 79 § Prelude, Attack on Convoy SC 7",
         "quote": "the 49 ships of Convoy HX 79 entered the Western Approaches"
       },
       {
         "source": "wikipedia",
-        "locator": "Convoy HX 79 § Action",
+        "locator": "Convoy HX 79 § Prelude, Attack on Convoy SC 7",
+        "quote": "sent the 1st EG, the escorts of Convoy OB 229, to reinforce the convoy"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy HX 79 § lead",
         "quote": "During the night of 19/20 October, U-boats attacked the convoy and sank twelve ships"
       },
       {
         "source": "wikipedia",
-        "locator": "Convoy HX 79 § Aftermath",
+        "locator": "Convoy HX 79 § Aftermath, Analysis",
         "quote": "the ships were uncoordinated, the four corvettes were new"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy HX 79 § Aftermath, Analysis",
+        "quote": "the ships were not used to working together"
       }
     ]
   },
@@ -83,7 +93,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Convoy HX 79 § Action",
+          "locator": "Convoy HX 79 § Prelude, Attack on Convoy SC 7",
           "quote": "the 49 ships of Convoy HX 79 entered the Western Approaches"
         }
       ]
