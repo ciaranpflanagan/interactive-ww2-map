@@ -39,7 +39,7 @@
   --side-allied: #3f6fc0; --side-axis: #6b7385;
 
   /* Map layers. Read by MapView.tsx. */
-  --map-active: #3f55b5; --map-past: #8b93a5; --map-stroke: #ffffff; --map-selected-stroke: #1b2230;
+  --map-timed-area: #b4580f; --map-active: #3f55b5; --map-past: #8b93a5; --map-stroke: #ffffff; --map-selected-stroke: #1b2230;
   --map-label: #1b2230; --map-halo: #ffffff; --map-cluster-text: #1b2230;
 
   font-family: var(--font-sans); font-size: 16px; line-height: var(--leading);
@@ -63,7 +63,7 @@
     --st-approved-fg: #93d8a5; --st-approved-bg: #173323;
     --warn: #f1c978;
     --side-allied: #7ea6ec; --side-axis: #9aa4b6;
-    --map-active: #8fa2f5; --map-past: #6c7488; --map-stroke: #14171d; --map-selected-stroke: #ffffff;
+    --map-timed-area: #f0a860; --map-active: #8fa2f5; --map-past: #6c7488; --map-stroke: #14171d; --map-selected-stroke: #ffffff;
     --map-label: #e8ecf3; --map-halo: #14171d; --map-cluster-text: #ffffff;
   }
 }
@@ -81,7 +81,7 @@
   --st-approved-fg: #93d8a5; --st-approved-bg: #173323;
   --warn: #f1c978;
   --side-allied: #7ea6ec; --side-axis: #9aa4b6;
-  --map-active: #8fa2f5; --map-past: #6c7488; --map-stroke: #14171d; --map-selected-stroke: #ffffff;
+  --map-timed-area: #f0a860; --map-active: #8fa2f5; --map-past: #6c7488; --map-stroke: #14171d; --map-selected-stroke: #ffffff;
   --map-label: #e8ecf3; --map-halo: #14171d; --map-cluster-text: #ffffff;
 }
 
@@ -193,6 +193,26 @@ button.link:hover { background: var(--accent-soft); color: var(--accent-strong);
 .track input { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; margin: 0; accent-color: var(--accent); }
 .date { font-variant-numeric: tabular-nums; min-width: 9.5rem; text-align: right; font-weight: 600; font-size: var(--text-base); }
 
+.series { background: var(--surface); border-top: 1px solid var(--line); padding: var(--space-2) var(--space-4); position: relative; z-index: 3; }
+.series-rows { position: relative; display: grid; gap: 2px; margin-left: 11.5rem; }
+.series-row { display: block; position: relative; }
+.series-row svg { display: block; width: 100%; height: 90px; background: var(--surface-2); border-radius: 2px; }
+.series-label { position: absolute; right: 100%; width: 11rem; margin-right: .5rem; top: 0; font-size: var(--text-xs); line-height: 1.2; text-align: right; }
+.series-bar { fill: var(--accent); }
+.series-bar.on { fill: var(--accent-strong); }
+.series-bar.disputed { fill: none; stroke: var(--accent); stroke-width: .15; }
+.series-hits { position: absolute; inset: 0; }
+.series-hit { position: absolute; top: 0; bottom: 0; min-width: 4px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.series-hit:focus-visible { outline: 2px solid var(--fg); outline-offset: -1px; background: var(--accent-soft); }
+.series-now { position: absolute; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: var(--fg); opacity: .75; pointer-events: none; }
+.series-axis { position: relative; height: 1rem; margin-left: 11.5rem; font-size: var(--text-xs); color: var(--muted); }
+.series-axis span { position: absolute; top: 0; }
+.series-readout { margin: 2px 0 0 11.5rem; min-height: 2.6em; } /* two lines reserved, so the panel never changes height */
+@media (max-width: 700px) {
+  .series-rows, .series-axis, .series-readout { margin-left: 0; }
+  .series-label { position: static; display: block; width: auto; margin: 0; text-align: left; }
+}
+
 .about { max-width: 640px; width: calc(100% - 2rem); max-height: calc(100% - 2rem); border: 0; border-radius: var(--radius-lg); background: var(--surface); color: var(--fg);
   padding: var(--space-5) 1.75rem; box-shadow: var(--shadow-2); font-size: var(--text-base); }
 .about::backdrop { background: var(--backdrop); backdrop-filter: blur(2px); }
@@ -244,6 +264,7 @@ button.link:hover { background: var(--accent-soft); color: var(--accent-strong);
 .lg-swatch { flex: none; }
 .lg-fill { fill: var(--map-active); fill-opacity: .38; } .lg-fill-light { fill-opacity: .15; }
 .lg-stroke { stroke: var(--map-active); stroke-width: 2; }
+.lg-timed { fill: var(--map-timed-area); fill-opacity: .32; stroke: var(--map-timed-area); stroke-width: 2; }
 .lg-arrow { fill: var(--map-active); stroke: var(--map-stroke); stroke-width: 1; stroke-linejoin: round; }
 .lg-point { fill: var(--map-active); stroke: var(--map-stroke); stroke-width: 2; }
 @media (min-width: 641px) { .legend-shifted { left: calc(min(390px, 100% - 1.5rem) + var(--space-3) + 10px); } }
@@ -291,7 +312,6 @@ button.link:hover { background: var(--accent-soft); color: var(--accent-strong);
 .modern-facts div { display: flex; gap: var(--space-3); }
 .modern-facts dt { color: var(--muted); }
 .modern-facts dd { margin: 0; font-variant-numeric: tabular-nums; }
-.campaign-select { max-width: 14rem; font: inherit; font-size: var(--text-xs); background: var(--surface-2); color: var(--fg); border: 1px solid var(--border, transparent); border-radius: var(--radius-pill); padding: 2px var(--space-2); }
 
 /* "Then and now": a second map clipped to the left of the divider (pointer-events off, so the main map keeps every click and drag). */
 .map-then, .map-then.maplibregl-map { pointer-events: none; }

@@ -8,6 +8,7 @@
  *  - approved records name a reviewer and date
  *  - images: at most one hero, upload.wikimedia.org src, allowed licences
  *  - track points are in time order and valid coordinates
+ *  - timed areas: valid.from <= valid.to, shapes are valid polygons
  *  - geometry is structurally valid GeoJSON per type; coordinates are plausible [lon, lat]
  */
 import Ajv2020 from 'ajv/dist/2020.js';
@@ -16,7 +17,8 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { geometryErrors } from './geometry.ts';
 import { trackErrors } from './track.ts';
-import { ROOT, EVENTS_DIR, SOURCES_DIR, readJsonDir, allCites, type EventRecord, type SourceRecord } from './lib.ts';
+import { areaErrors } from './areas.ts';
+import { ROOT, EVENTS_DIR, SOURCES_DIR, SERIES_DIR, readJsonDir, allCites, type EventRecord, type SourceRecord, type SeriesRecord } from './lib.ts';
 
 const IMAGE_LICENSES = ['Public domain', 'CC0', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY 3.0', 'CC BY-SA 3.0', 'CC BY-SA 2.0'];
 
@@ -24,6 +26,7 @@ const ajv = new Ajv2020({ allErrors: true, strict: true });
 addFormats(ajv);
 const vEvent = ajv.compile(JSON.parse(readFileSync(join(ROOT, 'schema/event.schema.json'), 'utf8')));
 const vSource = ajv.compile(JSON.parse(readFileSync(join(ROOT, 'schema/source.schema.json'), 'utf8')));
+const vSeries = ajv.compile(JSON.parse(readFileSync(join(ROOT, 'schema/series.schema.json'), 'utf8')));
 
 const errors: string[] = [];
 const err = (file: string, msg: string) => errors.push(`${file}: ${msg}`);
@@ -64,6 +67,7 @@ for (const { file, data } of events) {
 
   geometryErrors(data.geometry).forEach((m) => err(f, `geometry.${m}`));
   if (data.track) trackErrors(data.track).forEach((m) => err(f, `track.${m}`));
+  if (data.areas) areaErrors(data.areas).forEach((m) => err(f, `areas.${m}`));
   const pts: number[][] = [];
   const collect = (c: unknown): void => {
     if (Array.isArray(c) && typeof c[0] === 'number') pts.push(c as number[]);
@@ -83,6 +87,23 @@ for (const e of byId.values()) {
   for (let cur: EventRecord | undefined = e; cur?.parent; cur = byId.get(cur.parent)) {
     if (seen.has(cur.id)) { err(`events/${e.id}`, `parent cycle`); break; }
     seen.add(cur.id);
+  }
+}
+
+// Series (data/series/*.json): schema, id == file name, known sources, unique months, low <= value <= high.
+for (const { file, data } of readJsonDir<SeriesRecord>(SERIES_DIR)) {
+  const f = `series/${file}`;
+  if (!vSeries(data)) { vSeries.errors!.forEach((e) => err(f, `${e.instancePath} ${e.message}`)); continue; }
+  if (data.id !== file) err(f, `id "${data.id}" must equal file name`);
+  for (const s of data.series) {
+    const months = new Set<string>();
+    for (const p of s.points) {
+      const at = `${s.id} ${p.month}`;
+      if (months.has(p.month)) err(f, `${at}: duplicate month`);
+      months.add(p.month);
+      for (const c of p.cite) if (!sourceIds.has(c.source)) err(f, `${at} cites unknown source "${c.source}"`);
+      if ((p.low !== undefined && p.low > p.value) || (p.high !== undefined && p.high < p.value)) err(f, `${at}: value outside low..high`);
+    }
   }
 }
 
