@@ -1,7 +1,7 @@
 {
   "id": "convoys-hx-229-sc-122",
   "name": "Convoys HX 229/SC 122",
-  "kind": "other",
+  "kind": "naval",
   "theatre": "atlantic",
   "wikidata": "Q2311064",
   "wikipedia": "https://en.wikipedia.org/wiki/Convoys_HX_229/SC_122",
@@ -9,17 +9,23 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Corrected from the Wikidata import. Dates now follow Roskill (U-boats in touch with HX 229 by noon on 16 March; attacks ended on the 20th) rather than Wikidata's 16-19 March. Position is still Wikidata's single representative coordinate, which Roskill's Map 38 (a chart, not text) could not be checked against; no track is given because no cited positions were read. Morison vol. X (The Atlantic Battle Won) is not transcribed on HyperWar and was not used. Roskill's claims figure and actual losses differ because the U-boat commanders over-claimed; both are recorded."
   },
   "time": {
     "start": "1943-03-16",
-    "end": "1943-03-19",
+    "end": "1943-03-20",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2311064 P580 / P582"
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 365",
+        "quote": "By noon on the 16th of March eight enemies were in touch with the former convoy"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 365",
+        "quote": "Not till the 20th did the increasing air support force the attackers to desist"
       }
     ]
   },
@@ -38,12 +44,100 @@
     ]
   },
   "summary": {
-    "text": "Convoy during naval battles of the Second World War.",
+    "text": "Two Allied convoys, the fast HX 229 and the slower SC 122, were attacked by a concentration of forty U-boats in the North Atlantic in mid-March 1943. The convoys drew gradually together, and the attacks continued over several nights until growing air support forced the U-boats off on the 20th. Roskill calls it one of the biggest convoy battles of the whole war and a serious disaster for the Allied cause.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2311064 description"
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 365",
+        "quote": "one of the biggest convoy battles of the whole war"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 365",
+        "quote": "the two convoys were gradually closing each other"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 365",
+        "quote": "Not till the 20th did the increasing air support force the attackers to desist"
+      },
+      {
+        "source": "roskill-war-at-sea-ii",
+        "locator": "ch. XIV, p. 366",
+        "quote": "a serious disaster to the Allied cause"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "U-boats concentrated",
+      "value": "40",
+      "low": 40,
+      "high": 40,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 365",
+          "quote": "No less than forty U-boats were concentrated against HX 229 and SC 122"
+        }
+      ]
+    },
+    {
+      "label": "HX 229 size and losses",
+      "value": "40 ships originally; 12 sunk",
+      "low": 12,
+      "high": 12,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 365",
+          "quote": "originally composed of forty ships, and in the course of the next three days they sank twelve of its number"
+        }
+      ]
+    },
+    {
+      "label": "Ships lost (both convoys)",
+      "value": "21 ships, 141,000 tons",
+      "low": 21,
+      "high": 21,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, pp. 365-366",
+          "quote": "In fact we lost only twenty-one, but their tonnage was no less than 141,000"
+        }
+      ]
+    },
+    {
+      "label": "Ships claimed by the U-boats",
+      "value": "32 ships, 136,000 tons",
+      "low": 32,
+      "high": 32,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 365",
+          "quote": "The U-boats claimed thirty-two ships of 136,000 tons"
+        }
+      ]
+    },
+    {
+      "label": "U-boats lost",
+      "value": "1",
+      "low": 1,
+      "high": 1,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "roskill-war-at-sea-ii",
+          "locator": "ch. XIV, p. 366",
+          "quote": "only one U-boat was lost by the enemy in the course of all these attacks"
+        }
+      ]
+    }
+  ]
 }
