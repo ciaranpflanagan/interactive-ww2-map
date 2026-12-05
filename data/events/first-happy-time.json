@@ -7,6 +7,24 @@
   "zoom": {
     "min": 4
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Battle_of_the_Atlantic%2C_1939-1945_CH1354.jpg",
+      "alt": "Black-and-white aerial photograph of a destroyer on open sea with a small boat carrying a mast a short distance away.",
+      "caption": "HMS Anthony rescuing survivors of SS City of Benares, sunk on 17 September 1940 in convoy OB 213, one of the sinkings of the period (generic photograph for this event).",
+      "credit": "Royal Air Force official photographer",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Atlantic,_1939-1945_CH1354.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:The Battle of the Atlantic, 1939-1945 CH1354.jpg, file description (revision 679856309)",
+          "quote": "after the ship sank on 17 September 1940"
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Drafted from Wikipedia only. Roskill vol. I chapters XIII, XIV and XVII (the narrative for 1940-41) are unreadable stubs on HyperWar ('under development'), so every cite here is Wikipedia (tertiary), read in the drafting session; Wikipedia in turn cites print works (e.g. Rohwer, Stegemann, Macintyre) that were not read. The end date is disputed: Wikipedia gives October 1940 for some sources and April 1941 for others; time.end uses the later bound and the range is recorded as a disputed fact. The point is a representative one at the SC 7 attack area (the article gives no coordinate; it says only 'off the north-west approaches to Ireland'). Convoy OB 293 (the loss of Prien) has no source position in the articles read, so it has no event of its own; Prien is covered in facts here. No tracks: no fetched source gives dated positions."
