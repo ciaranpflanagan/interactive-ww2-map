@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Corrected for issue #222 from Herington, Air Power over Europe (AWM official history), Ch. 13 pp. 318-319. DATE confirmed (12 Nov 1944). POINT unchanged: Wikidata's representative point; Herington places the ship at 'Tromso' without coordinates, and no map was read. NOT SOURCED, left out: aircraft losses, German casualties, the 15 Sept Russian-base raid details (only mentioned in passing by Herington), Operation Tungsten (Apr 1944), and the 1944-45 inshore U-boat campaign: no fetchable official source for Tungsten or Roskill vol. III/Morison vol. X, and the inshore campaign has no cited coordinates for a map record. The operation names Obviate/Catechism are not used by Herington."
+    "status": "agent-checked",
+    "notes": "Corrected for issue #222 from Herington, Air Power over Europe (AWM official history), Ch. 13 pp. 318-319. DATE confirmed (12 Nov 1944). POINT unchanged: Wikidata's representative point; Herington places the ship at 'Tromso' without coordinates, and no map was read. NOT SOURCED, left out: aircraft losses, German casualties, the 15 Sept Russian-base raid details (only mentioned in passing by Herington), Operation Tungsten (Apr 1944), and the 1944-45 inshore U-boat campaign: no fetchable official source for Tungsten or Roskill vol. III/Morison vol. X, and the inshore campaign has no cited coordinates for a map record. The operation names Obviate/Catechism are not used by Herington. Independently checked against Herington Ch. 13 pp. 318-319 by check-sources (PR #226)."
   },
   "time": {
     "start": "1944-11-12",
@@ -42,8 +42,18 @@
     ]
   },
   "summary": {
-    "text": "On 12 November 1944 Lancasters of Nos. 9 and 617 Squadrons, which had flown from Scotland, attacked the German battleship Tirpitz in Tromsø Fjord with 12,000-lb bombs, after an earlier raid on 29 October had failed because cloud covered the target. The battleship caught fire amidships, was engulfed in a large explosion and capsized; a reconnaissance aircraft two hours later saw only her bottom showing.",
+    "text": "On 12 November 1944 Lancasters of Nos. 9 and 617 Squadrons attacked the German battleship Tirpitz in Tromsø Fjord with 12,000-lb bombs. The same squadrons, flying from Kinloss and Lossiemouth in Scotland, had attacked on 29 October, but cloud covered the target and all their bombs fell into the water. On 12 November the battleship caught fire amidships, was engulfed in a large explosion and capsized; a reconnaissance aircraft two hours later reported only her bottom showing.",
     "cite": [
+      {
+        "source": "awm-herington-air-power-over-europe",
+        "locator": "p. 318",
+        "quote": "on 12th November the same squadrons took off before dawn"
+      },
+      {
+        "source": "awm-herington-air-power-over-europe",
+        "locator": "p. 318",
+        "quote": "the Tirpitz move d south to Tromso Fiord"
+      },
       {
         "source": "awm-herington-air-power-over-europe",
         "locator": "p. 318",
