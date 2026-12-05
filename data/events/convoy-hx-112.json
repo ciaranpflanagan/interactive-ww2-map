@@ -116,6 +116,11 @@
           "source": "wikimedia-commons",
           "locator": "File:HMS Vanoc.jpg, file description (revision 1251712372)",
           "quote": "HMS Vanoc, pictured in March 1939"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Convoy HX 112 § Action (revision 1370612912)",
+          "quote": "rammed by Vanoc just after 3am"
         }
       ]
     }
