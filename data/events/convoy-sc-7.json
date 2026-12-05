@@ -1,0 +1,137 @@
+{
+  "id": "convoy-sc-7",
+  "name": "Convoy SC 7",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "parent": "first-happy-time",
+  "wikipedia": "https://en.wikipedia.org/wiki/Convoy_SC_7",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted from Wikipedia only. Roskill vol. I chapters XIII, XIV and XVII (the narrative for 1940-41) are unreadable stubs on HyperWar ('under development'), so every cite here is Wikipedia (tertiary), read in the drafting session; Wikipedia in turn cites print works (e.g. Rohwer, Stegemann, Macintyre) that were not read. Point: the Fiscus entry in the article's ship table (a straggler sunk on 18 October); other sinking positions in the same table lie within about 1 degree. No track is drawn: the table gives sinking positions only, not the convoy's route. Sunk count: the article text says 20 of 35, the HX 79 article says 21 including stragglers; recorded as a range."
+  },
+  "time": {
+    "start": "1940-10-05",
+    "end": "1940-10-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Convoy SC 7 § lead",
+        "quote": "sailed eastwards from Sydney, Nova Scotia, for Liverpool and other British ports on 5 October 1940"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy SC 7 § 18/19 October",
+        "quote": "On the night of 18/19 October"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -11.167,
+      57.483
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Convoy SC 7 § Merchant ships",
+        "quote": "57°29′N, 11°10′W"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Slow convoy SC 7 left Sydney, Nova Scotia, on 5 October 1940 bound for Liverpool with 35 merchant ships and a weak escort. In the night of 18/19 October a group of U-boats, coordinated from shore, attacked it on the surface from inside the convoy and overwhelmed the escorts. It was one of the first wolfpack attacks and no U-boat was lost.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Convoy SC 7 § lead",
+        "quote": "comprising 35 merchant ships and six escorts"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy SC 7 § lead",
+        "quote": "attacked by one of the first U-boat wolfpacks"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy SC 7 § 18/19 October",
+        "quote": "The attack was coordinated from Lorient by Admiral Karl Dönitz"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy SC 7 § 18–20 October",
+        "quote": "running on the surface inside the convoy"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy SC 7 § Aftermath",
+        "quote": "No U-boats were lost in either engagement"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Merchant ships in convoy",
+      "value": "35",
+      "low": 35,
+      "high": 35,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Convoy SC 7 § lead",
+          "quote": "comprising 35 merchant ships and six escorts"
+        }
+      ]
+    },
+    {
+      "label": "Merchant ships sunk",
+      "value": "20–21 (21 including stragglers; 79,592 GRT)",
+      "low": 20,
+      "high": 21,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Convoy SC 7 § lead",
+          "quote": "twenty of the 35 cargo vessels were sunk"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Convoy HX 79 § Casualties",
+          "quote": "The U-Boats sank 21 ships of 79,592 GRT in Convoy SC 7 and stragglers"
+        }
+      ]
+    },
+    {
+      "label": "Lives lost",
+      "value": "141",
+      "low": 141,
+      "high": 141,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Convoy SC 7 § lead",
+          "quote": "with 141 lives lost"
+        }
+      ]
+    },
+    {
+      "label": "Ships sunk in the main night attack",
+      "value": "16 in six hours (18/19 October)",
+      "low": 16,
+      "high": 16,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Convoy SC 7 § 18/19 October",
+          "quote": "Sixteen ships were sunk in six hours"
+        }
+      ]
+    }
+  ]
+}

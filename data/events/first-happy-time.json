@@ -1,0 +1,152 @@
+{
+  "id": "first-happy-time",
+  "name": "The first Happy Time",
+  "kind": "naval",
+  "theatre": "atlantic",
+  "wikipedia": "https://en.wikipedia.org/wiki/First_Happy_Time",
+  "zoom": {
+    "min": 4
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted from Wikipedia only. Roskill vol. I chapters XIII, XIV and XVII (the narrative for 1940-41) are unreadable stubs on HyperWar ('under development'), so every cite here is Wikipedia (tertiary), read in the drafting session; Wikipedia in turn cites print works (e.g. Rohwer, Stegemann, Macintyre) that were not read. The end date is disputed: Wikipedia gives October 1940 for some sources and April 1941 for others; time.end uses the later bound and the range is recorded as a disputed fact. The point is a representative one at the SC 7 attack area (the article gives no coordinate; it says only 'off the north-west approaches to Ireland'). Convoy OB 293 (the loss of Prien) has no source position in the articles read, so it has no event of its own; Prien is covered in facts here. No tracks: no fetched source gives dated positions."
+  },
+  "time": {
+    "start": "1940-07-01",
+    "end": "1941-04-30",
+    "precision": "month",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "First Happy Time § lead",
+        "quote": "It started in July 1940, almost immediately after the Fall of France"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "First Happy Time § lead",
+        "quote": "others extending it to April 1941"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -11.167,
+      57.483
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "First Happy Time § lead",
+        "quote": "off the north-west approaches to Ireland"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Convoy SC 7 § Merchants ships (Fiscus)",
+        "quote": "57°29′N, 11°10′W"
+      }
+    ]
+  },
+  "summary": {
+    "text": "From July 1940, after the fall of France brought U-boat bases closer to the British shipping lanes, German submarines sank Allied merchant ships in large numbers off the north-west approaches to Ireland. Without radar or high-frequency direction-finding the British found night surface attacks hard to detect, since sonar could only find submerged boats. Historians date the end variously, from October 1940 to April 1941.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "First Happy Time § lead",
+        "quote": "which brought the German U-boat fleet closer to the British shipping lanes"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "First Happy Time § lead",
+        "quote": "nighttime surface attacks"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "First Happy Time § lead",
+        "quote": "ASDIC (sonar) could only detect submerged U-boats"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Allied ships sunk, July to end of October 1940",
+      "value": "282 ships, 1,489,795 GRT",
+      "low": 282,
+      "high": 282,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "First Happy Time § lead",
+          "quote": "282 Allied ships were sunk off the north-west approaches to Ireland for a loss of 1,489,795 GRT"
+        }
+      ]
+    },
+    {
+      "label": "End of the period",
+      "value": "October 1940 to April 1941, depending on the source",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "First Happy Time § lead",
+          "quote": "with some sources claiming October 1940"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "First Happy Time § lead",
+          "quote": "others extending it to April 1941"
+        }
+      ]
+    },
+    {
+      "label": "Loss of Günther Prien (U-47)",
+      "value": "Presumed lost on 8 March 1941 around Convoy OB 293; cause unknown (formerly credited to HMS Wolverine)",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Günther Prien § lead",
+          "quote": "Günther Prien (16 January 1908 – presumed 8 March 1941)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Convoy OB 293 § Aftermath",
+          "quote": "No conclusion can be reached about the fate of U-47"
+        }
+      ]
+    },
+    {
+      "label": "Loss of Joachim Schepke (U-100)",
+      "value": "Killed 17 March 1941 when U-100 was rammed by HMS Vanoc during the attack on Convoy HX 112",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Joachim Schepke § lead",
+          "quote": "Joachim Schepke (8 March 1912 – 17 March 1941)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Joachim Schepke § lead",
+          "quote": "rammed by Vanoc"
+        }
+      ]
+    },
+    {
+      "label": "Loss of Otto Kretschmer (U-99)",
+      "value": "Captured 17 March 1941 after U-99 was scuttled under fire from British escorts",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Otto Kretschmer § Career",
+          "quote": "U-99, 18 April 1940 – 17 March 1941"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Otto Kretschmer § Career",
+          "quote": "Kretschmer and the remainder of U-99's crew were captured"
+        }
+      ]
+    }
+  ]
+}
