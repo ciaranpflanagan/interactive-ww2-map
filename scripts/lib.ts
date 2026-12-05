@@ -13,6 +13,7 @@ export interface EventRecord {
   time: { start: string; end?: string; precision: string; cite: Cite[] };
   geometry: { type: string; coordinates: unknown; accuracy: string; cite: Cite[] };
   track?: { accuracy: string; points: { at: string; coordinates: number[]; cite: Cite[] }[] };
+  areas?: { label?: string; accuracy: string; shape: { type: string; coordinates: unknown; cite: Cite[] }; valid: { from: string; to: string; cite: Cite[] } }[];
   summary: { text: string; cite: Cite[] };
   facts?: { label: string; value: string; low?: number; high?: number; side?: string; disputed?: boolean; cite: Cite[] }[];
   participants?: { name: string; side: string; role?: string; cite: Cite[] }[];
