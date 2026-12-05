@@ -5,8 +5,10 @@ type W = { __mapReady?: boolean; __map: import('maplibre-gl').Map; __selectEvent
 const ready = (page: Page) => page.waitForFunction(() => (window as unknown as W).__mapReady === true, null, { timeout: 20_000 });
 const idle = (page: Page) => page.evaluate(() => new Promise<void>((res) => {
   const m = (window as unknown as W).__map;
-  const done = () => (m.isMoving() || !m.isSourceLoaded('events') ? requestAnimationFrame(done) : res());
+  // The clustering source fills separately from `events`, so wait for both, then for a frame that has drawn them.
+  const done = () => (m.isMoving() || !m.isSourceLoaded('events') || !m.isSourceLoaded('events-clustered') ? requestAnimationFrame(done) : m.once('idle', () => res()));
   done();
+  m.triggerRepaint();
 }));
 
 // Fixture (selecting an event moves the timeline to its dates, so fx-past-5 gets its own): a stack of 12 past points close together, plus one active point nearby. Position- and count-dependent tests use this, not real events.
