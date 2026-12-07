@@ -132,10 +132,26 @@ test.describe('timeline spans the whole war', () => {
     await expect(page.getByTestId('timeline-window')).toHaveText('1939–45');
     await expect(page.getByTestId('current-date')).toHaveText('7 December 1941');
     await picker(page).selectOption('eastern-front');
-    await expect(page.getByTestId('timeline-window')).toHaveText('1939–45'); // the theatre picker leaves the window alone
-    await expect(page.getByTestId('current-date')).toHaveText('7 December 1941');
-    await expect.poll(() => page.url()).toContain('date=1941-12-07');
+    await expect(page.getByTestId('timeline-window')).toHaveText('1939–45');
+    await expect(page.getByTestId('current-date')).toHaveText('10 July 1943'); // picking a theatre jumps to the middle of its events
+    await expect.poll(() => page.url()).toContain('date=1943-07-10');
     await page.screenshot({ path: process.env.SHOT ?? 'test-results/full-war.png' });
+  });
+  test('picking a theatre switches to Full war and jumps to the middle of its events', async ({ page }) => {
+    await routeEvents(page, async (route) => {
+      const real = (await (await route.fetch()).json()) as Record<string, any>[];
+      const tpl = real.find((e) => e.geometry.type === 'Point')!;
+      const mk = (id: string, start: string) => ({ ...tpl, id, name: id, kind: 'battle', theatre: 'pacific', parent: undefined, images: undefined, facts: undefined, modern: undefined, track: undefined, areas: undefined, time: { ...tpl.time, start, end: start }, zoom: { min: 1 }, geometry: { ...tpl.geometry, type: 'Point', coordinates: [160, -9] } });
+      await route.fulfill({ json: [mk('p1', '1941-12-07'), mk('p2', '1942-06-04'), mk('p3', '1945-08-15')] });
+    });
+    await page.goto('/?date=1944-06-06');
+    await ready(page);
+    await expect(page.getByTestId('timeline-window')).toHaveText('June 1944');
+    await picker(page).selectOption('pacific');
+    await expect(page.getByTestId('timeline-window')).toHaveText('1939–45');
+    await expect(page.getByTestId('current-date')).toHaveText('4 June 1942');
+    await expect(levels(page).getByRole('button', { name: 'Full war' })).toHaveAttribute('aria-pressed', 'true');
+    await page.screenshot({ path: process.env.SHOT ?? 'test-results/theatre-jump.png' });
   });
   test('stepping past the end of a month moves into the next one', async ({ page }) => {
     await fixture(page);
