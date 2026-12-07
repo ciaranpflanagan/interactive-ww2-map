@@ -1,0 +1,92 @@
+{
+  "id": "fall-of-corregidor",
+  "name": "Fall of Corregidor",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "philippines-campaign",
+  "zoom": {
+    "min": 8
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "New record for issue #251. The existing battle-of-corregidor record is the 1945 recapture and is left unchanged. Dates from the CMH brochure: the Japanese bombardment began on 1 May 1942, the landing was on the night of 5-6 May and Wainwright asked for terms late on 6 May. Geometry is the island's present-day coordinate (Wikipedia), representative. Left out: the siege before May (shelling from Bataan), casualty figures (the brochure gives none for Corregidor), the Navy and Marine units in detail."
+  },
+  "time": {
+    "start": "1942-05-01",
+    "end": "1942-05-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 21",
+        "quote": "The Japanese began their final assault on Corregidor with a heavy artillery barrage on 1 May."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 21",
+        "quote": "Late on 6 May, Wainwright broadcast a message to General Homma asking for terms."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      120.573056,
+      14.385556
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Corregidor (revision 1389858944), infobox coordinates 14.38555556 N, 120.57305556 E",
+        "quote": "14.38555556, 120.57305556"
+      }
+    ]
+  },
+  "summary": {
+    "text": "With Bataan in their hands, the Japanese opened their final assault on the island fortress of Corregidor with a heavy artillery barrage on 1 May 1942. Two battalions of the 61st Infantry landed on the north-east end of the island on the night of 5-6 May and, reinforced by tanks and artillery, pushed the defenders back towards the Malinta Hill stronghold. Late on 6 May General Wainwright broadcast to General Homma asking for terms; Homma insisted that the surrender cover all US forces in the islands.",
+    "cite": [
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 21",
+        "quote": "The Japanese began their final assault on Corregidor with a heavy artillery barrage on 1 May."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 21",
+        "quote": "On the night of 5-6 May, two battalions of the 61st Infantry landed on the northeast end of the island."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 21",
+        "quote": "The defenders were quickly pushed back toward the island's Malinta Hill stronghold"
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 21",
+        "quote": "Late on 6 May, Wainwright broadcast a message to General Homma asking for terms."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 21",
+        "quote": "Homma insisted that surrender include all U.S. forces in the islands."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Defenders on Corregidor at the surrender",
+      "value": "11,000 men",
+      "low": 11000,
+      "high": 11000,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-campaign-philippine-islands",
+          "locator": "p. 21",
+          "quote": "Convinced that the lives of the 11,000 men left on Corregidor would be unusually endangered, Wainwright finally capitulated."
+        }
+      ]
+    }
+  ]
+}

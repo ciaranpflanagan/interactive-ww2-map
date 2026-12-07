@@ -10,17 +10,23 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. check-sources (PR #155): the start, 7 December 1941, is the date east of the International Date Line; in the Philippines the attacks began on 8 December 1941 local time (English Wikipedia), so the start is likely one day early."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #251 from the CMH campaign brochure 'Philippine Islands, 7 December 1941-10 May 1942' (HyperWar copy). The start is 8 December 1941, Philippine local time (the first Japanese landing, at Bata Island, and the Clark Field attack were that day); the brochure's own heading says 7 December, the date east of the International Date Line, which is the discrepancy check-sources flagged on the Wikidata import. The end, 10 May, is the brochure's heading date; the brochure also says Wainwright ordered the Visayan-Mindanao Force to surrender on 8 May and almost all commands had surrendered by 9 June, so the end is a convention, not the last surrender. Geometry is still the Wikidata point (representative). The brochure carries an editorial note correcting its own statement about MacArthur's departure, so that departure is not used. Left out: the Clark Field controversy, Manila, the southern islands, the Navy's role, Filipino civilian losses, and the Death March (prisoner slice)."
   },
   "time": {
-    "start": "1941-12-07",
+    "start": "1941-12-08",
     "end": "1942-05-10",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q696462 P580 / P582"
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 9",
+        "quote": "the first Japanese amphibious landing took place at dawn on the small northern island of Bata on 8 December."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 3",
+        "quote": "7 December 1941--10 May 1942"
       }
     ]
   },
@@ -39,12 +45,88 @@
     ]
   },
   "summary": {
-    "text": "Japanese invasion of the Philippines, fought 8 December 1941 – 8 May 1942.",
+    "text": "Japan attacked the Philippines hours after Pearl Harbor. Air raids on 8 December cost the US Far East Air Force half its planes on the first day, Japanese forces landed on northern Luzon from 10 December and in force at Lingayen Gulf on 22 December, and MacArthur's command fell back to the Bataan peninsula and Corregidor under the old War Plan Orange. Bataan fell on 9 April 1942 and Corregidor on 6 May; General Wainwright then ordered the remaining forces to surrender. The Army's brochure notes that the defence delayed the Japanese timetable.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q696462 description"
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 9",
+        "quote": "The Far East Air Force lost fully half its planes the first day of the war."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 11",
+        "quote": "Landings on Camiguin Island and at Vigan, Aparri, and Gonzaga in northern Luzon followed on 10 December."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 11",
+        "quote": "The long-awaited main attack began early on the morning of 22 December"
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 11",
+        "quote": "the 43,110 men of General Homma's 14th Army entered Luzon's Lingayen Gulf"
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 14",
+        "quote": "On 26 December he notified his commanders that Plan ORANGE was now in effect, thereby reactivating the old prewar plan to defend only Bataan and Corregidor indefinitely."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 20",
+        "quote": "King met with Maj. Gen. Kameichiro Nagano on 9 April to arrange terms for the whole Luzon force."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 20",
+        "quote": "With Bataan completely in their hands, the Japanese turned their attention to Corregidor."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 21",
+        "quote": "Late on 6 May, Wainwright broadcast a message to General Homma asking for terms."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 21",
+        "quote": "On 8 May he sent a message to General Sharp, commander of the Visayan-Mindanao Force, ordering him to surrender."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 21",
+        "quote": "It delayed the Japanese timetable for the conquest of south Asia"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Philippine garrison strength on 1 December 1941",
+      "value": "31,095 men",
+      "low": 31095,
+      "high": 31095,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-campaign-philippine-islands",
+          "locator": "p. 6",
+          "quote": "Its strength stood at 31,095 men, a 40 percent increase in four months."
+        }
+      ]
+    },
+    {
+      "label": "Japanese 14th Army landing at Lingayen Gulf, 22 December",
+      "value": "43,110 men",
+      "low": 43110,
+      "high": 43110,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-campaign-philippine-islands",
+          "locator": "p. 11",
+          "quote": "the 43,110 men of General Homma's 14th Army entered Luzon's Lingayen Gulf"
+        }
+      ]
+    }
+  ]
 }

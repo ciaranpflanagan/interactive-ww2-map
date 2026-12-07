@@ -10,17 +10,23 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #251 from the CMH brochure on the Philippine Islands campaign (HyperWar copy). Start 9 January 1942, when the Japanese attack on the first defensive line began in earnest (the Wikidata start of 7 January is not supported; the defenders' withdrawal into Bataan was complete on 6 January). End 9 April, when General King met the Japanese to arrange surrender. Geometry is still the Wikidata point (representative). The Japanese figures are the brochure's own estimates. Left out: the Death March (prisoner slice), defender casualty totals for the whole battle (not given), the order of battle."
   },
   "time": {
-    "start": "1942-01-07",
+    "start": "1942-01-09",
     "end": "1942-04-09",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q703482 P580 / P582"
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 16",
+        "quote": "Japanese attacks along the first defensive line began in earnest on 9 January"
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 20",
+        "quote": "King met with Maj. Gen. Kameichiro Nagano on 9 April to arrange terms for the whole Luzon force."
       }
     ]
   },
@@ -39,12 +45,107 @@
     ]
   },
   "summary": {
-    "text": "1942 intense phase of Imperial Japan's invasion of the Philippines during World War II.",
+    "text": "The rear guard of the US and Philippine forces entered the Bataan peninsula on 6 January 1942. The Japanese attacked the first defensive line from 9 January; infiltration over Mount Natib forced a withdrawal to the Bagac-Orion line, where the attacks stalled and General Homma ordered a general withdrawal from his forward positions on 8 February. Short rations and disease weakened the defenders through March. A renewed Japanese offensive began on 3 April, and on 9 April General King met the Japanese to arrange terms; unable to negotiate them for all the forces on Bataan, defending units surrendered unconditionally to individual Japanese units.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q703482 description"
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 15",
+        "quote": "the rear guard of the American forces followed into Bataan on the 6th"
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 16",
+        "quote": "Japanese attacks along the first defensive line began in earnest on 9 January"
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 16",
+        "quote": "It was Japanese infiltration through the supposedly impassable terrain of Mount Natib, however, that fatally split the American defenses."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 16",
+        "quote": "The new defensive line ran from Bagac on the western shore to just south of Orion"
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 19",
+        "quote": "With the attack stalled all along the line"
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 19",
+        "quote": "on 8 February General Homma ordered a general withdrawal from the 14th Army's forward positions."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 19",
+        "quote": "Rations, already cut by 500 calories a day, were now further reduced to 1,000 calories."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 20",
+        "quote": "The expected Japanese attack finally began on 3 April after a sustained aerial and artillery bombardment."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 20",
+        "quote": "defending units surrendered unconditionally to individual Japanese units"
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 20",
+        "quote": "King met with Maj. Gen. Kameichiro Nagano on 9 April to arrange terms for the whole Luzon force."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 20",
+        "quote": "King was unable to negotiate terms for all of the forces on Bataan"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Battle of the Points (22 January-2 February): Japanese losses",
+      "value": "about 900 men, two full battalions of the 20th Infantry",
+      "low": 900,
+      "high": 900,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-campaign-philippine-islands",
+          "locator": "p. 18",
+          "quote": "a total of about 900 men, or two full battalions, of the 20th Infantry"
+        }
+      ]
+    },
+    {
+      "label": "Battle of the Points (22 January-2 February): defender casualties",
+      "value": "approximately 750, about a third of them killed",
+      "low": 750,
+      "high": 750,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-campaign-philippine-islands",
+          "locator": "p. 18",
+          "quote": "The defenders suffered approximately 750 casualties, about a third of these killed."
+        }
+      ]
+    },
+    {
+      "label": "Japanese battle casualties since 6 January (as of the 8 February withdrawal)",
+      "value": "7,000 battle casualties, with another 10,000 to 12,000 dying of disease",
+      "low": 7000,
+      "high": 7000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-campaign-philippine-islands",
+          "locator": "p. 19",
+          "quote": "Since 6 January the Japanese had suffered 7,000 battle casualties, with another 10,000 to 12,000 men dying of disease."
+        }
+      ]
+    }
+  ]
 }

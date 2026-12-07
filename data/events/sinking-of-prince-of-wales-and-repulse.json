@@ -3,47 +3,161 @@
   "name": "Sinking of Prince of Wales and Repulse",
   "kind": "naval",
   "theatre": "pacific",
-  "parent": "south-east-asian-theater-of-world-war-ii",
+  "parent": "malayan-campaign",
   "wikidata": "Q700569",
   "wikipedia": "https://en.wikipedia.org/wiki/Sinking_of_Prince_of_Wales_and_Repulse",
   "zoom": {
-    "min": 5
+    "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #251 from the Admiralty Naval Staff History (Battle Summary No. 14, revised 1955; HyperWar copy) and the USSBS. Times are the Summary's local ship's time (Singapore zone), written without an offset. Geometry is one point, the position where HMS Defender located the wreck of Prince of Wales in 1954 (representative: it stands for the whole action, and Repulse sank elsewhere; the Summary's positions for Repulse are a reckoning and are not used). Japanese aircraft losses are disputed: the Summary says three aircraft lost in action (two more made forced landings), the USSBS says four. Left out: the Japanese-side order of battle beyond the 22nd Air Flotilla, the approach of Force Z from Singapore in detail, and the Kuantan false report."
   },
   "time": {
-    "start": "1941-12-10",
-    "precision": "day",
+    "start": "1941-12-10T11:13",
+    "end": "1941-12-10T13:20",
+    "precision": "minute",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q700569 P585"
+        "source": "admiralty-bs14-prince-of-wales-repulse",
+        "locator": "p. 13",
+        "quote": "All ships, except the Vampire, which was outranged, opened fire at 1113."
+      },
+      {
+        "source": "admiralty-bs14-prince-of-wales-repulse",
+        "locator": "p. 17",
+        "quote": "At 1320 she heeled over sharply, turned turtle and sank."
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      104.478333333,
+      104.495,
       3.56
     ],
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q700569 P625"
+        "source": "admiralty-bs14-prince-of-wales-repulse",
+        "locator": "p. 17",
+        "quote": "In 1954 H.M.S. Defender located the wreck in 3° 33.6' N., 104° 29.7' E."
       }
     ]
   },
   "summary": {
-    "text": "Naval engagement in World War II, part of the war in the Pacific.",
+    "text": "On 10 December 1941 the British battleship Prince of Wales and battlecruiser Repulse (Force Z, under Admiral Sir Tom Phillips) were attacked off the east coast of Malaya by Japanese torpedo-bombers and high-level bombers from bases in French Indo-China. Repulse capsized at 12:33 and Prince of Wales at 13:20; Admiral Phillips was not among the survivors. Destroyers rescued most of the crews.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q700569 description"
+        "source": "admiralty-bs14-prince-of-wales-repulse",
+        "locator": "p. 9",
+        "quote": "Admiral Phillips sailed from Singapore at 1735, 8th December."
+      },
+      {
+        "source": "admiralty-bs14-prince-of-wales-repulse",
+        "locator": "p. 11",
+        "quote": "the 22nd Air Flotilla, based in the vicinity of Saigon"
+      },
+      {
+        "source": "admiralty-bs14-prince-of-wales-repulse",
+        "locator": "p. 17",
+        "quote": "and then rolled over at 1233"
+      },
+      {
+        "source": "admiralty-bs14-prince-of-wales-repulse",
+        "locator": "p. 17",
+        "quote": "At 1320 she heeled over sharply, turned turtle and sank."
+      },
+      {
+        "source": "admiralty-bs14-prince-of-wales-repulse",
+        "locator": "p. 18",
+        "quote": "Neither the Commander-in-Chief nor Captain Leach"
+      },
+      {
+        "source": "admiralty-bs14-prince-of-wales-repulse",
+        "locator": "p. 2",
+        "quote": "Prince of Wales wearing the flag of Admiral Sir Tom Phillips"
+      },
+      {
+        "source": "admiralty-bs14-prince-of-wales-repulse",
+        "locator": "p. 9",
+        "quote": "The squadron, known as Force \"Z\", consisted of the Prince of Wales (flag), Repulse and the destroyers Electra, Express, Vampire and Tenedos."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Prince of Wales: crew rescued",
+      "value": "90 of 110 officers and 1,195 of 1,502 ratings",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "admiralty-bs14-prince-of-wales-repulse",
+          "locator": "p. 18",
+          "quote": "A total of 90 officers out of 110 and 1,195 ratings out of 1,502 were rescued."
+        }
+      ]
+    },
+    {
+      "label": "Repulse: crew rescued",
+      "value": "42 of 69 officers and 754 of 1,240 ratings",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "admiralty-bs14-prince-of-wales-repulse",
+          "locator": "p. 17",
+          "quote": "rescuing 42 out of 69 officers (including Captain Tennant) and 754 out of 1,240 ratings"
+        }
+      ]
+    },
+    {
+      "label": "Japanese aircraft lost",
+      "value": "3 (Admiralty Naval Staff History) to 4 (USSBS)",
+      "low": 3,
+      "high": 4,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "admiralty-bs14-prince-of-wales-repulse",
+          "locator": "p. 19",
+          "quote": "only three aircraft and 21 men were lost in action"
+        },
+        {
+          "source": "ussbs-campaigns-pacific-war-3",
+          "locator": "p. 28, Malaya Operations",
+          "quote": "sank HMS Prince of Wales and HMS Repulse with the loss of only four planes"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Force Z (Prince of Wales, Repulse and destroyers), Admiral Sir Tom Phillips",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "admiralty-bs14-prince-of-wales-repulse",
+          "locator": "p. 2",
+          "quote": "Prince of Wales wearing the flag of Admiral Sir Tom Phillips"
+        },
+        {
+          "source": "admiralty-bs14-prince-of-wales-repulse",
+          "locator": "p. 9",
+          "quote": "The squadron, known as Force \"Z\", consisted of the Prince of Wales (flag), Repulse and the destroyers Electra, Express, Vampire and Tenedos."
+        }
+      ]
+    },
+    {
+      "name": "Japanese 22nd Air Flotilla (based near Saigon)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "admiralty-bs14-prince-of-wales-repulse",
+          "locator": "p. 11",
+          "quote": "the 22nd Air Flotilla, based in the vicinity of Saigon"
+        }
+      ]
+    }
+  ]
 }

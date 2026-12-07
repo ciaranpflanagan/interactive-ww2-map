@@ -1,0 +1,121 @@
+{
+  "id": "malayan-campaign",
+  "name": "Malayan campaign",
+  "kind": "campaign",
+  "theatre": "pacific",
+  "parent": "south-east-asian-theater-of-world-war-ii",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "New record for issue #251 (the issue lists the campaign among the events but no campaign record existed). Dates: it starts with the Kota Bharu landing on 8 December 1941 and ends with the surrender of Singapore on 15 February 1942; Wigmore counts seventy days. Geometry is a single point at Kota Bharu, where the campaign began (Wikipedia coordinate); it is representative only, the campaign covered the whole peninsula, and no route is drawn because the sources read give no cited positions along it. Casualty figures are Wigmore's own totals for the whole campaign; the 138,708 'casualties' include the prisoners taken at Singapore. No other estimate was read, so none is shown as a range. Left out: the Jitra, Slim River, Gemas and Muar battles, the Singora and Patani landings, and civilian losses (including Sook Ching, left for the civilian-toll slice)."
+  },
+  "time": {
+    "start": "1941-12-08",
+    "end": "1942-02-15",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 382",
+        "quote": "After a seventy-day campaign, the whole of Malaya was at the feet of the enemy."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 137",
+        "quote": "against Japanese ships and troops engaged in the landing at Kota Bharu"
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 3",
+        "quote": "Singapore, the supposedly impregnable British bastion on the Malay Peninsula, capitulated on 15 February 1942."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      102.25,
+      6.13333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Kota Bharu (revision 1389415163), infobox coordinates 6.13333 N, 102.25 E",
+        "quote": "6.13333333, 102.25"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Japanese forces invaded Malaya from 8 December 1941, landing at Kota Bharu and at Singora in Thailand, and advanced down the peninsula to Singapore. The Australian official history counts a seventy-day campaign in which the Japanese advanced about 650 miles at an average of nine miles a day. It ended with the surrender of Singapore on 15 February 1942, with most of the defenders taken prisoner. According to the US Strategic Bombing Survey, the sinking of Prince of Wales and Repulse on 10 December removed the only threat to the invasion forces.",
+    "cite": [
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 382",
+        "quote": "After a seventy-day campaign, the whole of Malaya was at the feet of the enemy."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 382",
+        "quote": "The Japanese forces in this period had advanced a distance of 650 miles"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 382",
+        "quote": "at an average rate of nine miles a day, from Singora (Thailand) to Singapore's southern coast."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 137",
+        "quote": "against Japanese ships and troops engaged in the landing at Kota Bharu"
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 3",
+        "quote": "Singapore, the supposedly impregnable British bastion on the Malay Peninsula, capitulated on 15 February 1942."
+      },
+      {
+        "source": "ussbs-campaigns-pacific-war-3",
+        "locator": "p. 28, Malaya Operations",
+        "quote": "This action not only removed the only threat to the Malaya invasion forces"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Defenders: casualties of the whole campaign, including prisoners",
+      "value": "138,708 (United Kingdom 38,496; Australian 18,490; Indian 67,340; local Volunteer 14,382), of whom more than 130,000 became prisoners",
+      "low": 138708,
+      "high": 138708,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 17, p. 382",
+          "quote": "United Kingdom, 38,496; Australian, 18,490"
+        },
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 17, p. 382",
+          "quote": "Indian, 67,340; local Volunteer troops, 14,382; a total of 138,708, of whom more than 130,000 became prisoners"
+        }
+      ]
+    },
+    {
+      "label": "Japanese battle casualties in the campaign",
+      "value": "9,824",
+      "low": 9824,
+      "high": 9824,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 17, p. 382",
+          "quote": "The Japanese suffered 9,824 battle casualties during this period."
+        }
+      ]
+    }
+  ]
+}
