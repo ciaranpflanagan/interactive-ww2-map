@@ -90,12 +90,14 @@ to make it readable *as a map*: movement over time, the areas that mattered, and
 - [x] **A sea-friendly basemap option** (#198): a GEBCO ocean basemap, the default for the Atlantic theatre, so the Atlantic is not a blank page
 
 ### Data, in chronological order
-- [ ] 1939–41: Graf Spee and the River Plate with her cruise track (#204) and the Bismarck chase (#208) are done; the Bismarck track stops at 24 May (no fetched source gives later positions). Still open: the first "Happy Time"
+- [ ] 1939–41: Graf Spee and the River Plate with her cruise track (#204), the Bismarck chase records (#208) and the first "Happy Time" (#227) are done. Still open: the Bismarck shown as a track for the whole chase, 18–27 May, with the pursuers (#233); it is only a short route to the Denmark Strait today
 - [x] 1942: Operation Drumbeat off the US coast, the Channel Dash, the St Nazaire raid, Arctic convoy PQ 17 (#207)
-- [x] 1943: the convoy battles that turned the campaign (HX 229 / SC 122, ONS 5), "Black May", the closing of the air gap (#206; the air gap is cited facts only, no area shape yet)
-- [ ] 1943–45: Operation Source and the Battle of the North Cape done (#218). Still open: the later Tirpitz raids (Tungsten, the Lancaster attacks) and the last U-boat offensive
+- [ ] 1943: the convoy battles that turned the campaign (HX 229 / SC 122, ONS 5), "Black May" and the air gap as cited records are done (#206). Still open: the air gap and Allied air cover drawn as areas that change over time (#232)
+- [ ] 1943–45: Operation Source and the Battle of the North Cape (#218) and Operation Catechism (#226) done. Still open: Tungsten and the other Lancaster attacks on Tirpitz, and the last U-boat offensive (no fetched source yet)
 - [x] Present-day places (#219): U-boat pens (Lorient, St Nazaire, Brest, La Rochelle), Western Approaches HQ in Liverpool, notable wrecks and memorials (Lorient, Saint-Nazaire, La Pallice, Western Approaches HQ, Graf Spee and Hood wrecks done; Brest pens and memorials still open)
-- [ ] Deepen the imported Atlantic skeleton (#161) rather than duplicating it
+- [ ] Movement on the map: timed tracks for the convoy battles (SC 7, HX 79, HX 229 / SC 122, ONS 5) and North Cape, where a source gives positions or a citable route (#233)
+- [ ] Images: the Atlantic has none yet. Commons photographs for every major event and present-day place (#230, #231)
+- [ ] Deepen the imported Atlantic skeleton (#161) rather than duplicating it (#223)
 
 Preferred sources: Roskill, *The War at Sea* (UK official history); Morison, *History of United States Naval Operations
 in World War II*; Hinsley for intelligence (Ultra); named historians by page (e.g. Blair, Hitler's U-boat War). Use

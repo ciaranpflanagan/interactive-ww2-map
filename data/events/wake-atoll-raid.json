@@ -8,16 +8,17 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #250. Date is the Wake-local date in the USMC monograph (Appendix IV; subtract 1 day for the U.S./Hawaiian date). The monograph's chronology gives one line for this strike; no detail on the force, aircraft or damage has been sourced, so none is stated. Geometry is still the single Wikidata point (representative). Left out: units, results and the later raids and the 1943 killing of prisoners on Wake."
   },
   "time": {
     "start": "1942-02-24",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q105871180 P585"
+        "source": "heinl-defense-of-wake",
+        "locator": "p. 68, Appendix IV, Wake Chronology",
+        "quote": "24 February First United States carrier strikes on Wake."
       }
     ]
   },
@@ -36,11 +37,12 @@
     ]
   },
   "summary": {
-    "text": "1942 airstrike.",
+    "text": "US carrier aircraft struck Wake Island, by then in Japanese hands, on 24 February 1942; the Marine Corps monograph's chronology records it as the first US carrier strike on the atoll.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q105871180 description"
+        "source": "heinl-defense-of-wake",
+        "locator": "p. 68, Appendix IV, Wake Chronology",
+        "quote": "24 February First United States carrier strikes on Wake."
       }
     ]
   }

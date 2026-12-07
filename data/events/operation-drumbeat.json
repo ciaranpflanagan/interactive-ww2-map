@@ -6,6 +6,24 @@
   "zoom": {
     "min": 4
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Allied_tanker_torpedoed.jpg",
+      "alt": "Black-and-white aerial photograph of a tanker burning amidships, its bow and stern showing on either side of dense black smoke spreading across the sea.",
+      "caption": "The tanker Dixie Arrow burning after being torpedoed by a German submarine in the Atlantic, 1942 (the file description gives no position).",
+      "credit": "Unknown author U.S. Navy (photo 80-G-43376)",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Allied_tanker_torpedoed.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Allied tanker torpedoed.jpg, file description (revision 1107368710)",
+          "quote": "Allied tanker Dixie Arrow torpedoed in Atlantic Ocean by German submarine"
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Drafted for issue #200 from Roskill, The War at Sea vol. II (HyperWar transcription). Morison vol. I was not read, so US-side figures are not included. TIME: Roskill's chapter IV is titled 'The Campaign in American Waters, 1st January - 31st July, 1942', so the month-precision span follows that chapter heading, not a dated order of battle; the decision to send boats was taken on 12 December 1941 and attacks began in earnest in mid-January. GEOMETRY: a hand-placed line from Cape Sable Island, Nova Scotia to Key West, Florida, taken from Roskill's 'between Cape Sable and Key West' (p. 102); the Florida headland also called Cape Sable is not meant (it lies close to Key West and would not make a range). Vertices are Wikidata coordinates for Cape Sable Island and Key West. The line stands for the operating area, not a route; it omits the Caribbean and Gulf of Mexico, where Roskill records separate sinkings. Figures are the author's, quoted as printed; the 'Eastern Sea Frontier' and 'Canadian Coastal Area' are the commands' names in the text. CHECK (PR #207, check-sources): every Roskill quote was found on the cited printed page of the HyperWar chapters 4-6, Wikidata P625 values were re-fetched and match, and missing cites for summary sentences were added; no claims were added."

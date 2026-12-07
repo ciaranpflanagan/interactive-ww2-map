@@ -45,3 +45,28 @@ export function trackProgress(points: Pick<TrackPoint, 'at' | 'coordinates'>[], 
   const here = lerp(all[i], all[i + 1], (t - times[i]) / (times[i + 1] - times[i]));
   return { state: 'under way', drawn: [...all.slice(0, i + 1), here], rest: [here, ...all.slice(i + 1)], position: here };
 }
+
+/** Makes a line continuous in longitude: each vertex is shifted by whole turns so it lies within 180° of the one before.
+ *  A leg from 170°E to 170°W becomes 170 → 190, a short line over the antimeridian (MapLibre draws the copy of the world it lands in).
+ *  Data stays in [-180, 180]; only what is drawn is unwrapped. */
+export function unwrapLine(coords: [number, number][]): [number, number][] {
+  let shift = 0;
+  return coords.map((c, i) => {
+    if (i > 0) {
+      const d = c[0] + shift - (coords[i - 1][0] + shift);
+      if (d > 180) shift -= 360; else if (d < -180) shift += 360;
+    }
+    return [c[0] + shift, c[1]];
+  });
+}
+
+/** `unwrapLine` applied to every ring or line of a GeoJSON geometry (Polygon, MultiPolygon, LineString, MultiLineString); other geometries pass through. */
+export function unwrapGeometry<G extends { type: string; coordinates?: unknown }>(g: G): G {
+  const ring = (r: unknown) => unwrapLine(r as [number, number][]);
+  switch (g.type) {
+    case 'LineString': return { ...g, coordinates: ring(g.coordinates) };
+    case 'Polygon': case 'MultiLineString': return { ...g, coordinates: (g.coordinates as unknown[]).map(ring) };
+    case 'MultiPolygon': return { ...g, coordinates: (g.coordinates as unknown[][]).map((poly) => poly.map(ring)) };
+    default: return g;
+  }
+}

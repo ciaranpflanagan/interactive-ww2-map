@@ -7,7 +7,14 @@ import { readFileSync, readdirSync } from 'node:fs';
 const FX = 'fx-modern-facts';
 const c = (n: number) => [{ source: 'wikidata', locator: `Q1 P${n}`, quote: `figure ${n}` }];
 
-async function open(page: Page) {
+const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==', 'base64');
+const placeImage = (name: string, extra = {}) => ({
+  src: `https://upload.wikimedia.org/wikipedia/commons/a/ab/${name}.jpg`, alt: `Alt for ${name}`, caption: `Caption for ${name}`,
+  credit: 'Jane Photographer', license: 'CC BY-SA 4.0', filePage: `https://commons.wikimedia.org/wiki/File:${name}.jpg`, cite: c(6), ...extra,
+});
+
+async function open(page: Page, withImage = false) {
+  await page.route('https://upload.wikimedia.org/**', (route) => route.fulfill({ body: PNG, contentType: 'image/png' }));
   await routeEvents(page, async (route) => {
     const res = await route.fetch();
     const events = await res.json();
@@ -18,6 +25,7 @@ async function open(page: Page) {
       time: { ...tpl.time, cite: c(1) }, summary: { ...tpl.summary, cite: c(2) }, geometry: { ...tpl.geometry, cite: c(3) },
       modern: [{
         name: 'Fixture Cemetery', kind: 'cemetery', coordinates: [-0.85, 49.36], cite: c(4),
+        ...(withImage ? { images: [placeImage('Pens')] } : {}),
         facts: [
           { label: 'Burials', value: '9,000–10,000', low: 9000, high: 10000, disputed: true, cite: c(5) },
           { label: 'Missing', value: '1,500', low: 1500, high: 1500, cite: c(4) },
@@ -61,4 +69,33 @@ test('schema rejects a modern fact with no cite', () => {
   expect(v({ ...rec, modern: [{ ...place, facts: [{ label: 'Burials', value: '1', cite: c(2) }] }] })).toBe(true);
   expect(v({ ...rec, modern: [{ ...place, facts: [{ label: 'Burials', value: '1' }] }] })).toBe(false);
   expect(v({ ...rec, modern: [{ ...place, facts: [{ label: 'Burials', value: '1', cite: [] }] }] })).toBe(false);
+});
+
+test('a modern place shows its image with caption, credit, licence and a numbered cite', async ({ page }) => {
+  const panel = await open(page, true);
+  const fig = panel.locator('ul.modern').getByTestId('gallery-image');
+  await expect(fig.locator('img')).toHaveAttribute('alt', 'Alt for Pens');
+  await expect(fig.locator('img')).toHaveJSProperty('complete', true);
+  await expect(fig.locator('figcaption')).toContainText('Caption for Pens');
+  await expect(fig.locator('.img-credit')).toHaveText('Jane Photographer · CC BY-SA 4.0 · Source');
+  expect(await fig.locator('sup.cites a').allTextContents()).not.toContain('[0]');
+  await fig.getByRole('button', { name: /Enlarge image/ }).click();
+  await expect(page.getByRole('dialog', { name: 'Alt for Pens' })).toBeVisible();
+  await page.keyboard.press('Escape');
+  await page.screenshot({ path: test.info().outputPath('modern-image.png') });
+});
+
+test('schema accepts modern images and applies the event image rules', () => {
+  const ajv = new Ajv2020({ allErrors: true, strict: true });
+  addFormats(ajv);
+  const v = ajv.compile(JSON.parse(readFileSync('schema/event.schema.json', 'utf8')));
+  const file = readdirSync('data/events').find((f) => f.endsWith('.json'))!;
+  const rec = JSON.parse(readFileSync(`data/events/${file}`, 'utf8'));
+  const place = { name: 'X', kind: 'museum', coordinates: [-0.85, 49.36], cite: c(1) };
+  const withImages = (images: unknown[]) => ({ ...rec, modern: [{ ...place, images }] });
+  expect(v(withImages([placeImage('A')]))).toBe(true);
+  expect(v(withImages([placeImage('A', { license: 'All rights reserved' })]))).toBe(false);
+  expect(v(withImages([placeImage('A', { src: 'https://example.com/a.jpg' })]))).toBe(false);
+  expect(v(withImages([placeImage('A', { cite: [] })]))).toBe(false);
+  expect(v(withImages([{ ...placeImage('A'), caption: undefined }]))).toBe(false);
 });

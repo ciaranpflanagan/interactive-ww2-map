@@ -89,5 +89,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/German_cruiser_Graf_Spee_scuttled_in_Montevideo.jpg",
+      "alt": "Black-and-white photograph of a warship's bow and tall fire-control tower with thick black smoke pouring from the ship while it burns in calm water.",
+      "caption": "The German ship Admiral Graf Spee in flames after being scuttled in the River Plate estuary off Montevideo, Uruguay.",
+      "credit": "Royal Navy official photographer",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:German_cruiser_Graf_Spee_scuttled_in_Montevideo.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:German cruiser Graf Spee scuttled in Montevideo.jpg, file description (revision 969096651)",
+          "quote": "in flames after being scuttled in the River Plate Estuary off Montevideo, Uruguay"
+        }
+      ]
+    }
   ]
 }

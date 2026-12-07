@@ -1,4 +1,4 @@
-import { test, expect, type Page } from './helpers/base';
+import { test, expect, blankBasemap, type Page } from './helpers/base';
 
 type W = { __mapReady?: boolean; __selectEvent: (id: string) => void };
 const ready = (page: Page) => page.waitForFunction(() => (window as unknown as W).__mapReady === true, null, { timeout: 20_000 });
@@ -27,6 +27,8 @@ test.describe('timeline follows the selected event', () => {
   test('is instant with prefers-reduced-motion', async ({ browser }) => {
     const ctx = await browser.newContext({ reducedMotion: 'reduce' });
     const page = await ctx.newPage();
+    // A context made by hand skips the `page` fixture, so without this the test loads the live OpenFreeMap style: slow or rate-limited, and `ready` times out.
+    await blankBasemap(page);
     await page.goto('/?date=1944-06-06');
     await ready(page);
     // Record every date the timeline shows, so "instant" means "no intermediate day was ever rendered" rather than "fast enough".

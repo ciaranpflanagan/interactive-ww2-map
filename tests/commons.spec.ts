@@ -42,8 +42,11 @@ test.describe('Commons helpers', () => {
   });
 });
 
-// Live check against real Commons. Skips (rather than flakes) when Commons is unreachable or rate-limiting.
-test('hero image loads from real Commons', async ({ page }) => {
+// The hero image is answered from a local 1x1 PNG, so CI never depends on upload.wikimedia.org (which rate-limits with HTTP 429 when agents share it).
+// The same code path runs: a Commons URL goes through thumbUrl, and the test asserts the requested width is an allowed one.
+// An opt-in live check against real Commons is below; it only runs with COMMONS_LIVE=1.
+const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==', 'base64');
+async function heroTest(page: import('@playwright/test').Page, live: boolean) {
   await routeEvents(page, async (route) => {
     const res = await route.fetch();
     const events = await res.json();
@@ -54,16 +57,29 @@ test('hero image loads from real Commons', async ({ page }) => {
     }];
     await route.fulfill({ response: res, json: events });
   });
-  const statuses: number[] = []; // 0 = request failed outright (offline, blocked)
-  page.on('requestfailed', (r) => { if (r.url().includes('upload.wikimedia.org')) statuses.push(0); });
-  page.on('response', (r) => { if (r.url().includes('upload.wikimedia.org')) statuses.push(r.status()); });
+  const requested: string[] = [];
+  if (!live) await page.route('https://upload.wikimedia.org/**', (route) => { requested.push(route.request().url()); return route.fulfill({ status: 200, contentType: 'image/png', body: PNG }); });
   await page.goto('/');
   await page.waitForFunction(() => (window as unknown as { __mapReady?: boolean }).__mapReady === true, null, { timeout: 15_000 });
   await page.evaluate(() => (window as unknown as { __selectEvent: (id: string) => void }).__selectEvent('omaha-beach'));
   const img = page.getByTestId('hero-image').locator('img');
   await expect(img).toBeVisible();
-  await expect.poll(() => statuses.length, { timeout: 20_000 }).toBeGreaterThan(0);
-  // Rate limiting or an outage is the network's problem, not ours: skip. Anything else (e.g. 400 for a bad width) fails.
-  test.skip(statuses.some((c) => c === 0 || c === 429 || c >= 500), `Commons returned ${statuses.join(',')}`);
   await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.naturalWidth), { timeout: 20_000 }).toBeGreaterThan(0);
+  return requested;
+}
+
+test('hero image loads from a Commons URL (local fixture)', async ({ page }) => {
+  const requested = await heroTest(page, false);
+  const widths = requested.map((u) => Number(u.match(/\/(\d+)px-/)?.[1])).filter(Boolean);
+  expect(widths.length).toBeGreaterThan(0);
+  for (const w of widths) expect(THUMB_WIDTHS).toContain(w);
+});
+
+// Opt-in: COMMONS_LIVE=1 npx playwright test tests/commons.spec.ts. Skips when Commons is unreachable or rate-limiting.
+test('hero image loads from real Commons (live, opt-in)', async ({ page }) => {
+  test.skip(!process.env.COMMONS_LIVE, 'live Commons check is opt-in: set COMMONS_LIVE=1');
+  const statuses: number[] = [];
+  page.on('requestfailed', (r) => { if (r.url().includes('upload.wikimedia.org')) statuses.push(0); });
+  page.on('response', (r) => { if (r.url().includes('upload.wikimedia.org')) statuses.push(r.status()); });
+  await heroTest(page, true).catch((e) => { test.skip(statuses.some((c) => c === 0 || c === 429 || c >= 500), `Commons returned ${statuses.join(',')}`); throw e; });
 });

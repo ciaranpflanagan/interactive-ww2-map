@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Drafted for issue #202 from Admiral Fraser's despatch (London Gazette 38038, HyperWar PDF), the British commander's own account. POINT: Fraser's 'approximate position' of the sunk ship (72°16'N 28°41'E), p. 3710; Wikidata's own point (72.5167N 28.25E) differs by about 17 nautical miles and was not used. No track: Fraser gives timed positions for the British forces only (Force 1 at 0400 73°52'N 27°12'E, 0840 73°35'N 23°21'E, 1045 73°49'N 21°58'E; Force 2 at 0400 71°07'N 10°48'E) and none for Scharnhorst before her sinking, so a track would depict the wrong ships; these are left out rather than drawn as the event's route. Times are Zone minus one. Not sourced and left out: Scharnhorst's crew total and German-side accounts, damage and casualties to British ships beyond what the despatch says."
+    "notes": "Drafted for issue #202 from Admiral Fraser's despatch (London Gazette 38038, HyperWar PDF), the British commander's own account. POINT: Fraser's 'approximate position' of the sunk ship (72°16'N 28°41'E), p. 3710; Wikidata's own point (72.5167N 28.25E) differs by about 17 nautical miles and was not used. No track: Fraser gives timed positions for the British forces only (Force 1 at 0400 73°52'N 27°12'E, 0840 73°35'N 23°21'E, 1045 73°49'N 21°58'E; Force 2 at 0400 71°07'N 10°48'E) and none for Scharnhorst before her sinking, so a track would depict the wrong ships; these are left out rather than drawn as the event's route. Times are Zone minus one. Not sourced and left out: Scharnhorst's crew total and German-side accounts, damage and casualties to British ships beyond what the despatch says. TRACK (issue #233): Scharnhorst, three vertices only. (1) 26 Dec 0840: computed from Belfast's radar contact at 35,000 yards, bearing 295, with Belfast in an estimated 73°35'N 23°21'E (para 23); (2) 1205: computed from contact at 30,500 yards, bearing 075, with Force 1 at 74°11'N 22°18'E at 1200 (para 35; the five minutes between the position and the contact are ignored); (3) 1948: Fraser's approximate sinking position (para 76), the same as the event point. Distances were converted at 2,025 yards per nautical mile. The legs between are straight lines; Scharnhorst's real movements between (the 1221 action, the afternoon run to the south-east and the Duke of York action) are not drawn. Her sortie from Altenfjord and earlier positions are not given in the despatch. The first two points are British radar plots of an enemy ship, so are approximate even for Fraser. Times are Zone minus one, written +01:00. The earlier note above that no track was drawn because Fraser gives only British positions is superseded: the track uses Fraser's British positions to place the enemy, as derived points."
   },
   "time": {
     "start": "1943-12-26",
@@ -137,6 +137,76 @@
           "source": "london-gazette-38038-north-cape",
           "locator": "p. 3703",
           "quote": "SINKING OF THE GERMAN BATTLECRUISER SCHARNHORST"
+        }
+      ]
+    }
+  ],
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1943-12-26T08:40+01:00",
+        "coordinates": [
+          22.4231,
+          73.7051
+        ],
+        "cite": [
+          {
+            "source": "london-gazette-38038-north-cape",
+            "locator": "p. 3705, para 23 (bearing/distance from Belfast's stated position; point computed)",
+            "quote": "radar picked up the enemy at 35,000 yards, bearing 295, when in an estimated position 73° 35' N. 23° 21'E."
+          }
+        ]
+      },
+      {
+        "at": "1943-12-26T12:05+01:00",
+        "coordinates": [
+          23.1912,
+          74.2483
+        ],
+        "cite": [
+          {
+            "source": "london-gazette-38038-north-cape",
+            "locator": "p. 3706, para 35 (bearing/distance from Force 1's stated position; point computed)",
+            "quote": "74° 11' N. 22° 18' E. steering 045 at 18 knots"
+          },
+          {
+            "source": "london-gazette-38038-north-cape",
+            "locator": "p. 3706, para 35",
+            "quote": "contact with the enemy by radar at 30,500 yards, bearing 075"
+          }
+        ]
+      },
+      {
+        "at": "1943-12-26T19:48+01:00",
+        "coordinates": [
+          28.6833,
+          72.2667
+        ],
+        "cite": [
+          {
+            "source": "london-gazette-38038-north-cape",
+            "locator": "p. 3710, para 76",
+            "quote": "she had definitely sunk in approximate position 72° 16' N. 28° 41' E."
+          }
+        ]
+      }
+    ]
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Survivors_of_the_SCHARNHORST_under_guard_on_the_catapult_deck_of_HMS_DUKE_OF_YORK_at_Scapa_Flow_after_the_sinking_of_the_German_warship_on_26_December_1943..jpg",
+      "alt": "Black-and-white photograph of survivors of the German battleship Scharnhorst on the catapult deck of HMS Duke of York, guarded by naval personnel.",
+      "caption": "Survivors of the Scharnhorst under guard on the catapult deck of HMS Duke of York at Scapa Flow after the German ship was sunk on 26 December 1943.",
+      "credit": "Royal Navy official photographer",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Survivors_of_the_SCHARNHORST_under_guard_on_the_catapult_deck_of_HMS_DUKE_OF_YORK_at_Scapa_Flow_after_the_sinking_of_the_German_warship_on_26_December_1943..jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Survivors of the SCHARNHORST under guard on the catapult deck of HMS DUKE OF YORK at Scapa Flow after the sinking of the German warship on 26 December 1943..jpg, file description (revision 1138387240)",
+          "quote": "Survivors of the SCHARNHORST under guard on the catapult deck of HMS DUKE OF YORK at Scapa Flow after the sinking of the German warship on 26 December 1943."
         }
       ]
     }

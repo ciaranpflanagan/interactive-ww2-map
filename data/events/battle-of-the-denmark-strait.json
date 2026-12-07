@@ -199,5 +199,23 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/HMS_Hood_24_May_1941.jpeg",
+      "alt": "Grainy black-and-white aerial photograph of a large two-funnelled warship steaming across open sea, leaving a white wake.",
+      "caption": "HMS Hood photographed from an RAF Coastal Command Hudson aircraft on 24 May 1941, the day she was sunk in the Battle of the Denmark Strait (taken before the action).",
+      "credit": "J Gilbert",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:HMS_Hood_24_May_1941.jpeg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:HMS Hood 24 May 1941.jpeg, file description (revision 1290110969)",
+          "quote": "taken from a RAF Coastal Command Hudson aircraft on 24 May 1941"
+        }
+      ]
+    }
   ]
 }

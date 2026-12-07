@@ -9,7 +9,7 @@ maplibregl.setWorkerUrl(workerUrl);
 import type { WW2Event } from '../types';
 import type { LinkState } from '../deeplink';
 import { phase } from '../time';
-import { endOfDay, trackProgress } from '../track';
+import { endOfDay, trackProgress, unwrapGeometry, unwrapLine } from '../track';
 import { areaValidOn } from '../areas';
 import type { Theme } from '../theme';
 import { basemapOption, type Basemap, type Swipe } from '../basemap';
@@ -82,9 +82,9 @@ function toFeatures(events: WW2Event[], day: number, zoom: number, selectedId: s
       // A timed track replaces the event's own geometry: only the part travelled by the timeline's time is drawn (and gets the arrowhead).
       if (e.track) {
         const drawn = trackProgress(e.track.points, endOfDay(day)).drawn;
-        return drawn.length < 2 ? [] : [{ type: 'Feature' as const, id: e.id, geometry: { type: 'LineString' as const, coordinates: drawn }, properties }];
+        return drawn.length < 2 ? [] : [{ type: 'Feature' as const, id: e.id, geometry: { type: 'LineString' as const, coordinates: unwrapLine(drawn) }, properties }];
       }
-      return [{ type: 'Feature' as const, id: e.id, geometry: e.geometry as GeoJSON.Geometry, properties }];
+      return [{ type: 'Feature' as const, id: e.id, geometry: unwrapGeometry(e.geometry as GeoJSON.Geometry), properties }];
     }),
   };
 }
@@ -97,7 +97,7 @@ function toTrackExtras(events: WW2Event[], day: number, zoom: number, selectedId
     if (!e.track || !shownOnMap(e, p, zoom, selectedId)) continue;
     const t = trackProgress(e.track.points, endOfDay(day));
     const properties = { id: e.id, name: e.name, phase: p, review: e.review.status, accuracy: e.track.accuracy, selected: e.id === selectedId };
-    if (t.rest.length >= 2) rest.push({ type: 'Feature', geometry: { type: 'LineString', coordinates: t.rest }, properties });
+    if (t.rest.length >= 2) rest.push({ type: 'Feature', geometry: { type: 'LineString', coordinates: unwrapLine(t.rest) }, properties });
     if (t.position && (properties.selected || p === 'active')) marker.push({ type: 'Feature', geometry: { type: 'Point', coordinates: t.position }, properties });
   }
   return { rest: { type: 'FeatureCollection', features: rest }, marker: { type: 'FeatureCollection', features: marker } };
@@ -110,7 +110,7 @@ function toTimedAreas(events: WW2Event[], day: number, zoom: number): Map<string
     if (!e.areas || zoom < e.zoom.min - 0.5 || (e.zoom.max !== undefined && zoom > e.zoom.max)) continue;
     e.areas.forEach((a, i) => {
       if (!areaValidOn(a, day)) return;
-      out.set(`${e.id}#${i}`, { type: 'Feature', geometry: { type: a.shape.type, coordinates: a.shape.coordinates } as GeoJSON.Geometry, properties: { id: e.id, name: a.label ?? e.name, accuracy: a.accuracy } });
+      out.set(`${e.id}#${i}`, { type: 'Feature', geometry: unwrapGeometry({ type: a.shape.type, coordinates: a.shape.coordinates } as GeoJSON.Geometry), properties: { id: e.id, name: a.label ?? e.name, accuracy: a.accuracy } });
     });
   }
   return out;
@@ -400,7 +400,7 @@ export default function MapView({ initialView, home, onViewChange, theme, basema
     if (e.track) {
       // A timed track: show the whole route, in the part of the map the panel leaves uncovered.
       const b = new maplibregl.LngLatBounds();
-      e.track.points.forEach((p) => b.extend(p.coordinates));
+      unwrapLine(e.track.points.map((p) => p.coordinates)).forEach((c) => b.extend(c));
       const panel = document.querySelector('[data-testid="event-panel"]'), box = container.current!.getBoundingClientRect();
       const padding = { top: 60, right: 60, bottom: 60, left: 60 };
       if (panel) {

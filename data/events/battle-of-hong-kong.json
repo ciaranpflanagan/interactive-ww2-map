@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #250 from Stacey, Six Years of War, ch. XIV (Canadian official history; HyperWar copy). The chapter is written from the Canadian side: British, Indian and Hong Kong Volunteer losses are given only as General Maltby's approximate dispatch figures and civilians are not covered. The UK official history (Kirby) chapters are placeholders on HyperWar and could not be read, so there is no second source for the British-side figures and the treatment of civilians is left out (see PR). Dates are Hong Kong dates. Geometry is still the single Wikidata point (representative)."
   },
   "time": {
     "start": "1941-12-08",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q697059 P580 / P582"
+        "source": "stacey-six-years-of-war",
+        "locator": "p. 464, The Japanese Attack Begins",
+        "quote": "At about 8:00 a.m. there was a heavy and skilful attack by 48 Japanese aircraft."
+      },
+      {
+        "source": "stacey-six-years-of-war",
+        "locator": "p. 488, The Fall of Hong Kong",
+        "quote": "\"no further effective military resistance\""
       }
     ]
   },
@@ -38,12 +44,200 @@
     ]
   },
   "summary": {
-    "text": "1941 battle, one of the first of the Pacific campaign of World War II.",
+    "text": "Japanese forces attacked the British colony of Hong Kong on 8 December 1941, hours after the Pearl Harbor attack, with an air raid on Kai Tak and an advance across the mainland frontier. The garrison, which included two Canadian battalions, was driven from the mainland, and Japanese troops crossed to Hong Kong Island on the night of 18 December. On the afternoon of 25 December General Maltby and the Naval Commander advised the Governor that no further effective military resistance could be made, and the white flag was raised. Stacey records that many defenders who had become prisoners were found killed, that atrocities took place at an aid post at the Salesian Mission near Sau Ki Wan on 19 December, and that Canadian prisoners died in large numbers in captivity.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q697059 description"
+        "source": "stacey-six-years-of-war",
+        "locator": "p. 464, The Japanese Attack Begins",
+        "quote": "At about 8:00 a.m. there was a heavy and skilful attack by 48 Japanese aircraft."
+      },
+      {
+        "source": "stacey-six-years-of-war",
+        "locator": "p. 443, The Defence of Hong Kong",
+        "quote": "The Royal Rifles of Canada and The Winnipeg Grenadiers"
+      },
+      {
+        "source": "stacey-six-years-of-war",
+        "locator": "p. 469, The Loss of the Gin Drinkers Line and the Withdrawal to the Island",
+        "quote": "Following the withdrawal to the island, the defending forces were reorganized."
+      },
+      {
+        "source": "stacey-six-years-of-war",
+        "locator": "p. 480, The Fight for the Western Sector",
+        "quote": "When on the evening of 18 December the enemy was reported landing on the northeast coast"
+      },
+      {
+        "source": "stacey-six-years-of-war",
+        "locator": "p. 488, The Fall of Hong Kong",
+        "quote": "The dawn of Christmas Day found Hong Kong's defenders in desperate straits."
+      },
+      {
+        "source": "stacey-six-years-of-war",
+        "locator": "p. 488, The Fall of Hong Kong",
+        "quote": "\"no further effective military resistance\""
+      },
+      {
+        "source": "stacey-six-years-of-war",
+        "locator": "p. 488, The Cost of the Defence",
+        "quote": "many of the defenders who had become prisoners were found butchered"
+      },
+      {
+        "source": "stacey-six-years-of-war",
+        "locator": "p. 488, The Cost of the Defence",
+        "quote": "The aid post at the Salesian Mission near Sau Ki Wan was the scene of particularly revolting atrocities when it was overrun on the morning of 19 December."
+      },
+      {
+        "source": "stacey-six-years-of-war",
+        "locator": "p. 489, The Cost of the Defence",
+        "quote": "four officers (including Lt.-Col. Sutcliffe) and 124 other ranks died"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Canadian killed or died of wounds",
+      "value": "23 officers and 267 other ranks",
+      "low": 290,
+      "high": 290,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "stacey-six-years-of-war",
+          "locator": "p. 488, The Cost of the Defence",
+          "quote": "A total of 23 officers and 267 other ranks were killed or died of wounds"
+        }
+      ]
+    },
+    {
+      "label": "Canadian wounded",
+      "value": "28 officers and 465 other ranks",
+      "low": 493,
+      "high": 493,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "stacey-six-years-of-war",
+          "locator": "p. 488, The Cost of the Defence",
+          "quote": "Twenty-eight Canadian officers and 465 other ranks were reported wounded"
+        }
+      ]
+    },
+    {
+      "label": "British, Colonial and Indian forces: killed or died of wounds",
+      "value": "approximately 955 (General Maltby's dispatch; Stacey calls the statistics far from final), with 659 missing",
+      "low": 955,
+      "high": 955,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "stacey-six-years-of-war",
+          "locator": "p. 488, The Cost of the Defence",
+          "quote": "approximately 955 all ranks killed or died of wounds, and 659 missing"
+        }
+      ]
+    },
+    {
+      "label": "Japanese killed",
+      "value": "675 (Japanese narrative) to 3,000 (General Maltby's contemporary estimate)",
+      "low": 675,
+      "high": 3000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "stacey-six-years-of-war",
+          "locator": "p. 489, The Cost of the Defence",
+          "quote": "The Japanese narrative now available states the casualties as 675 killed"
+        },
+        {
+          "source": "stacey-six-years-of-war",
+          "locator": "p. 489, The Cost of the Defence",
+          "quote": "their losses might run as high as 3000 killed"
+        }
+      ]
+    },
+    {
+      "label": "Canadians who sailed from Vancouver in October 1941 and never returned",
+      "value": "557 of 1,975",
+      "low": 557,
+      "high": 557,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "stacey-six-years-of-war",
+          "locator": "p. 489, The Cost of the Defence",
+          "quote": "Of the 1975 Canadians who sailed from Vancouver in October 1941, there were 557"
+        }
+      ]
+    },
+    {
+      "label": "Canadian prisoners who died in the camps at Hong Kong",
+      "value": "4 officers and 124 other ranks",
+      "low": 128,
+      "high": 128,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "stacey-six-years-of-war",
+          "locator": "p. 489, The Cost of the Defence",
+          "quote": "four officers (including Lt.-Col. Sutcliffe) and 124 other ranks died"
+        }
+      ]
+    },
+    {
+      "label": "Canadian prisoners who died after being taken to Japan (from January 1943)",
+      "value": "136 of the men taken to Japan",
+      "low": 136,
+      "high": 136,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "stacey-six-years-of-war",
+          "locator": "p. 489, The Cost of the Defence",
+          "quote": "136 of these men died"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Maj Gen C. M. Maltby, General Officer Commanding, Hong Kong",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "stacey-six-years-of-war",
+          "locator": "p. 488, The Fall of Hong Kong",
+          "quote": "General Maltby decided that more fighting meant merely useless slaughter"
+        }
+      ]
+    },
+    {
+      "name": "Royal Rifles of Canada and Winnipeg Grenadiers (C Force Canadian battalions)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "stacey-six-years-of-war",
+          "locator": "p. 443, The Defence of Hong Kong",
+          "quote": "The Royal Rifles of Canada and The Winnipeg Grenadiers"
+        }
+      ]
+    },
+    {
+      "name": "Japanese forces under General Sakai (surrender demands) and Maj Gen Tanaka Ryosaburo",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "stacey-six-years-of-war",
+          "locator": "p. 469, The Loss of the Gin Drinkers Line and the Withdrawal to the Island",
+          "quote": "letter from General Sakai"
+        },
+        {
+          "source": "stacey-six-years-of-war",
+          "locator": "p. 488, The Cost of the Defence",
+          "quote": "Major-General Tanaka Ryosaburo was in due time convicted by a War Crimes Court"
+        }
+      ]
+    }
+  ]
 }

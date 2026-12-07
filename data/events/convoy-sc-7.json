@@ -8,9 +8,27 @@
   "zoom": {
     "min": 7
   },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/HMS_Aubrietia_%28K96%29%2C_1941%2C_starboard_side.jpg",
+      "alt": "Sepia photograph of a small grey warship with a single funnel, a forward gun and a mast, on calm water below hills.",
+      "caption": "HMS Aubrietia, a Flower-class corvette, in 1941 while serving as a convoy escort (generic photograph, not taken during SC 7).",
+      "credit": "Cmdr. Vivian Funge Smith, DSO, RNR - Personal collection of photographs",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:HMS_Aubrietia_(K96),_1941,_starboard_side.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:HMS Aubrietia (K96), 1941, starboard side.jpg, file description (revision 1290098501)",
+          "quote": "The photograph was taken in 1941 during her service as a convoy escort"
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
-    "notes": "Drafted from Wikipedia only. Roskill vol. I chapters XIII, XIV and XVII (the narrative for 1940-41) are unreadable stubs on HyperWar ('under development'), so every cite here is Wikipedia (tertiary), read in the drafting session; Wikipedia in turn cites print works (e.g. Rohwer, Stegemann, Macintyre) that were not read. Point: the Fiscus entry in the article's ship table (a straggler sunk on 18 October); most other sinking positions in the same table lie within about 1 degree (Languedoc, sunk on 17-18 October, lies well to the west). No track is drawn: the table gives sinking positions only, not the convoy's route. Sunk count: the article text says 20 of 35, the HX 79 article says 21 including stragglers; recorded as a range."
+    "notes": "Drafted from Wikipedia only. Roskill vol. I chapters XIII, XIV and XVII (the narrative for 1940-41) are unreadable stubs on HyperWar ('under development'), so every cite here is Wikipedia (tertiary), read in the drafting session; Wikipedia in turn cites print works (e.g. Rohwer, Stegemann, Macintyre) that were not read. Point: the Fiscus entry in the article's ship table (a straggler sunk on 18 October); most other sinking positions in the same table lie within about 1 degree (Languedoc, sunk on 17-18 October, lies well to the west). Track: only the final two days, taken from the article's table of sinking positions (Scoresby 17 Oct, Beatus 18 Oct, Assyrian, the convoy commodore's ship, 19 Oct); each is where one ship was sunk, so it is a nearby, not exact, convoy position. The table also puts Aenos (17 Oct) at 59 N 13 W, about 150 nautical miles east of Scoresby's position the same day; it is not used. The route from Sydney (5-17 Oct) is not drawn: no source read gives positions for it, and Roskill vol. I ch. XVII is still an empty stub on HyperWar (its Map 9 shows only a schematic convoy-route arrow). Sunk count: the article text says 20 of 35, the HX 79 article says 21 including stragglers; recorded as a range."
   },
   "time": {
     "start": "1940-10-05",
@@ -41,6 +59,53 @@
         "source": "wikipedia",
         "locator": "Convoy SC 7 § Merchant ships (revision 1370613423)",
         "quote": "57°29′N, 11°10′W"
+      }
+    ]
+  },
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1940-10-17",
+        "coordinates": [
+          -17.85,
+          59.233
+        ],
+        "cite": [
+          {
+            "source": "wikipedia",
+            "locator": "Convoy SC 7 § Merchant ships, row Scoresby (revision 1370613423)",
+            "quote": "59°14′N, 17°51′W"
+          }
+        ]
+      },
+      {
+        "at": "1940-10-18",
+        "coordinates": [
+          -13.167,
+          57.517
+        ],
+        "cite": [
+          {
+            "source": "wikipedia",
+            "locator": "Convoy SC 7 § Merchant ships, row Beatus (revision 1370613423)",
+            "quote": "57°31′N, 13°10′W"
+          }
+        ]
+      },
+      {
+        "at": "1940-10-19",
+        "coordinates": [
+          -10.717,
+          57.2
+        ],
+        "cite": [
+          {
+            "source": "wikipedia",
+            "locator": "Convoy SC 7 § Merchant ships, row Assyrian (revision 1370613423)",
+            "quote": "57°12′N, 10°43′W"
+          }
+        ]
       }
     ]
   },

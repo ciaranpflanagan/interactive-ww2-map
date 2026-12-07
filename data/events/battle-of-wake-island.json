@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #250 from Heinl, The Defense of Wake (USMC, 1947; HyperWar copy). Dates are Wake-local (the monograph's Appendix IV: \"All dates are West longitude: subtract 1 day for U.S./Hawaiian date\"), which is why the battle starts on 8 December. Geometry is still the single Wikidata point standing in for the atoll (representative). Japanese losses are the monograph's own estimate and it says they can only be \"exceedingly approximate\"; no Japanese-side figure was found, so none is given as a range. The Japanese account of the 11 December action was not read."
   },
   "time": {
     "start": "1941-12-08",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1141380 P580 / P582"
+        "source": "heinl-defense-of-wake",
+        "locator": "p. 68, Appendix IV, Wake Chronology",
+        "quote": "8 December First Japanese air raid on Wake."
+      },
+      {
+        "source": "heinl-defense-of-wake",
+        "locator": "p. 68, Appendix IV, Wake Chronology",
+        "quote": "after almost 12 hours' fighting, surrender of the garrison is completed"
       }
     ]
   },
@@ -38,12 +44,177 @@
     ]
   },
   "summary": {
-    "text": "1941 battle of World War II.",
+    "text": "Japanese aircraft began raiding Wake Island, then held by a US Marine garrison with Navy and civilian personnel, on 8 December 1941. On 11 December a Japanese naval force tried to land and was driven off by the garrison's guns and aircraft, losing two destroyers. After further air raids, including strikes by carrier aircraft on 21 and 22 December, Special Naval Landing Force troops landed on 23 December and the garrison surrendered after almost twelve hours of fighting.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1141380 description"
+        "source": "heinl-defense-of-wake",
+        "locator": "p. 68, Appendix IV, Wake Chronology",
+        "quote": "decisively defeated with loss of two enemy destroyers"
+      },
+      {
+        "source": "heinl-defense-of-wake",
+        "locator": "p. 68, Appendix IV, Wake Chronology",
+        "quote": "Fourteenth Japanese air raid on Wake (first large carrier-strike)"
+      },
+      {
+        "source": "heinl-defense-of-wake",
+        "locator": "p. 68, Appendix IV, Wake Chronology",
+        "quote": "Maizuru Second Special Naval Landing Force executes predawn landing"
+      },
+      {
+        "source": "heinl-defense-of-wake",
+        "locator": "p. 27, Ch. 2, the attempted landing",
+        "quote": "sunk two ships, the destroyers Hayate and Kisaragi, by gunfire and bombing respectively"
+      },
+      {
+        "source": "heinl-defense-of-wake",
+        "locator": "pp. 40-41, Ch. 4, the enemy approach on Wake",
+        "quote": "from which had hammered Wake on 21 and 22 December"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Japanese landing force, first attempt (11 Dec)",
+      "value": "450 Special Naval Landing Force troops",
+      "low": 450,
+      "high": 450,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "heinl-defense-of-wake",
+          "locator": "p. 23, Ch. 2, enemy plans",
+          "quote": "The 450 men of the landing force"
+        }
+      ]
+    },
+    {
+      "label": "Japanese ships lost, first attempt (11 Dec)",
+      "value": "2 destroyers (Hayate and Kisaragi)",
+      "low": 2,
+      "high": 2,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "heinl-defense-of-wake",
+          "locator": "p. 68, Appendix IV, Wake Chronology",
+          "quote": "decisively defeated with loss of two enemy destroyers"
+        },
+        {
+          "source": "heinl-defense-of-wake",
+          "locator": "p. 27, Ch. 2, the attempted landing",
+          "quote": "the destroyers Hayate and"
+        }
+      ]
+    },
+    {
+      "label": "Japanese assault force, final landing (23 Dec)",
+      "value": "about 1,000 Special Naval Landing Force personnel, plus a reserve",
+      "low": 1000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "heinl-defense-of-wake",
+          "locator": "p. 41, Ch. 4, the enemy approach on Wake",
+          "quote": "approximately 1,000 Special naval Landing Force personnel for the assault"
+        }
+      ]
+    },
+    {
+      "label": "US personnel taken prisoner",
+      "value": "368 Marines, 60 Navy, 5 Army and 1,104 civilians",
+      "low": 1537,
+      "high": 1537,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "heinl-defense-of-wake",
+          "locator": "p. 67, Appendix III, US and Japanese Casualties",
+          "quote": "368 Marine, 60 Navy, 5 Army, and 1,104 civilian personnel were taken prisoner after the surrender of Wake"
+        }
+      ]
+    },
+    {
+      "label": "US casualties in the defense (killed, missing, wounded; Marine, Navy and civilian)",
+      "value": "171 in the monograph's grand total",
+      "low": 171,
+      "high": 171,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "heinl-defense-of-wake",
+          "locator": "p. 67, Appendix III, US and Japanese Casualties",
+          "quote": "Grand Total 171"
+        }
+      ]
+    },
+    {
+      "label": "Japanese casualties (author's estimate)",
+      "value": "about 820 killed and 333 wounded (1,153 in all); the monograph calls such figures \"exceedingly approximate\"",
+      "low": 820,
+      "high": 820,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "heinl-defense-of-wake",
+          "locator": "p. 67, Appendix III, US and Japanese Casualties",
+          "quote": "Total estimated Japanese losses: 820 333"
+        },
+        {
+          "source": "heinl-defense-of-wake",
+          "locator": "p. 67, Appendix III, US and Japanese Casualties",
+          "quote": "it will never be possible to obtain other than exceedingly approximate Japanese casualty data"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US Marine detachment, VMF-211 and Navy personnel on Wake (island commander Cdr Winfield S. Cunningham, USN; Marine commander Maj James P.S. Devereux)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "heinl-defense-of-wake",
+          "locator": "p. 68, Appendix IV, Wake Chronology",
+          "quote": "Commander Winfield S. Cunningham, USN, arrives and relieves Major Devereux as island commander."
+        }
+      ]
+    },
+    {
+      "name": "Japanese 11 December landing force (Rear Adm Kajioka)",
+      "side": "axis",
+      "role": "first, failed landing attempt",
+      "cite": [
+        {
+          "source": "heinl-defense-of-wake",
+          "locator": "p. 22, Ch. 2",
+          "quote": "Actual conduct of this operation was delegated to Rear Admiral Kajioka"
+        }
+      ]
+    },
+    {
+      "name": "Maizuru Second Special Naval Landing Force",
+      "side": "axis",
+      "role": "final landing, 23 December",
+      "cite": [
+        {
+          "source": "heinl-defense-of-wake",
+          "locator": "p. 68, Appendix IV, Wake Chronology",
+          "quote": "Maizuru Second Special Naval Landing Force executes predawn landing"
+        }
+      ]
+    },
+    {
+      "name": "Soryu-Hiryu carrier task force",
+      "side": "axis",
+      "role": "carrier air support, 21-23 December",
+      "cite": [
+        {
+          "source": "heinl-defense-of-wake",
+          "locator": "p. 40, Ch. 4",
+          "quote": "Already operating to the north of Wake was the Soryu-Hiryu task force"
+        }
+      ]
+    }
+  ]
 }
