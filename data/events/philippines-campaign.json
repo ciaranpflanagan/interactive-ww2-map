@@ -10,7 +10,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #251 from the CMH campaign brochure 'Philippine Islands, 7 December 1941-10 May 1942' (HyperWar copy). The start is 8 December 1941, Philippine local time (the first Japanese landing, at Bata Island, and the Clark Field attack were that day); the brochure's own heading says 7 December, the date east of the International Date Line, which is the discrepancy check-sources flagged on the Wikidata import. The end, 10 May, is the brochure's heading date; the brochure also says Wainwright ordered the Visayan-Mindanao Force to surrender on 8 May and almost all commands had surrendered by 9 June, so the end is a convention, not the last surrender. Geometry is still the Wikidata point (representative). The brochure carries an editorial note correcting its own statement about MacArthur's departure, so that departure is not used. Left out: the Clark Field controversy, Manila, the southern islands, the Navy's role, Filipino civilian losses, and the Death March (prisoner slice)."
   },
   "time": {
@@ -55,12 +55,27 @@
       {
         "source": "cmh-campaign-philippine-islands",
         "locator": "p. 11",
+        "quote": "Landings on Camiguin Island and at Vigan, Aparri, and Gonzaga in northern Luzon followed on 10 December."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 11",
+        "quote": "The long-awaited main attack began early on the morning of 22 December"
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 11",
         "quote": "the 43,110 men of General Homma's 14th Army entered Luzon's Lingayen Gulf"
       },
       {
         "source": "cmh-campaign-philippine-islands",
         "locator": "p. 14",
         "quote": "On 26 December he notified his commanders that Plan ORANGE was now in effect, thereby reactivating the old prewar plan to defend only Bataan and Corregidor indefinitely."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 20",
+        "quote": "King met with Maj. Gen. Kameichiro Nagano on 9 April to arrange terms for the whole Luzon force."
       },
       {
         "source": "cmh-campaign-philippine-islands",
@@ -86,7 +101,7 @@
   },
   "facts": [
     {
-      "label": "US and Philippine garrison strength on 1 December 1941",
+      "label": "Philippine garrison strength on 1 December 1941",
       "value": "31,095 men",
       "low": 31095,
       "high": 31095,

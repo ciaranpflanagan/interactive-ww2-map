@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New record for issue #251. The Australian official history (Wigmore) says by dawn on 8 December RAAF Hudsons had already attacked the Japanese ships and troops landing at Kota Bharu; the landing is dated 8 December (local) from that. The hour of the landing, the Japanese force and the ground fighting are not recorded: the ground fighting in Wigmore's chapter 8 was not read in enough detail to summarise, and the other landings (Singora, Patani) are left out. Geometry is the town of Kota Bharu (Wikipedia's coordinate), representative: the beaches themselves were not located from a source. Wikidata Q1995675 carries no coordinate."
   },
   "time": {

@@ -8,7 +8,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New record for issue #251. The existing battle-of-corregidor record is the 1945 recapture and is left unchanged. Dates from the CMH brochure: the Japanese bombardment began on 1 May 1942, the landing was on the night of 5-6 May and Wainwright asked for terms late on 6 May. Geometry is the island's present-day coordinate (Wikipedia), representative. Left out: the siege before May (shelling from Bataan), casualty figures (the brochure gives none for Corregidor), the Navy and Marine units in detail."
   },
   "time": {

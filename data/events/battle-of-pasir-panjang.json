@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #251 from Wigmore chapter 17 (page header of that section: 13 February 1942). Only the start date is given: the Wikidata end of 14 February is not supported by the pages read, which describe the withdrawal from the ridge at nightfall the same day. Geometry is still the Wikidata point (representative). Left out: casualties (none given in Wigmore), the Bukit Chandu stand and the Alexandra hospital killings, which were not found in the pages read."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #251 from Wigmore chapter 17 (page header of that section: 13 February 1942). Only the start date is given: the Wikidata end of 14 February is not supported by the pages read, which describe the withdrawal from the ridge at nightfall the same day. Geometry is still the Wikidata point (representative). Left out: casualties (none given in Wigmore), the Bukit Chandu stand and the Alexandra hospital killings, which were not found in the pages read. check-sources (PR #258): the 'wiped out almost to a man' cite was removed: it is Percival's book quoted in Wigmore's footnote, not Wigmore, and the summary did not rest on it."
   },
   "time": {
     "start": "1942-02-13",
@@ -24,7 +24,7 @@
       },
       {
         "source": "wigmore-japanese-thrust",
-        "locator": "Ch. 17, p. 369",
+        "locator": "Ch. 17, p. 370",
         "quote": "the 1st Malaya Brigade and the Bedfordshire and Hertfordshire were withdrawn at nightfall"
       }
     ]
@@ -44,8 +44,23 @@
     ]
   },
   "summary": {
-    "text": "On 13 February 1942, after a two-hour bombardment, the Japanese 18th Division attacked along the Pasir Panjang ridge in the south-west of the Singapore perimeter, heading for the Alexandra area with its ammunition depot and main military hospital. The 1st Malay Battalion, defending the ridge, was gradually overpowered despite determined resistance, and by nightfall the 1st Malaya Brigade had been withdrawn to the Alexandra switchline.",
+    "text": "On 13 February 1942, after a two-hour bombardment, the Japanese 18th Division attacked along the Pasir Panjang ridge, a salient running north-west from the defensive line around Singapore, heading for the Alexandra area with its ammunition depot and main military hospital. The 1st Malay Battalion, defending the ridge, was gradually overpowered despite determined resistance, and by nightfall the 1st Malaya Brigade had been withdrawn to the Alexandra switchline.",
     "cite": [
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 369",
+        "quote": "Pasir Panjang ridge, which formed a salient running north-westward from the general defensive line"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 369",
+        "quote": "after a two-hour bombardment"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 369",
+        "quote": "largest ammunition magazine, the ordnance depot, and the principal military hospital"
+      },
       {
         "source": "wigmore-japanese-thrust",
         "locator": "Ch. 17, p. 369",
@@ -58,13 +73,8 @@
       },
       {
         "source": "wigmore-japanese-thrust",
-        "locator": "Ch. 17, p. 369",
+        "locator": "Ch. 17, p. 370",
         "quote": "the 1st Malaya Brigade and the Bedfordshire and Hertfordshire were withdrawn at nightfall"
-      },
-      {
-        "source": "wigmore-japanese-thrust",
-        "locator": "Ch. 17, p. 369",
-        "quote": "Garrisons of posts held their ground and many of them were wiped out almost to a man."
       }
     ]
   }

@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #251 from Wigmore, The Japanese Thrust (Australian official history, 1957; AWM PDF chapters 15-17) and the CMH East Indies brochure. Geometry is still the Wikidata point (representative), not a drawn shape. Start 8 February: Wigmore's chapter 15 opens on that morning with the shelling, and the landings on the north-west coast began that night soon after 10.30 p.m. End 15 February: cease-fire at 20:30 British time. The number of Allied troops surrendered is disputed between sources (CMH 64,000; Wigmore about 85,000, apparently counting all British forces) and is recorded as a range. Left out: the order of battle on either side, the Japanese crossing in detail, the Kranji-Jurong line, civilian deaths and the Alexandra hospital killings."
   },
   "time": {
@@ -44,12 +44,32 @@
     ]
   },
   "summary": {
-    "text": "After weeks of air attack and shelling, the Japanese crossed the Johore Strait and landed on the north-west coast of Singapore Island from about 22:30 on 8 February 1942, and pushed the defenders back towards the city. With the water supply failing and ammunition and fuel running short, General Percival met General Yamashita on 15 February and accepted unconditional surrender; hostilities were to cease at 20:30 British time. The Australian official history counts about 85,000 British troops falling into Japanese hands, the CMH brochure 64,000.",
+    "text": "After a day of heavy shelling and air attack, the Japanese landed in the 22nd Brigade's sector, where the day's shelling had mainly fallen, from soon after 22:30 on 8 February 1942, and by 13 February had pushed the defenders back to an arc between them and the town. With the water supply failing and ammunition and fuel running short, General Percival met General Yamashita on 15 February and accepted unconditional surrender; hostilities were to cease at 20:30 British time. The Australian official history counts about 85,000 British troops falling into Japanese hands, the CMH brochure 64,000.",
     "cite": [
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 15, p. 308",
+        "quote": "on 8th February brought with it still greater enemy air activity"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 15, p. 308",
+        "quote": "The weight of these attacks fell principally in the 22nd Brigade's sector."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 15, p. 309",
+        "quote": "telling him of extensive landings on his sector"
+      },
       {
         "source": "wigmore-japanese-thrust",
         "locator": "Ch. 15, p. 309",
         "quote": "the landings, aided by heavy concentrations of mortar as well as artillery fire, had in fact begun soon after 10.30 p.m. in all his battalion sectors."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 368",
+        "quote": "Troops were disposed along an arc between the enemy and the town"
       },
       {
         "source": "wigmore-japanese-thrust",
@@ -101,8 +121,8 @@
       ]
     },
     {
-      "label": "Japanese casualties in the capture of the island",
-      "value": "1,714 killed and 3,378 wounded",
+      "label": "Japanese killed in the capture of the island",
+      "value": "1,714 (with 3,378 wounded)",
       "low": 1714,
       "high": 1714,
       "side": "axis",
