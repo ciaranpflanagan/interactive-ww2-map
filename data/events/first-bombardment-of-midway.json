@@ -9,16 +9,17 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened from the Wikidata import (issue #252). Date and summary from the Navy chronology's 7 December 1941 entry. Point is still Wikidata's single representative coordinate; no fetched source gives the ships' position or the time of the bombardment, so no track. Wikipedia and other sources not consulted for ship names (the chronology names Ushio and Sazanami). Not added: images, casualty figures (not given)."
   },
   "time": {
     "start": "1941-12-07",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q5452562 P585"
+        "source": "usn-chronology-1941",
+        "locator": "December 7",
+        "quote": "Midway Island is bombarded by Japanese Midway Neutralization"
       }
     ]
   },
@@ -37,12 +38,52 @@
     ]
   },
   "summary": {
-    "text": "World War II engagement.",
+    "text": "On the day of the Pearl Harbor attack, two Japanese destroyers shelled Midway Island. Marine shore batteries returned fire, and two US submarines on patrol there made no successful attack on the ships, which then withdrew.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q5452562 description"
+        "source": "usn-chronology-1941",
+        "locator": "December 7",
+        "quote": "Midway Island is bombarded by Japanese Midway Neutralization Unit (Captain Kaname Konishi) consisting of destroyers Ushio and Sazanami"
+      },
+      {
+        "source": "usn-chronology-1941",
+        "locator": "December 7",
+        "quote": "Marine shore batteries (6th Defense Battalion) return the fire"
+      },
+      {
+        "source": "usn-chronology-1941",
+        "locator": "December 7",
+        "quote": "Trout (SS-202), makes no contact with the enemy ships"
+      },
+      {
+        "source": "usn-chronology-1941",
+        "locator": "December 7",
+        "quote": "the other, Argonaut (SS-166), is unable to make a successful approach, and Ushio and Sazanami retire from the area"
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "Japanese Midway Neutralization Unit (destroyers Ushio and Sazanami)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "usn-chronology-1941",
+          "locator": "December 7",
+          "quote": "destroyers Ushio and Sazanami"
+        }
+      ]
+    },
+    {
+      "name": "US 6th Defense Battalion (Marine shore batteries)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "usn-chronology-1941",
+          "locator": "December 7",
+          "quote": "Marine shore batteries (6th Defense Battalion)"
+        }
+      ]
+    }
+  ]
 }

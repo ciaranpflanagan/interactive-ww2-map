@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened from the Wikidata import (issue #252). Dates and loss figures from the US Navy chronology and USSBS ch. 4. Point is still Wikidata's single representative coordinate. NO TRACK: the fetched sources give dated positions only for single ships on single days (Shoho 7 May; Lexington scuttled and Yorktown damaged on 8 May, neither with a time), so no carrier route with strictly increasing times could be built without inventing positions. Loss figures (66 US / 80 Japanese aircraft; 543 / about 900 personnel) are USSBS Appendix 16 only, so they are not given as a range; the USSBS says Japanese data came from translated records. No Commons image added: no file page was fetched this session."
   },
   "time": {
     "start": "1942-05-04",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q207165 P580 / P582"
+        "source": "usn-chronology-1942",
+        "locator": "May 4, Mon.",
+        "quote": "Battle of the Coral Sea opens as TF 17"
+      },
+      {
+        "source": "usn-chronology-1942",
+        "locator": "May 8, Fri.",
+        "quote": "Battle of the Coral Sea concludes as carrier Lexington"
       }
     ]
   },
@@ -38,12 +44,170 @@
     ]
   },
   "summary": {
-    "text": "1942 major naval battle in the Pacific Theater of World War II.",
+    "text": "A carrier battle in which the opposing warships never exchanged a shot; all damage was done by carrier aircraft. US aircraft struck the Japanese at Tulagi on 4 May and sank the light carrier Shoho on 7 May; on 8 May the two carrier forces found each other, Lexington was lost and the Japanese Shokaku was badly damaged. The Port Moresby invasion force turned back.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q207165 description"
+        "source": "usn-chronology-1942",
+        "locator": "May 8, Fri.",
+        "quote": "the first engagement in modern naval history in which opposing warships do not exchange a shot; all damage is inflicted by carrier aircraft"
+      },
+      {
+        "source": "usn-chronology-1942",
+        "locator": "May 4, Mon.",
+        "quote": "attacks Japanese Tulagi Invasion Force (Rear Admiral Shima Kiyohide) at Tulagi"
+      },
+      {
+        "source": "ussbs-campaigns-pacific-war-ch4",
+        "locator": "The Coral Sea Battle",
+        "quote": "the two forces located each other and simultaneously launched aircraft to attack"
+      },
+      {
+        "source": "ussbs-campaigns-pacific-war-ch4",
+        "locator": "The Coral Sea Battle",
+        "quote": "Dive bomb and torpedo hits sank the Shoho within 15 minutes of the first hit"
+      },
+      {
+        "source": "ussbs-campaigns-pacific-war-ch4",
+        "locator": "Consequences of the Engagement",
+        "quote": "With the turning back of the Port Moresby occupation force at the Battle of the Coral Sea"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Japanese carrier sunk",
+      "value": "Shōhō (light carrier), 7 May, off Misima Island, 10°29'S 152°55'E",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "usn-chronology-1942",
+          "locator": "May 7, Thu.",
+          "quote": "sink small carrier Shoho in Coral Sea, off Misima Island, 10°29'S, 152°55'E"
+        }
+      ]
+    },
+    {
+      "label": "US carrier lost",
+      "value": "Lexington, 8 May; scuttled by the destroyer Phelps at 15°12'S 155°27'E",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "usn-chronology-1942",
+          "locator": "May 8, Fri.",
+          "quote": "She is then scuttled by destroyer Phelps (DD-360), 15°12'S, 155°27'E"
+        },
+        {
+          "source": "ussbs-campaigns-pacific-war-ch4",
+          "locator": "The Coral Sea Battle",
+          "quote": "had to be abandoned and sunk by United States destroyers"
+        }
+      ]
+    },
+    {
+      "label": "Other carriers damaged",
+      "value": "Yorktown (US); Shōkaku (Japan)",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-ch4",
+          "locator": "The Coral Sea Battle",
+          "quote": "the Japanese carrier Shokaku received severe damage as a result of six hits by dive bombers"
+        },
+        {
+          "source": "ussbs-campaigns-pacific-war-ch4",
+          "locator": "Appendix 16",
+          "quote": "Yorktown (CV)"
+        }
+      ]
+    },
+    {
+      "label": "Aircraft lost, US",
+      "value": "66",
+      "low": 66,
+      "high": 66,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-ch4",
+          "locator": "Appendix 16, Detailed Losses",
+          "quote": "66"
+        }
+      ]
+    },
+    {
+      "label": "Aircraft lost, Japan",
+      "value": "80",
+      "low": 80,
+      "high": 80,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-ch4",
+          "locator": "Appendix 16, Detailed Losses",
+          "quote": "80"
+        }
+      ]
+    },
+    {
+      "label": "Personnel lost, US",
+      "value": "543",
+      "low": 543,
+      "high": 543,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-ch4",
+          "locator": "Appendix 16, Detailed Losses",
+          "quote": "543"
+        }
+      ]
+    },
+    {
+      "label": "Personnel lost, Japan",
+      "value": "about 900",
+      "low": 900,
+      "high": 900,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-ch4",
+          "locator": "Appendix 16, Detailed Losses",
+          "quote": "900 (about)"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "US Task Force 17 (Rear Admiral Frank Jack Fletcher; carriers Yorktown and Lexington)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "usn-chronology-1942",
+          "locator": "May 4, Mon.",
+          "quote": "TF 17 (Rear Admiral Frank Jack Fletcher)"
+        },
+        {
+          "source": "ussbs-campaigns-pacific-war-ch4",
+          "locator": "Plans",
+          "quote": "a United States task force built around the carriers Lexington and Yorktown"
+        }
+      ]
+    },
+    {
+      "name": "Japanese carrier striking force (Shōkaku, Zuikaku) and Port Moresby invasion force",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-ch4",
+          "locator": "Appendix 15",
+          "quote": "Zuikaku (CV)"
+        },
+        {
+          "source": "ussbs-campaigns-pacific-war-ch4",
+          "locator": "Plans",
+          "quote": "On 30 April 1942 an occupation force with strong combatant escort departed Truk"
+        }
+      ]
+    }
+  ]
 }
