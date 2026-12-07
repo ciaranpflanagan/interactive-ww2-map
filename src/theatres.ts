@@ -5,7 +5,7 @@ export const THEATRES = [
   { id: 'western-europe', label: 'Western Europe', center: [-0.7, 49.2], zoom: 7 },
   { id: 'eastern-front', label: 'Eastern Front', center: [37, 52], zoom: 4 },
   { id: 'mediterranean-north-africa', label: 'Mediterranean and North Africa', center: [15, 35], zoom: 4 },
-  { id: 'pacific', label: 'Pacific', center: [150, 5], zoom: 3 },
+  { id: 'pacific', label: 'Pacific', center: [150, 12], zoom: 2.5 },
   { id: 'atlantic', label: 'Atlantic', center: [-35, 45], zoom: 3 },
   { id: 'other', label: 'Other', center: [20, 30], zoom: 2 },
 ] as const satisfies readonly { id: string; label: string; center: readonly [number, number]; zoom: number }[];

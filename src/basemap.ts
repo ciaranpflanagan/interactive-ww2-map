@@ -72,8 +72,8 @@ function read(): Basemap | null {
   } catch { return null; }
 }
 
-/** The basemap a theatre opens on when the reader has not chosen one: the ocean relief for the Atlantic, the plain map elsewhere. */
-export const defaultBasemap = (theatre: string): Basemap => (theatre === 'atlantic' ? 'ocean' : 'map');
+/** The basemap a theatre opens on when the reader has not chosen one: the ocean relief for the ocean theatres (Atlantic, Pacific), the plain map elsewhere. */
+export const defaultBasemap = (theatre: string): Basemap => (theatre === 'atlantic' || theatre === 'pacific' ? 'ocean' : 'map');
 
 /** `override` (from a deep link) wins for this visit only: it is never written to the stored preference.
  *  Returns null until the reader (or a link, or a stored preference) has chosen, so the caller can apply a per-theatre default. */
