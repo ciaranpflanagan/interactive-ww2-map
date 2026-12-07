@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened from the Wikidata import (issue #252). Dates, summary and facts from the US Navy chronology (1942) and USSBS ch. 5. Point is still Wikidata's single representative coordinate (it lies well north-east of the atoll). TRACK: the carrier Yorktown only. Start: 2 June, 'about 350 miles northeast of Midway' (chronology, TF 17 and TF 16 rendezvous); the vertex is hand-computed by Claude as 350 nautical miles on bearing 045 from Midway (28.2N 177.35W, the Wikidata point used for the Midway record), so it is approximate and assumes nautical miles. End: 7 June, 30°36'N 176°34'W, where the chronology says Yorktown sank. The line between them is a straight interpolation, not a sourced route. Longitudes stay inside -180..180. Not drawn: the Japanese First Air Fleet (Mobile Force) and the other US carriers. The fetched sources give no positions for them before the carriers' loss; USSBS and the chronology give different final positions (Akagi USSBS 30°30'N 178°40'W vs chronology 30°30'N 179°08'W; Soryu 30°42.5'N 178°37.5'W vs 30°38'N 179°13'W; Hiryu USSBS 31°27.5'N 179°23.5'E vs chronology 31°38'N 178°51'W; Kaga agree to the minute), so no single line was drawn. USSBS appendix 23 pages disagree on whether Kaga sank on 5 or 6 June (Tokyo time); not used. Casualty and aircraft figures are USSBS Appendix 25 only (single source, not a range). The chronology's 4 June entry says the battle 'opens' with the PBY attack on the Occupation Force; USSBS dates first contact to 3 June, so the start date is 4 June per the chronology. Not added: images (no Commons file page fetched)."
   },
   "time": {
     "start": "1942-06-04",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q173034 P580 / P582"
+        "source": "usn-chronology-1942",
+        "locator": "June 4, Thu.",
+        "quote": "Battle of Midway opens as PBYs attack Occupation Force"
+      },
+      {
+        "source": "usn-chronology-1942",
+        "locator": "June 7, Sun.",
+        "quote": "Carrier Yorktown (CV-5) sinks as the result of heavy damage incurred on 4 and 6 June"
       }
     ]
   },
@@ -38,11 +44,168 @@
     ]
   },
   "summary": {
-    "text": "1942 World War II naval battle.",
+    "text": "Japan's plan to take Midway and draw out the US carriers ended with the loss of four of its fleet carriers. US carrier dive-bombers sank Kaga and Soryu on 4 June and, with Hiryu, Akagi was scuttled the next morning; the American carrier Yorktown was hit on 4 June and sunk by a submarine on 7 June. The invasion was called off.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q173034 description"
+        "source": "ussbs-campaigns-pacific-war-ch5",
+        "locator": "The Battle",
+        "quote": "the loss of all four aircraft carriers of the striking force"
+      },
+      {
+        "source": "ussbs-campaigns-pacific-war-ch5",
+        "locator": "The Battle",
+        "quote": "Yorktown and the destroyer Hammen were sunk by torpedoes from the Japanese  submarine I-168"
+      },
+      {
+        "source": "ussbs-campaigns-pacific-war-ch5",
+        "locator": "The Japanese Retirement",
+        "quote": "Admiral Yamamoto ordered abandonment of the operation and retirement of all ships"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Japanese carriers lost",
+      "value": "4 (Akagi, Kaga, Sōryū, Hiryū)",
+      "low": 4,
+      "high": 4,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-ch5",
+          "locator": "Consequences of the Battle",
+          "quote": "The loss of 4 of their finest aircraft carriers"
+        }
+      ]
+    },
+    {
+      "label": "US carrier lost",
+      "value": "Yorktown (sank 7 June)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "usn-chronology-1942",
+          "locator": "June 7, Sun.",
+          "quote": "Carrier Yorktown (CV-5) sinks as the result of heavy damage incurred on 4 and 6 June, 30°36'N, 176°34'W"
+        }
+      ]
+    },
+    {
+      "label": "Aircraft lost, Japan",
+      "value": "253",
+      "low": 253,
+      "high": 253,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-ch5",
+          "locator": "Appendix 25, Detailed Losses",
+          "quote": "Aircraft 253"
+        },
+        {
+          "source": "ussbs-campaigns-pacific-war-ch5",
+          "locator": "Consequences of the Battle",
+          "quote": "together with 250 aircraft"
+        }
+      ]
+    },
+    {
+      "label": "Aircraft lost, US",
+      "value": "150",
+      "low": 150,
+      "high": 150,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-ch5",
+          "locator": "Appendix 25, Detailed Losses",
+          "quote": "Aircraft 150"
+        }
+      ]
+    },
+    {
+      "label": "Personnel lost, Japan",
+      "value": "3,500",
+      "low": 3500,
+      "high": 3500,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-ch5",
+          "locator": "Appendix 25, Detailed Losses",
+          "quote": "Personnel 3500"
+        }
+      ]
+    },
+    {
+      "label": "Personnel lost, US",
+      "value": "307",
+      "low": 307,
+      "high": 307,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-ch5",
+          "locator": "Appendix 25, Detailed Losses",
+          "quote": "Personnel 307"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Japanese First Air Fleet carrier striking force (Vice Admiral Nagumo Chuichi)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "usn-chronology-1942",
+          "locator": "May 27, Wed.",
+          "quote": "First Mobile Force, Carrier Strike Force (Vice Admiral Nagumo Chuichi)"
+        }
+      ]
+    },
+    {
+      "name": "US Task Forces 16 and 17 (Rear Admirals Spruance and Fletcher; carriers Enterprise, Hornet, Yorktown)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "usn-chronology-1942",
+          "locator": "June 2, Tue.",
+          "quote": "a force that consists of three carriers, seven heavy cruisers, one light cruiser, 16 destroyers, and two oilers"
+        }
+      ]
+    }
+  ],
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1942-06-02",
+        "coordinates": [
+          -172.57,
+          32.32
+        ],
+        "cite": [
+          {
+            "source": "usn-chronology-1942",
+            "locator": "June 2, Tue.",
+            "quote": "rendezvous about 350 miles northeast of Midway"
+          }
+        ]
+      },
+      {
+        "at": "1942-06-07",
+        "coordinates": [
+          -176.5667,
+          30.6
+        ],
+        "cite": [
+          {
+            "source": "usn-chronology-1942",
+            "locator": "June 7, Sun.",
+            "quote": "Carrier Yorktown (CV-5) sinks as the result of heavy damage incurred on 4 and 6 June, 30°36'N, 176°34'W"
+          }
+        ]
       }
     ]
   }
