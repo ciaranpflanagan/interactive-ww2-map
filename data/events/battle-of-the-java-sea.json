@@ -7,43 +7,158 @@
   "wikidata": "Q263142",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Java_Sea",
   "zoom": {
-    "min": 5
+    "min": 7
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #251 from the US Navy Office of Naval Intelligence combat narrative 'The Java Sea Campaign' (1943; HyperWar copy) and the USSBS. Times are Java time. The narrative says it rests largely on the American destroyers' reports because most other ships did not survive, and that there are gaps; Japanese losses are not given as a count (it says some ships 'probably sank'), so none is shown. Geometry is one point, the position where Perth reported De Ruyter and Java disabled (representative of a battle fought over several hours across the sea north of Java); the Wikidata point (5 S, 111 E) is replaced. Left out: the Japanese order of battle (not given in the sources read), Houston and Perth's later action in Sunda Strait on 28 February, the Exeter's loss on 1 March, and a Commons image (none checked)."
   },
   "time": {
     "start": "1942-02-27",
+    "end": "1942-02-28",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q263142 P585"
+        "source": "oni-java-sea-campaign",
+        "locator": "p. 58",
+        "quote": "The enemy opened fire at 1616."
+      },
+      {
+        "source": "oni-java-sea-campaign",
+        "locator": "p. 75",
+        "quote": "about 0100 (February 28th) the two cruisers set course for Tandjong Priok"
+      },
+      {
+        "source": "oni-java-sea-campaign",
+        "locator": "p. 74",
+        "quote": "sank at about 0130"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      111,
-      -5
+      112.0,
+      -6.0
     ],
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q263142 P625"
+        "source": "oni-java-sea-campaign",
+        "locator": "p. 75",
+        "quote": "latitude 06°00' S., longitude"
+      },
+      {
+        "source": "oni-java-sea-campaign",
+        "locator": "p. 50",
+        "quote": "112°00' E."
       }
     ]
   },
   "summary": {
-    "text": "1942 naval battle on the Pacific campaign of WWII, in present-day western Indonesia.",
+    "text": "On 27 February 1942 an Allied striking force under the Dutch Admiral Doorman, made up of Dutch, British, American and Australian cruisers and destroyers that had never trained together, sailed from Surabaya to intercept a large Japanese invasion convoy heading for Java. The two fleets engaged from about 16:16. The Allied force never reached the transports; it lost the cruisers De Ruyter and Java and the destroyers Kortenaer, Electra and Jupiter, and the surviving ships were scattered in the following days.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q263142 description"
+        "source": "oni-java-sea-campaign",
+        "locator": "p. 51",
+        "quote": "It was the attempt to stop the Japanese expedition coming in from the northeast that led to the Battle of the Java Sea."
+      },
+      {
+        "source": "oni-java-sea-campaign",
+        "locator": "p. 51",
+        "quote": "It was composed of ships of four nations which had had little opportunity of joint training"
+      },
+      {
+        "source": "oni-java-sea-campaign",
+        "locator": "p. 58",
+        "quote": "The enemy opened fire at 1616."
+      },
+      {
+        "source": "oni-java-sea-campaign",
+        "locator": "p. None",
+        "quote": "In the Battle of Java Sea the Japanese successfully prevented our striking force from reaching their convoys."
+      },
+      {
+        "source": "oni-java-sea-campaign",
+        "locator": "p. 77",
+        "quote": "we lost the cruisers De Ruyter and Java and the destroyers Kortenaer, Electra, and Jupiter"
+      },
+      {
+        "source": "oni-java-sea-campaign",
+        "locator": "p. 77",
+        "quote": "The battle also resulted in the splitting of what remained of our striking force."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Allied ships lost",
+      "value": "5: cruisers De Ruyter and Java; destroyers Kortenaer, Electra and Jupiter",
+      "low": 5,
+      "high": 5,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "oni-java-sea-campaign",
+          "locator": "p. 77",
+          "quote": "we lost the cruisers De Ruyter and Java and the destroyers Kortenaer, Electra, and Jupiter"
+        }
+      ]
+    },
+    {
+      "label": "Allied striking force",
+      "value": "2 heavy cruisers, 3 light cruisers and 10 destroyers, of four nations",
+      "low": 15,
+      "high": 15,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-3",
+          "locator": "Battle of the Java Sea",
+          "quote": "there remained a striking force of 2 heavy cruisers, 3 light cruisers and 10 destroyers belonging to four different nations"
+        }
+      ]
+    },
+    {
+      "label": "Japanese convoy as reported to Doorman on 27 February (Allied estimate)",
+      "value": "39 to 45 transports, escorted by 2 or 3 cruisers and 8 to 12 destroyers",
+      "low": 39,
+      "high": 45,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "oni-java-sea-campaign",
+          "locator": "p. 54",
+          "quote": "It was known that a convoy of 39 to 45 transports, escorted by 2 or 3 cruisers and 8 to 12 destroyers"
+        }
+      ]
+    },
+    {
+      "label": "Kortenaer survivors picked up by Encounter",
+      "value": "113 of a crew of 153",
+      "low": 113,
+      "high": 113,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "oni-java-sea-campaign",
+          "locator": "p. 74",
+          "quote": "Encounter was ordered to stop and picked up 113 men of the Kortenaer's crew of 153."
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Allied striking force under Admiral Doorman (Dutch, British, American, Australian ships)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "oni-java-sea-campaign",
+          "locator": "p. 51",
+          "quote": "It was composed of ships of four nations which had had little opportunity of joint training"
+        }
+      ]
+    }
+  ]
 }

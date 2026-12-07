@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #251 from Wigmore, The Japanese Thrust (Australian official history, 1957; AWM PDF chapters 15-17) and the CMH East Indies brochure. Geometry is still the Wikidata point (representative), not a drawn shape. Start 8 February: Wigmore's chapter 15 opens on that morning with the shelling, and the landings on the north-west coast began that night soon after 10.30 p.m. End 15 February: cease-fire at 20:30 British time. The number of Allied troops surrendered is disputed between sources (CMH 64,000; Wigmore about 85,000, apparently counting all British forces) and is recorded as a range. Left out: the order of battle on either side, the Japanese crossing in detail, the Kranji-Jurong line, civilian deaths and the Alexandra hospital killings."
   },
   "time": {
     "start": "1942-02-08",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q296754 P580 / P582"
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 15, p. 309",
+        "quote": "the landings, aided by heavy concentrations of mortar as well as artillery fire, had in fact begun soon after 10.30 p.m. in all his battalion sectors."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 379",
+        "quote": "(b) Hostilities to cease at 2030 hours, British time"
       }
     ]
   },
@@ -38,12 +44,75 @@
     ]
   },
   "summary": {
-    "text": "1942 World War II battle.",
+    "text": "After weeks of air attack and shelling, the Japanese crossed the Johore Strait and landed on the north-west coast of Singapore Island from about 22:30 on 8 February 1942, and pushed the defenders back towards the city. With the water supply failing and ammunition and fuel running short, General Percival met General Yamashita on 15 February and accepted unconditional surrender; hostilities were to cease at 20:30 British time. The Australian official history counts about 85,000 British troops falling into Japanese hands, the CMH brochure 64,000.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q296754 description"
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 15, p. 309",
+        "quote": "the landings, aided by heavy concentrations of mortar as well as artillery fire, had in fact begun soon after 10.30 p.m. in all his battalion sectors."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 377",
+        "quote": "Percival said that only a few days' reserve of military rations remained"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 379",
+        "quote": "(a) There must be an unconditional surrender of all military forces"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 379",
+        "quote": "(b) Hostilities to cease at 2030 hours, British time"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 382",
+        "quote": "British forces numbering about 85,000"
+      },
+      {
+        "source": "cmh-campaign-east-indies",
+        "locator": "p. 14",
+        "quote": "General Percival surrendered Singapore and 64,000 troops with all weapons."
       }
     ]
-  }
+  },
+  "parent": "malayan-campaign",
+  "facts": [
+    {
+      "label": "Allied forces surrendered at Singapore",
+      "value": "64,000 (CMH East Indies brochure) to about 85,000 (Wigmore)",
+      "low": 64000,
+      "high": 85000,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-campaign-east-indies",
+          "locator": "p. 14",
+          "quote": "General Percival surrendered Singapore and 64,000 troops with all weapons."
+        },
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 17, p. 382",
+          "quote": "British forces numbering about 85,000"
+        }
+      ]
+    },
+    {
+      "label": "Japanese casualties in the capture of the island",
+      "value": "1,714 killed and 3,378 wounded",
+      "low": 1714,
+      "high": 1714,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 17, p. 382",
+          "quote": "the Japanese casualties in the capture of the island were 1,714 killed and 3,378 wounded"
+        }
+      ]
+    }
+  ]
 }

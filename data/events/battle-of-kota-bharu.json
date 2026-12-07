@@ -1,0 +1,97 @@
+{
+  "id": "battle-of-kota-bharu",
+  "name": "Landing at Kota Bharu",
+  "kind": "landing",
+  "theatre": "pacific",
+  "parent": "malayan-campaign",
+  "wikidata": "Q1995675",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kota_Bharu",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record for issue #251. The Australian official history (Wigmore) says by dawn on 8 December RAAF Hudsons had already attacked the Japanese ships and troops landing at Kota Bharu; the landing is dated 8 December (local) from that. The hour of the landing, the Japanese force and the ground fighting are not recorded: the ground fighting in Wigmore's chapter 8 was not read in enough detail to summarise, and the other landings (Singora, Patani) are left out. Geometry is the town of Kota Bharu (Wikipedia's coordinate), representative: the beaches themselves were not located from a source. Wikidata Q1995675 carries no coordinate."
+  },
+  "time": {
+    "start": "1941-12-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 137",
+        "quote": "against Japanese ships and troops engaged in the landing at Kota Bharu"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      102.25,
+      6.13333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Kota Bharu (revision 1389415163), infobox coordinates 6.13333 N, 102.25 E",
+        "quote": "6.13333333, 102.25"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 8 December 1941 Japanese troops landed from transports at Kota Bharu, in the extreme north-east of Malaya. Hudson bombers of No. 1 Squadron RAAF flew seventeen sorties against the ships and troops by dawn, and the Australian official history records that one transport was blown up and others hit, at the cost of two Hudsons and their crews.",
+    "cite": [
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 137",
+        "quote": "against Japanese ships and troops engaged in the landing at Kota Bharu"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 137",
+        "quote": "Of the squadron's ten serviceable Hudsons, two, with their crews, had been lost."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 137",
+        "quote": "It appeared, when results were reviewed, that one transport had been blown up"
+      },
+      {
+        "source": "admiralty-bs14-prince-of-wales-repulse",
+        "locator": "p. 7",
+        "quote": "landings were made at Kota Bharu in the extreme north-east"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "RAAF Hudson sorties against the landing, by dawn on 8 December",
+      "value": "17",
+      "low": 17,
+      "high": 17,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 8, p. 137",
+          "quote": "seventeen sorties had been carried out"
+        }
+      ]
+    },
+    {
+      "label": "RAAF Hudsons lost (of 10 serviceable)",
+      "value": "2, with their crews",
+      "low": 2,
+      "high": 2,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 8, p. 137",
+          "quote": "Of the squadron's ten serviceable Hudsons, two, with their crews, had been lost."
+        }
+      ]
+    }
+  ]
+}

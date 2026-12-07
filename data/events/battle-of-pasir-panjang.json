@@ -7,20 +7,25 @@
   "wikidata": "Q4208426",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pasir_Panjang",
   "zoom": {
-    "min": 7
+    "min": 8
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #251 from Wigmore chapter 17 (page header of that section: 13 February 1942). Only the start date is given: the Wikidata end of 14 February is not supported by the pages read, which describe the withdrawal from the ridge at nightfall the same day. Geometry is still the Wikidata point (representative). Left out: casualties (none given in Wigmore), the Bukit Chandu stand and the Alexandra hospital killings, which were not found in the pages read."
   },
   "time": {
     "start": "1942-02-13",
-    "end": "1942-02-14",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4208426 P580 / P582"
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 369",
+        "quote": "the 18th Japanese Division thrust towards the Alexandra area"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 369",
+        "quote": "the 1st Malaya Brigade and the Bedfordshire and Hertfordshire were withdrawn at nightfall"
       }
     ]
   },
@@ -39,11 +44,27 @@
     ]
   },
   "summary": {
-    "text": "1942 final battle in Singapore during World War 2 against the Japanese.",
+    "text": "On 13 February 1942, after a two-hour bombardment, the Japanese 18th Division attacked along the Pasir Panjang ridge in the south-west of the Singapore perimeter, heading for the Alexandra area with its ammunition depot and main military hospital. The 1st Malay Battalion, defending the ridge, was gradually overpowered despite determined resistance, and by nightfall the 1st Malaya Brigade had been withdrawn to the Alexandra switchline.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4208426 description"
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 369",
+        "quote": "the 18th Japanese Division thrust towards the Alexandra area"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 369",
+        "quote": "Despite their determined resistance, however, they were gradually overpowered."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 369",
+        "quote": "the 1st Malaya Brigade and the Bedfordshire and Hertfordshire were withdrawn at nightfall"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 17, p. 369",
+        "quote": "Garrisons of posts held their ground and many of them were wiped out almost to a man."
       }
     ]
   }
