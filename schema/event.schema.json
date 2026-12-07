@@ -103,6 +103,26 @@
         "properties": { "name": { "type": "string" }, "side": { "enum": ["allied", "axis", "other"] }, "role": { "type": "string" }, "cite": { "$ref": "#/$defs/cites" } }
       }
     },
+    "images": { "$ref": "#/$defs/images" },
+    "modern": {
+      "type": "array",
+      "description": "Present-day places tied to the event (memorials, museums, cemeteries, surviving fortifications).",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["name", "kind", "coordinates", "cite"],
+        "properties": {
+          "name": { "type": "string" },
+          "kind": { "enum": ["memorial", "museum", "cemetery", "fortification", "landmark", "other"] },
+          "coordinates": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+          "osm": { "type": "string", "pattern": "^(node|way|relation)/[0-9]+$" },
+          "url": { "type": "string", "format": "uri" },
+          "cite": { "$ref": "#/$defs/cites" },
+          "facts": { "$ref": "#/$defs/facts", "description": "Cited facts about the present-day place, e.g. a cemetery's burials. Same rules as event facts." },
+          "images": { "$ref": "#/$defs/images", "description": "Photographs of the present-day place from Wikimedia Commons. Same rules as event images; at most one has hero: true." }
+        }
+      }
+    }
+  },
+  "$defs": {
     "images": {
       "type": "array",
       "description": "Photographs or maps from Wikimedia Commons. See CLAUDE.md > Images. At most one has hero: true.",
@@ -120,24 +140,6 @@
         }
       }
     },
-    "modern": {
-      "type": "array",
-      "description": "Present-day places tied to the event (memorials, museums, cemeteries, surviving fortifications).",
-      "items": {
-        "type": "object", "additionalProperties": false, "required": ["name", "kind", "coordinates", "cite"],
-        "properties": {
-          "name": { "type": "string" },
-          "kind": { "enum": ["memorial", "museum", "cemetery", "fortification", "landmark", "other"] },
-          "coordinates": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
-          "osm": { "type": "string", "pattern": "^(node|way|relation)/[0-9]+$" },
-          "url": { "type": "string", "format": "uri" },
-          "cite": { "$ref": "#/$defs/cites" },
-          "facts": { "$ref": "#/$defs/facts", "description": "Cited facts about the present-day place, e.g. a cemetery's burials. Same rules as event facts." }
-        }
-      }
-    }
-  },
-  "$defs": {
     "facts": {
       "type": "array",
       "items": {
