@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened from the Wikidata import (issue #252). Date and summary from the Navy chronology's 7 December 1941 entry. Point is still Wikidata's single representative coordinate; no fetched source gives the ships' position or the time of the bombardment, so no track. Wikipedia and other sources not consulted for ship names (the chronology names Ushio and Sazanami). Not added: images, casualty figures (not given)."
   },
   "time": {
@@ -53,7 +53,12 @@
       {
         "source": "usn-chronology-1941",
         "locator": "December 7",
-        "quote": "and Ushio and Sazanami retire from the area"
+        "quote": "Trout (SS-202), makes no contact with the enemy ships"
+      },
+      {
+        "source": "usn-chronology-1941",
+        "locator": "December 7",
+        "quote": "the other, Argonaut (SS-166), is unable to make a successful approach, and Ushio and Sazanami retire from the area"
       }
     ]
   },

@@ -9,7 +9,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened from the Wikidata import (issue #252). Dates and loss figures from the US Navy chronology and USSBS ch. 4. Point is still Wikidata's single representative coordinate. NO TRACK: the fetched sources give dated positions only for single ships on single days (Shoho 7 May; Lexington scuttled and Yorktown damaged on 8 May, neither with a time), so no carrier route with strictly increasing times could be built without inventing positions. Loss figures (66 US / 80 Japanese aircraft; 543 / about 900 personnel) are USSBS Appendix 16 only, so they are not given as a range; the USSBS says Japanese data came from translated records. No Commons image added: no file page was fetched this session."
   },
   "time": {
@@ -44,12 +44,22 @@
     ]
   },
   "summary": {
-    "text": "A carrier battle in which the opposing fleets never came within gun range of each other. US aircraft struck the Japanese at Tulagi on 4 May and sank the light carrier Shoho on 7 May; on 8 May the two carrier forces found each other, Lexington was lost and the Japanese Shokaku was badly damaged. The Port Moresby invasion force turned back.",
+    "text": "A carrier battle in which the opposing warships never exchanged a shot; all damage was done by carrier aircraft. US aircraft struck the Japanese at Tulagi on 4 May and sank the light carrier Shoho on 7 May; on 8 May the two carrier forces found each other, Lexington was lost and the Japanese Shokaku was badly damaged. The Port Moresby invasion force turned back.",
     "cite": [
       {
         "source": "usn-chronology-1942",
         "locator": "May 8, Fri.",
-        "quote": "the first engagement in modern naval history in which opposing warships do not exchange a shot"
+        "quote": "the first engagement in modern naval history in which opposing warships do not exchange a shot; all damage is inflicted by carrier aircraft"
+      },
+      {
+        "source": "usn-chronology-1942",
+        "locator": "May 4, Mon.",
+        "quote": "attacks Japanese Tulagi Invasion Force (Rear Admiral Shima Kiyohide) at Tulagi"
+      },
+      {
+        "source": "ussbs-campaigns-pacific-war-ch4",
+        "locator": "The Coral Sea Battle",
+        "quote": "the two forces located each other and simultaneously launched aircraft to attack"
       },
       {
         "source": "ussbs-campaigns-pacific-war-ch4",

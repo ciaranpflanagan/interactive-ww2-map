@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened from the Wikidata import (issue #252). Dates, summary and facts from the US Navy chronology (1942) and USSBS ch. 5. Point is still Wikidata's single representative coordinate (it lies well north-east of the atoll). TRACK: the carrier Yorktown only. Start: 2 June, 'about 350 miles northeast of Midway' (chronology, TF 17 and TF 16 rendezvous); the vertex is hand-computed by Claude as 350 nautical miles on bearing 045 from Midway (28.2N 177.35W, the Wikidata point used for the Midway record), so it is approximate and assumes nautical miles. End: 7 June, 30°36'N 176°34'W, where the chronology says Yorktown sank. The line between them is a straight interpolation, not a sourced route. Longitudes stay inside -180..180. Not drawn: the Japanese First Air Fleet (Mobile Force) and the other US carriers. The fetched sources give no positions for them before the carriers' loss; USSBS and the chronology give different final positions (Akagi USSBS 30°30'N 178°40'W vs chronology 30°30'N 179°08'W; Soryu 30°42.5'N 178°37.5'W vs 30°38'N 179°13'W; Hiryu USSBS 31°27.5'N 179°23.5'E vs chronology 31°38'N 178°51'W; Kaga agree to the minute), so no single line was drawn. USSBS appendix 23 pages disagree on whether Kaga sank on 5 or 6 June (Tokyo time); not used. Casualty and aircraft figures are USSBS Appendix 25 only (single source, not a range). The chronology's 4 June entry says the battle 'opens' with the PBY attack on the Occupation Force; USSBS dates first contact to 3 June, so the start date is 4 June per the chronology. Not added: images (no Commons file page fetched)."
+    "status": "agent-checked",
+    "notes": "Deepened from the Wikidata import (issue #252). Dates, summary and facts from the US Navy chronology (1942) and USSBS ch. 5. Point is still Wikidata's single representative coordinate (it lies well north-east of the atoll). TRACK: the carrier Yorktown only. Start: 2 June, 'about 350 miles northeast of Midway' (chronology, TF 17 and TF 16 rendezvous); the vertex is hand-computed by Claude as 350 nautical miles on bearing 045 from Midway (28.2N 177.35W, the Wikidata point used for the Midway record), so it is approximate and assumes nautical miles. End: 7 June, 30°36'N 176°34'W, where the chronology says Yorktown sank. The line between them is a straight interpolation, not a sourced route. Longitudes stay inside -180..180. Not drawn: the Japanese First Air Fleet (Mobile Force) and the other US carriers. The fetched sources give no positions for them before the carriers' loss; USSBS and the chronology give different final positions (Akagi USSBS 30°30'N 178°40'W vs chronology 30°30'N 179°08'W; Soryu 30°42.5'N 178°37.5'W vs 30°38'N 179°13'W; Hiryu USSBS 31°27.5'N 179°23.5'E vs chronology 31°38'N 178°51'W; Kaga agree to the minute), so no single line was drawn. USSBS appendix 23 pages disagree on whether Kaga sank on 5 or 6 June (Tokyo time); not used. Casualty and aircraft figures are USSBS Appendix 25 only (single source, not a range). The chronology's 4 June entry says the battle 'opens' with the PBY attack on the Occupation Force; USSBS dates first contact to 3 June, so the start date is 4 June per the chronology. Not added: images (no Commons file page fetched). check-sources: summary reworded because USSBS says Soryu was sunk by the submarine Nautilus while the chronology credits Yorktown's SBDs; the record now says only that both were hit and sank on 4 June. End date 7 June kept (Yorktown's sinking, which USSBS narrates within the battle); the chronology's own entry says the battle 'concludes' on 6 June."
   },
   "time": {
     "start": "1942-06-04",
@@ -26,6 +26,11 @@
         "source": "usn-chronology-1942",
         "locator": "June 7, Sun.",
         "quote": "Carrier Yorktown (CV-5) sinks as the result of heavy damage incurred on 4 and 6 June"
+      },
+      {
+        "source": "ussbs-campaigns-pacific-war-ch5",
+        "locator": "The Battle",
+        "quote": "Three days later, while retiring to the eastward, Yorktown and the destroyer Hammen were sunk by torpedoes"
       }
     ]
   },
@@ -44,8 +49,28 @@
     ]
   },
   "summary": {
-    "text": "Japan's plan to take Midway and draw out the US carriers ended with the loss of four of its fleet carriers. US carrier dive-bombers sank Kaga and Soryu on 4 June and, with Hiryu, Akagi was scuttled the next morning; the American carrier Yorktown was hit on 4 June and sunk by a submarine on 7 June. The invasion was called off.",
+    "text": "Japan's plan to take Midway and draw out the US carriers ended with the loss of all four carriers of its striking force. US carrier dive-bombers hit Kaga, Soryu and Akagi on the morning of 4 June and Hiryu that afternoon; Kaga and Soryu sank that day, and Akagi and Hiryu were scuttled early on 5 June. The American carrier Yorktown, hit on 4 June, was torpedoed by a submarine on 6 June and sank on 7 June. The invasion was called off.",
     "cite": [
+      {
+        "source": "ussbs-campaigns-pacific-war-ch5",
+        "locator": "The Battle",
+        "quote": "carried out a successful dive-bombing attack making three hits on Soryu"
+      },
+      {
+        "source": "ussbs-campaigns-pacific-war-ch5",
+        "locator": "The Battle",
+        "quote": "were scuttled by their crews about 0500 on the morning of the 5th"
+      },
+      {
+        "source": "usn-chronology-1942",
+        "locator": "June 5, Fri.",
+        "quote": "Japanese carrier Akagi, damaged on 4 June, is scuttled"
+      },
+      {
+        "source": "usn-chronology-1942",
+        "locator": "June 6, Sat.",
+        "quote": "Japanese submarine I-168 interrupts salvage operations on Yorktown (CV-5)"
+      },
       {
         "source": "ussbs-campaigns-pacific-war-ch5",
         "locator": "The Battle",
@@ -75,6 +100,11 @@
           "source": "ussbs-campaigns-pacific-war-ch5",
           "locator": "Consequences of the Battle",
           "quote": "The loss of 4 of their finest aircraft carriers"
+        },
+        {
+          "source": "ussbs-campaigns-pacific-war-ch5",
+          "locator": "Appendix 25, Detailed Losses",
+          "quote": "Akagi (CV) Kaga (CV) Hiryu (CV) Soryu (CV)"
         }
       ]
     },
@@ -172,6 +202,16 @@
           "source": "usn-chronology-1942",
           "locator": "June 2, Tue.",
           "quote": "a force that consists of three carriers, seven heavy cruisers, one light cruiser, 16 destroyers, and two oilers"
+        },
+        {
+          "source": "usn-chronology-1942",
+          "locator": "June 4, Thu.",
+          "quote": "from Hornet (CV-8), Enterprise (CV-6), and Yorktown (CV-5) attack the enemy carriers"
+        },
+        {
+          "source": "usn-chronology-1942",
+          "locator": "June 2, Tue.",
+          "quote": "TF 17 (Rear Admiral Frank Jack Fletcher) and TF 16 (Rear Admiral Raymond A. Spruance)"
         }
       ]
     }
