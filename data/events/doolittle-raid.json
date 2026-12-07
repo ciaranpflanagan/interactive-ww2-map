@@ -39,7 +39,7 @@
     ]
   },
   "summary": {
-    "text": "On 18 April 1942 sixteen US Army B-25 medium bombers under Lt. Col. James H. Doolittle took off from the carrier USS Hornet, about 800 statute miles from Japan, farther than the 650 miles regarded as the outside limit, after the task force met Japanese picket vessels. They bombed Tokyo and other cities and flew on towards China, where at night and in bad weather the crews crash-landed or bailed out. All sixteen aircraft were lost, though none to enemy action, and fourteen crews came through alive.",
+    "text": "On 18 April 1942 sixteen US Army B-25 medium bombers under Lt. Col. James H. Doolittle took off from the carrier USS Hornet, about 800 statute miles from Japan, farther than the 650 miles regarded as the outside limit, after the task force met Japanese picket vessels. They bombed Tokyo and other cities. One bomber flew to a point north of Vladivostok, where its crew was interned by the Soviet Union; the others flew on towards China, where at night and in bad weather the crews crash-landed or bailed out. All sixteen aircraft were lost, though none to enemy action, and fourteen crews came through alive.",
     "cite": [
       {
         "source": "craven-cate-aaf-i",
@@ -50,6 +50,26 @@
         "source": "craven-cate-aaf-i",
         "locator": "p. 442, The Tokyo Raid",
         "quote": "All sixteen bombers had been lost, though not one to enemy action, and fourteen crews had come through alive."
+      },
+      {
+        "source": "craven-cate-aaf-i",
+        "locator": "p. 442, The Tokyo Raid",
+        "quote": "others went on to strike at Kobe, Yokohama, and Nagoya"
+      },
+      {
+        "source": "craven-cate-aaf-i",
+        "locator": "p. 442, The Tokyo Raid",
+        "quote": "in darkness and rain and cloud, one after another, the bombers either crash-landed or were abandoned by their parachuting crews on the night of 18 April"
+      },
+      {
+        "source": "craven-cate-aaf-i",
+        "locator": "p. 442, The Tokyo Raid",
+        "quote": "had gone to a point twenty-five miles north of Vladivostok, and its crew was interned by the Russians"
+      },
+      {
+        "source": "craven-cate-aaf-i",
+        "locator": "p. 441, The Tokyo Raid",
+        "quote": "instead of the 650 miles foreseen as a maximum distance to the targets"
       }
     ]
   },
@@ -69,7 +89,7 @@
       ]
     },
     {
-      "label": "Distance from Japan at launch",
+      "label": "Flight distance to Tokyo at launch",
       "value": "about 800 statute miles (planned maximum 650)",
       "low": 800,
       "high": 800,

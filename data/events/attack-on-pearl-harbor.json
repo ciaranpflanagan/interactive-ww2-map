@@ -79,7 +79,7 @@
           {
             "source": "ussbs-campaigns-pacific-war",
             "locator": "p. 16, Movement of Pearl Harbor Task Force",
-            "quote": "The Task Force arrived at the launching point 200 miles north of Oahu"
+            "quote": "The Task Force arrived at the launching point 200 miles north of Oahu at 0730, 7 December (Hawaiian time)."
           }
         ]
       }
@@ -88,6 +88,11 @@
   "summary": {
     "text": "Aircraft from six Japanese aircraft carriers attacked the US Pacific Fleet at Pearl Harbor, Oahu, and nearby airfields on the morning of Sunday 7 December 1941, in two waves beginning at about 07:55 Hawaiian time. The carrier force had left Hitokappu Bay in the Kurile Islands on 26 November and launched about 200 miles north of Oahu. Two Pacific Fleet carriers, Enterprise and Lexington, were at sea. Eight battleships were sunk or damaged, along with cruisers, destroyers and other vessels, and US aircraft losses came to 188.",
     "cite": [
+      {
+        "source": "joint-committee-pearl-harbor",
+        "locator": "Part II, Nature of the plan (p. 54)",
+        "quote": "at anchor within Pearl Harbor on Sunday, December 7, Hawaii time"
+      },
       {
         "source": "ussbs-campaigns-pacific-war",
         "locator": "p. 16, The Attack",
@@ -223,11 +228,10 @@
     },
     {
       "label": "Japanese midget submarines lost",
-      "value": "3 (US Navy accounting at the time) to 5 (Japanese sources)",
-      "low": 3,
+      "value": "5, all those taking part (Joint Committee, from Japanese sources); the US Navy report of February 1942 had accounted for 3",
+      "low": 5,
       "high": 5,
       "side": "axis",
-      "disputed": true,
       "cite": [
         {
           "source": "cincpac-pearl-harbor-report",
@@ -242,7 +246,7 @@
       ]
     },
     {
-      "label": "Japanese killed (US Navy estimate, minimum)",
+      "label": "Japanese killed by US Navy action (US Navy estimate, minimum)",
       "value": "at least 68, with one officer taken prisoner",
       "low": 68,
       "side": "axis",
@@ -250,7 +254,7 @@
         {
           "source": "cincpac-pearl-harbor-report",
           "locator": "Part IV, Enemy casualties and losses",
-          "quote": "a minimum of 68 killed"
+          "quote": "it is estimated that the enemy lost, due solely to Navy action, a minimum of 68 killed"
         }
       ]
     }
