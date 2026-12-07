@@ -110,11 +110,11 @@ and reuses M8's sea features (tracks, timed areas, the ocean basemap) for the ca
 Deepen the imported records rather than duplicating them.
 
 ### Map features
-- [ ] **The Pacific as a map** (#249): the ocean basemap as the Pacific theatre's default, a starting view that frames it, and tracks and areas
+- [x] **The Pacific as a map** (#249, done in #255): the ocean basemap as the Pacific theatre's default, a starting view that frames it, and tracks and areas
   that draw correctly across the 180° meridian (Midway, the approach to Pearl Harbor, the Aleutians)
 
 ### Data, in chronological order
-- [ ] December 1941: Pearl Harbor (new record, with the carrier force's approach as a track), Wake Island, Hong Kong, the Doolittle Raid (Apr 1942) (#250)
+- [ ] December 1941: Pearl Harbor (new record, with the carrier force's approach as a track), Wake Island, Hong Kong, the Doolittle Raid (Apr 1942) (#250). The records are done (#256). Still open: images for Wake, Hong Kong and the Doolittle Raid; Pearl Harbor civilian casualties (NHHC and NPS could not be fetched); Doolittle tracks (carrier approach, bomber routes); more vertices on the Pearl Harbor approach track; a Pacific War umbrella event as a parent
 - [ ] The Japanese offensive, Dec 1941–May 1942: Malaya and Singapore, the Philippines (Bataan, Corregidor), the Java Sea (#251)
 - [ ] Coral Sea and Midway (May–Jun 1942), with the carrier forces as tracks (#252)
 - [ ] Guadalcanal (Aug 1942–Feb 1943): the landings, Savo Island, the land battles and the naval battles (#253)
