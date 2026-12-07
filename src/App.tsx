@@ -42,6 +42,7 @@ export default function App() {
   const [selectedId, setSelectedId] = useState<string | null>(initial.event ?? null);
   const [theatre, setTheatre] = useState<TheatreChoice>(initial.theatre ?? DEFAULT_THEATRE);
   const [level, setLevel] = useState<Level>('month'); // day-by-day scrubbing, the default scale
+  const [jumpTo, setJumpTo] = useState<TheatreChoice | null>(null); // a picked theatre whose date has not been set yet
   // Bumps when the user picks a theatre, so the map flies to that theatre's default view (not on first load).
   const [home, setHome] = useState(() => ({ ...theatreView(initial.theatre ?? DEFAULT_THEATRE), key: 0 }));
   const [filters, setFilters] = useState<Filters>({ kind: initial.kind ?? [], side: initial.side ?? [], status: initial.status ?? [] });
@@ -87,6 +88,16 @@ export default function App() {
   // The chosen theatre loads first; "All theatres" needs every file.
   useEffect(() => { if (index) loadTheatres(theatre === 'all' ? index.theatres.map((t) => t.id) : [theatre]); }, [index, theatre, loadTheatres]);
 
+  // After a theatre pick, move to the median start of its events as soon as they have loaded.
+  useEffect(() => {
+    if (!jumpTo || !index) return;
+    const files = jumpTo === 'all' ? index.theatres.map((t) => t.id) : index.theatres.some((t) => t.id === jumpTo) ? [jumpTo] : [];
+    if (files.some((id) => !(id in loaded))) return; // still loading
+    const starts = files.flatMap((id) => loaded[id]).filter((e) => jumpTo === 'all' || e.theatre === jumpTo).map((e) => toDay(e.time.start)).filter(inWar).sort((a, b) => a - b);
+    if (starts.length) setDay(starts[Math.floor((starts.length - 1) / 2)]);
+    setJumpTo(null);
+  }, [jumpTo, index, loaded]);
+
   const allLoaded = !!index && index.theatres.every((t) => t.id in loaded);
   // Null until the index and the theatre the page opened on are in, so the URL and deep-link checks wait for real data.
   const first = initial.theatre ?? DEFAULT_THEATRE;
@@ -125,7 +136,7 @@ export default function App() {
   const dayRef = useRef(day);
   dayRef.current = day;
   const stopTween = useCallback(() => { window.cancelAnimationFrame(tween.current); tween.current = 0; }, []);
-  const changeDay = useCallback((d: number) => { stopTween(); setDay(d); }, [stopTween]);
+  const changeDay = useCallback((d: number) => { stopTween(); setJumpTo(null); setDay(d); }, [stopTween]);
   const handledEvent = useRef<string | null>(initial.event ?? null);
   useEffect(() => {
     if (!events || selectedId === handledEvent.current) return;
@@ -234,6 +245,9 @@ export default function App() {
   const noSide = useMemo(() => scoped.filter((e) => !hasSide(e)).length, [scoped]);
   const pickTheatre = useCallback((t: TheatreChoice) => {
     setTheatre(t);
+    // Show the whole war and (once the theatre's events are in) jump to the middle of them, so they can be scrubbed through.
+    setLevel('war');
+    setJumpTo(t);
     setHome((h) => ({ ...theatreView(t), key: h.key + 1 }));
     // The panel never points at an event the chosen theatre doesn't hold.
     const sel = events?.find((e) => e.id === selectedId);
