@@ -10,7 +10,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #250 from the AAF official history (Craven & Cate, Vol. I, ch. 12; HyperWar copy). The history gives distances and times but no latitude/longitude for the task force or the launch point, and no routes for the individual bombers, so no `track` is drawn (it would be invented). Geometry is still the single Wikidata point (representative). Japanese civilian and military casualties on the ground are not given in this source and are left out."
   },
   "time": {

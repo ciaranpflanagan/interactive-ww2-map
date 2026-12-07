@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #250 from Stacey, Six Years of War, ch. XIV (Canadian official history; HyperWar copy). The chapter is written from the Canadian side: British, Indian and Hong Kong Volunteer losses are given only as General Maltby's approximate dispatch figures and civilians are not covered. The UK official history (Kirby) chapters are placeholders on HyperWar and could not be read, so there is no second source for the British-side figures and the treatment of civilians is left out (see PR). Dates are Hong Kong dates. Geometry is still the single Wikidata point (representative)."
   },
   "time": {

@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New record for issue #250. Times are Hawaiian local time, written without an offset. Geometry is the Wikidata point for the attack (representative), not a drawn shape. The track has only the two positions the sources describe in words (Hitokappu Bay, the 26 November departure point; the launch point \"200 miles north of Oahu\"). The launch vertex is hand-placed: 200 miles taken as statute miles north of Oahu's Pearl Harbor longitude (about 24.3 N), so approximate; USSBS does not say statute or nautical. The task-force track chart (USSBS Appendix 2) is an image and was not read, so no intermediate positions are given: the straight segment drawn between the two points is not the route sailed. Hitokappu Bay is identified with Kasatka Bay, Iturup, via English Wikipedia; its coordinate is Wikidata's. Left out: civilian casualties (no fetchable source: the NHHC and NPS pages were blocked), Japanese ship movements, the midget-submarine actions, the Army airfield attacks in detail."
   },
   "time": {

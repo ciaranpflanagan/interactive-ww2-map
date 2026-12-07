@@ -8,7 +8,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #250. Date is the Wake-local date in the USMC monograph (Appendix IV; subtract 1 day for the U.S./Hawaiian date). The monograph's chronology gives one line for this strike; no detail on the force, aircraft or damage has been sourced, so none is stated. Geometry is still the single Wikidata point (representative). Left out: units, results and the later raids and the 1943 killing of prisoners on Wake."
   },
   "time": {
