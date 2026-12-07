@@ -1,6 +1,6 @@
 /** Unit test for src/track.ts (progressive drawing) and scripts/track.ts (validation). Run: npm run test:unit */
 import assert from 'node:assert/strict';
-import { atMs, endOfDay, trackProgress } from '../src/track.ts';
+import { atMs, endOfDay, trackProgress, unwrapLine, unwrapGeometry } from '../src/track.ts';
 import { trackErrors } from './track.ts';
 import { toDay } from '../src/time.ts';
 
@@ -55,3 +55,11 @@ assert.equal(trackErrors({ points: [ok[0], ok[0]] }).length, 1); // equal times 
 assert.equal(trackErrors({ points: [ok[0], { at: '1941-05-25T08:00', coordinates: [1, 99] }] }).length, 1);
 assert.equal(trackErrors({ points: [{ at: '1941-05-24T09:00', coordinates: [0, 0] }, { at: '1941-05-24T08:00', coordinates: [0, 0] }] }).length, 1);
 console.log('✓ track tests passed');
+
+// Drawing across the antimeridian: vertices are unwrapped so the line is short, and data is left untouched.
+assert.deepEqual(unwrapLine([[170, 10], [-170, 12], [-160, 14]]), [[170, 10], [190, 12], [200, 14]]);
+assert.deepEqual(unwrapLine([[-170, 10], [170, 12]]), [[-170, 10], [-190, 12]]);
+assert.deepEqual(unwrapLine([[10, 0], [20, 0], [-20, 0]]), [[10, 0], [20, 0], [-20, 0]]); // no crossing: unchanged
+const ring = [[175, 0], [-175, 0], [-175, 5], [175, 5], [175, 0]];
+assert.deepEqual((unwrapGeometry({ type: 'Polygon', coordinates: [ring] }).coordinates as number[][][])[0].map((c) => c[0]), [175, 185, 185, 175, 175]);
+assert.deepEqual(unwrapGeometry({ type: 'Point', coordinates: [-170, 1] }), { type: 'Point', coordinates: [-170, 1] });
