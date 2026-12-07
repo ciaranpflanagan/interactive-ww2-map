@@ -1,0 +1,300 @@
+{
+  "id": "attack-on-pearl-harbor",
+  "name": "Attack on Pearl Harbor",
+  "kind": "air",
+  "theatre": "pacific",
+  "wikidata": "Q52418",
+  "wikipedia": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record for issue #250. Times are Hawaiian local time, written without an offset. Geometry is the Wikidata point for the attack (representative), not a drawn shape. The track has only the two positions the sources describe in words (Hitokappu Bay, the 26 November departure point; the launch point \"200 miles north of Oahu\"). The launch vertex is hand-placed: 200 miles taken as statute miles north of Oahu's Pearl Harbor longitude (about 24.3 N), so approximate; USSBS does not say statute or nautical. The task-force track chart (USSBS Appendix 2) is an image and was not read, so no intermediate positions are given: the straight segment drawn between the two points is not the route sailed. Hitokappu Bay is identified with Kasatka Bay, Iturup, via English Wikipedia; its coordinate is Wikidata's. Left out: civilian casualties (no fetchable source: the NHHC and NPS pages were blocked), Japanese ship movements, the midget-submarine actions, the Army airfield attacks in detail."
+  },
+  "time": {
+    "start": "1941-12-07T07:55",
+    "end": "1941-12-07T09:45",
+    "precision": "minute",
+    "cite": [
+      {
+        "source": "cincpac-pearl-harbor-report",
+        "locator": "Part III, Phase I",
+        "quote": "at 0755, Japanese dive bombers appeared over Hickam Field and Ford Island"
+      },
+      {
+        "source": "cincpac-pearl-harbor-report",
+        "locator": "Part III, Phase V",
+        "quote": "All enemy planes had retired by 0945."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -157.95,
+      21.365
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q52418 P625"
+      }
+    ]
+  },
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1941-11-26",
+        "coordinates": [
+          147.66667,
+          44.96667
+        ],
+        "cite": [
+          {
+            "source": "ussbs-campaigns-pacific-war",
+            "locator": "p. 15, Movement of Pearl Harbor Task Force",
+            "quote": "sortied from Hitokappu bay at 0600, 26 November"
+          },
+          {
+            "source": "wikipedia",
+            "locator": "Attack on Pearl Harbor (revision 1390081633) § Approach and attack (identifies Hittokapu Bay with Kasatka Bay)",
+            "quote": "Hittokapu Bay"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q4216510 P625"
+          }
+        ]
+      },
+      {
+        "at": "1941-12-07",
+        "coordinates": [
+          -157.95,
+          24.3
+        ],
+        "cite": [
+          {
+            "source": "ussbs-campaigns-pacific-war",
+            "locator": "p. 16, Movement of Pearl Harbor Task Force",
+            "quote": "The Task Force arrived at the launching point 200 miles north of Oahu"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "text": "Aircraft from six Japanese aircraft carriers attacked the US Pacific Fleet at Pearl Harbor, Oahu, and nearby airfields on the morning of Sunday 7 December 1941, in two waves beginning at about 07:55 Hawaiian time. The carrier force had left Hitokappu Bay in the Kurile Islands on 26 November and launched about 200 miles north of Oahu. Two Pacific Fleet carriers, Enterprise and Lexington, were at sea. Eight battleships were sunk or damaged, along with cruisers, destroyers and other vessels, and US aircraft losses came to 188.",
+    "cite": [
+      {
+        "source": "ussbs-campaigns-pacific-war",
+        "locator": "p. 16, The Attack",
+        "quote": "The air attack was executed by two waves of aircraft composed of 3 groups each."
+      },
+      {
+        "source": "cincpac-pearl-harbor-report",
+        "locator": "Part III, Phase I",
+        "quote": "at 0755, Japanese dive bombers appeared over Hickam Field and Ford Island"
+      },
+      {
+        "source": "joint-committee-pearl-harbor",
+        "locator": "Part II, Summary comparison of losses (pp. 65-66)",
+        "quote": "severe damage to or loss of 8 battleships"
+      },
+      {
+        "source": "joint-committee-pearl-harbor",
+        "locator": "Part II, damage to US naval forces, note 26",
+        "quote": "Task Force 8 under Admiral Halsey, consisting of one aircraft carrier, the Enterprise"
+      },
+      {
+        "source": "joint-committee-pearl-harbor",
+        "locator": "Part II, damage to US naval forces, note 26",
+        "quote": "Task Force 12 under Admiral Newton, consisting of one aircraft carrier, the Lexington"
+      },
+      {
+        "source": "joint-committee-pearl-harbor",
+        "locator": "Part II, Summary comparison of losses (pp. 65-66)",
+        "quote": "We lost outright 188 planes"
+      },
+      {
+        "source": "ussbs-campaigns-pacific-war",
+        "locator": "p. 21, Appendix 1, Task Force Organization",
+        "quote": "Six Aircraft Carriers"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Japanese aircraft taking part (Joint Committee)",
+      "value": "81 fighters, 135 dive bombers, 104 horizontal bombers and 40 torpedo bombers",
+      "low": 360,
+      "high": 360,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "joint-committee-pearl-harbor",
+          "locator": "Part II, Execution of the attack: Air phase (pp. 57-58)",
+          "quote": "The Japanese aircraft participating in the operation included 81 fighters, 135 dive bombers, 104 horizontal bombers, and 40 torpedo bombers."
+        }
+      ]
+    },
+    {
+      "label": "US Navy and Marine Corps casualties",
+      "value": "2,835, of whom 2,086 were killed or fatally wounded and 749 survived their wounds",
+      "low": 2086,
+      "high": 2086,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "joint-committee-pearl-harbor",
+          "locator": "Part II, Damage to US naval forces (p. 64)",
+          "quote": "The Navy and Marine Corps suffered a total of 2,835 casualties, of which 2,086 officers and men were killed or fatally wounded."
+        }
+      ]
+    },
+    {
+      "label": "US Army casualties",
+      "value": "600, including 194 killed in action and 360 wounded (note 29 adds 22 missing in action and 21 who died of wounds)",
+      "low": 194,
+      "high": 194,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "joint-committee-pearl-harbor",
+          "locator": "Part II, Damage to US Army forces (p. 65), note 29",
+          "quote": "The Army suffered a total of 600 casualties, including 194 killed in action and 360 wounded."
+        }
+      ]
+    },
+    {
+      "label": "US military casualties, all services (Joint Committee total)",
+      "value": "3,435",
+      "low": 3435,
+      "high": 3435,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "joint-committee-pearl-harbor",
+          "locator": "Part II, Summary comparison of losses (pp. 65-66)",
+          "quote": "suffered 3,435 casualties"
+        }
+      ]
+    },
+    {
+      "label": "US aircraft lost",
+      "value": "92 naval aircraft lost and 31 damaged; 96 Army aircraft lost",
+      "low": 188,
+      "high": 188,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "joint-committee-pearl-harbor",
+          "locator": "Part II, Damage to US naval forces (p. 64)",
+          "quote": "A total of 92 naval planes (including 5 scout planes from the carrier Enterprise) were lost and an additional 31 planes damaged."
+        },
+        {
+          "source": "joint-committee-pearl-harbor",
+          "locator": "Part II, Damage to US Army forces (p. 65)",
+          "quote": "A total of 96 Army planes were lost as a result of enemy action"
+        }
+      ]
+    },
+    {
+      "label": "Japanese aircraft lost",
+      "value": "28 (US Navy estimate, Navy action only) to 29 (Japanese records)",
+      "low": 28,
+      "high": 29,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cincpac-pearl-harbor-report",
+          "locator": "Part IV, Enemy casualties and losses",
+          "quote": "the enemy lost a total of 28 planes due to Navy action"
+        },
+        {
+          "source": "joint-committee-pearl-harbor",
+          "locator": "Part II, Japanese losses (p. 65)",
+          "quote": "a total of only 29 aircraft were lost and all of the 5 midget submarines"
+        }
+      ]
+    },
+    {
+      "label": "Japanese midget submarines lost",
+      "value": "3 (US Navy accounting at the time) to 5 (Japanese sources)",
+      "low": 3,
+      "high": 5,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cincpac-pearl-harbor-report",
+          "locator": "Part IV, Enemy casualties and losses",
+          "quote": "Three enemy submarines of 45 tons each and carrying 2 torpedoes were accounted for"
+        },
+        {
+          "source": "joint-committee-pearl-harbor",
+          "locator": "Part II, Japanese losses (p. 65)",
+          "quote": "a total of only 29 aircraft were lost and all of the 5 midget submarines"
+        }
+      ]
+    },
+    {
+      "label": "Japanese killed (US Navy estimate, minimum)",
+      "value": "at least 68, with one officer taken prisoner",
+      "low": 68,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cincpac-pearl-harbor-report",
+          "locator": "Part IV, Enemy casualties and losses",
+          "quote": "a minimum of 68 killed"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Air Fleet (carrier striking force), Vice Adm Nagumo Chuichi",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war",
+          "locator": "p. 21, Appendix 1, Task Force Organization",
+          "quote": "CINC 1st Air Fleet, Vice Adm Nagumo, Chuichi"
+        }
+      ]
+    },
+    {
+      "name": "US Pacific Fleet",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cincpac-pearl-harbor-report",
+          "locator": "Title and Part I",
+          "quote": "UNITED STATES PACIFIC FLEET"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Attack_on_Pearl_Harbor_Japanese_planes_view.jpg",
+      "alt": "Black-and-white aerial photograph taken from a Japanese aircraft over Ford Island, with battleships moored along its shore, columns of smoke rising and a torpedo splash beside one ship.",
+      "caption": "Ford Island and the battleships moored beside it, photographed from a Japanese aircraft during the torpedo attack, Pearl Harbor, 7 December 1941.",
+      "credit": "Imperial Japanese Navy",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Attack_on_Pearl_Harbor_Japanese_planes_view.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Attack on Pearl Harbor Japanese planes view.jpg, file description (revision 1205130270)",
+          "quote": "Photograph taken from a Japanese plane during the torpedo attack on ships moored on both sides of Ford Island shortly after the beginning of the Pearl Harbor attack."
+        }
+      ]
+    }
+  ]
+}

@@ -11,15 +11,16 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #250 from the AAF official history (Craven & Cate, Vol. I, ch. 12; HyperWar copy). The history gives distances and times but no latitude/longitude for the task force or the launch point, and no routes for the individual bombers, so no `track` is drawn (it would be invented). Geometry is still the single Wikidata point (representative). Japanese civilian and military casualties on the ground are not given in this source and are left out."
   },
   "time": {
     "start": "1942-04-18",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q713516 P585"
+        "source": "craven-cate-aaf-i",
+        "locator": "p. 441, The Tokyo Raid",
+        "quote": "Early on the morning of 18 April, the task force encountered the first of the enemy's line of pickets"
       }
     ]
   },
@@ -38,12 +39,87 @@
     ]
   },
   "summary": {
-    "text": "First air raid on the Japanese mainland conducted by the U.S. military on April 18, 1942.",
+    "text": "On 18 April 1942 sixteen US Army B-25 medium bombers under Lt. Col. James H. Doolittle took off from the carrier USS Hornet, about 800 statute miles from Japan, farther than the 650 miles regarded as the outside limit, after the task force met Japanese picket vessels. They bombed Tokyo and other cities and flew on towards China, where at night and in bad weather the crews crash-landed or bailed out. All sixteen aircraft were lost, though none to enemy action, and fourteen crews came through alive.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q713516 description"
+        "source": "craven-cate-aaf-i",
+        "locator": "p. 441, The Tokyo Raid",
+        "quote": "faced approximately 800 statue miles of flight before they would reach Tokyo"
+      },
+      {
+        "source": "craven-cate-aaf-i",
+        "locator": "p. 442, The Tokyo Raid",
+        "quote": "All sixteen bombers had been lost, though not one to enemy action, and fourteen crews had come through alive."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Bombers launched",
+      "value": "16 B-25s from USS Hornet",
+      "low": 16,
+      "high": 16,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-i",
+          "locator": "p. 440, The Tokyo Raid",
+          "quote": "sixteen B-25's, instead of the twenty originally scheduled, were lifted aboard the Hornet"
+        }
+      ]
+    },
+    {
+      "label": "Distance from Japan at launch",
+      "value": "about 800 statute miles (planned maximum 650)",
+      "low": 800,
+      "high": 800,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-i",
+          "locator": "p. 441, The Tokyo Raid",
+          "quote": "faced approximately 800 statue miles of flight before they would reach Tokyo"
+        }
+      ]
+    },
+    {
+      "label": "Raiders executed by the Japanese",
+      "value": "3 (Lts. Farrow and Hallmark and Sgt. Spatz, 15 October 1942, after trial)",
+      "low": 3,
+      "high": 3,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-i",
+          "locator": "p. 442, The Tokyo Raid",
+          "quote": "all were executed on 15 October 1942 after trial by the Japanese"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Lt. Col. James H. Doolittle, USAAF, and 16 B-25 crews",
+      "side": "allied",
+      "role": "raid commander",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-i",
+          "locator": "p. 439, The Tokyo Raid",
+          "quote": "He was lt. Col. James H. Doolittle"
+        }
+      ]
+    },
+    {
+      "name": "Task force under Vice Adm William F. Halsey in USS Enterprise, with USS Hornet",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-i",
+          "locator": "p. 440, The Tokyo Raid",
+          "quote": "headed west toward Japan under Vice Adm. William F. Halsey in the Enterprise"
+        }
+      ]
+    }
+  ]
 }
