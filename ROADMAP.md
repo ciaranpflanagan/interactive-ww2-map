@@ -102,3 +102,32 @@ to make it readable *as a map*: movement over time, the areas that mattered, and
 Preferred sources: Roskill, *The War at Sea* (UK official history); Morison, *History of United States Naval Operations
 in World War II*; Hinsley for intelligence (Ultra); named historians by page (e.g. Blair, Hitler's U-boat War). Use
 HyperWar (www.ibiblio.org) copies where they exist; Wikidata for wreck positions only as `unreviewed` leads.
+
+## M9 The Pacific War (in depth)
+Chosen by the maintainer (#229). The Pacific has ~227 events, all unreviewed Wikidata imports, and some of the best-known
+battles (Pearl Harbor, Iwo Jima) have no record at all. Each campaign gets the Normandy treatment, in chronological order,
+and reuses M8's sea features (tracks, timed areas, the ocean basemap) for the carrier battles and the island campaigns.
+Deepen the imported records rather than duplicating them.
+
+### Map features
+- [x] **The Pacific as a map** (#249, done in #255): the ocean basemap as the Pacific theatre's default, a starting view that frames it, and tracks and areas
+  that draw correctly across the 180° meridian (Midway, the approach to Pearl Harbor, the Aleutians)
+
+### Data, in chronological order
+- [ ] December 1941: Pearl Harbor (new record, with the carrier force's approach as a track), Wake Island, Hong Kong, the Doolittle Raid (Apr 1942) (#250). The records are done (#256). Still open: images for Wake, Hong Kong and the Doolittle Raid; Pearl Harbor civilian casualties (NHHC and NPS could not be fetched); Doolittle tracks (carrier approach, bomber routes); more vertices on the Pearl Harbor approach track; a Pacific War umbrella event as a parent
+- [ ] The Japanese offensive, Dec 1941–May 1942: Malaya and Singapore, the Philippines (Bataan, Corregidor), the Java Sea (#251)
+- [ ] Coral Sea and Midway (May–Jun 1942), with the carrier forces as tracks (#252)
+- [ ] Guadalcanal (Aug 1942–Feb 1943): the landings, Savo Island, the land battles and the naval battles (#253)
+- [ ] Papua and New Guinea (1942–44): Kokoda, Milne Bay, Buna–Gona
+- [ ] The Central Pacific (1943–44): Tarawa, Kwajalein, the Marianas (Saipan, Guam, Tinian), the Philippine Sea, Peleliu
+- [ ] The return to the Philippines (1944–45): Leyte, Leyte Gulf (tracks), Luzon, Manila, including the destruction of Manila and its civilian toll
+- [ ] 1945: Iwo Jima (new record), Okinawa, the firebombing of Japan, Hiroshima and Nagasaki, the surrender
+- [ ] Burma and China (CBI): the 1942 retreat, Imphal and Kohima, the 1945 reconquest
+- [ ] Civilian toll, prisoners and atrocities, with the same care as battles (e.g. the Bataan Death March, the Burma Railway, Sook Ching, the Manila massacre)
+- [ ] Present-day places: memorials, cemeteries and museums (e.g. the USS Arizona Memorial, Hiroshima Peace Memorial, Kranji War Cemetery)
+
+Preferred sources: the US Army "Green Books" (Pacific and CBI volumes) and the US Marine Corps operational histories and
+monographs (public domain; HyperWar copies on www.ibiblio.org where they exist); Morison, *History of United States Naval
+Operations in World War II*; the UK official history (Kirby, *The War Against Japan*); the Australian official history
+(*Australia in the War of 1939–1945*, AWM); the US Strategic Bombing Survey; named historians by page. Japanese-side
+figures disagree with Allied ones more often than not: record ranges and set `disputed`.
