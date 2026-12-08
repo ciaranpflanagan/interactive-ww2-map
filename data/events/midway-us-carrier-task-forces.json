@@ -1,0 +1,136 @@
+{
+  "id": "midway-us-carrier-task-forces",
+  "parent": "battle-of-midway",
+  "name": "US carrier task forces at Midway",
+  "kind": "naval",
+  "theatre": "pacific",
+  "zoom": {
+    "min": 5
+  },
+  "time": {
+    "start": "1942-06-02",
+    "end": "1942-06-05",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "oni-combat-narrative-midway",
+        "locator": "ch. 7, Our Carrier Attack on the Enemy Carriers, June 4",
+        "quote": "The two task forces under Admiral Fletcher had made contact at 1530 on June 2d at latitude 32°04' N., longitude 172°45' W."
+      },
+      {
+        "source": "oni-combat-narrative-midway",
+        "locator": "ch. 11, Pursuit of the Fleeing, June 5: Task Force SUGAR, and note 28",
+        "quote": "Six o'clock found Task Force SUGAR on a southwesterly course about 130 miles northeast of Midway."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -177.35,
+      31.539
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "oni-combat-narrative-midway",
+        "locator": "ch. 7, Our Carrier Attack on the Enemy Carriers, June 4",
+        "quote": "our task forces moved south-southwest to a position about 200 miles north of Midway."
+      },
+      {
+        "source": "oni-combat-narrative-midway",
+        "locator": "ch. 7, Our Carrier Attack on the Enemy Carriers, June 4",
+        "quote": "At 0420 on June 4th the Yorktown launched a security search"
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q47863 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Yorktown and Enterprise-Hornet task forces joined north-east of Midway on 2 June, moved on the night of 3-4 June to a position about 200 miles north of the atoll, and on 5 June Task Force SUGAR (Enterprise, Hornet) was still north-east of Midway, pursuing the Japanese retirement.",
+    "cite": [
+      {
+        "source": "oni-combat-narrative-midway",
+        "locator": "ch. 7, Our Carrier Attack on the Enemy Carriers, June 4",
+        "quote": "The two task forces under Admiral Fletcher had made contact at 1530 on June 2d at latitude 32°04' N., longitude 172°45' W."
+      },
+      {
+        "source": "oni-combat-narrative-midway",
+        "locator": "ch. 7, Our Carrier Attack on the Enemy Carriers, June 4",
+        "quote": "our task forces moved south-southwest to a position about 200 miles north of Midway."
+      },
+      {
+        "source": "oni-combat-narrative-midway",
+        "locator": "ch. 11, Pursuit of the Fleeing, June 5: Task Force SUGAR, and note 28",
+        "quote": "Six o'clock found Task Force SUGAR on a southwesterly course about 130 miles northeast of Midway."
+      }
+    ]
+  },
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1942-06-02T15:30",
+        "coordinates": [
+          -172.75,
+          32.0667
+        ],
+        "cite": [
+          {
+            "source": "oni-combat-narrative-midway",
+            "locator": "ch. 7, Our Carrier Attack on the Enemy Carriers, June 4",
+            "quote": "The two task forces under Admiral Fletcher had made contact at 1530 on June 2d at latitude 32°04' N., longitude 172°45' W."
+          }
+        ]
+      },
+      {
+        "at": "1942-06-04T04:20",
+        "coordinates": [
+          -177.35,
+          31.539
+        ],
+        "cite": [
+          {
+            "source": "oni-combat-narrative-midway",
+            "locator": "ch. 7, Our Carrier Attack on the Enemy Carriers, June 4",
+            "quote": "our task forces moved south-southwest to a position about 200 miles north of Midway."
+          },
+          {
+            "source": "oni-combat-narrative-midway",
+            "locator": "ch. 7, Our Carrier Attack on the Enemy Carriers, June 4",
+            "quote": "At 0420 on June 4th the Yorktown launched a security search"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q47863 P625"
+          }
+        ]
+      },
+      {
+        "at": "1942-06-05T06:00",
+        "coordinates": [
+          -175.7333,
+          29.8333
+        ],
+        "cite": [
+          {
+            "source": "oni-combat-narrative-midway",
+            "locator": "ch. 11, Pursuit of the Fleeing, June 5: Task Force SUGAR, and note 28",
+            "quote": "Six o'clock found Task Force SUGAR on a southwesterly course about 130 miles northeast of Midway."
+          },
+          {
+            "source": "oni-combat-narrative-midway",
+            "locator": "ch. 11, note 28",
+            "quote": "Position lat. 29°50' N., long. 175°44' W."
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Issue #252 (carrier tracks). Vertices 1 and 3 are latitude/longitude printed in the ONI Combat Narrative (2 June 1530; 5 June 0600, its note 28). Vertex 2 is 'about 200 miles north of Midway' (night 3-4 June, the 0420 launch): placed by Claude as 200 nautical miles due north of the Wikidata point for Midway Atoll, assuming nautical miles and that 'north' means due north, so approximate. Straight lines between vertices are interpolation; the 4 June carrier battle positions are not drawn (the narrative gives only bearings from the task force and the force was manoeuvring). After Yorktown was hit on 4 June the narrative follows Task Force SUGAR (Spruance) only, so vertex 3 is Enterprise/Hornet, not Yorktown; Yorktown's last leg is in the Battle of Midway record's own track. ONI prints no time zone; clock times are stored with no offset exactly as printed and may differ from UTC by hours. Not used: ONI note 59 prints 30°46'N 167°24'W for a position tied to Captain Buckmaster's description (likely a longitude typo; unresolved)."
+  }
+}
