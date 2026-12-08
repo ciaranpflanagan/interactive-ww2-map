@@ -3,6 +3,7 @@
   "name": "Battle of the Eastern Solomons",
   "kind": "battle",
   "theatre": "pacific",
+  "parent": "guadalcanal-campaign",
   "wikidata": "Q696479",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Eastern_Solomons",
   "zoom": {
@@ -10,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 4 and the foreword of the ONI Combat Narrative (NHC edition). The two sources disagree on aircraft losses (Japanese 75 vs 90, US 20 vs 25), so both are recorded as disputed ranges. The Marine history does not give the carrier-battle date outright; the 24-25 August span rests on Wikidata plus the Marine history's account of the 24th and the 25 August attack on the transport convoy. Geometry stays the Wikidata point (representative)."
   },
   "time": {
     "start": "1942-08-24",
@@ -20,6 +21,16 @@
       {
         "source": "wikidata",
         "locator": "Q696479 P580 / P582"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 292, Ch. 4",
+        "quote": "The fliers had a better day on the 24th"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 292, Ch. 4",
+        "quote": "At 0600 on 25 August, Tanaka's force was some 150 miles north of Guadalcanal"
       }
     ]
   },
@@ -38,12 +49,70 @@
     ]
   },
   "summary": {
-    "text": "1942 WWII carrier battle.",
+    "text": "A carrier battle fought on 24 August 1942 east of the Solomons while Japanese transports carrying reinforcements for Guadalcanal approached. It was an air-versus-air and air-versus-ship fight: the surface ships never sighted or fired at each other. The light carrier Ryujo was left burning, the seaplane carrier Chitose and the Enterprise were damaged, and the Japanese force turned back; on 25 August Henderson Field aircraft attacked the convoy, delaying the reinforcements.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q696479 description"
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 292, Ch. 4",
+        "quote": "Like the Battle of Midway, the resulting action was an air-surface and air-air contest. Surface vessels neither sighted nor fired at each other."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 292, Ch. 4",
+        "quote": "The Ryujo, whose Zeros had fared so poorly with John Smith's F4F pilots, took repeated hits that finally put her out of control and left her hopelessly aflame."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 292, Ch. 4",
+        "quote": "This action turned back the larger Japanese attack force"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 292, Ch. 4",
+        "quote": "The Battle of the Eastern Solomons had postponed Tanaka's delivery of these reinforcements"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Japanese aircraft lost",
+      "value": "75-90 (sources differ)",
+      "low": 75,
+      "high": 90,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 292, Ch. 4",
+          "quote": "90 Japanese planes were shot down"
+        },
+        {
+          "source": "oni-combat-narrative-savo-island",
+          "locator": "p. iv",
+          "quote": "the Japanese lost 75 planes"
+        }
+      ],
+      "disputed": true
+    },
+    {
+      "label": "US aircraft lost",
+      "value": "20-25 (sources differ)",
+      "low": 20,
+      "high": 25,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 292, Ch. 4",
+          "quote": "20 planes were lost"
+        },
+        {
+          "source": "oni-combat-narrative-savo-island",
+          "locator": "p. iv",
+          "quote": "American losses were 25 planes"
+        }
+      ],
+      "disputed": true
+    }
+  ]
 }

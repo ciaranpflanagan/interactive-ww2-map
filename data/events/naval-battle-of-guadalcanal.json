@@ -3,6 +3,7 @@
   "name": "Naval Battle of Guadalcanal",
   "kind": "naval",
   "theatre": "pacific",
+  "parent": "guadalcanal-campaign",
   "wikidata": "Q696438",
   "wikipedia": "https://en.wikipedia.org/wiki/Naval_Battle_of_Guadalcanal",
   "zoom": {
@@ -10,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 8, which narrates the three days from the Marine viewpoint and gives no casualty totals for the naval action; none are recorded. Dates keep the Wikidata 13-15 November range, supported by the 13 and 14 November times cited. Geometry stays the Wikidata point (representative) although the action covered Savo Sound and the Slot. Japanese transport figures are the Marine history's shipping score only."
   },
   "time": {
     "start": "1942-11-13",
@@ -20,6 +21,16 @@
       {
         "source": "wikidata",
         "locator": "Q696438 P580 / P582"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 353, Ch. 8",
+        "quote": "Near Savo Island at 0124 on 13 November"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 355, Ch. 8",
+        "quote": "Lee entered Sealark Channel at about 2100 on 14 November"
       }
     ]
   },
@@ -38,12 +49,87 @@
     ]
   },
   "summary": {
-    "text": "1942 naval battle.",
+    "text": "A three-day series of night surface actions and air attacks, 13-15 November 1942, in which the US Navy and Henderson Field aircraft prevented a Japanese bombardment of the airfield and the landing of a large reinforcement convoy. On 13 November Rear Admiral Callaghan's cruiser force met the battleships Hiei and Kirishima's bombardment group off Savo; Callaghan and Rear Admiral Scott were killed and the Japanese retired without bombarding. On 14 November aircraft sank seven transports, and that night Rear Admiral Lee's battleships damaged Kirishima, which was abandoned. Four Japanese transports were run aground and about 10,000 troops reached the island.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q696438 description"
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 353, Ch. 8",
+        "quote": "by 0300 the Japanese group retired without being able to attempt its bombardment mission"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 353, Ch. 8",
+        "quote": "A cruiser hit on the Atlanta killed Admiral Scott"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 354, Ch. 8",
+        "quote": "Nine transports were hit, and seven of them sunk."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 356, Ch. 8",
+        "quote": "The Kirishima took nine 16-inch hits"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 356, Ch. 8",
+        "quote": "The enemy battleship Kirishima was abandoned"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 356, Ch. 8",
+        "quote": "He ordered the four transports to run aground off the landing beaches"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 357, Ch. 8",
+        "quote": "There now were some 10,000 new Japanese troops on Guadalcanal"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Japanese transports sunk (shipping score)",
+      "value": "11",
+      "low": 11,
+      "high": 11,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 357, Ch. 8",
+          "quote": "The shipping score against the Japanese scratched two battleships, a cruiser, three destroyers, and 11 transports."
+        }
+      ]
+    },
+    {
+      "label": "US ships sunk on 13 November",
+      "value": "6 (Atlanta, Juneau, Barton, Cushing, Monssen, Laffey)",
+      "low": 6,
+      "high": 6,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 353, Ch. 8",
+          "quote": "the antiaircraft cruisers Atlanta and Juneau sank in the channel along with destroyers Barton, Cushing, Monssen, and Laffey"
+        }
+      ]
+    },
+    {
+      "label": "Japanese troops on Guadalcanal after the action",
+      "value": "some 10,000",
+      "low": 10000,
+      "high": 10000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 357, Ch. 8",
+          "quote": "There now were some 10,000 new Japanese troops on Guadalcanal"
+        }
+      ]
+    }
+  ]
 }

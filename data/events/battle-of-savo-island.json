@@ -3,6 +3,7 @@
   "name": "Battle of Savo Island",
   "kind": "battle",
   "theatre": "pacific",
+  "parent": "guadalcanal-campaign",
   "wikidata": "Q700032",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Savo_Island",
   "zoom": {
@@ -10,16 +11,26 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #253 from the ONI Combat Narrative (1943, HyperWar copy), a contemporary Navy account later superseded by Morison. Its ship-loss statement is cited; it gives no casualty totals, so none are recorded. Times in the narrative are zone minus 11, so the action falls on 9 August local time; Wikidata's 8-9 August range is replaced by the narrative's date. Geometry stays the Wikidata point (representative): the narrative gives patrol-station positions, not a battle position."
   },
   "time": {
-    "start": "1942-08-08",
-    "end": "1942-08-09",
+    "start": "1942-08-09",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q700032 P580 / P582"
+        "source": "oni-combat-narrative-savo-island",
+        "locator": "p. 1",
+        "quote": "The Battle of Savo Island 9 August 1942"
+      },
+      {
+        "source": "oni-combat-narrative-savo-island",
+        "locator": "p. 6",
+        "quote": "the watch on the Patterson sighted a ship dead ahead"
+      },
+      {
+        "source": "oni-combat-narrative-savo-island",
+        "locator": "Introduction, footnote 3",
+        "quote": "Times in this Narrative are Zone minus 11."
       }
     ]
   },
@@ -38,12 +49,44 @@
     ]
   },
   "summary": {
-    "text": "1942 battle.",
+    "text": "In the early hours of 9 August 1942, two days after the Allied landings on Guadalcanal and Tulagi, a Japanese cruiser force passed the destroyers picketing the approaches to Savo Island and attacked the cruisers screening the Allied transports. The enemy ceased fire about 0215; the cruisers Quincy and Vincennes were lost within half an hour, Canberra was sunk by US destroyers in the morning and Astoria sank about noon.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q700032 description"
+        "source": "oni-combat-narrative-savo-island",
+        "locator": "p. 40",
+        "quote": "When the enemy ceased fire at 0215"
+      },
+      {
+        "source": "oni-combat-narrative-savo-island",
+        "locator": "p. 35",
+        "quote": "Within half an hour both the Quincy and the Vincennes had gone down."
+      },
+      {
+        "source": "oni-combat-narrative-savo-island",
+        "locator": "p. 35",
+        "quote": "The Canberra remained afloat until morning, when she was sunk by our own destroyers, and the Astoria finally succumbed to her wounds about noon."
+      },
+      {
+        "source": "oni-combat-narrative-savo-island",
+        "locator": "p. 44",
+        "quote": "It is unexplained how the enemy managed to pass the two destroyers stationed to give warning of just such an attack."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Allied cruisers lost",
+      "value": "4 (Quincy, Vincennes, Canberra, Astoria)",
+      "low": 4,
+      "high": 4,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "oni-combat-narrative-savo-island",
+          "locator": "p. 35",
+          "quote": "Within half an hour both the Quincy and the Vincennes had gone down. The Canberra remained afloat until morning, when she was sunk by our own destroyers, and the Astoria finally succumbed to her wounds about noon."
+        }
+      ]
+    }
+  ]
 }
