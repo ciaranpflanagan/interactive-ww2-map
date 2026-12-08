@@ -1,0 +1,159 @@
+{
+  "id": "japanese-air-attack-on-midway-island",
+  "parent": "battle-of-midway",
+  "name": "Japanese air attack on Midway Island, 4 June 1942",
+  "kind": "battle",
+  "theatre": "pacific",
+  "zoom": {
+    "min": 9
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #252 from ONI Combat Narrative of Midway, ch. 5 (HyperWar), fetched in this session. The point is the same representative Midway coordinate used by first-bombardment-of-midway (Wikidata Q5452562 P625, the atoll), not a surveyed position of the bombed sites. ONI clock times have no stated time zone and it warns of hasty, incomplete information. Not added: Japanese aircraft numbers (ONI gives pilots' estimates only, recorded as an estimate), Marine and civilian casualties on the island (not in ch. 5), and the American counter-strike on the carriers (ch. 6, covered by the battle record). Hough et al. (USMC history, Part V ch. 4-5) used as a second source: it agrees on 43 Japanese aircraft shot down by fighters plus 10 by antiaircraft fire (p. 229), dates the single strike to shortly after 0700, and gives the 24 ground-force casualties (p. 224). The 49 killed / 53 wounded figure covers the Marines' whole part in the battle, not only 4 June, and is stored as separate killed and wounded figures; it is not split by day."
+  },
+  "time": {
+    "start": "1942-06-04",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "oni-combat-narrative-midway",
+        "locator": "ch. 5, The Enemy Attack on Midway, June 4",
+        "quote": "The first bomb fell on Midway at 0630."
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -177.379,
+      28.206
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q5452562 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On the morning of 4 June a patrol plane reported many aircraft heading for Midway, and the first bombs fell at 0630 after Marine fighters had met the raiders about 30 miles out. High-level bombers and dive bombers then struck Eastern and Sand Islands; the powerhouse, the hangar and the oil tanks were hit and the gasoline system was damaged, while the runways were spared. The Marine fighter group lost heavily.",
+    "cite": [
+      {
+        "source": "oni-combat-narrative-midway",
+        "locator": "ch. 5, The Enemy Attack on Midway, June 4",
+        "quote": "Many planes heading Midway, bearing 320, distance 150."
+      },
+      {
+        "source": "oni-combat-narrative-midway",
+        "locator": "ch. 5, The Enemy Attack on Midway, June 4",
+        "quote": "At 0616 the first three fighter sections encountered the enemy planes 30 miles out"
+      },
+      {
+        "source": "oni-combat-narrative-midway",
+        "locator": "ch. 5, The Enemy Attack on Midway, June 4",
+        "quote": "The powerhouse on Eastern Island and the oil tanks near the Marine dock on Sand Island were primary targets and were hit."
+      },
+      {
+        "source": "oni-combat-narrative-midway",
+        "locator": "ch. 5, The Enemy Attack on Midway, June 4",
+        "quote": "The Japanese fortunately spared the runways"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "Part V, ch. 4, p. 222",
+        "quote": "This one and only air strike on Midway was over shortly after 0700."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Marine fighters missing after the interception",
+      "value": "15 of the 27 that intercepted (13 F2A-3, 2 F4F-3)",
+      "low": 15,
+      "high": 15,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "oni-combat-narrative-midway",
+          "locator": "ch. 5, The Enemy Attack on Midway, June 4, and note 16",
+          "quote": "Of the 27 fighter planes of the Marine air group which intercepted the enemy bombers, 15 were missing"
+        }
+      ]
+    },
+    {
+      "label": "Japanese aircraft known lost to Marine fighters (ONI)",
+      "value": "at least 43, plus 10 credited to antiaircraft fire",
+      "low": 43,
+      "high": 53,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "oni-combat-narrative-midway",
+          "locator": "ch. 5, The Enemy Attack on Midway, June 4",
+          "quote": "Known Japanese losses amounted to 43 planes by fighter action alone"
+        },
+        {
+          "source": "oni-combat-narrative-midway",
+          "locator": "ch. 5, The Enemy Attack on Midway, June 4",
+          "quote": "Our antiaircraft batteries were credited with shooting down 10 planes"
+        }
+      ]
+    },
+    {
+      "label": "Marine ground defence casualties on 4 June",
+      "value": "24",
+      "low": 24,
+      "high": 24,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "Part V, ch. 4, p. 224",
+          "quote": "The Marine ground defense force had sustained 24 casualties"
+        }
+      ]
+    },
+    {
+      "label": "Marines killed in the defence of Midway (whole battle)",
+      "value": "49",
+      "low": 49,
+      "high": 49,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "Part V, ch. 5, p. 229",
+          "quote": "At a cost of 49 Marines killed and 53 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Marines wounded in the defence of Midway (whole battle)",
+      "value": "53",
+      "low": 53,
+      "high": 53,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "Part V, ch. 5, p. 229",
+          "quote": "At a cost of 49 Marines killed and 53 wounded"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Marine Aircraft Group 22 and the island's antiaircraft batteries (Sixth Defense Battalion)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "oni-combat-narrative-midway",
+          "locator": "ch. 5, The Enemy Attack on Midway, June 4",
+          "quote": "Lt. Col. Harold D. Shannon, commanding officer of the Marine Sixth Defense Battalion"
+        }
+      ]
+    }
+  ]
+}
