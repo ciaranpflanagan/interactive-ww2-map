@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Partly deepened for issue #253. The campaign dates still rest on Wikidata (the end date, February 1943, is not covered by the Marine history volume read). Casualty and force-strength ranges for the whole campaign, the naval battles, Rennell Island and Operation Ke are left for follow-up; see the PR. Check-sources verified the new summary and fact against the Marine history, but left the record unreviewed: the campaign end date (9 February 1943) still rests on Wikidata alone, and Wikidata-only historical facts stay unreviewed."
+    "status": "agent-checked",
+    "notes": "Deepened across #260 and this pass for issue #253. Campaign dates: the 9 February 1943 end is now cited to Hough et al. Vol. I Part VI ch. 9 as well as Wikidata; the 7 August start is cited to the approach of the landing force (p. 253) and the summary cites the landings. Casualty and strength figures are the Marine history's and are not ranges: it gives Japanese figures from Japanese sources only, and no second source was read, so nothing is marked disputed. Rennell Island, the Commons images and better geometry from cited maps are left for follow-up. Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase."
   },
   "time": {
     "start": "1942-08-07",
@@ -20,6 +20,21 @@
       {
         "source": "wikidata",
         "locator": "Q217145 P580 / P582"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 371, Ch. 9",
+        "quote": "on 9 February the two units met at the village of Tenaru on the coast below the high ground of the cape"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 371, Ch. 9",
+        "quote": "The Guadalcanal campaign was over."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 253, Ch. 1",
+        "quote": "At 0310, 7 August, the force was directly west of Cape Esperance"
       }
     ]
   },
@@ -85,6 +100,104 @@
         }
       ],
       "high": 19000
+    },
+    {
+      "label": "US Army and Marine ground forces killed",
+      "value": "1,598",
+      "low": 1598,
+      "high": 1598,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 374, Ch. 9",
+          "quote": "Total Army and Marine casualties within the ground forces amounted to 1,598 men and officers killed"
+        }
+      ]
+    },
+    {
+      "label": "Japanese killed or missing in action",
+      "value": "approximately 14,800 (Japanese sources, as given by the Marine history)",
+      "low": 14800,
+      "high": 14800,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 374, Ch. 9",
+          "quote": "Japanese sources list approximately 14,800 killed or missing in action"
+        }
+      ]
+    },
+    {
+      "label": "Japanese died of wounds and disease",
+      "value": "approximately 9,000 (Japanese sources, as given by the Marine history)",
+      "low": 9000,
+      "high": 9000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 374, Ch. 9",
+          "quote": "9,000 died of wounds and disease"
+        }
+      ]
+    },
+    {
+      "label": "Japanese taken prisoner",
+      "value": "some 1,000",
+      "low": 1000,
+      "high": 1000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 374, Ch. 9",
+          "quote": "Some 1,000 enemy troops were taken prisoner."
+        }
+      ]
+    },
+    {
+      "label": "Japanese soldiers evacuated",
+      "value": "some 13,000",
+      "low": 13000,
+      "high": 13000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 374, Ch. 9",
+          "quote": "some 13,000 enemy soldiers were evacuated from Guadalcanal"
+        }
+      ]
+    },
+    {
+      "label": "Japanese strength on the island, December 1942",
+      "value": "about 25,000",
+      "low": 25000,
+      "high": 25000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 364, Ch. 9",
+          "quote": "the total Japanese strength on the island stood at about 25,000 men"
+        }
+      ]
+    },
+    {
+      "label": "Fighting ships lost by each side",
+      "value": "24 each",
+      "low": 24,
+      "high": 24,
+      "side": "other",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 374, Ch. 9",
+          "quote": "The Allies and the Japanese each lost 24 fighting ships"
+        }
+      ]
     }
   ]
 }

@@ -3,14 +3,15 @@
   "name": "Battle of Cape Esperance",
   "kind": "battle",
   "theatre": "pacific",
+  "parent": "guadalcanal-campaign",
   "wikidata": "Q1475243",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cape_Esperance",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 7, a Marine-centred account that treats the action in two paragraphs and gives no casualty figures; none are recorded. Dates: the first salvo was at 2346 on 11 October, so the action spans 11-12 October (matching Wikidata). Geometry stays the Wikidata point (representative). The history also states the ship Fubuki and Furutaka losses in a garbled sentence; the quotes below are as the HyperWar page reads. Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase. Time cites added for 11 October (p. 324) and the Duncan's loss the following day (p. 325)."
   },
   "time": {
     "start": "1942-10-11",
@@ -20,6 +21,21 @@
       {
         "source": "wikidata",
         "locator": "Q1475243 P580 / P582"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 325, Ch. 7",
+        "quote": "first salvos from the Helena at 2346 caught the enemy by complete surprise"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 324, Ch. 7",
+        "quote": "On 11 October, while the Zeilin and the McCawley made for their 13 October anchorage schedule in Lunga Roads, Admiral Scott learned from aerial observers"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 325, Ch. 7",
+        "quote": "the Duncan sank the following day"
       }
     ]
   },
@@ -38,11 +54,42 @@
     ]
   },
   "summary": {
-    "text": "1942 battle in the Pacific theatre of World War II.",
+    "text": "On the night of 11-12 October 1942 a US cruiser-destroyer force under Rear Admiral Norman Scott, covering a reinforcement convoy for Guadalcanal, intercepted a Japanese bombardment group between Savo Island and Cape Esperance. The cruiser Helena opened fire at 2346 and the US ships crossed the Japanese column's \"T\". The destroyer Fubuki and cruiser Furutaka were lost and Aoba burned; the US destroyer Duncan sank the next day. The Japanese then continued air attacks and preparations for a larger push.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1475243 description"
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 324, Ch. 7",
+        "quote": "at 1600 he started toward Guadalcanal at 29 knots to intercept the run"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 325, Ch. 7",
+        "quote": "first salvos from the Helena at 2346 caught the enemy by complete surprise"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 325, Ch. 7",
+        "quote": "the U.S. fleet crossed the Japanese \"T\""
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 325, Ch. 7",
+        "quote": "The Japanese destroyer Fubuki sank almost at once"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 325, Ch. 7",
+        "quote": "the cruiser Furutaka took such a mauling that she limped away to sink later, and the Aoba caught fire"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 325, Ch. 7",
+        "quote": "the Duncan sank the following day"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 326, Ch. 7",
+        "quote": "it did not resolve the seesawing for power in the Solomons waters or skies"
       }
     ]
   }

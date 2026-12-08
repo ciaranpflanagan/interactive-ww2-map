@@ -3,13 +3,13 @@
   "name": "Malayan campaign",
   "kind": "campaign",
   "theatre": "pacific",
-  "parent": "south-east-asian-theater-of-world-war-ii",
+  "parent": "pacific-war",
   "zoom": {
     "min": 5
   },
   "review": {
     "status": "agent-checked",
-    "notes": "New record for issue #251 (the issue lists the campaign among the events but no campaign record existed). Dates: it starts with the Kota Bharu landing on 8 December 1941 and ends with the surrender of Singapore on 15 February 1942; Wigmore counts seventy days. Geometry is a single point at Kota Bharu, where the campaign began (Wikipedia coordinate); it is representative only, the campaign covered the whole peninsula, and no route is drawn because the sources read give no cited positions along it. Casualty figures are Wigmore's own totals for the whole campaign; the 138,708 'casualties' include the prisoners taken at Singapore. No other estimate was read, so none is shown as a range. Left out: the Jitra, Slim River, Gemas and Muar battles, the Singora and Patani landings, and civilian losses (including Sook Ching, left for the civilian-toll slice)."
+    "notes": "New record for issue #251 (the issue lists the campaign among the events but no campaign record existed). Dates: it starts with the Kota Bharu landing on 8 December 1941 and ends with the surrender of Singapore on 15 February 1942; Wigmore counts seventy days. Geometry is a single point at Kota Bharu, where the campaign began (Wikipedia coordinate); it is representative only, the campaign covered the whole peninsula, and no route is drawn because the sources read give no cited positions along it. Casualty figures are Wigmore's own totals for the whole campaign; the 138,708 'casualties' include the prisoners taken at Singapore. No other estimate was read, so none is shown as a range. Left out: the Jitra, Slim River, Gemas and Muar battles, the Singora and Patani landings, and civilian losses (including Sook Ching, left for the civilian-toll slice). Reparented to pacific-war for issue #251 (the Pacific War parent from #261), replacing the Wikidata-imported South-East Asian theatre parent; status reset to unreviewed for the checker. check-sources (PR #265): only the parent changed (to pacific-war); no claims changed, status restored."
   },
   "time": {
     "start": "1941-12-08",

@@ -3,14 +3,15 @@
   "name": "Koli Point action",
   "kind": "battle",
   "theatre": "pacific",
+  "parent": "guadalcanal-campaign",
   "wikidata": "Q2394303",
   "wikipedia": "https://en.wikipedia.org/wiki/Koli_Point_action",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 8. Wikidata's 3-12 November range is kept as the window; the Marine history captions its map 4-9 November and describes the encirclement from 8 November, the break-out on the night of 11-12 November and the sweep of 12 November. Casualty figures are the Marine history's estimates and are not a range. Carlson's Raider patrol (12 November-4 December) is a separate operation and is not recorded here. Geometry stays the Wikidata point (representative). Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase. Fixes: the Japanese landing (night of 2-3 November, about a mile east of 2/7 Marines beyond the Metapona) was uncited and is now cited to p. 347 and worded 'near Koli Point'; the 3 November start is now cited to p. 348."
   },
   "time": {
     "start": "1942-11-03",
@@ -20,6 +21,21 @@
       {
         "source": "wikidata",
         "locator": "Q2394303 P580 / P582"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 345, Ch. 8",
+        "quote": "Map 25: Koli Point, 4-9 November 1942"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 350, Ch. 8",
+        "quote": "During the night of 11-12 November most of the enemy escaped along the creek to the south."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 348, Ch. 8",
+        "quote": "By dusk of 3 November the 2d Battalion, 7th Marines reached the west bank of the Nalimbiu River near the beach at Koli Point"
       }
     ]
   },
@@ -38,12 +54,82 @@
     ]
   },
   "summary": {
-    "text": "1942 Japan-US engagement.",
+    "text": "After the failed October offensive the Japanese landed troops near Koli Point, east of the Lunga perimeter, where Colonel Shoji's detachment was already established. From 8 November Marines of the 7th Marines and the Army's 2d Battalion, 164th Infantry surrounded the Japanese near Gavaga Creek and attacked on 9 November. Most of the Japanese escaped south along the creek on the night of 11-12 November.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2394303 description"
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 347, Ch. 8",
+        "quote": "about 13 miles east of the perimeter"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 347, Ch. 8",
+        "quote": "six Japanese ships came down Sealark Channel, lay to offshore about a mile east of the American battalion, and began to unload troops"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 347, Ch. 8",
+        "quote": "Colonel Shoji already was at Koli Point with his veterans of the October assault"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 349, Ch. 8",
+        "quote": "Patrols had located the Japanese near the coast just east of Gavaga Creek"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 349, Ch. 8",
+        "quote": "On 9 November the 7th Marines and 2/164 began attacks to reduce the Gavaga Creek pocket"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 350, Ch. 8",
+        "quote": "During the night of 11-12 November most of the enemy escaped along the creek to the south."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Japanese dead (Marine estimate)",
+      "value": "approximately 450",
+      "low": 450,
+      "high": 450,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 350, Ch. 8",
+          "quote": "Marines estimated that the action had cost the enemy approximately 450 dead."
+        }
+      ]
+    },
+    {
+      "label": "American killed",
+      "value": "about 40",
+      "low": 40,
+      "high": 40,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 350, Ch. 8",
+          "quote": "About 40 American were killed and 120 wounded."
+        }
+      ]
+    },
+    {
+      "label": "American wounded",
+      "value": "120",
+      "low": 120,
+      "high": 120,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 350, Ch. 8",
+          "quote": "About 40 American were killed and 120 wounded."
+        }
+      ]
+    }
+  ]
 }

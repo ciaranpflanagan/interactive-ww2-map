@@ -3,15 +3,15 @@
   "name": "Battle of Jitra",
   "kind": "battle",
   "theatre": "pacific",
-  "parent": "south-east-asian-theater-of-world-war-ii",
+  "parent": "malayan-campaign",
   "wikidata": "Q4871343",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Jitra",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #251 from Wigmore, The Japanese Thrust (Australian official history), ch. 8 (AWM chapter PDF; locators are printed page numbers). Dates: the fighting ran from the Japanese tank attack on the afternoon of 11 December to the destruction of the Bata bridge at 2 a.m. on 13 December; the withdrawal went on beyond that and the end date marks only the bridge. The Wikidata point is kept as a representative position (Jitra in Kedah); the Wikidata date of 11 December agrees with Wigmore. Japanese figures are as Wigmore gives them from Japanese records; no Allied casualty count was read, so none is shown. Left out: the Krohcol operation at The Ledge (separate fighting), and the 15th Brigade's other figures. No Commons image was found with a description that could be cited. check-sources (PR #265): all quotes and page locators matched against the AWM ch. 8 PDF (p. 151 is the page headed 'SERIOUS LOSSES'); no changes."
   },
   "time": {
     "start": "1941-12-11",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4871343 P580 / P582"
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 147",
+        "quote": "During the morning of 11th December, the Japanese pressed the 1/14th Punjabs where they had concentrated at Changlun."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 150",
+        "quote": "The Bata bridge was destroyed at 2 a.m. on the 13th"
       }
     ]
   },
@@ -39,12 +45,76 @@
     ]
   },
   "summary": {
-    "text": "1941 battle of the Malayan Campaign in World War II.",
+    "text": "On 11 December 1941, in heavy rain, Japanese medium tanks with motorised infantry broke through the Indian rear-guard north of Asun in north-west Malaya, and over the next two days the 11th Indian Division was dislodged from the Jitra position and withdrew south in disorder. Most of the Indian troops had never seen a tank. The Australian official history records that only an advance guard of the Japanese 5th Division had driven the division out, and that the 15th Indian Brigade came out of the battle barely 600 strong.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4871343 description"
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 147",
+        "quote": "about 4.30 p.m., in heavy rain, Japanese medium tanks, followed by motorised infantry, attacked the rear of the column"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 147",
+        "quote": "Most of the Indians had never before seen a tank"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 150",
+        "quote": "A difficult, disorganised, and costly withdrawal from Jitra followed."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 151",
+        "quote": "merely an advance-guard of the Japanese 5th Division had dislodged the 11th Division from Jitra"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 8, p. 151",
+        "quote": "The 15th Brigade emerged from the battle barely 600 strong"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "15th Indian Brigade strength after the battle",
+      "value": "barely 600",
+      "high": 600,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 8, p. 151",
+          "quote": "The 15th Brigade emerged from the battle barely 600 strong"
+        }
+      ]
+    },
+    {
+      "label": "Japanese killed at Jitra (by their own records)",
+      "value": "27",
+      "low": 27,
+      "high": 27,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 8, p. 151",
+          "quote": "The Japanese losses at Jitra, according to their records, were 27 killed and 83 wounded."
+        }
+      ]
+    },
+    {
+      "label": "Japanese wounded at Jitra (by their own records)",
+      "value": "83",
+      "low": 83,
+      "high": 83,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 8, p. 151",
+          "quote": "The Japanese losses at Jitra, according to their records, were 27 killed and 83 wounded."
+        }
+      ]
+    }
+  ]
 }
