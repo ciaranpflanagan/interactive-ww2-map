@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #267 (Part of #267) from the USMC monograph (Stockman 1947) read in the drafting session. DATES: start is the landing day (first wave crossed the line of departure 0824, 20 Nov; H-hour slipped to 0900); end is 23 Nov, when the monograph says the end of the island was reached and declared secure. The monograph also dates the Makin capture separately; Makin is a separate record. GEOMETRY: Wikipedia's Betio page coordinate (a lead, not a map) replaces the old Wikidata point; still a single representative point for the whole atoll fight. LEFT OUT: US casualty totals (not given in the monograph chapters read; need a second source), Betio island outline, landing-beach shapes and the transport-area approach track (no fetched map was read). Japanese strength is shown as two figures because the monograph's counts differ in scope (first-rate troops vs everyone on the island)."
   },
   "time": {
     "start": "1943-11-20",
@@ -19,32 +19,95 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q250309 P580 / P582"
+        "source": "usmc-monograph-tarawa",
+        "locator": "Ch. 2, The First Day, 20 November 1943",
+        "quote": "At 0824 the first wave crossed the line of departure"
+      },
+      {
+        "source": "usmc-monograph-tarawa",
+        "locator": "Ch. 5, The Fourth Day",
+        "quote": "Shortly after 1300 the end of the island was reached and declared secure."
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      172.975555555,
-      1.426944444
+      172.93333333,
+      1.35
     ],
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q250309 P625"
+        "source": "wikipedia",
+        "locator": "Betio (rev 1376213546) page coordinates 1.35 N 172.93333333 E"
       }
     ]
   },
   "summary": {
-    "text": "Battle in the Pacific Theater of World War II, at the Tarawa Atoll in the Gilbert Islands.",
+    "text": "The US 2d Marine Division assaulted the Japanese garrison on Betio, the main island of Tarawa Atoll in the Gilbert Islands, on 20 November 1943. The landing crossed a fringe reef under heavy fire, and Betio was declared secure on 23 November.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q250309 description"
+        "source": "usmc-monograph-tarawa",
+        "locator": "Ch. 5, The Fourth Day",
+        "quote": "Shortly after 1300 the end of the island was reached and declared secure."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Japanese commander",
+      "value": "Rear Admiral Shibasaki Meichi (killed 21 November 1943)",
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "usmc-monograph-tarawa",
+          "locator": "Ch. 1, Tarawa",
+          "quote": "Shibasaki remained in command of all Japanese forces in the Gilberts until his death on 21 November 1943"
+        }
+      ]
+    },
+    {
+      "label": "Japanese first-rate troops on Betio at the landing",
+      "value": "2,619",
+      "low": 2619,
+      "high": 2619,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "usmc-monograph-tarawa",
+          "locator": "Ch. 1, Enemy Situation",
+          "quote": "Shibasaki had 2,619 first-rate troops."
+        }
+      ]
+    },
+    {
+      "label": "Japanese and Korean personnel on Betio on 20 November",
+      "value": "4,000–5,000",
+      "low": 4000,
+      "high": 5000,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "usmc-monograph-tarawa",
+          "locator": "Ch. 5, The Island is Secured",
+          "quote": "Somewhere between 4,000 and 5,000 Japanese and Koreans were on Betio when the 2d Division arrived on 20 November."
+        }
+      ]
+    },
+    {
+      "label": "Prisoners taken on Betio",
+      "value": "146",
+      "low": 146,
+      "high": 146,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "usmc-monograph-tarawa",
+          "locator": "Ch. 5, The Island is Secured",
+          "quote": "Only 146 allowed themselves to be captured."
+        }
+      ]
+    }
+  ]
 }
