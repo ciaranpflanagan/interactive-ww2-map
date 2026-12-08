@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #250 from Heinl, The Defense of Wake (USMC, 1947; HyperWar copy). Dates are Wake-local (the monograph's Appendix IV: \"All dates are West longitude: subtract 1 day for U.S./Hawaiian date\"), which is why the battle starts on 8 December. Geometry is still the single Wikidata point standing in for the atoll (representative). Japanese losses are the monograph's own estimate and it says they can only be \"exceedingly approximate\"; no Japanese-side figure was found, so none is given as a range. The Japanese account of the 11 December action was not read."
   },
   "time": {

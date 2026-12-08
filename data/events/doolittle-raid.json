@@ -10,7 +10,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #250. Track: one aircraft only, B-25B #40-2250 (Lt. Joyce), the one crew report that gives a launch time and a landfall time. Launch vertex is hand-placed: 810 statute miles due east of Tokyo (Wikidata Q1490 point, 35.689 N 139.692 E) measured along that parallel gives about 154.11 E, so approximate; the report's wording 'due east' and the Tokyo reference point are not exact, and a second crew gives 800 miles. Landfall vertex is Wikidata's point for Cape Inubo (Inubo Zaki), approximate; the pilot turned about 10 miles south of it before crossing the coast, which the track does not draw. Times are 'ship time (-10 zone)', i.e. UTC+10, written with that offset; the crew reports disagree on take-off times by up to an hour (07:30 order, 08:05 to 09:13 take-offs), so the times are one crew's. No intermediate positions, Tokyo target time or China end point are sourced for this aircraft, and no route is given for the other fifteen, so none is drawn; the carrier approach has no sourced latitude/longitude either. Geometry is still the single Wikidata point (representative). Japanese and Chinese civilian and military casualties are not given in the sources read and are left out."
   },
   "time": {
@@ -172,12 +172,12 @@
         "cite": [
           {
             "source": "doolittle-report-1942",
-            "locator": "Mission report, B-25B (McElroy crew, Hornet)",
+            "locator": "Mission report of Doolittle project, B-25-B (McElroy crew)",
             "quote": "Takeoff order was given at 07:30 o'clock April 18, 1942, when 810 statue miles due east of Tokyo."
           },
           {
             "source": "doolittle-report-1942",
-            "locator": "Mission report, B-25B #40-2250 (Joyce crew)",
+            "locator": "Mission report of Doolittle project, B-25-B #40-2250 (Joyce crew)",
             "quote": "Time of Take-off: 08:05 April 18, 1942 ( -10 time zone )"
           },
           {
@@ -195,7 +195,7 @@
         "cite": [
           {
             "source": "doolittle-report-1942",
-            "locator": "Mission report, B-25B #40-2250 (Joyce crew)",
+            "locator": "Report of Tokyo Raid, Airplane #40-2250 (Joyce crew)",
             "quote": "We sighted the Inubo Zaki point directly on course ahead of us at about 13:20 ship time."
           },
           {

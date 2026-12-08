@@ -9,7 +9,7 @@
     "min": 3
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Umbrella record for issue #250 so that Pacific records can share a parent; only the four #250 events point at it for now. The span is this map's span (7 December 1941 to 2 September 1945), not a claim about when the war began: some histories date the Pacific War from 1937 in China, and Wikidata carries both 7 and 8 December 1941 as start dates. The geometry is a placeholder anchor: the single point is the Pearl Harbor position (Wikidata Q52418), standing for the whole theatre, not a claim about the war's extent. No casualty or force facts are given."
   },
   "time": {
@@ -44,7 +44,7 @@
     ]
   },
   "summary": {
-    "text": "The war between Japan and the Allied powers in the Pacific and East Asia. This map covers it from the Japanese attacks of 7 December 1941, beginning at Pearl Harbor, to the signing of the surrender documents aboard USS Missouri in Tokyo Bay on 2 September 1945.",
+    "text": "This map covers the Pacific War from the Japanese attack on the U.S. Pacific Fleet at Pearl Harbor on 7 December 1941 to the signing of the Japanese surrender documents aboard USS Missouri in Tokyo Bay on 2 September 1945.",
     "cite": [
       {
         "source": "usn-chronology-1941",
