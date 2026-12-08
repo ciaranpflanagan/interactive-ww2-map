@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened from the Wikidata import using Milner, Victory in Papua. End date 7 September is the day Milner says organised resistance ceased. Figures are Milner's only: no second source was read, so no range or disputed flag is given, and the Japanese figure is his rounded 'some 600'. The 321 figure is Australian ground casualties and excludes the few American losses and air-force losses. Geometry is still the Wikidata point (representative)."
   },
   "time": {
     "start": "1942-08-25",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q113621 P580 / P582"
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 81",
+        "quote": "The Japanese landing began about 2200 hours, 25 August"
+      },
+      {
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 87",
+        "quote": "By the following morning it was clear that organized resistance had ceased"
       }
     ]
   },
@@ -38,12 +44,68 @@
     ]
   },
   "summary": {
-    "text": "1942 battle.",
+    "text": "Japanese naval landing forces came ashore on the north shore of Milne Bay on the night of 25 August 1942. Australian ground forces pushed them back, and the Japanese evacuated most of the survivors on the nights of 4-5 September. Organised resistance had ended by 7 September.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q113621 description"
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 81",
+        "quote": "The Japanese landing began about 2200 hours, 25 August"
+      },
+      {
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 87",
+        "quote": "The rest of the landing force, except for scattered elements that had to be left behind, took ship the following night"
+      },
+      {
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 87",
+        "quote": "By the following morning it was clear that organized resistance had ceased"
       }
     ]
-  }
+  },
+  "parent": "pacific-war",
+  "facts": [
+    {
+      "label": "Japanese troops evacuated",
+      "value": "some 1,300 of 1,900 landed",
+      "low": 1300,
+      "high": 1300,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-victory-in-papua",
+          "locator": "p. 87",
+          "quote": "Some 1,300 of the 1,900 troops landed were evacuated to Rabaul"
+        }
+      ]
+    },
+    {
+      "label": "Japanese killed",
+      "value": "some 600",
+      "low": 600,
+      "high": 600,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-victory-in-papua",
+          "locator": "p. 87",
+          "quote": "The Japanese lost some 600 killed in the operation"
+        }
+      ]
+    },
+    {
+      "label": "Australian ground casualties",
+      "value": "321 (123 killed, 198 wounded)",
+      "low": 321,
+      "high": 321,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-victory-in-papua",
+          "locator": "p. 87",
+          "quote": "321 Australian ground casualties--123 killed and 198 wounded"
+        }
+      ]
+    }
+  ]
 }
