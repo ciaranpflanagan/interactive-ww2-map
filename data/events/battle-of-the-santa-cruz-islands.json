@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 7. The Marine history describes the carrier action as 26 October; Wikidata's 25-27 October range is kept as the wider window and the 26 October action date is cited. US aircraft losses are given in two parts (to enemy action, to other causes) and are not summed. Geometry stays the Wikidata point (representative)."
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 7. The Marine history describes the carrier action as 26 October; Wikidata's 25-27 October range is kept as the wider window and the 26 October action date is cited. US aircraft losses are given in two parts (to enemy action, to other causes) and are not summed. Geometry stays the Wikidata point (representative). Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase. Removed 'northeast of Guadalcanal' from the summary: the pages read place the Japanese carriers relative to the US force, not to Guadalcanal. Left unreviewed: the 25 and 27 October ends of the date range rest on Wikidata alone; the Marine history dates the action 26 October."
   },
   "time": {
     "start": "1942-10-25",
@@ -44,7 +44,7 @@
     ]
   },
   "summary": {
-    "text": "A carrier battle northeast of Guadalcanal on 26 October 1942, fought while the Japanese ground offensive at Henderson Field was failing. Air groups from the US carriers Hornet and Enterprise and from Japanese carriers attacked each other; the opposing ships did not close for surface fighting. The Hornet was abandoned and later sunk, the destroyer Porter was lost, and three Japanese carriers and two destroyers were damaged, though none sunk. The carrier Shokaku was out of action for nine months.",
+    "text": "A carrier battle on 26 October 1942, fought while the Japanese ground offensive at Henderson Field was failing. Air groups from the US carriers Hornet and Enterprise and from Japanese carriers attacked each other; the opposing ships did not close for surface fighting. The Hornet was abandoned and later sunk, the destroyer Porter was lost, and three Japanese carriers and two destroyers were damaged, though none sunk. The carrier Shokaku was out of action for nine months.",
     "cite": [
       {
         "source": "hough-pearl-harbor-to-guadalcanal",

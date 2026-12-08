@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 9. Wikidata gives 14 January-7 February 1943; the Marine history says evacuation was completed on the night of 7-8 February, so the end date is 8 February and both are cited. The name 'Operation Ke' is not used in the pages read, only the decision to evacuate (around 15 December) and the withdrawal. The evacuated figure is the Marine history's alone. Geometry stays the Wikidata point (representative)."
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 9. Wikidata gives 14 January-7 February 1943; the Marine history says evacuation was completed on the night of 7-8 February, so the end date is 8 February and both are cited. The name 'Operation Ke' is not used in the pages read, only the decision to evacuate (around 15 December) and the withdrawal. The evacuated figure is the Marine history's alone. Geometry stays the Wikidata point (representative). Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase. Fixes: 'Tokyo and Rabaul decided' changed to 'the Japanese decided' as the source says; a cite was added for the slowed pursuit (p. 369). Left unreviewed: the 14 January 1943 start rests on Wikidata alone."
   },
   "time": {
     "start": "1943-01-14",
@@ -44,7 +44,7 @@
     ]
   },
   "summary": {
-    "text": "The Japanese withdrawal from Guadalcanal. Around 15 December 1942 Tokyo and Rabaul decided to evacuate the island and build new defences farther up the Solomons; the starving troops were to fight delaying actions toward Cape Esperance and be taken off by fast destroyers under Rear Admiral Koyanagi. Allied commanders read the build-up at Rabaul and the Shortlands as preparation for another attack, which slowed the pursuit. The evacuation was completed on the night of 7-8 February 1943.",
+    "text": "The Japanese withdrawal from Guadalcanal. Around 15 December 1942 the Japanese decided to evacuate the island and build new defences farther up the Solomons; the starving troops were to fight delaying actions toward Cape Esperance and be taken off by fast destroyers under Rear Admiral Koyanagi. Allied commanders read the build-up at Rabaul and the Shortlands as preparation for another attack, which slowed the pursuit. The evacuation was completed on the night of 7-8 February 1943.",
     "cite": [
       {
         "source": "hough-pearl-harbor-to-guadalcanal",
@@ -60,6 +60,11 @@
         "source": "hough-pearl-harbor-to-guadalcanal",
         "locator": "p. 369, Ch. 9",
         "quote": "the Allied command concluded that the enemy was ready for still another attempt to retake Guadalcanal"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 369, Ch. 9",
+        "quote": "This estimate of Japanese intentions slowed pursuit of the enemy and probably aided their escape"
       },
       {
         "source": "hough-pearl-harbor-to-guadalcanal",

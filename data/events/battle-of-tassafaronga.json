@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 8 and 9. DATE DISAGREEMENT: Wikidata gives 30 November 1942; the Marine history places the action 'shortly after midnight on 29 November' and the first drum run 'on the night of 29 November'. The record spans 29-30 November and cites both; check-sources or the maintainer should resolve it against a naval source (not read in this pass). Geometry stays the Wikidata point (representative). Only the Marine history's loss summary is given; no casualty totals."
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 8 and 9. DATE DISAGREEMENT: Wikidata gives 30 November 1942; the Marine history places the action 'shortly after midnight on 29 November' and the first drum run 'on the night of 29 November'. The record spans 29-30 November and cites both; check-sources or the maintainer should resolve it against a naval source (not read in this pass). Geometry stays the Wikidata point (representative). Only the Marine history's loss summary is given; no casualty totals. Check-sources (PR #263) verified the Marine history cites (the quotes match pp. 351-352 and 364). It also read the ONI Combat Narrative 'The Battle of Tassafaronga, 30 November 1942' (HyperWar, USN-CN-Tassafaronga), which times the first radar contact at 2306 and the torpedo hits from 2327 to 2348 on 30 November; that source is not yet registered or cited here. Left unreviewed: the 30 November end rests on Wikidata alone among the cites, and the 29-30 range stands for a date conflict, not a two-day action. A follow-up should register the ONI narrative and settle how to record the conflict."
   },
   "time": {
     "start": "1942-11-29",

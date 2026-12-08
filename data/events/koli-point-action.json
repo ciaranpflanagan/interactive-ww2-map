@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 8. Wikidata's 3-12 November range is kept as the window; the Marine history captions its map 4-9 November and describes the encirclement from 8 November, the break-out on the night of 11-12 November and the sweep of 12 November. Casualty figures are the Marine history's estimates and are not a range. Carlson's Raider patrol (12 November-4 December) is a separate operation and is not recorded here. Geometry stays the Wikidata point (representative)."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 8. Wikidata's 3-12 November range is kept as the window; the Marine history captions its map 4-9 November and describes the encirclement from 8 November, the break-out on the night of 11-12 November and the sweep of 12 November. Casualty figures are the Marine history's estimates and are not a range. Carlson's Raider patrol (12 November-4 December) is a separate operation and is not recorded here. Geometry stays the Wikidata point (representative). Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase. Fixes: the Japanese landing (night of 2-3 November, about a mile east of 2/7 Marines beyond the Metapona) was uncited and is now cited to p. 347 and worded 'near Koli Point'; the 3 November start is now cited to p. 348."
   },
   "time": {
     "start": "1942-11-03",
@@ -31,6 +31,11 @@
         "source": "hough-pearl-harbor-to-guadalcanal",
         "locator": "p. 350, Ch. 8",
         "quote": "During the night of 11-12 November most of the enemy escaped along the creek to the south."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 348, Ch. 8",
+        "quote": "By dusk of 3 November the 2d Battalion, 7th Marines reached the west bank of the Nalimbiu River near the beach at Koli Point"
       }
     ]
   },
@@ -49,8 +54,18 @@
     ]
   },
   "summary": {
-    "text": "After the failed October offensive the Japanese landed troops at Koli Point, east of the Lunga perimeter, where Colonel Shoji's detachment was already established. From 8 November Marines of the 7th Marines and the Army's 2d Battalion, 164th Infantry surrounded the Japanese near Gavaga Creek and attacked on 9 November. Most of the Japanese escaped south along the creek on the night of 11-12 November.",
+    "text": "After the failed October offensive the Japanese landed troops near Koli Point, east of the Lunga perimeter, where Colonel Shoji's detachment was already established. From 8 November Marines of the 7th Marines and the Army's 2d Battalion, 164th Infantry surrounded the Japanese near Gavaga Creek and attacked on 9 November. Most of the Japanese escaped south along the creek on the night of 11-12 November.",
     "cite": [
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 347, Ch. 8",
+        "quote": "about 13 miles east of the perimeter"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 347, Ch. 8",
+        "quote": "six Japanese ships came down Sealark Channel, lay to offshore about a mile east of the American battalion, and began to unload troops"
+      },
       {
         "source": "hough-pearl-harbor-to-guadalcanal",
         "locator": "p. 347, Ch. 8",

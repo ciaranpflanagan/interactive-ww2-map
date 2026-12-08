@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 4 and the foreword of the ONI Combat Narrative (NHC edition). The two sources disagree on aircraft losses (Japanese 75 vs 90, US 20 vs 25), so both are recorded as disputed ranges. The Marine history does not give the carrier-battle date outright; the 24-25 August span rests on Wikidata plus the Marine history's account of the 24th and the 25 August attack on the transport convoy. Geometry stays the Wikidata point (representative)."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 4 and the foreword of the ONI Combat Narrative (NHC edition). The two sources disagree on aircraft losses (Japanese 75 vs 90, US 20 vs 25), so both are recorded as disputed ranges. The Marine history does not give the carrier-battle date outright; the 24-25 August span rests on Wikidata plus the Marine history's account of the 24th and the 25 August attack on the transport convoy. Geometry stays the Wikidata point (representative). Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase."
   },
   "time": {
     "start": "1942-08-24",

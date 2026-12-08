@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #253 from the ONI Combat Narrative (1943, HyperWar copy), a contemporary Navy account later superseded by Morison. Its ship-loss statement is cited; it gives no casualty totals, so none are recorded. Times in the narrative are zone minus 11, so the action falls on 9 August local time; Wikidata's 8-9 August range is replaced by the narrative's date. Geometry stays the Wikidata point (representative): the narrative gives patrol-station positions, not a battle position."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #253 from the ONI Combat Narrative (1943, HyperWar copy), a contemporary Navy account later superseded by Morison. Its ship-loss statement is cited; it gives no casualty totals, so none are recorded. Times in the narrative are zone minus 11, so the action falls on 9 August local time; Wikidata's 8-9 August range is replaced by the narrative's date. Geometry stays the Wikidata point (representative): the narrative gives patrol-station positions, not a battle position. Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase."
   },
   "time": {
     "start": "1942-08-09",

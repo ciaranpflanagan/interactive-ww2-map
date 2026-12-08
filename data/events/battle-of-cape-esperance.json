@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 7, a Marine-centred account that treats the action in two paragraphs and gives no casualty figures; none are recorded. Dates: the first salvo was at 2346 on 11 October, so the action spans 11-12 October (matching Wikidata). Geometry stays the Wikidata point (representative). The history also states the ship Fubuki and Furutaka losses in a garbled sentence; the quotes below are as the HyperWar page reads."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 7, a Marine-centred account that treats the action in two paragraphs and gives no casualty figures; none are recorded. Dates: the first salvo was at 2346 on 11 October, so the action spans 11-12 October (matching Wikidata). Geometry stays the Wikidata point (representative). The history also states the ship Fubuki and Furutaka losses in a garbled sentence; the quotes below are as the HyperWar page reads. Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase. Time cites added for 11 October (p. 324) and the Duncan's loss the following day (p. 325)."
   },
   "time": {
     "start": "1942-10-11",
@@ -26,6 +26,16 @@
         "source": "hough-pearl-harbor-to-guadalcanal",
         "locator": "p. 325, Ch. 7",
         "quote": "first salvos from the Helena at 2346 caught the enemy by complete surprise"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 324, Ch. 7",
+        "quote": "On 11 October, while the Zeilin and the McCawley made for their 13 October anchorage schedule in Lunga Roads, Admiral Scott learned from aerial observers"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 325, Ch. 7",
+        "quote": "the Duncan sank the following day"
       }
     ]
   },

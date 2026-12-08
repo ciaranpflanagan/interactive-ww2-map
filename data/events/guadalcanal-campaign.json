@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened across #260 and this pass for issue #253. Campaign dates: the 9 February 1943 end is now cited to Hough et al. Vol. I Part VI ch. 9 as well as Wikidata; the 7 August start still rests on Wikidata alone in the time field (the summary cites the landings). Casualty and strength figures are the Marine history's and are not ranges: it gives Japanese figures from Japanese sources only, and no second source was read, so nothing is marked disputed. Rennell Island, the Commons images and better geometry from cited maps are left for follow-up."
+    "status": "agent-checked",
+    "notes": "Deepened across #260 and this pass for issue #253. Campaign dates: the 9 February 1943 end is now cited to Hough et al. Vol. I Part VI ch. 9 as well as Wikidata; the 7 August start is cited to the approach of the landing force (p. 253) and the summary cites the landings. Casualty and strength figures are the Marine history's and are not ranges: it gives Japanese figures from Japanese sources only, and no second source was read, so nothing is marked disputed. Rennell Island, the Commons images and better geometry from cited maps are left for follow-up. Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase."
   },
   "time": {
     "start": "1942-08-07",
@@ -30,6 +30,11 @@
         "source": "hough-pearl-harbor-to-guadalcanal",
         "locator": "p. 371, Ch. 9",
         "quote": "The Guadalcanal campaign was over."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 253, Ch. 1",
+        "quote": "At 0310, 7 August, the force was directly west of Cape Esperance"
       }
     ]
   },

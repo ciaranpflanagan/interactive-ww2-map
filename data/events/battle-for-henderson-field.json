@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 7. Wikidata's 23-26 October range is kept; the Marine history cites the Japanese withdrawal on the morning of 26 October. The history says American records are sketchy and its American loss figure is an estimate of killed and wounded together, not of dead alone. Geometry stays the Wikidata point (representative). The Japanese dead figure is the Marine history's only; no Japanese-side source was read, so no range is given."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 7. Wikidata's 23-26 October range is kept; the Marine history cites the Japanese withdrawal on the morning of 26 October. The history says American records are sketchy and its American loss figure is an estimate of killed and wounded together, not of dead alone. Geometry stays the Wikidata point (representative). The Japanese dead figure is the Marine history's only; no Japanese-side source was read, so no range is given. Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase. The 23 October start is now also cited to the Marine history (Sumiyoshi's coastal attack, p. 332)."
   },
   "time": {
     "start": "1942-10-23",
@@ -26,6 +26,11 @@
         "source": "hough-pearl-harbor-to-guadalcanal",
         "locator": "p. 337, Ch. 7",
         "quote": "a beaten and disorganized Japanese force which began withdrawing inland during the morning of 26 October"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 332, Ch. 7",
+        "quote": "At about 1800 on the 23d, however, Sumiyoshi once more intensified his artillery and mortar fire"
       }
     ]
   },
