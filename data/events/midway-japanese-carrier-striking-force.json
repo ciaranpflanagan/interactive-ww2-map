@@ -14,12 +14,12 @@
     "cite": [
       {
         "source": "oni-combat-narrative-midway",
-        "locator": "ch. 5, The Attack on Midway",
+        "locator": "ch. 5, The Enemy Attack on Midway, June 4",
         "quote": "At 0552 came the news which our attack forces had impatiently awaited. A PBY reported two carriers and the main body of ships, carriers in front, course 135°, speed 25, on bearing from Midway 320°, distance 180 miles."
       },
       {
         "source": "oni-combat-narrative-midway",
-        "locator": "ch. 11, The Pursuit of the Fleeing Enemy",
+        "locator": "ch. 11, Pursuit of the Fleeing, June 5: Task Force SUGAR",
         "quote": "At 1420 Admiral Spruance received from Admiral Nimitz a contact report of 2 battleships, 3 cruisers, 5 to 10 destroyers, 1 burning carrier and 1 carrier smoking badly in latitude 32° N., longitude 179°32' E., as of 0800, course 310°, speed 12 knots."
       }
     ]
@@ -34,7 +34,7 @@
     "cite": [
       {
         "source": "oni-combat-narrative-midway",
-        "locator": "ch. 9, The Yorktown and the Hiryu",
+        "locator": "ch. 9, The Fourth Japanese Carrier, June 4",
         "quote": "reported an enemy force of 1 aircraft carrier, 2 battleships, 3 heavy cruisers and 4 destroyers, course north, speed 20 knots, position, latitude 31°15' N., longitude 179°05' W."
       }
     ]
@@ -44,17 +44,17 @@
     "cite": [
       {
         "source": "oni-combat-narrative-midway",
-        "locator": "ch. 5, The Attack on Midway",
+        "locator": "ch. 5, The Enemy Attack on Midway, June 4",
         "quote": "At 0552 came the news which our attack forces had impatiently awaited. A PBY reported two carriers and the main body of ships, carriers in front, course 135°, speed 25, on bearing from Midway 320°, distance 180 miles."
       },
       {
         "source": "oni-combat-narrative-midway",
-        "locator": "ch. 9, The Yorktown and the Hiryu",
+        "locator": "ch. 9, The Fourth Japanese Carrier, June 4",
         "quote": "reported an enemy force of 1 aircraft carrier, 2 battleships, 3 heavy cruisers and 4 destroyers, course north, speed 20 knots, position, latitude 31°15' N., longitude 179°05' W."
       },
       {
         "source": "oni-combat-narrative-midway",
-        "locator": "ch. 11, The Pursuit of the Fleeing Enemy",
+        "locator": "ch. 11, Pursuit of the Fleeing, June 5: Task Force SUGAR",
         "quote": "At 1420 Admiral Spruance received from Admiral Nimitz a contact report of 2 battleships, 3 cruisers, 5 to 10 destroyers, 1 burning carrier and 1 carrier smoking badly in latitude 32° N., longitude 179°32' E., as of 0800, course 310°, speed 12 knots."
       }
     ]
@@ -71,7 +71,7 @@
         "cite": [
           {
             "source": "oni-combat-narrative-midway",
-            "locator": "ch. 5, The Attack on Midway",
+            "locator": "ch. 5, The Enemy Attack on Midway, June 4",
             "quote": "At 0552 came the news which our attack forces had impatiently awaited. A PBY reported two carriers and the main body of ships, carriers in front, course 135°, speed 25, on bearing from Midway 320°, distance 180 miles."
           },
           {
@@ -89,12 +89,12 @@
         "cite": [
           {
             "source": "oni-combat-narrative-midway",
-            "locator": "ch. 9, The Yorktown and the Hiryu",
+            "locator": "ch. 9, The Fourth Japanese Carrier, June 4",
             "quote": "reported an enemy force of 1 aircraft carrier, 2 battleships, 3 heavy cruisers and 4 destroyers, course north, speed 20 knots, position, latitude 31°15' N., longitude 179°05' W."
           },
           {
             "source": "oni-combat-narrative-midway",
-            "locator": "ch. 9, The Yorktown and the Hiryu",
+            "locator": "ch. 9, The Fourth Japanese Carrier, June 4",
             "quote": "At about 1430, almost at the moment that the Yorktown was undergoing the torpedo attack"
           }
         ]
@@ -108,7 +108,7 @@
         "cite": [
           {
             "source": "oni-combat-narrative-midway",
-            "locator": "ch. 11, The Pursuit of the Fleeing Enemy",
+            "locator": "ch. 11, Pursuit of the Fleeing, June 5: Task Force SUGAR",
             "quote": "At 1420 Admiral Spruance received from Admiral Nimitz a contact report of 2 battleships, 3 cruisers, 5 to 10 destroyers, 1 burning carrier and 1 carrier smoking badly in latitude 32° N., longitude 179°32' E., as of 0800, course 310°, speed 12 knots."
           }
         ]
@@ -116,7 +116,7 @@
     ]
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Issue #252 (carrier tracks). These are US reports of where the Japanese force was, not Japanese records. Vertex 1: PBY report at 0552 on 4 June, bearing 320° 180 miles from Midway, computed by Claude with the Wikidata point for Midway Atoll (assuming nautical miles), so approximate. Vertex 2: 4 June about 1430, 31°15'N 179°05'W, reported for a force of one carrier, two battleships, three heavy cruisers and four destroyers, which is a part of the striking force (the Hiryu group), not all of it. Vertex 3: CINCPAC contact report relayed to Spruance, as of 0800 on 5 June, 32°N 179°32'E, with a burning carrier and a carrier smoking badly. The track therefore joins reports on different sub-groups of the force; the lines between them are interpolation, and the force was in several groups that day. Vertices 2 to 3 cross 180°: longitudes are kept in [-180,180] (#255 draws across it); check the map. ONI prints no time zone, so times have no offset. USSBS and the Navy chronology disagree on the carriers' final positions (see the Battle of Midway record) and those are not used here. Not drawn: the Japanese positions after 5 June."
   }
 }

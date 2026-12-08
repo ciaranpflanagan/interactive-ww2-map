@@ -19,7 +19,7 @@
       },
       {
         "source": "oni-combat-narrative-coral-sea",
-        "locator": "ch. 4, The Carrier Battle, May 8",
+        "locator": "ch. 4, The Action of May 8th, Sinking of the Lexington",
         "quote": "Lexington sank very suddenly at 1952"
       }
     ]
@@ -30,17 +30,17 @@
       155.45,
       -15.2
     ],
-    "accuracy": "precise",
+    "accuracy": "representative",
     "cite": [
       {
         "source": "oni-combat-narrative-coral-sea",
-        "locator": "ch. 4, The Carrier Battle, May 8",
+        "locator": "ch. 4, The Action of May 8th, Sinking of the Lexington",
         "quote": "Lexington sank very suddenly at 1952 in 2,400 fathoms of water. The position was latitude 15°12' S., longitude 155°27' E."
       }
     ]
   },
   "summary": {
-    "text": "The American carrier force under Rear Admiral Fletcher met on 1 May, struck Tulagi from the south on 4 May, and on 8 May fought the Japanese carriers south-east of Rossel Island. The track runs through the force's own reported positions; it is not a continuous course.",
+    "text": "The American carrier force under Rear Admiral Fletcher met on 1 May, struck Tulagi from the south on 4 May, and on 8 May fought the Japanese carriers south-east of Rossel Island. The track runs through the force's reported positions and ends where the Lexington sank; it is not a continuous course.",
     "cite": [
       {
         "source": "oni-combat-narrative-coral-sea",
@@ -50,12 +50,22 @@
       {
         "source": "oni-combat-narrative-coral-sea",
         "locator": "ch. 2, The Action at Tulagi, May 4",
-        "quote": "The Action at Tulagi May 4"
+        "quote": "By 0700 on May 4th Task Force FOX had reached a point about 100 miles southwest of Guadalcanal Island"
+      },
+      {
+        "source": "cincpac-tf17-coral-sea-report",
+        "locator": "Introduction (before Events Leading up to the Action at Tulagi)",
+        "quote": "the exchange of attacks southeast of Rossel Island May 8"
+      },
+      {
+        "source": "oni-combat-narrative-coral-sea",
+        "locator": "ch. 4, The Action of May 8th, Sinking of the Lexington",
+        "quote": "Lexington sank very suddenly at 1952 in 2,400 fathoms of water."
       }
     ]
   },
   "track": {
-    "accuracy": "precise",
+    "accuracy": "approximate",
     "points": [
       {
         "at": "1942-05-01T06:15+11:30",
@@ -141,7 +151,7 @@
         "cite": [
           {
             "source": "oni-combat-narrative-coral-sea",
-            "locator": "ch. 4, The Carrier Battle, May 8",
+            "locator": "ch. 4, The Action of May 8th",
             "quote": "by 0800 of the 8th was at latitude 14°25' S., longitude 154°31' E., on course 125° true."
           }
         ]
@@ -155,7 +165,7 @@
         "cite": [
           {
             "source": "oni-combat-narrative-coral-sea",
-            "locator": "ch. 4, The Carrier Battle, May 8",
+            "locator": "ch. 4, The Action of May 8th, Sinking of the Lexington",
             "quote": "Lexington sank very suddenly at 1952 in 2,400 fathoms of water. The position was latitude 15°12' S., longitude 155°27' E."
           }
         ]
@@ -163,7 +173,7 @@
     ]
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Issue #252 (carrier tracks). TRACK: every vertex is a latitude/longitude the ONI Combat Narrative prints for Task Force FOX/BAKER (Yorktown, later with Lexington), so nothing is computed. Straight lines between vertices are interpolation, not a sourced route; the raid on Tulagi on 4 May and the night run of 4-5 May are not drawn between vertices. Times: the ONI text gives clock times without a zone; Commander TF 17's report says its times before 1700 on 7 May are 'minus 11½' and later 'minus 11', so offsets +11:30 and +11:00 are used (the 1 May 0615 time is from that report; the other ONI times are assumed to be the same ship's clock). Task Force BAKER (Lexington) was apart from Yorktown on 2-5 May; the 4 May vertex is Task Force FOX (Yorktown) only. Last vertex is the position ONI gives for Lexington's sinking (the force was gathered round her); Commander TF 17's report prints 15-05 S, 155-16 E for the same event, the Navy chronology and ONI 15°12'S 155°27'E. NOT DRAWN: the Japanese carrier force (Shokaku, Zuikaku). The fetched sources give one position for it (8 May, 0820, 11°51'S 156°04'E: ONI ch. 4; TF 17 report), so no route; the Shoho group's 7 May sighting (10°34'S 152°26'E) has no time in ONI. Positions of ships (Neosho, Sims) not used. No images."
+    "status": "agent-checked",
+    "notes": "Issue #252 (carrier tracks). TRACK: every vertex is a latitude/longitude the ONI Combat Narrative prints for Task Force FOX/BAKER (Yorktown, later with Lexington), so nothing is computed. Straight lines between vertices are interpolation, not a sourced route; the raid on Tulagi on 4 May and the night run of 4-5 May are not drawn between vertices. Times: the ONI text gives clock times without a zone; Commander TF 17's report says its times before 1700 on 7 May are 'minus 11½' and later 'minus 11', so offsets +11:30 and +11:00 are used (the 1 May 0615 time is from that report; the other ONI times are assumed to be the same ship's clock, which the TF 17 report's matching 0846 rendezvous time on 5 May supports). Task Force BAKER (Lexington) was apart from Yorktown on 2-5 May; the 4 May vertex is Task Force FOX (Yorktown) only. Last vertex is the position ONI gives for Lexington's sinking (the force was gathered round her); ONI adds that the main body was by then about 10 miles away, and Commander TF 17's report prints 15-05 S, 155-16 E for the sinking (about 13 nautical miles from ONI's position), so the last vertex is good to roughly 10-15 miles and the track is marked approximate (check-sources). NOT DRAWN: the Japanese carrier force (Shokaku, Zuikaku). The fetched sources give one position for it (8 May, 0820, 11°51'S 156°04'E: ONI ch. 4; TF 17 report), so no route; the Shoho group's 7 May sighting (10°34'S 152°26'E) has no time in ONI. Positions of ships (Neosho, Sims) not used. No images."
   }
 }
