@@ -3,7 +3,7 @@
   "name": "Doolittle Raid",
   "kind": "other",
   "theatre": "pacific",
-  "parent": "bombing-of-tokyo",
+  "parent": "pacific-war",
   "wikidata": "Q713516",
   "wikipedia": "https://en.wikipedia.org/wiki/Doolittle_Raid",
   "zoom": {
@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Deepened for issue #250 from the AAF official history (Craven & Cate, Vol. I, ch. 12; HyperWar copy). The history gives distances and times but no latitude/longitude for the task force or the launch point, and no routes for the individual bombers, so no `track` is drawn (it would be invented). Geometry is still the single Wikidata point (representative). Japanese civilian and military casualties on the ground are not given in this source and are left out."
+    "notes": "Deepened for issue #250. Track: one aircraft only, B-25B #40-2250 (Lt. Joyce), the one crew report that gives a launch time and a landfall time. Launch vertex is hand-placed: 810 statute miles due east of Tokyo (Wikidata Q1490 point, 35.689 N 139.692 E) measured along that parallel gives about 154.11 E, so approximate; the report's wording 'due east' and the Tokyo reference point are not exact, and a second crew gives 800 miles. Landfall vertex is Wikidata's point for Cape Inubo (Inubo Zaki), approximate; the pilot turned about 10 miles south of it before crossing the coast, which the track does not draw. Times are 'ship time (-10 zone)', i.e. UTC+10, written with that offset; the crew reports disagree on take-off times by up to an hour (07:30 order, 08:05 to 09:13 take-offs), so the times are one crew's. No intermediate positions, Tokyo target time or China end point are sourced for this aircraft, and no route is given for the other fifteen, so none is drawn; the carrier approach has no sourced latitude/longitude either. Geometry is still the single Wikidata point (representative). Japanese and Chinese civilian and military casualties are not given in the sources read and are left out."
   },
   "time": {
     "start": "1942-04-18",
@@ -141,5 +141,69 @@
         }
       ]
     }
-  ]
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/USS_Hornet_%28CV-8%29_launching_B-25_bomber_during_the_Doolittle_Raid_on_18_April_1942_%2880-G-41197%29.jpg",
+      "alt": "Black-and-white photograph of the aircraft carrier USS Hornet in heavy seas with a twin-engine B-25 bomber in the air just beyond its bow and more aircraft parked on the flight deck.",
+      "caption": "USS Hornet launching a B-25B bomber during the Doolittle Raid, 18 April 1942.",
+      "credit": "Unknown author",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:USS_Hornet_(CV-8)_launching_B-25_bomber_during_the_Doolittle_Raid_on_18_April_1942_(80-G-41197).jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:USS Hornet (CV-8) launching B-25 bomber during the Doolittle Raid on 18 April 1942 (80-G-41197).jpg, file description (revision 1015815178)",
+          "quote": "The U.S. Navy aircraft carrier USS Hornet (CV-8) launches a U.S. Army Air Forces North American B-25B Mitchell during the Doolittle Raid, 18 April 1942."
+        }
+      ]
+    }
+  ],
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1942-04-18T08:05+10:00",
+        "coordinates": [
+          154.11,
+          35.689
+        ],
+        "cite": [
+          {
+            "source": "doolittle-report-1942",
+            "locator": "Mission report of Doolittle project, B-25-B (McElroy crew)",
+            "quote": "Takeoff order was given at 07:30 o'clock April 18, 1942, when 810 statue miles due east of Tokyo."
+          },
+          {
+            "source": "doolittle-report-1942",
+            "locator": "Mission report of Doolittle project, B-25-B #40-2250 (Joyce crew)",
+            "quote": "Time of Take-off: 08:05 April 18, 1942 ( -10 time zone )"
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q1490 P625"
+          }
+        ]
+      },
+      {
+        "at": "1942-04-18T13:20+10:00",
+        "coordinates": [
+          140.8695,
+          35.7078
+        ],
+        "cite": [
+          {
+            "source": "doolittle-report-1942",
+            "locator": "Report of Tokyo Raid, Airplane #40-2250 (Joyce crew)",
+            "quote": "We sighted the Inubo Zaki point directly on course ahead of us at about 13:20 ship time."
+          },
+          {
+            "source": "wikidata",
+            "locator": "Q2937063 P625"
+          }
+        ]
+      }
+    ]
+  }
 }

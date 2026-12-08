@@ -239,5 +239,29 @@
         }
       ]
     }
+  ],
+  "parent": "pacific-war",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Hong_Kong_18-25_December_1941.png",
+      "alt": "Colour relief map of Hong Kong Island and the Kowloon shore titled 'Hong Kong 18-25 December 1941', with blue arrows for Japanese lines of advance, red lines for approximate British positions and labelled brigade and regiment areas.",
+      "caption": "Map of the Japanese invasion of Hong Kong, 18-25 December 1941, from the Canadian official history.",
+      "credit": "C. C. J. Bond / Historical Section, General Staff, Canadian Army",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Hong_Kong_18-25_December_1941.png",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Hong Kong 18-25 December 1941.png, file description (revision 1202793265)",
+          "quote": "Colour map of the Japanese invasion of Hong Kong, December 1941"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Hong Kong 18-25 December 1941.png, Credit (revision 1202793265)",
+          "quote": "Official History of the Canadian Army in the Second World War"
+        }
+      ]
+    }
   ]
 }
