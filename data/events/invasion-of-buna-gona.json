@@ -10,15 +10,17 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Corrected from the Wikidata import: Wikidata gave a single date of 27 July 1942, but Milner places the landing at Basabua on the night of 21-22 July. Geometry is still the Wikidata point (representative)."
   },
   "time": {
-    "start": "1942-07-27",
+    "start": "1942-07-21",
+    "end": "1942-07-22",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q12406889 P585"
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 56",
+        "quote": "The landing at Basabua on the night of 21-22 July"
       }
     ]
   },
@@ -37,12 +39,19 @@
     ]
   },
   "summary": {
-    "text": "Military operation by Imperial Japanese forces.",
+    "text": "The Japanese seized the Buna–Gona beachhead on the night of 21-22 July 1942, before Allied troops could fortify it, as a way of taking Port Moresby without carrier support after their carrier losses at Midway.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q12406889 description"
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 377",
+        "quote": "The Japanese had seized the Buna-Gona beachhead on the night of 21-22 July 1942 before Allied troops could fortify it"
+      },
+      {
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 56",
+        "quote": "a direct outgrowth of the naval reverses the Japanese had suffered at the Coral Sea and Midway"
       }
     ]
-  }
+  },
+  "parent": "pacific-war"
 }

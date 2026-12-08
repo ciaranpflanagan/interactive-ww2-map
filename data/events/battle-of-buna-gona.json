@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened from the Wikidata import using Milner, Victory in Papua. Start is the day the Allied advance against the beachhead began (16 November); the Japanese beachhead dates from the 21-22 July landing (see invasion-of-buna-gona). Casualty totals are Milner's Allied battle casualties (Americans include only those counted as battle casualties; he notes further non-battle losses such as shell shock). Japanese losses were not read and are left out. Geometry is still the Wikidata point (representative)."
   },
   "time": {
     "start": "1942-11-16",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2917077 P580 / P582"
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 127",
+        "quote": "forward on 16 November, the 32d Division against Buna, and the 7th Division"
+      },
+      {
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 377",
+        "quote": "When it finally ended on 22 January 1943"
       }
     ]
   },
@@ -38,12 +44,73 @@
     ]
   },
   "summary": {
-    "text": "1942 World War II battle in the Pacific Theatre.",
+    "text": "From 16 November 1942 Australian and American troops advanced against the Japanese beachhead at Buna, Gona and Sanananda. Gona fell on 9 December and Buna Mission on 2 January 1943, and the campaign ended on 22 January 1943 after heavy casualties.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2917077 description"
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 127",
+        "quote": "forward on 16 November, the 32d Division against Buna, and the 7th Division"
+      },
+      {
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 217",
+        "quote": "on 9 December, the day that Gona fell"
+      },
+      {
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 330",
+        "quote": "On 2 January, the day that Buna Mission fell"
+      },
+      {
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 377",
+        "quote": "When it finally ended on 22 January 1943"
       }
     ]
-  }
+  },
+  "parent": "pacific-war",
+  "facts": [
+    {
+      "label": "Australian ground battle casualties",
+      "value": "5,698",
+      "low": 5698,
+      "high": 5698,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-victory-in-papua",
+          "locator": "p. 370",
+          "quote": "5,698 battle casualties--1,731"
+        }
+      ]
+    },
+    {
+      "label": "American ground casualties",
+      "value": "2,848",
+      "low": 2848,
+      "high": 2848,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-victory-in-papua",
+          "locator": "p. 370",
+          "quote": "American ground casualties were 2,848"
+        }
+      ]
+    },
+    {
+      "label": "Allied dead",
+      "value": "3,095 Australians and Americans",
+      "low": 3095,
+      "high": 3095,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-victory-in-papua",
+          "locator": "p. 371",
+          "quote": "All together 3,095 Australians and Americans lost their lives in the campaign"
+        }
+      ]
+    }
+  ]
 }
