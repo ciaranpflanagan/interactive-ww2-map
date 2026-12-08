@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Deepened from the Wikidata import (issue #252). Dates, summary and facts from the US Navy chronology (1942) and USSBS ch. 5. Point is still Wikidata's single representative coordinate (it lies well north-east of the atoll). TRACK: the carrier Yorktown only. Start: 2 June, 'about 350 miles northeast of Midway' (chronology, TF 17 and TF 16 rendezvous); the vertex is hand-computed by Claude as 350 nautical miles on bearing 045 from Midway (28.2N 177.35W, the Wikidata point used for the Midway record), so it is approximate and assumes nautical miles. End: 7 June, 30°36'N 176°34'W, where the chronology says Yorktown sank. The line between them is a straight interpolation, not a sourced route. Longitudes stay inside -180..180. Not drawn: the Japanese First Air Fleet (Mobile Force) and the other US carriers. The fetched sources give no positions for them before the carriers' loss; USSBS and the chronology give different final positions (Akagi USSBS 30°30'N 178°40'W vs chronology 30°30'N 179°08'W; Soryu 30°42.5'N 178°37.5'W vs 30°38'N 179°13'W; Hiryu USSBS 31°27.5'N 179°23.5'E vs chronology 31°38'N 178°51'W; Kaga agree to the minute), so no single line was drawn. USSBS appendix 23 pages disagree on whether Kaga sank on 5 or 6 June (Tokyo time); not used. Casualty and aircraft figures are USSBS Appendix 25 only (single source, not a range). The chronology's 4 June entry says the battle 'opens' with the PBY attack on the Occupation Force; USSBS dates first contact to 3 June, so the start date is 4 June per the chronology. Not added: images (no Commons file page fetched). check-sources: summary reworded because USSBS says Soryu was sunk by the submarine Nautilus while the chronology credits Yorktown's SBDs; the record now says only that both were hit and sank on 4 June. End date 7 June kept (Yorktown's sinking, which USSBS narrates within the battle); the chronology's own entry says the battle 'concludes' on 6 June."
+    "notes": "Deepened from the Wikidata import (issue #252). Dates, summary and facts from the US Navy chronology (1942) and USSBS ch. 5. Point is still Wikidata's single representative coordinate (it lies well north-east of the atoll). TRACK: the carrier Yorktown only. Start: 2 June 1530, 32°04'N 172°45'W, where ONI says the two task forces under Fletcher made contact (the same position as the first vertex of midway-us-carrier-task-forces; Yorktown was in Fletcher's TF 17); this replaces an earlier hand-computed vertex from the chronology's 'about 350 miles northeast of Midway'. ONI clock times carry no stated time zone. End: 7 June, 30°36'N 176°34'W, where the chronology says Yorktown sank. The line between them is a straight interpolation, not a sourced route. Longitudes stay inside -180..180. Not drawn: the Japanese First Air Fleet (Mobile Force) and the other US carriers. The fetched sources give no positions for them before the carriers' loss; USSBS and the chronology give different final positions (Akagi USSBS 30°30'N 178°40'W vs chronology 30°30'N 179°08'W; Soryu 30°42.5'N 178°37.5'W vs 30°38'N 179°13'W; Hiryu USSBS 31°27.5'N 179°23.5'E vs chronology 31°38'N 178°51'W; Kaga agree to the minute), so no single line was drawn. USSBS appendix 23 pages disagree on whether Kaga sank on 5 or 6 June (Tokyo time); not used. Casualty and aircraft figures are USSBS Appendix 25 only (single source, not a range). The chronology's 4 June entry says the battle 'opens' with the PBY attack on the Occupation Force; USSBS dates first contact to 3 June, so the start date is 4 June per the chronology. Not added: images (no Commons file page fetched). check-sources: summary reworded because USSBS says Soryu was sunk by the submarine Nautilus while the chronology credits Yorktown's SBDs; the record now says only that both were hit and sank on 4 June. End date 7 June kept (Yorktown's sinking, which USSBS narrates within the battle); the chronology's own entry says the battle 'concludes' on 6 June. Second-source pass (#252): Hough et al. (USMC history, Part V ch. 5, p. 230) gives about 322 Japanese carrier planes against USSBS's 253, so Japan's aircraft loss is now a disputed range 253-322. Hough's US figure (98 carrier planes) counts carrier aircraft only while USSBS's 150 covers all US aircraft, so they are not treated as a range and the US figure stays single-source. No second source was found for personnel losses on either side (Hough gives only Marine casualties on Midway; see japanese-air-attack-on-midway-island). Image (#252): Commons file USAF-57576, licence and credit read from the Commons API extmetadata. The image bytes could not be downloaded here (HTTP 429 from upload.wikimedia.org), so the alt text follows the file description and was not checked against the picture; the checker should look at it. check-sources (PR #264): Hough locator corrected from p. 229 to p. 230 (HyperWar --N-- markers close page N). Image viewed by the checker (960px Commons thumbnail): it shows a carrier with a long curved wake, a destroyer and thin cloud; no bombs or splashes are visible, so the alt text now describes only what is visible, and the bombing attack stays in the cited caption."
   },
   "time": {
     "start": "1942-06-04",
@@ -122,9 +122,9 @@
     },
     {
       "label": "Aircraft lost, Japan",
-      "value": "253",
+      "value": "253 to 322 (USSBS Appendix 25: 253; Marine Corps history: about 322 carrier planes of all types)",
       "low": 253,
-      "high": 253,
+      "high": 322,
       "side": "axis",
       "cite": [
         {
@@ -136,8 +136,14 @@
           "source": "ussbs-campaigns-pacific-war-ch5",
           "locator": "Consequences of the Battle",
           "quote": "together with 250 aircraft"
+        },
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "Part V, ch. 5, p. 230",
+          "quote": "The Japanese carriers sustained total losses of about 322 planes of all types."
         }
-      ]
+      ],
+      "disputed": true
     },
     {
       "label": "Aircraft lost, US",
@@ -220,16 +226,16 @@
     "accuracy": "approximate",
     "points": [
       {
-        "at": "1942-06-02",
+        "at": "1942-06-02T15:30",
         "coordinates": [
-          -172.57,
-          32.32
+          -172.75,
+          32.0667
         ],
         "cite": [
           {
-            "source": "usn-chronology-1942",
-            "locator": "June 2, Tue.",
-            "quote": "rendezvous about 350 miles northeast of Midway"
+            "source": "oni-combat-narrative-midway",
+            "locator": "ch. 7, Our Carrier Attack on the Enemy Carriers, June 4",
+            "quote": "The two task forces under Admiral Fletcher had made contact at 1530 on June 2d at latitude 32°04' N., longitude 172°45' W."
           }
         ]
       },
@@ -248,5 +254,23 @@
         ]
       }
     ]
-  }
+  },
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Aerial_view_of_the_Japanese_aircraft_carrier_Akagi_maneuvering_on_4_June_1942_%28USAF-57576%29.jpg",
+      "alt": "Black-and-white aerial photograph looking down on the carrier Akagi, lower right, at the end of a long curving wake, with the destroyer Nowaki and its wake at left and thin cloud drifting over the sea.",
+      "caption": "The Japanese carrier Akagi and the destroyer Nowaki manoeuvring under B-17 bombing attack shortly after 0800, 4 June 1942.",
+      "credit": "Unknown author",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Japanese_aircraft_carrier_Akagi_maneuvering_on_4_June_1942_(USAF-57576).jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:Aerial view of the Japanese aircraft carrier Akagi maneuvering on 4 June 1942 (USAF-57576).jpg, file description (revision 1009345656)",
+          "quote": "maneuvering below thin clouds while under high-level bombing attack by U.S. Army Air Forces Boeing B-17E Flying Fortress bombers, shortly after 0800 hrs, 4 June 1942"
+        }
+      ]
+    }
+  ]
 }
