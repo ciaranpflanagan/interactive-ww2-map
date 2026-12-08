@@ -11,15 +11,26 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 8 and 9. DATE DISAGREEMENT: Wikidata gives 30 November 1942; the Marine history places the action 'shortly after midnight on 29 November' and the first drum run 'on the night of 29 November'. The record spans 29-30 November and cites both; check-sources or the maintainer should resolve it against a naval source (not read in this pass). Geometry stays the Wikidata point (representative). Only the Marine history's loss summary is given; no casualty totals. Check-sources (PR #263) verified the Marine history cites (the quotes match pp. 351-352 and 364). It also read the ONI Combat Narrative 'The Battle of Tassafaronga, 30 November 1942' (HyperWar, USN-CN-Tassafaronga), which times the first radar contact at 2306 and the torpedo hits from 2327 to 2348 on 30 November; that source is not yet registered or cited here. Left unreviewed: the 30 November end rests on Wikidata alone among the cites, and the 29-30 range stands for a date conflict, not a two-day action. A follow-up should register the ONI narrative and settle how to record the conflict."
   },
   "time": {
-    "start": "1942-11-30",
+    "start": "1942-11-29",
+    "end": "1942-11-30",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
         "locator": "Q1475679 P585"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 351, Ch. 8",
+        "quote": "Shortly after midnight on 29 November the Japanese attempted to supply their troops in that area"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 364, Ch. 9",
+        "quote": "Tanaka's first run with the drums occurred on the night of 29 November"
       }
     ]
   },
@@ -38,12 +49,72 @@
     ]
   },
   "summary": {
-    "text": "1942 naval battle between US Navy and Imperial Japanese Navy warships during the Guadalcanal campaign.",
+    "text": "The last naval action of the Guadalcanal campaign, fought off Tassafaronga on the night of a Japanese supply run to the island's western end. A US task force of five cruisers and six destroyers under Rear Admiral Carleton Wright surprised eight Japanese destroyers, which launched a spread of torpedoes before retiring. One Japanese destroyer was sunk; the US lost the cruiser Northampton and three other cruisers were seriously damaged. The Japanese were using drums of supplies floated ashore, of which the troops recovered only about 30 per cent.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1475679 description"
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 351, Ch. 8",
+        "quote": "an American task force of five cruisers and six destroyers moved to block the attempt"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 351, Ch. 8",
+        "quote": "surprised the Japanese force of eight destroyers, but the enemy ships loosed a spread of torpedoes before retiring"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "pp. 351-352, Ch. 8",
+        "quote": "One Japanese destroyer was sunk, but the U.S. lost the cruiser Northampton"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 364, Ch. 9",
+        "quote": "the troops managed to retrieve only about 30 per cent of these supplies"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "US cruisers lost",
+      "value": "1 (Northampton)",
+      "low": 1,
+      "high": 1,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 352, Ch. 8",
+          "quote": "the U.S. lost the cruiser Northampton"
+        }
+      ]
+    },
+    {
+      "label": "US cruisers seriously damaged",
+      "value": "3 (Minneapolis, New Orleans, Pensacola)",
+      "low": 3,
+      "high": 3,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 352, Ch. 8",
+          "quote": "the Minneapolis, New Orleans, and Pensacola, were seriously damaged"
+        }
+      ]
+    },
+    {
+      "label": "Japanese destroyers sunk",
+      "value": "1",
+      "low": 1,
+      "high": 1,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 351, Ch. 8",
+          "quote": "One Japanese destroyer was sunk"
+        }
+      ]
+    }
+  ]
 }

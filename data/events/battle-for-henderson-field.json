@@ -3,14 +3,15 @@
   "name": "Battle for Henderson Field",
   "kind": "battle",
   "theatre": "pacific",
+  "parent": "guadalcanal-campaign",
   "wikidata": "Q2277035",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_for_Henderson_Field",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 7. Wikidata's 23-26 October range is kept; the Marine history cites the Japanese withdrawal on the morning of 26 October. The history says American records are sketchy and its American loss figure is an estimate of killed and wounded together, not of dead alone. Geometry stays the Wikidata point (representative). The Japanese dead figure is the Marine history's only; no Japanese-side source was read, so no range is given. Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase. The 23 October start is now also cited to the Marine history (Sumiyoshi's coastal attack, p. 332)."
   },
   "time": {
     "start": "1942-10-23",
@@ -20,6 +21,16 @@
       {
         "source": "wikidata",
         "locator": "Q2277035 P580 / P582"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 337, Ch. 7",
+        "quote": "a beaten and disorganized Japanese force which began withdrawing inland during the morning of 26 October"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 332, Ch. 7",
+        "quote": "At about 1800 on the 23d, however, Sumiyoshi once more intensified his artillery and mortar fire"
       }
     ]
   },
@@ -38,12 +49,82 @@
     ]
   },
   "summary": {
-    "text": "1942 World War II battle.",
+    "text": "The Japanese Seventeenth Army's October 1942 counteroffensive against the Lunga perimeter. Lieutenant General Maruyama's 2d Division marched around the perimeter by the Maruyama Trail to strike from the south near Bloody Ridge, while a coastal force under General Sumiyoshi attacked near the Matanikau. The Marines and the Army's 164th Infantry drove the attacks off, and the Japanese began withdrawing inland on the morning of 26 October.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2277035 description"
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 329, Ch. 7",
+        "quote": "General Hyakutake prepared to launch his attack for the recapture of the airfield"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 329, Ch. 7",
+        "quote": "Date for the assault was set tentatively for 18 October"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 330, Ch. 7",
+        "quote": "General Maruyama struck out through the jungle wilderness on 16 October"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 329, Ch. 7",
+        "quote": "Sumiyoshi had a force of some 2,900 men"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 337, Ch. 7",
+        "quote": "This was the end of the Japanese October counteroffensive."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 337, Ch. 7",
+        "quote": "The Marines, this time with the valuable assistance of the Army regiment, had driven off the 17th Army's strongest attempt to recapture the Henderson Field area"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Japanese dead",
+      "value": "some 3,500",
+      "low": 3500,
+      "high": 3500,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 337, Ch. 7",
+          "quote": "some 3,500 Japanese soldiers dead"
+        }
+      ]
+    },
+    {
+      "label": "American killed and wounded (estimate)",
+      "value": "probably around 300",
+      "low": 300,
+      "high": 300,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 337, Ch. 7",
+          "quote": "probably around 300 dead and wounded"
+        }
+      ]
+    },
+    {
+      "label": "2d Division inland assault force (Maruyama)",
+      "value": "some 5,600 infantry",
+      "low": 5600,
+      "high": 5600,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 329, Ch. 7",
+          "quote": "Maruyama had some eight or nine infantry battalions totaling 5,600 men"
+        }
+      ]
+    }
+  ]
 }

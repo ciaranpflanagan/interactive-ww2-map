@@ -3,6 +3,7 @@
   "name": "Battle of the Santa Cruz Islands",
   "kind": "battle",
   "theatre": "pacific",
+  "parent": "guadalcanal-campaign",
   "wikidata": "Q699669",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Santa_Cruz_Islands",
   "zoom": {
@@ -10,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 7. The Marine history describes the carrier action as 26 October; Wikidata's 25-27 October range is kept as the wider window and the 26 October action date is cited. US aircraft losses are given in two parts (to enemy action, to other causes) and are not summed. Geometry stays the Wikidata point (representative). Check-sources (PR #263) fetched the cited pages and verified every quote, page and paraphrase. Removed 'northeast of Guadalcanal' from the summary: the pages read place the Japanese carriers relative to the US force, not to Guadalcanal. Left unreviewed: the 25 and 27 October ends of the date range rest on Wikidata alone; the Marine history dates the action 26 October."
   },
   "time": {
     "start": "1942-10-25",
@@ -20,6 +21,11 @@
       {
         "source": "wikidata",
         "locator": "Q699669 P580 / P582"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 339, Ch. 7",
+        "quote": "At 0650 on 26 October two more observation planes spotted Japanese carriers 200 miles northeast of the American force"
       }
     ]
   },
@@ -38,12 +44,105 @@
     ]
   },
   "summary": {
-    "text": "1942 battle.",
+    "text": "A carrier battle on 26 October 1942, fought while the Japanese ground offensive at Henderson Field was failing. Air groups from the US carriers Hornet and Enterprise and from Japanese carriers attacked each other; the opposing ships did not close for surface fighting. The Hornet was abandoned and later sunk, the destroyer Porter was lost, and three Japanese carriers and two destroyers were damaged, though none sunk. The carrier Shokaku was out of action for nine months.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q699669 description"
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 339, Ch. 7",
+        "quote": "it was an air-air and air-surface affair. The opposing ships did not close for surface fighting."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 339, Ch. 7",
+        "quote": "until dark when the ship was abandoned and later sunk"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 339, Ch. 7",
+        "quote": "the destroyer Porter had sustained fatal damage"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 339, Ch. 7",
+        "quote": "The Japanese lost no ships, but three carriers and two destroyers were damaged."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 340, Ch. 7",
+        "quote": "she saw no more action for nine months"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "US aircraft lost to enemy action",
+      "value": "20",
+      "low": 20,
+      "high": 20,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 339, Ch. 7",
+          "quote": "Twenty U.S. planes were lost to enemy action and 54 to other causes."
+        }
+      ]
+    },
+    {
+      "label": "US aircraft lost to other causes",
+      "value": "54",
+      "low": 54,
+      "high": 54,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 339, Ch. 7",
+          "quote": "Twenty U.S. planes were lost to enemy action and 54 to other causes."
+        }
+      ]
+    },
+    {
+      "label": "Japanese aircraft lost",
+      "value": "100",
+      "low": 100,
+      "high": 100,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 339, Ch. 7",
+          "quote": "The Japanese lost 100 planes."
+        }
+      ]
+    },
+    {
+      "label": "USS Hornet killed",
+      "value": "111",
+      "low": 111,
+      "high": 111,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 339, Ch. 7",
+          "quote": "The Hornet lost 111 killed and another 108 wounded."
+        }
+      ]
+    },
+    {
+      "label": "USS Hornet wounded",
+      "value": "108",
+      "low": 108,
+      "high": 108,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 339, Ch. 7",
+          "quote": "The Hornet lost 111 killed and another 108 wounded."
+        }
+      ]
+    }
+  ]
 }
