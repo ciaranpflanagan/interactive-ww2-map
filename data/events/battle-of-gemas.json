@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #251 from Wigmore, The Japanese Thrust, ch. 11 'Australians into Battle: The Ambush at Gemas' (AWM chapter PDF; printed page numbers). Despite the name the ambush was at the Gemencheh bridge, seven miles west of Gemas; the Wikidata point (Gemas town) is kept as a representative position and the fact is stated in the summary. The fact's low/high show the killed (17); missing and wounded are in the value text. No figure for Japanese dead was read in a form that could be quoted ('dead and dying men' is not a count), so none is shown. Left out: a Commons photo 'Japanese troops near Gemas, Malaya.jpg' (AWM caption 14 Jan 1942, public domain) because its file page's credit field shows only a restorer's name and could not be reproduced exactly as the file page states it."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #251 from Wigmore, The Japanese Thrust, ch. 11 'Australians into Battle: The Ambush at Gemas' (AWM chapter PDF; printed page numbers). Despite the name the ambush was at the Gemencheh bridge, seven miles west of Gemas; the Wikidata point (Gemas town) is kept as a representative position and the fact is stated in the summary. The fact's low/high show the killed (17); missing and wounded are in the value text. No figure for Japanese dead was read in a form that could be quoted ('dead and dying men' is not a count), so none is shown. Left out: a Commons photo 'Japanese troops near Gemas, Malaya.jpg' (AWM caption 14 Jan 1942, public domain) because its file page's credit field shows only a restorer's name and could not be reproduced exactly as the file page states it. check-sources (PR #265): all quotes and page locators matched against the AWM ch. 11 PDF. Added cites for the summary's 'first action' (p. 214: the 27th Brigade's first experience under fire), the beaten-off tank attack, the one-company counter-attack and the withdrawal behind the Sungei Gemas (p. 217). The casualty fact's label now says that low/high count only the killed."
   },
   "time": {
     "start": "1942-01-14",
@@ -54,6 +54,11 @@
       {
         "source": "wigmore-japanese-thrust",
         "locator": "Ch. 11, p. 214",
+        "quote": "The 27th Brigade was now ready for its first experience under fire."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 11, p. 214",
         "quote": "he gave the order for the bridge to be blown."
       },
       {
@@ -68,6 +73,21 @@
       },
       {
         "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 11, p. 217",
+        "quote": "The assault was over within an hour, at heavy cost to the enemy."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 11, p. 217",
+        "quote": "Melville's company was chosen to advance on a hill occupied by the Japanese"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 11, p. 217",
+        "quote": "a plan for the battalion's withdrawal behind the Sungei Gemas should be put into effect"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
         "locator": "Ch. 11, p. 220",
         "quote": "the battalion began to withdraw in mid-afternoon"
       }
@@ -76,8 +96,8 @@
   "parent": "malayan-campaign",
   "facts": [
     {
-      "label": "2/30th Battalion casualties in the two days",
-      "value": "1 officer and 16 other ranks killed, 9 missing, 4 officers and 51 others wounded",
+      "label": "2/30th Battalion killed in the two days (missing and wounded in the value)",
+      "value": "17 killed (1 officer, 16 other ranks); also 9 missing and 4 officers and 51 others wounded",
       "low": 17,
       "high": 17,
       "side": "allied",

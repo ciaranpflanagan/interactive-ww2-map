@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #251 from Wigmore, The Japanese Thrust (Australian official history), ch. 8 (AWM chapter PDF; locators are printed page numbers). Dates: the fighting ran from the Japanese tank attack on the afternoon of 11 December to the destruction of the Bata bridge at 2 a.m. on 13 December; the withdrawal went on beyond that and the end date marks only the bridge. The Wikidata point is kept as a representative position (Jitra in Kedah); the Wikidata date of 11 December agrees with Wigmore. Japanese figures are as Wigmore gives them from Japanese records; no Allied casualty count was read, so none is shown. Left out: the Krohcol operation at The Ledge (separate fighting), and the 15th Brigade's other figures. No Commons image was found with a description that could be cited."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #251 from Wigmore, The Japanese Thrust (Australian official history), ch. 8 (AWM chapter PDF; locators are printed page numbers). Dates: the fighting ran from the Japanese tank attack on the afternoon of 11 December to the destruction of the Bata bridge at 2 a.m. on 13 December; the withdrawal went on beyond that and the end date marks only the bridge. The Wikidata point is kept as a representative position (Jitra in Kedah); the Wikidata date of 11 December agrees with Wigmore. Japanese figures are as Wigmore gives them from Japanese records; no Allied casualty count was read, so none is shown. Left out: the Krohcol operation at The Ledge (separate fighting), and the 15th Brigade's other figures. No Commons image was found with a description that could be cited. check-sources (PR #265): all quotes and page locators matched against the AWM ch. 8 PDF (p. 151 is the page headed 'SERIOUS LOSSES'); no changes."
   },
   "time": {
     "start": "1941-12-11",

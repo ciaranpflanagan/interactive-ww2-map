@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "New record for issue #251, from Wigmore, The Japanese Thrust, ch. 12 'The Battle of Muar' (AWM chapter PDF; printed page numbers). Dates: Wigmore dates the first Japanese appearance at the Muar ferry to 15 January; the end date of 23 January rests on Wigmore's sequence (withdrawal ordered from Parit Sulong at 9 a.m. after the 22 January fighting, the survivors reached Yong Peng the evening after a night in the swamp) and on the printed running head '23 Jan' on pp. 248-249; no sentence in the chapter text gives '23 January' for that arrival. Geometry is Muar town (Wikipedia coordinate), representative of a fight that ran from the river mouth at Muar inland through Bakri to Parit Sulong. Left out: the Parit Sulong killing of wounded prisoners (belongs to the civilian/prisoner slice), the Japanese order of battle, and Allied casualty totals (Wigmore gives unit remnants, shown as facts, not a total). Wikidata id not looked up."
+    "status": "agent-checked",
+    "notes": "New record for issue #251, from Wigmore, The Japanese Thrust, ch. 12 'The Battle of Muar' (AWM chapter PDF; printed page numbers). Dates: Wigmore dates the first Japanese appearance at the Muar ferry to 15 January; the end date of 23 January rests on Wigmore's sequence (withdrawal ordered from Parit Sulong at 9 a.m. after the 22 January fighting, the survivors reached Yong Peng the evening after a night in the swamp) and on the printed running head '23 Jan' on pp. 248-249; no sentence in the chapter text gives '23 January' for that arrival. Geometry is Muar town (Wikipedia coordinate), representative of a fight that ran from the river mouth at Muar inland through Bakri to Parit Sulong. Left out: the Parit Sulong killing of wounded prisoners (belongs to the civilian/prisoner slice), the Japanese order of battle, and Allied casualty totals (Wigmore gives unit remnants, shown as facts, not a total). Wikidata id not looked up. check-sources (PR #265): all quotes and page locators matched against the AWM ch. 12 PDF. 'Newly arrived' was not found in the chapter and is removed ('inexperienced' is Wigmore's word, p. 222, now cited). Added cites for the Australian counter-attack (p. 225), Parit Sulong held by the Japanese (p. 240) and the 9 a.m. withdrawal order on 22 January (p. 245). The 23 January end date is accepted: Wigmore's sequence (withdrawal at 9 a.m. on the 22nd, a night in the swamp, Yong Peng 'next day' in the evening) and the printed running head '23 Jan' on pp. 248-249 agree; the locator now names the running head."
   },
   "time": {
     "start": "1942-01-15",
@@ -24,7 +24,7 @@
       },
       {
         "source": "wigmore-japanese-thrust",
-        "locator": "Ch. 12, p. 248",
+        "locator": "Ch. 12, p. 248 (running head '23 Jan')",
         "quote": "The rest of the group and others, including Anderson and his party, reached Yong Peng during the evening."
       }
     ]
@@ -45,7 +45,7 @@
     ]
   },
   "summary": {
-    "text": "In mid-January 1942 Japanese forces crossed the Sungei Muar and overran the 45th Indian Brigade, a newly arrived and inexperienced formation holding the left flank of Westforce. The Rajputana Rifles lost both of their forward companies and their commanders, and Australian battalions sent to restore the position fought near Bakri and then tried to withdraw along the road to Parit Sulong, where they were cut off. The survivors reached Yong Peng about 23 January. The Australian official history records that the 45th Brigade was left with no commander or headquarters.",
+    "text": "In mid-January 1942 Japanese forces crossed the Sungei Muar and overran the 45th Indian Brigade, an inexperienced formation holding the left flank of Westforce. The Rajputana Rifles lost both of their forward companies and their commanders, and Australian battalions sent to restore the position fought near Bakri and then tried to withdraw along the road to Parit Sulong, where they were cut off. The survivors reached Yong Peng about 23 January. The Australian official history records that the 45th Brigade was left with no commander or headquarters.",
     "cite": [
       {
         "source": "wigmore-japanese-thrust",
@@ -54,12 +54,32 @@
       },
       {
         "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 12, p. 222",
+        "quote": "he assigned to this inexperienced brigade the task of protecting his left flank"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
         "locator": "Ch. 12, p. 224",
         "quote": "The Rajput commander, his second-in-command, and all his company commanders had been killed or were missing."
       },
       {
         "source": "wigmore-japanese-thrust",
-        "locator": "Ch. 12, p. 248",
+        "locator": "Ch. 12, p. 225",
+        "quote": "he directed that it should be used to counter-attack towards Muar"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 12, p. 240",
+        "quote": "Parit Sulong was now held by Japanese"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 12, p. 245",
+        "quote": "he ordered destruction of carriers, guns, and transport, and withdrawal eastward through swamps and jungle"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 12, p. 248 (running head '23 Jan')",
         "quote": "The rest of the group and others, including Anderson and his party, reached Yong Peng during the evening."
       },
       {

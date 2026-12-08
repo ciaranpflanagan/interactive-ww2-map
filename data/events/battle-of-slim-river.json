@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #251 from Wigmore, The Japanese Thrust, ch. 10 'Mounting Disasters' (AWM chapter PDF; printed page numbers). The Wikidata date (6 January) is kept as the start: Wigmore has the Japanese begin an outflanking move on the 6th and the tanks break through before dawn and by about 8.30 a.m. on the 7th. Wigmore's figure for the 12th Brigade (14 officers, 409 men) is a strength on 8 January, not a casualty count, and is shown as such; the Argylls' 'all but about a hundred' is not a number of men, so it carries no low/high. The Wikidata point is kept as representative (Slim River in Perak); the action ran along the trunk road between Trolak and Kampong Slim. No Japanese casualty figure was read. A Commons image 'Japanese troops crossing a river.jpg' appears on Wikipedia's article but has no description on its file page, so its caption could not be cited and it is not used."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #251 from Wigmore, The Japanese Thrust, ch. 10 'Mounting Disasters' (AWM chapter PDF; printed page numbers). The Wikidata date (6 January) is kept as the start: Wigmore has the Japanese begin an outflanking move on the 6th and the tanks break through before dawn and by about 8.30 a.m. on the 7th. Wigmore's figure for the 12th Brigade (14 officers, 409 men) is a strength on 8 January, not a casualty count, and is shown as such; the Argylls' 'all but about a hundred' is not a number of men, so it carries no low/high. The Wikidata point is kept as representative (Slim River in Perak); the action ran along the trunk road between Trolak and Kampong Slim. No Japanese casualty figure was read. A Commons image 'Japanese troops crossing a river.jpg' appears on Wikipedia's article but has no description on its file page, so its caption could not be cited and it is not used. check-sources (PR #265): all quotes and page locators matched against the AWM ch. 10 PDF. The summary's 'few anti-tank mines' and 'exhausted' now carry their own cites (pp. 193-194); 'lost most of their guns and transport' was not what Wigmore says and is replaced by his p. 196 list of what was forfeited; the Argyll fact's label now says which companies 'them' refers to (p. 195)."
   },
   "time": {
     "start": "1942-01-06",
@@ -50,12 +50,22 @@
     ]
   },
   "summary": {
-    "text": "In the early hours of 7 January 1942 Japanese tanks and infantry broke through the 12th Indian Brigade's position at Trolak, on the trunk road in Perak, and drove on through Kampong Slim to cross the Slim River bridge before they were stopped about two miles beyond it. The defenders, who were exhausted and had few anti-tank mines, lost most of their guns and transport. The Australian official history calls it another disastrous debacle for the 11th Indian Division, which it says had ceased to exist as an effective formation.",
+    "text": "In the early hours of 7 January 1942 Japanese tanks and infantry broke through the 12th Indian Brigade's position at Trolak, on the trunk road in Perak, and drove on through Kampong Slim to cross the Slim River bridge before they were stopped about two miles beyond it. The defenders were exhausted and had only twenty-four anti-tank mines; the two brigades lost the guns of two field batteries and two troops of anti-tank guns, and all their transport. The Australian official history calls it another disastrous debacle for the 11th Indian Division, which it says had ceased to exist as an effective formation.",
     "cite": [
       {
         "source": "wigmore-japanese-thrust",
         "locator": "Ch. 10, p. 194",
         "quote": "then, after a heavy barrage of mortar and artillery fire, and in clear moonlight, tanks suddenly appeared on the road."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 10, p. 193",
+        "quote": "this resulted in extreme fatigue"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 10, p. 194",
+        "quote": "Stewart had only twenty-four"
       },
       {
         "source": "wigmore-japanese-thrust",
@@ -76,6 +86,11 @@
         "source": "wigmore-japanese-thrust",
         "locator": "Ch. 10, p. 197",
         "quote": "The 11th Division had ceased to exist as an effective formation."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 10, p. 196",
+        "quote": "The guns and equipment of two field batteries and two troops of anti-tank guns, and all the transport of the two brigades, had been forfeited."
       }
     ]
   },
@@ -109,7 +124,7 @@
       ]
     },
     {
-      "label": "Argyll and Sutherland Highlanders lost at the Trolak road-blocks",
+      "label": "Argylls (companies on the railway and estate road at Trolak) lost",
       "value": "all but about 100",
       "side": "allied",
       "cite": [

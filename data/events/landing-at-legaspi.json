@@ -8,8 +8,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "New record for issue #251 ('Manila and the southern islands'), from the US Army CMH campaign brochure 'Philippine Islands, 7 December 1941-10 May 1942' (HyperWar copy; page from the --N-- marker at the foot of the page). Only the Legaspi landing is recorded because that is all the brochure says about southern Luzon at this stage. Geometry is the city of Legazpi (Wikipedia coordinate), representative: the landing beaches were not located from a source. Left out for lack of a source read in this session: the Japanese entry into Manila (the brochure says only that the Japanese expected the decisive battle there and does not describe its fall or the open-city declaration), the Mindanao landing of 19 December (the brochure names no landing place), and the April-May 1942 Visayan-Mindanao operations. The existing battle-of-manila record is the 1945 battle and was not touched."
+    "status": "agent-checked",
+    "notes": "New record for issue #251 ('Manila and the southern islands'), from the US Army CMH campaign brochure 'Philippine Islands, 7 December 1941-10 May 1942' (HyperWar copy; page from the --N-- marker at the foot of the page). Only the Legaspi landing is recorded because that is all the brochure says about southern Luzon at this stage. Geometry is the city of Legazpi (Wikipedia coordinate), representative: the landing beaches were not located from a source. Left out for lack of a source read in this session: the Japanese entry into Manila (the brochure says only that the Japanese expected the decisive battle there and does not describe its fall or the open-city declaration), the Mindanao landing of 19 December (the brochure names no landing place), and the April-May 1942 Visayan-Mindanao operations. The existing battle-of-manila record is the 1945 battle and was not touched. check-sources (PR #265): quotes matched on brochure p. 11 (HyperWar copy, before the --11-- marker). 'Four days after the war began' was removed: the brochure does not say it, and the war's start date differs either side of the date line. The point is Legazpi city as the record says (13.13 N, 123.73 E is in Albay, south-east Luzon)."
   },
   "time": {
     "start": "1941-12-12",
@@ -38,7 +38,7 @@
     ]
   },
   "summary": {
-    "text": "Early on 12 December 1941, four days after the war began, Japanese troops landed at Legaspi in southern Luzon, about 150 miles from the nearest American and Philippine forces. General Parker sent only token forces from two Philippine Army divisions to meet them, and a few American aircraft attacked the invaders.",
+    "text": "Early on 12 December 1941 Japanese troops landed at Legaspi in southern Luzon, about 150 miles from the nearest American and Philippine forces. General Parker sent only token forces from two Philippine Army divisions to meet them, and a few American aircraft attacked the invaders.",
     "cite": [
       {
         "source": "cmh-campaign-philippine-islands",
