@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 4. The history says the Marines misnamed the river (it was the Ilu) and the action is known as the Battle of the Tenaru; the id and name are kept. Figures are the Marine history's alone and Japanese-side sources were not read, so the Japanese loss is not given as a range. The US-dead 'low/high' fields hold the dead only. Geometry stays the Wikidata point (representative)."
   },
   "time": {
     "start": "1942-08-21",
@@ -20,6 +20,16 @@
       {
         "source": "wikidata",
         "locator": "Q1414998 P585"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 288, Ch. 4",
+        "quote": "during the night of 20-21 August Marine listening posts on the east bank of the Ilu detected enemy troops"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 291, Ch. 4",
+        "quote": "It was over by 1700."
       }
     ]
   },
@@ -38,12 +48,66 @@
     ]
   },
   "summary": {
-    "text": "1942 battle of World War II.",
+    "text": "During the night of 20-21 August 1942 a Japanese force under Colonel Ichiki, landed at Taivu Point three nights earlier, attacked the 1st Marines' line on the Ilu River (called the Tenaru by the Marines) east of the Lunga perimeter. The attack was repulsed and the encircled survivors were destroyed by afternoon on 21 August; Ichiki killed himself.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1414998 description"
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 288, Ch. 4",
+        "quote": "landed Colonel Ichiki and this forward echelon at Taivu Point on Guadalcanal during the night of 18 August"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 291, Ch. 4",
+        "quote": "Disgraced by the debacle, Colonel Ichiki committed suicide."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "Ch. 4, footnote 15",
+        "quote": "Actually the Ilu."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Japanese killed",
+      "value": "nearly 800",
+      "low": 800,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 291, Ch. 4",
+          "quote": "Nearly 800 Japanese had been killed and 15 were taken prisoner"
+        }
+      ]
+    },
+    {
+      "label": "Japanese taken prisoner",
+      "value": "15",
+      "low": 15,
+      "high": 15,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 291, Ch. 4",
+          "quote": "15 were taken prisoner"
+        }
+      ]
+    },
+    {
+      "label": "US Marine casualties",
+      "value": "34 dead, 75 wounded",
+      "low": 34,
+      "high": 34,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 291, Ch. 4",
+          "quote": "The action cost the Marines 34 dead and 75 wounded."
+        }
+      ]
+    }
+  ]
 }

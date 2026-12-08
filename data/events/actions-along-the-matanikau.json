@@ -11,16 +11,22 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 6. Start moved from Wikidata's 23 September to 24 September, the date of the first action on the history's own map title. The record spans two separate operations (24-27 September and 7-9 October); the history gives casualty figures for parts of each, not whole-operation totals, and the Japanese loss for September was not read. The sub-fact for 7-9 October is one engagement only. The 19 August Matanikau patrol action (ch. 4) is not included. Geometry stays the Wikidata point."
   },
   "time": {
-    "start": "1942-09-23",
+    "start": "1942-09-24",
     "end": "1942-10-09",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1646284 P580 / P582"
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 314, Ch. 6",
+        "quote": "Matanikau Action, 24-27 September 1942"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 318, Ch. 6",
+        "quote": "Matanikau Offensive, 7-9 October 1942"
       }
     ]
   },
@@ -39,12 +45,56 @@
     ]
   },
   "summary": {
-    "text": "Battles during the Guadalcanal campaign in WWII.",
+    "text": "In late September and early October 1942 Marines from the Lunga perimeter attacked west across the Matanikau River against Japanese forces gathering there. The 24-27 September action cost the Marines heavily and they withdrew to the perimeter; in the 7-9 October action the raiders reduced a Japanese bridgehead on the river.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1646284 description"
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 314, Ch. 6",
+        "quote": "Patrol actions had confirmed intelligence estimates that a strong enemy force was operating from the Matanikau village area"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 317, Ch. 6",
+        "quote": "The action had cost this battalion 24 killed and 23 wounded."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 320, Ch. 6",
+        "quote": "counted enemy dead numbered 59"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "US casualties, 24-27 September action (1/7 Marines; raiders and 2/5 Marines)",
+      "value": "60 killed, 100 wounded (24+36 dead; 23+77 wounded)",
+      "low": 60,
+      "high": 60,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 317, Ch. 6",
+          "quote": "The action had cost this battalion 24 killed and 23 wounded."
+        },
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 317, Ch. 6",
+          "quote": "another 36 dead and 77 wounded"
+        }
+      ]
+    },
+    {
+      "label": "7-9 October, raider battalion fight at the bridgehead",
+      "value": "12 raiders killed, 22 wounded; 59 Japanese counted dead",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 320, Ch. 6",
+          "quote": "Twelve raiders were killed and 22 wounded, while counted enemy dead numbered 59."
+        }
+      ]
+    }
+  ]
 }

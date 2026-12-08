@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 5. The history dates the decisive night attack to the night before the Marines' relief on the morning of 14 September; it says the Marines had already dug in on the ridge but the pages read do not date the earlier night, so the Wikidata start (12 September) is kept as imported and not independently confirmed. No casualty totals for the whole battle were found in the pages read, so none are given. Geometry stays the Wikidata point."
   },
   "time": {
     "start": "1942-09-12",
@@ -21,6 +21,16 @@
       {
         "source": "wikidata",
         "locator": "Q1754443 P580 / P582"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 310, Ch. 6",
+        "quote": "At the conclusion of the Battle of the Ridge on 14 September"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 305, Ch. 5",
+        "quote": "on the morning of the 14th they were to be relieved by the 2d Battalion, 5th Marines"
       }
     ]
   },
@@ -39,12 +49,39 @@
     ]
   },
   "summary": {
-    "text": "1942 WW2 battle in the Solomon Islands.",
+    "text": "In the night before 14 September 1942, General Kawaguchi's force attacked the Marine raider and parachute battalions under Colonel Edson on the ridge south of Henderson Field. The Marines were pushed back to a last position on the ridge but held it with artillery support, and the Japanese attacks failed. Survivors of the Kawaguchi Force retreated over Mount Austen towards Kokumbona.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1754443 description"
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 305, Ch. 5",
+        "quote": "Kawaguchi drove a two-battalion attack against the center and right of the raider-parachute line"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 306, Ch. 5",
+        "quote": "the Kawaguchi men grinding themselves into the fire from Marine artillery, mortars, machine guns, and rifles in vain attempts to dislodge Edson from his final knoll of Bloody Ridge"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 308, Ch. 5",
+        "quote": "cutting a tortuous jungle trail over the southern slopes of Mount Austen"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "105mm rounds fired by the 11th Marines in the night action",
+      "value": "1,992",
+      "low": 1992,
+      "high": 1992,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 306, Ch. 5",
+          "quote": "they expended 1,992 rounds of 105mm projectiles"
+        }
+      ]
+    }
+  ]
 }

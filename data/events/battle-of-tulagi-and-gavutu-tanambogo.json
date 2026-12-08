@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #253 from Hough et al., Vol. I Part VI ch. 3 (USMC official history, HyperWar copy). The history says the exact number of Japanese casualties 'will never be known', so none is given; the US loss figure was not read and is left out. The existing id, Wikidata point and Wikidata dates are kept; geometry remains a single representative point (no cited map was read)."
   },
   "time": {
     "start": "1942-08-07",
@@ -21,6 +21,16 @@
       {
         "source": "wikidata",
         "locator": "Q1497996 P580 / P582"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 270, Ch. 3",
+        "quote": "Occupation of the entire island group and destruction of the Japanese garrison had been accomplished in three days."
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 270, Ch. 3",
+        "quote": "Occupation of all these smaller islands was completed during the morning of 9 August."
       }
     ]
   },
@@ -39,12 +49,53 @@
     ]
   },
   "summary": {
-    "text": "1942 battle.",
+    "text": "On 7 August 1942 US Marines landed on Tulagi, Gavutu and Tanambogo in the Florida island group, alongside the main landing on Guadalcanal. Tulagi was declared secure by nightfall on 8 August. Organised resistance on Gavutu and Tanambogo ended soon after, and the smaller nearby islands were occupied by the morning of 9 August.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1497996 description"
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 266, Ch. 3",
+        "quote": "by nightfall of 8 August Tulagi was labeled secure"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 270, Ch. 3",
+        "quote": "the last effective resistance in the Ngella island group ceased"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 270, Ch. 3",
+        "quote": "Occupation of all these smaller islands was completed during the morning of 9 August."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Japanese strength in the Tulagi-Gavutu-Tanambogo area",
+      "value": "about 750-800 (estimate)",
+      "low": 750,
+      "high": 800,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 271, Ch. 3",
+          "quote": "An estimated 750-800 enemy were present in the Tulagi-Gavutu-Tanambogo area at the time of the landings."
+        }
+      ]
+    },
+    {
+      "label": "Japanese prisoners taken",
+      "value": "23",
+      "low": 23,
+      "high": 23,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 271, Ch. 3",
+          "quote": "Twenty-three prisoners were taken"
+        }
+      ]
+    }
+  ]
 }

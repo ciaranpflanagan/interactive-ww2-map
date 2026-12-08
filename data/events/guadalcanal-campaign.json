@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Partly deepened for issue #253. The campaign dates still rest on Wikidata (the end date, February 1943, is not covered by the Marine history volume read). Casualty and force-strength ranges for the whole campaign, the naval battles, Rennell Island and Operation Ke are left for follow-up; see the PR."
   },
   "time": {
     "start": "1942-08-07",
@@ -38,12 +38,32 @@
     ]
   },
   "summary": {
-    "text": "1942-1943 series of battles fought on and around Guadalcanal as part of World War II.",
+    "text": "A campaign for control of Guadalcanal and the nearby Florida Islands in the Solomon Islands, begun by US Marine landings on 7 August 1942. The Marines occupied the airfield on Guadalcanal and held a defensive perimeter along the Lunga River against Japanese attacks.",
     "cite": [
       {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 258, Ch. 2",
+        "quote": "he ordered an occupation of the airfield and establishment of a defensive line along the Lunga River"
+      },
+      {
         "source": "wikidata",
-        "locator": "Q217145 description"
+        "locator": "Q217145 P580 / P582"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Marines embarked for the landings",
+      "value": "almost 19,000",
+      "low": 19000,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 252, Ch. 1",
+          "quote": "Almost 19,000 Marines were embarked in the 19 transports and four destroyer-transports."
+        }
+      ]
+    }
+  ]
 }
