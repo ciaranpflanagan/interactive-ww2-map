@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "agent-checked",
+    "status": "unreviewed",
     "notes": "Deepened for issue #250 from Heinl, The Defense of Wake (USMC, 1947; HyperWar copy). Dates are Wake-local (the monograph's Appendix IV: \"All dates are West longitude: subtract 1 day for U.S./Hawaiian date\"), which is why the battle starts on 8 December. Geometry is still the single Wikidata point standing in for the atoll (representative). Japanese losses are the monograph's own estimate and it says they can only be \"exceedingly approximate\"; no Japanese-side figure was found, so none is given as a range. The Japanese account of the 11 December action was not read."
   },
   "time": {
@@ -213,6 +213,30 @@
           "source": "heinl-defense-of-wake",
           "locator": "p. 40, Ch. 4",
           "quote": "Already operating to the north of Wake was the Soryu-Hiryu task force"
+        }
+      ]
+    }
+  ],
+  "parent": "pacific-war",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/F4F-3_wreck_VMF-211_Wake_Island_1941.jpg",
+      "alt": "Black-and-white photograph of a wrecked single-engine fighter lying on a sandy beach, one wing raised and torn, with the cockpit canopy and a star insignia visible and low scrub behind.",
+      "caption": "Wreckage of a Marine Corps F4F-3 Wildcat of fighter squadron VMF-211 on Wake Island, December 1941.",
+      "credit": "Unknown author",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:F4F-3_wreck_VMF-211_Wake_Island_1941.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:F4F-3 wreck VMF-211 Wake Island 1941.jpg, file description (revision 1238520883)",
+          "quote": "Wreckage a U.S. Marine Corps Grumman F4F-3 Wildcat from Marine fighter squadron VMF-211 on Wake Island."
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:F4F-3 wreck VMF-211 Wake Island 1941.jpg, DateTimeOriginal (revision 1238520883)",
+          "quote": "1941-12"
         }
       ]
     }
