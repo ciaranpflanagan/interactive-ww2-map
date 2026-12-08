@@ -3,15 +3,15 @@
   "name": "Battle of the Java Sea",
   "kind": "naval",
   "theatre": "pacific",
-  "parent": "south-east-asian-theater-of-world-war-ii",
+  "parent": "pacific-war",
   "wikidata": "Q263142",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Java_Sea",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Deepened for issue #251 from the US Navy Office of Naval Intelligence combat narrative 'The Java Sea Campaign' (1943; HyperWar copy) and the USSBS. Times are Java time. The narrative says it rests largely on the American destroyers' reports because most other ships did not survive, and that there are gaps; Japanese losses are not given as a count (it says some ships 'probably sank'), so none is shown. Geometry is one point, the position where Perth reported De Ruyter and Java disabled (representative of a battle fought over several hours across the sea north of Java); the Wikidata point (5 S, 111 E) is replaced. Left out: the Japanese order of battle (not given in the sources read), Houston and Perth's later action in Sunda Strait on 28 February, the Exeter's loss on 1 March, and a Commons image (none checked). check-sources (PR #258): page locators corrected by one page (the HyperWar copy's --N-- marker is at the foot of each printed page, as the table of contents confirms); the summary's nationalities and Surabaya sortie now carry their own cites."
+    "status": "unreviewed",
+    "notes": "Deepened for issue #251 from the US Navy Office of Naval Intelligence combat narrative 'The Java Sea Campaign' (1943; HyperWar copy) and the USSBS. Times are Java time. The narrative says it rests largely on the American destroyers' reports because most other ships did not survive, and that there are gaps; Japanese losses are not given as a count (it says some ships 'probably sank'), so none is shown. Geometry is one point, the position where Perth reported De Ruyter and Java disabled (representative of a battle fought over several hours across the sea north of Java); the Wikidata point (5 S, 111 E) is replaced. Left out: the Japanese order of battle (not given in the sources read), Houston and Perth's later action in Sunda Strait on 28 February, the Exeter's loss on 1 March, and a Commons image (none checked). check-sources (PR #258): page locators corrected by one page (the HyperWar copy's --N-- marker is at the foot of each printed page, as the table of contents confirms); the summary's nationalities and Surabaya sortie now carry their own cites. Reparented to pacific-war for issue #251 (the Pacific War parent from #261), replacing the Wikidata-imported South-East Asian theatre parent; status reset to unreviewed for the checker. Japanese losses added in #251: USSBS (Pacific War summary report, 'Campaigns of the Pacific War') says the Japanese lost no ships in the battle, whereas the 1943 ONI narrative, written without Japanese records, judged that some heavily hit Japanese ships 'probably sank'; the two are recorded as a disputed fact rather than choosing one. The ONI note 'a Commons image (none checked)' above is superseded: a De Ruyter photograph is now used (Commons file description, revision 1290141056); the Exeter photograph was not used because Exeter was lost on 1 March, after the battle."
   },
   "time": {
     "start": "1942-02-27",
@@ -161,6 +161,26 @@
           "quote": "Encounter was ordered to stop and picked up 113 men of the Kortenaer's crew of 153."
         }
       ]
+    },
+    {
+      "label": "Japanese ships lost in the battle (27-28 February)",
+      "value": "None per USSBS; the 1943 ONI narrative judged that some heavily hit ships \"probably sank\"",
+      "low": 0,
+      "high": 0,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "ussbs-campaigns-pacific-war-3",
+          "locator": "p. 31, Battle of the Java Sea",
+          "quote": "the Japanese, while losing no ships, sank two Allied cruisers and three destroyers"
+        },
+        {
+          "source": "oni-java-sea-campaign",
+          "locator": "p. 78",
+          "quote": "Some of these ships probably sank."
+        }
+      ]
     }
   ],
   "participants": [
@@ -172,6 +192,24 @@
           "source": "oni-java-sea-campaign",
           "locator": "p. 52",
           "quote": "It was composed of ships of four nations which had had little opportunity of joint training"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/HNLMS_De_Ruyter.jpg",
+      "alt": "Black-and-white photograph of a camouflaged cruiser at anchor, seen from the port side, with a tall bridge structure, a single funnel and two floatplanes amidships, a wooded shore and small ships in the background.",
+      "caption": "HNLMS De Ruyter, Admiral Doorman's flagship, at anchor shortly before her loss in the Battle of the Java Sea, about February 1942.",
+      "credit": "Naval Historical Collection",
+      "license": "Public domain",
+      "filePage": "https://commons.wikimedia.org/wiki/File:HNLMS_De_Ruyter.jpg",
+      "hero": true,
+      "cite": [
+        {
+          "source": "wikimedia-commons",
+          "locator": "File:HNLMS De Ruyter.jpg, file description (revision 1290141056)",
+          "quote": "A port side view of Admiral (Adm) Doorman's flagship, De Ruyter, at anchor shortly before her loss in the Battle of the Java Sea."
         }
       ]
     }

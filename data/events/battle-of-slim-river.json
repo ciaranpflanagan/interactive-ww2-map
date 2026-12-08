@@ -3,7 +3,7 @@
   "name": "Battle of Slim River",
   "kind": "battle",
   "theatre": "pacific",
-  "parent": "south-east-asian-theater-of-world-war-ii",
+  "parent": "malayan-campaign",
   "wikidata": "Q4872395",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Slim_River",
   "zoom": {
@@ -11,16 +11,27 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #251 from Wigmore, The Japanese Thrust, ch. 10 'Mounting Disasters' (AWM chapter PDF; printed page numbers). The Wikidata date (6 January) is kept as the start: Wigmore has the Japanese begin an outflanking move on the 6th and the tanks break through before dawn and by about 8.30 a.m. on the 7th. Wigmore's figure for the 12th Brigade (14 officers, 409 men) is a strength on 8 January, not a casualty count, and is shown as such; the Argylls' 'all but about a hundred' is not a number of men, so it carries no low/high. The Wikidata point is kept as representative (Slim River in Perak); the action ran along the trunk road between Trolak and Kampong Slim. No Japanese casualty figure was read. A Commons image 'Japanese troops crossing a river.jpg' appears on Wikipedia's article but has no description on its file page, so its caption could not be cited and it is not used."
   },
   "time": {
     "start": "1942-01-06",
-    "end": "1942-01-08",
+    "end": "1942-01-07",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4872395 P580 / P582"
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 10, p. 194",
+        "quote": "Next day the Japanese began an outflanking movement."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 10, p. 195",
+        "quote": "the leading Japanese tanks roared past"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 10, p. 196",
+        "quote": "Next day—8th January—the strength of the 12th Brigade was fourteen officers and 409 men."
       }
     ]
   },
@@ -39,12 +50,75 @@
     ]
   },
   "summary": {
-    "text": "1942 battle of the Malayan Campaign in World War II.",
+    "text": "In the early hours of 7 January 1942 Japanese tanks and infantry broke through the 12th Indian Brigade's position at Trolak, on the trunk road in Perak, and drove on through Kampong Slim to cross the Slim River bridge before they were stopped about two miles beyond it. The defenders, who were exhausted and had few anti-tank mines, lost most of their guns and transport. The Australian official history calls it another disastrous debacle for the 11th Indian Division, which it says had ceased to exist as an effective formation.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4872395 description"
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 10, p. 194",
+        "quote": "then, after a heavy barrage of mortar and artillery fire, and in clear moonlight, tanks suddenly appeared on the road."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 10, p. 195",
+        "quote": "reached the Slim River bridge about 8.30 a.m."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 10, p. 195",
+        "quote": "Two miles south of the bridge they met the 155th Field Regiment"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 10, p. 196",
+        "quote": "the 11th Indian Division had suffered another disastrous debacle"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 10, p. 197",
+        "quote": "The 11th Division had ceased to exist as an effective formation."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "12th Indian Brigade strength on 8 January",
+      "value": "14 officers and 409 men",
+      "low": 423,
+      "high": 423,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 10, p. 196",
+          "quote": "Next day—8th January—the strength of the 12th Brigade was fourteen officers and 409 men."
+        }
+      ]
+    },
+    {
+      "label": "28th Indian Brigade: remaining strength of its two surviving battalions on 8 January",
+      "value": "750 men",
+      "low": 750,
+      "high": 750,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 10, p. 196",
+          "quote": "of the other two battalions of the 28th Brigade there remained a total of only 750 men."
+        }
+      ]
+    },
+    {
+      "label": "Argyll and Sutherland Highlanders lost at the Trolak road-blocks",
+      "value": "all but about 100",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 10, p. 195",
+          "quote": "all but about a hundred of them were lost"
+        }
+      ]
+    }
+  ]
 }

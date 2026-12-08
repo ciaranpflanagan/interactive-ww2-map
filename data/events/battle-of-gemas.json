@@ -10,15 +10,22 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #251 from Wigmore, The Japanese Thrust, ch. 11 'Australians into Battle: The Ambush at Gemas' (AWM chapter PDF; printed page numbers). Despite the name the ambush was at the Gemencheh bridge, seven miles west of Gemas; the Wikidata point (Gemas town) is kept as a representative position and the fact is stated in the summary. The fact's low/high show the killed (17); missing and wounded are in the value text. No figure for Japanese dead was read in a form that could be quoted ('dead and dying men' is not a count), so none is shown. Left out: a Commons photo 'Japanese troops near Gemas, Malaya.jpg' (AWM caption 14 Jan 1942, public domain) because its file page's credit field shows only a restorer's name and could not be reproduced exactly as the file page states it."
   },
   "time": {
     "start": "1942-01-14",
+    "end": "1942-01-15",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4871087 P585"
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 11, p. 214",
+        "quote": "Thus the men were braced for battle when, shortly before 4 p.m., a few Japanese on bicycles rounded the bend near the Gemencheh bridge."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 11, p. 220",
+        "quote": "In the two days' action the battalion's casualties were one officer and sixteen other ranks killed"
       }
     ]
   },
@@ -37,12 +44,50 @@
     ]
   },
   "summary": {
-    "text": "1942 battle of the Malayan Campaign in World War II.",
+    "text": "On 14 January 1942 the Australian 2/30th Battalion, in its first action of the campaign, ambushed a column of Japanese cyclists at the Gemencheh bridge, about seven miles west of Gemas: the bridge was blown with the cyclists packed on it and they were swept with fire. Next day the Japanese came on with tanks and the battalion beat off the attack and made a counter-attack with one company, then withdrew behind the Sungei Gemas in the afternoon. The official history calls the first encounter costly to the Japanese.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4871087 description"
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 11, p. 212",
+        "quote": "about seven miles west of Gemas"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 11, p. 214",
+        "quote": "he gave the order for the bridge to be blown."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 11, p. 215",
+        "quote": "Undoubtedly the first encounter with the Australians had been costly to the enemy."
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 11, p. 217",
+        "quote": "two Japanese tanks appeared soon after 9 a.m. on 15th January"
+      },
+      {
+        "source": "wigmore-japanese-thrust",
+        "locator": "Ch. 11, p. 220",
+        "quote": "the battalion began to withdraw in mid-afternoon"
       }
     ]
-  }
+  },
+  "parent": "malayan-campaign",
+  "facts": [
+    {
+      "label": "2/30th Battalion casualties in the two days",
+      "value": "1 officer and 16 other ranks killed, 9 missing, 4 officers and 51 others wounded",
+      "low": 17,
+      "high": 17,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wigmore-japanese-thrust",
+          "locator": "Ch. 11, p. 220",
+          "quote": "In the two days' action the battalion's casualties were one officer and sixteen other ranks killed, nine men missing and four officers and fifty-one others wounded"
+        }
+      ]
+    }
+  ]
 }

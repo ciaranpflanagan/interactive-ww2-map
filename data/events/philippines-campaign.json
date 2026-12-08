@@ -3,15 +3,15 @@
   "name": "Philippines Campaign",
   "kind": "operation",
   "theatre": "pacific",
-  "parent": "south-east-asian-theater-of-world-war-ii",
+  "parent": "pacific-war",
   "wikidata": "Q696462",
   "wikipedia": "https://en.wikipedia.org/wiki/Philippines_campaign_(1941%E2%80%931942)",
   "zoom": {
     "min": 5
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Deepened for issue #251 from the CMH campaign brochure 'Philippine Islands, 7 December 1941-10 May 1942' (HyperWar copy). The start is 8 December 1941, Philippine local time (the first Japanese landing, at Bata Island, and the Clark Field attack were that day); the brochure's own heading says 7 December, the date east of the International Date Line, which is the discrepancy check-sources flagged on the Wikidata import. The end, 10 May, is the brochure's heading date; the brochure also says Wainwright ordered the Visayan-Mindanao Force to surrender on 8 May and almost all commands had surrendered by 9 June, so the end is a convention, not the last surrender. Geometry is still the Wikidata point (representative). The brochure carries an editorial note correcting its own statement about MacArthur's departure, so that departure is not used. Left out: the Clark Field controversy, Manila, the southern islands, the Navy's role, Filipino civilian losses, and the Death March (prisoner slice)."
+    "status": "unreviewed",
+    "notes": "Deepened for issue #251 from the CMH campaign brochure 'Philippine Islands, 7 December 1941-10 May 1942' (HyperWar copy). The start is 8 December 1941, Philippine local time (the first Japanese landing, at Bata Island, and the Clark Field attack were that day); the brochure's own heading says 7 December, the date east of the International Date Line, which is the discrepancy check-sources flagged on the Wikidata import. The end, 10 May, is the brochure's heading date; the brochure also says Wainwright ordered the Visayan-Mindanao Force to surrender on 8 May and almost all commands had surrendered by 9 June, so the end is a convention, not the last surrender. Geometry is still the Wikidata point (representative). The brochure carries an editorial note correcting its own statement about MacArthur's departure, so that departure is not used. Left out: the Clark Field controversy, Manila, the southern islands, the Navy's role, Filipino civilian losses, and the Death March (prisoner slice). Reparented to pacific-war for issue #251 (the Pacific War parent from #261), replacing the Wikidata-imported South-East Asian theatre parent; status reset to unreviewed for the checker."
   },
   "time": {
     "start": "1941-12-08",

@@ -1,0 +1,76 @@
+{
+  "id": "landing-at-legaspi",
+  "name": "Landing at Legaspi",
+  "kind": "landing",
+  "theatre": "pacific",
+  "parent": "philippines-campaign",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record for issue #251 ('Manila and the southern islands'), from the US Army CMH campaign brochure 'Philippine Islands, 7 December 1941-10 May 1942' (HyperWar copy; page from the --N-- marker at the foot of the page). Only the Legaspi landing is recorded because that is all the brochure says about southern Luzon at this stage. Geometry is the city of Legazpi (Wikipedia coordinate), representative: the landing beaches were not located from a source. Left out for lack of a source read in this session: the Japanese entry into Manila (the brochure says only that the Japanese expected the decisive battle there and does not describe its fall or the open-city declaration), the Mindanao landing of 19 December (the brochure names no landing place), and the April-May 1942 Visayan-Mindanao operations. The existing battle-of-manila record is the 1945 battle and was not touched."
+  },
+  "time": {
+    "start": "1941-12-12",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 11",
+        "quote": "Early on the morning of 12 December, the Japanese landed 2,500 men of the 16th Division at Legaspi on southern Luzon"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      123.73,
+      13.13
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Legazpi, Albay (revision 1389028272), coordinates 13.13 N, 123.73 E",
+        "quote": "13.13, 123.73"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Early on 12 December 1941, four days after the war began, Japanese troops landed at Legaspi in southern Luzon, about 150 miles from the nearest American and Philippine forces. General Parker sent only token forces from two Philippine Army divisions to meet them, and a few American aircraft attacked the invaders.",
+    "cite": [
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 11",
+        "quote": "Early on the morning of 12 December, the Japanese landed 2,500 men of the 16th Division at Legaspi on southern Luzon, 150 miles from the nearest American and Philippine forces."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 11",
+        "quote": "General Parker sent only token forces from the 41st and the 51st Divisions (PA) to meet the invaders."
+      },
+      {
+        "source": "cmh-campaign-philippine-islands",
+        "locator": "p. 11",
+        "quote": "A few U.S. fighters and bombers harried the enemy."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Japanese landed at Legaspi",
+      "value": "2,500 men of the 16th Division",
+      "low": 2500,
+      "high": 2500,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-campaign-philippine-islands",
+          "locator": "p. 11",
+          "quote": "landed 2,500 men of the 16th Division at Legaspi on southern Luzon"
+        }
+      ]
+    }
+  ]
+}
