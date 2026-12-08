@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 5. The history dates the decisive night attack to the night before the Marines' relief on the morning of 14 September; it says the Marines had already dug in on the ridge but the pages read do not date the earlier night, so the Wikidata start (12 September) is kept as imported and not independently confirmed. No casualty totals for the whole battle were found in the pages read, so none are given. Geometry stays the Wikidata point."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 5. The history dates the decisive night attack to the night before the Marines' relief on the morning of 14 September. Checked by check-sources: the history (p. 303) also dates the first night on the ridge, when the Japanese probed the Marine line, to 12 September, so the Wikidata start date is now confirmed by it. No casualty totals for the whole battle were found in the pages read, so none are given. Geometry stays the Wikidata point (about a mile south of the Wikidata Henderson Field point, as the history places the ridge)."
   },
   "time": {
     "start": "1942-09-12",
@@ -21,6 +21,16 @@
       {
         "source": "wikidata",
         "locator": "Q1754443 P580 / P582"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 303, Ch. 5",
+        "quote": "On the 12th, the same day the Saratoga fliers went into business with the Cactus circus, Edson and his executive officers walked out on their ridge"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 303, Ch. 5",
+        "quote": "the enemy ground force probed lightly at the raider-parachute force on the ridge"
       },
       {
         "source": "hough-pearl-harbor-to-guadalcanal",
@@ -53,8 +63,18 @@
     "cite": [
       {
         "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 303, Ch. 5",
+        "quote": "a long low ridge that extended south of Henderson Field and parallel to the Lunga River"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
         "locator": "p. 305, Ch. 5",
         "quote": "Kawaguchi drove a two-battalion attack against the center and right of the raider-parachute line"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 306, Ch. 5",
+        "quote": "It was the last dominating terrain feature south of the airfield."
       },
       {
         "source": "hough-pearl-harbor-to-guadalcanal",
@@ -65,6 +85,11 @@
         "source": "hough-pearl-harbor-to-guadalcanal",
         "locator": "p. 308, Ch. 5",
         "quote": "cutting a tortuous jungle trail over the southern slopes of Mount Austen"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 308, Ch. 5",
+        "quote": "across the up-country Matanikau territory, and finally to Kokumbona"
       }
     ]
   },

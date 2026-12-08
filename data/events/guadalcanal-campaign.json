@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Partly deepened for issue #253. The campaign dates still rest on Wikidata (the end date, February 1943, is not covered by the Marine history volume read). Casualty and force-strength ranges for the whole campaign, the naval battles, Rennell Island and Operation Ke are left for follow-up; see the PR."
+    "notes": "Partly deepened for issue #253. The campaign dates still rest on Wikidata (the end date, February 1943, is not covered by the Marine history volume read). Casualty and force-strength ranges for the whole campaign, the naval battles, Rennell Island and Operation Ke are left for follow-up; see the PR. Check-sources verified the new summary and fact against the Marine history, but left the record unreviewed: the campaign end date (9 February 1943) still rests on Wikidata alone, and Wikidata-only historical facts stay unreviewed."
   },
   "time": {
     "start": "1942-08-07",
@@ -38,12 +38,32 @@
     ]
   },
   "summary": {
-    "text": "A campaign for control of Guadalcanal and the nearby Florida Islands in the Solomon Islands, begun by US Marine landings on 7 August 1942. The Marines occupied the airfield on Guadalcanal and held a defensive perimeter along the Lunga River against Japanese attacks.",
+    "text": "A campaign in the Solomon Islands begun by US Marine landings on 7 August 1942 on Guadalcanal and, across the channel, on Tulagi and nearby islands. On Guadalcanal the Marines overran the airfield on 8 August and set up a defensive perimeter along the Lunga River.",
     "cite": [
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 256, Ch. 2",
+        "quote": "at 0910, the assault wave hit the beach on a 1,600 yard front"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 254, Ch. 2",
+        "quote": "as news of the successful landings on Florida and Tulagi reached Vandegrift"
+      },
       {
         "source": "hough-pearl-harbor-to-guadalcanal",
         "locator": "p. 258, Ch. 2",
         "quote": "he ordered an occupation of the airfield and establishment of a defensive line along the Lunga River"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 258, Ch. 2",
+        "quote": "At 0930 on 8 August the 1st Battalion, 5th Marines and Company A, 1st Tank Battalion crossed the Ilu River"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 258, Ch. 2",
+        "quote": "by nightfall Lieutenant Colonel Lenard B. Cresswell's 1st Battalion had overrun the field and reached the Lunga"
       },
       {
         "source": "wikidata",
@@ -63,7 +83,8 @@
           "locator": "p. 252, Ch. 1",
           "quote": "Almost 19,000 Marines were embarked in the 19 transports and four destroyer-transports."
         }
-      ]
+      ],
+      "high": 19000
     }
   ]
 }

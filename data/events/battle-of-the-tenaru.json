@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 4. The history says the Marines misnamed the river (it was the Ilu) and the action is known as the Battle of the Tenaru; the id and name are kept. Figures are the Marine history's alone and Japanese-side sources were not read, so the Japanese loss is not given as a range. The US-dead 'low/high' fields hold the dead only. Geometry stays the Wikidata point (representative)."
   },
   "time": {
@@ -48,12 +48,27 @@
     ]
   },
   "summary": {
-    "text": "During the night of 20-21 August 1942 a Japanese force under Colonel Ichiki, landed at Taivu Point three nights earlier, attacked the 1st Marines' line on the Ilu River (called the Tenaru by the Marines) east of the Lunga perimeter. The attack was repulsed and the encircled survivors were destroyed by afternoon on 21 August; Ichiki killed himself.",
+    "text": "During the night of 20-21 August 1942 a Japanese force under Colonel Ichiki, landed at Taivu Point on the night of 18 August, attacked the 2d Battalion, 1st Marines on the Ilu River (called the Tenaru by the Marines) on the eastern flank of the Lunga perimeter. The attack was repulsed, the Japanese were encircled on the river's east bank, and the fight was over by 1700 on 21 August with only a few escaping; Ichiki killed himself.",
     "cite": [
       {
         "source": "hough-pearl-harbor-to-guadalcanal",
         "locator": "p. 288, Ch. 4",
         "quote": "landed Colonel Ichiki and this forward echelon at Taivu Point on Guadalcanal during the night of 18 August"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 288, Ch. 4",
+        "quote": "the lines of their battalion, Lieutenant Colonel Edwin A. Pollock's 2d Battalion, 1st Marines"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 288, Ch. 4",
+        "quote": "a new extension of the right flank by refusing it inland along the west bank of the Ilu River (then called the Tenaru)"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 291, Ch. 4",
+        "quote": "Nearly 800 Japanese had been killed and 15 were taken prisoner while only a few escaped into the jungle"
       },
       {
         "source": "hough-pearl-harbor-to-guadalcanal",
@@ -79,7 +94,8 @@
           "locator": "p. 291, Ch. 4",
           "quote": "Nearly 800 Japanese had been killed and 15 were taken prisoner"
         }
-      ]
+      ],
+      "high": 800
     },
     {
       "label": "Japanese taken prisoner",

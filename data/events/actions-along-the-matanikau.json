@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 6. Start moved from Wikidata's 23 September to 24 September, the date of the first action on the history's own map title. The record spans two separate operations (24-27 September and 7-9 October); the history gives casualty figures for parts of each, not whole-operation totals, and the Japanese loss for September was not read. The sub-fact for 7-9 October is one engagement only. The 19 August Matanikau patrol action (ch. 4) is not included. Geometry stays the Wikidata point."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #253 from Hough et al. Vol. I Part VI ch. 6. Start moved from Wikidata's 23 September to 24 September, the date of the first action on the history's own map title. The record spans two separate operations (24-27 September and 7-9 October); the history gives casualty figures for parts of each, not whole-operation totals, and the Japanese loss for September was not read. The sub-fact for 7-9 October is one engagement only. The 19 August Matanikau patrol action (ch. 4) is not included. Checked by check-sources: the history's text has 1/7 leaving the perimeter on 23 September and first meeting the enemy on 24 September; the start date of 24 September follows the first clash and the map title. The September casualty fact gives the figures exactly as the history tallies them; the history separately reports 1/7's losses in the 24 September clash, and it is not clear from the text whether the tally includes them, so the fact is not labelled as a whole-operation total. Geometry corrected by check-sources: the imported point for this event's own item (Q1646284 P625, 160.349 E) lies about 30 km east of Henderson Field, but the history places the fighting west of the perimeter on the Matanikau; the point is now Wikidata's coordinate for the Matanikau River itself (Q349382), a representative point."
   },
   "time": {
     "start": "1942-09-24",
@@ -33,19 +33,19 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      160.34888889,
-      -9.41055556
+      159.96694444444,
+      -9.4347222222222
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1646284 P625"
+        "locator": "Q349382 P625 (Matanikau River)"
       }
     ]
   },
   "summary": {
-    "text": "In late September and early October 1942 Marines from the Lunga perimeter attacked west across the Matanikau River against Japanese forces gathering there. The 24-27 September action cost the Marines heavily and they withdrew to the perimeter; in the 7-9 October action the raiders reduced a Japanese bridgehead on the river.",
+    "text": "In late September and early October 1942 Marines from the Lunga perimeter attacked west towards the Matanikau River against Japanese forces gathering there. The 24-27 September action cost the Marines heavily and they withdrew to the perimeter; in the 7-9 October action Marines, the raider battalion among them, reduced a Japanese bridgehead on the river's east bank.",
     "cite": [
       {
         "source": "hough-pearl-harbor-to-guadalcanal",
@@ -61,13 +61,23 @@
         "source": "hough-pearl-harbor-to-guadalcanal",
         "locator": "p. 320, Ch. 6",
         "quote": "counted enemy dead numbered 59"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 320, Ch. 6",
+        "quote": "the 5th Marines and raiders continued to reduce the Japanese positions on the east bank"
+      },
+      {
+        "source": "hough-pearl-harbor-to-guadalcanal",
+        "locator": "p. 320, Ch. 6",
+        "quote": "the bridgehead was completely reduced"
       }
     ]
   },
   "facts": [
     {
-      "label": "US casualties, 24-27 September action (1/7 Marines; raiders and 2/5 Marines)",
-      "value": "60 killed, 100 wounded (24+36 dead; 23+77 wounded)",
+      "label": "US casualties given for the September action (1st Battalion, 7th Marines; raiders and 2d Battalion, 5th Marines)",
+      "value": "1/7: 24 killed, 23 wounded; raiders and 2/5: another 36 dead, 77 wounded (60 dead in all)",
       "low": 60,
       "high": 60,
       "side": "allied",
@@ -85,14 +95,30 @@
       ]
     },
     {
-      "label": "7-9 October, raider battalion fight at the bridgehead",
-      "value": "12 raiders killed, 22 wounded; 59 Japanese counted dead",
+      "label": "Raider casualties in the 7-9 October bridgehead fight",
+      "value": "12 killed, 22 wounded",
+      "low": 12,
+      "high": 12,
       "side": "allied",
       "cite": [
         {
           "source": "hough-pearl-harbor-to-guadalcanal",
           "locator": "p. 320, Ch. 6",
           "quote": "Twelve raiders were killed and 22 wounded, while counted enemy dead numbered 59."
+        }
+      ]
+    },
+    {
+      "label": "Japanese dead counted in the 7-9 October bridgehead fight",
+      "value": "59",
+      "low": 59,
+      "high": 59,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "hough-pearl-harbor-to-guadalcanal",
+          "locator": "p. 320, Ch. 6",
+          "quote": "counted enemy dead numbered 59"
         }
       ]
     }
