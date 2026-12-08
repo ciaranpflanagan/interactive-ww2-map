@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Deepened from the Wikidata import (issue #252). Dates and loss figures from the US Navy chronology and USSBS ch. 4. Point is still Wikidata's single representative coordinate. NO TRACK: the fetched sources give dated positions only for single ships on single days (Shoho 7 May; Lexington scuttled and Yorktown damaged on 8 May, neither with a time), so no carrier route with strictly increasing times could be built without inventing positions. Loss figures (66 US / 80 Japanese aircraft; 543 / about 900 personnel) are USSBS Appendix 16 only, so they are not given as a range; the USSBS says Japanese data came from translated records. No Commons image added: no file page was fetched this session. Image (#252): Commons file 80-G-19100, licence and credit read from the Commons API extmetadata. The image bytes could not be downloaded here (HTTP 429), so the alt text follows the file description and was not checked against the picture; the checker should look at it."
+    "notes": "Deepened from the Wikidata import (issue #252). Dates and loss figures from the US Navy chronology and USSBS ch. 4. Point is still Wikidata's single representative coordinate. NO TRACK: the fetched sources give dated positions only for single ships on single days (Shoho 7 May; Lexington scuttled and Yorktown damaged on 8 May, neither with a time), so no carrier route with strictly increasing times could be built without inventing positions. Loss figures (66 US / 80 Japanese aircraft; 543 / about 900 personnel) are USSBS Appendix 16 only, so they are not given as a range; the USSBS says Japanese data came from translated records. No Commons image added: no file page was fetched this session. Image (#252): Commons file 80-G-19100, licence and credit read from the Commons API extmetadata. The image bytes could not be downloaded here (HTTP 429), so the alt text follows the file description and was not checked against the picture; the checker should look at it. check-sources (PR #264): image viewed by the checker (960px Commons thumbnail): a distant, grainy view of the carrier with funnel smoke and large white spray or smoke beside it; no aircraft are visible, so the alt text now describes only what is visible and the dive-bomber attack stays in the cited caption. Description, credit and licence match the Commons API extmetadata (revision 1254734648)."
   },
   "time": {
     "start": "1942-05-04",
@@ -213,7 +213,7 @@
   "images": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/USS_Lexington_%28CV-2%29_under_Japanese_dive_bomber_attack_during_the_Battle_of_the_Coral_Sea%2C_8_May_1942_%2880-G-19100%29.jpg",
-      "alt": "Photograph of the aircraft carrier USS Lexington under attack by Japanese dive bombers during the Battle of the Coral Sea.",
+      "alt": "Grainy black-and-white photograph of the carrier USS Lexington low on the horizon, dark smoke rising from its funnel and large white clouds of spray and smoke rising beside it.",
       "caption": "USS Lexington under Japanese dive-bomber attack shortly before noon on 8 May 1942, Battle of the Coral Sea.",
       "credit": "Unknown author",
       "license": "Public domain",

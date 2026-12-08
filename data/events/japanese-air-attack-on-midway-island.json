@@ -8,8 +8,8 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #252 from ONI Combat Narrative of Midway, ch. 5 (HyperWar), fetched in this session. The point is the same representative Midway coordinate used by first-bombardment-of-midway (Wikidata Q5452562 P625, the atoll), not a surveyed position of the bombed sites. ONI clock times have no stated time zone and it warns of hasty, incomplete information. Not added: Japanese aircraft numbers (ONI gives pilots' estimates only, recorded as an estimate), Marine and civilian casualties on the island (not in ch. 5), and the American counter-strike on the carriers (ch. 6, covered by the battle record). Hough et al. (USMC history, Part V ch. 4-5) used as a second source: it agrees on 43 Japanese aircraft shot down by fighters plus 10 by antiaircraft fire (p. 229), dates the single strike to shortly after 0700, and gives the 24 ground-force casualties (p. 224). The 49 killed / 53 wounded figure covers the Marines' whole part in the battle, not only 4 June, and is stored as separate killed and wounded figures; it is not split by day."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #252 from ONI Combat Narrative of Midway, ch. 5 (HyperWar), fetched in this session. The point is the same representative Midway coordinate used by first-bombardment-of-midway (Wikidata Q5452562 P625, the atoll), not a surveyed position of the bombed sites. ONI clock times have no stated time zone and it warns of hasty, incomplete information. Not added: Japanese aircraft numbers (ONI gives pilots' estimates only, recorded as an estimate), Marine and civilian casualties on the island (not in ch. 5), and the American counter-strike on the carriers (ch. 6, covered by the battle record). Hough et al. (USMC history, Part V ch. 4-5) used as a second source: it agrees on 43 Japanese aircraft shot down by fighters plus 10 by antiaircraft fire (p. 230), dates the single strike to shortly after 0700, and gives the 24 ground-force casualties (p. 225). The 49 killed / 53 wounded figure covers the Marines' whole part in the battle, not only 4 June, and is stored as separate killed and wounded figures; it is not split by day. check-sources (PR #264): Hough page locators moved up one page (the HyperWar --N-- markers close page N: chapter 3 ends at --220-- and chapter 4's last marker --225-- follows its final sentence), so pp. 222/224/229 became 223/225/230. The 43 + 10 aircraft fact was stored as a 43-53 range, which read as uncertainty; it is now the ONI total of at least 53 (43 to fighters, excluding any downed by the missing pilots, plus 10 to antiaircraft fire). 'about 30 miles' became '30 miles' as ONI states it. MAG-22 now cites ONI note 15."
   },
   "time": {
     "start": "1942-06-04",
@@ -37,7 +37,7 @@
     ]
   },
   "summary": {
-    "text": "On the morning of 4 June a patrol plane reported many aircraft heading for Midway, and the first bombs fell at 0630 after Marine fighters had met the raiders about 30 miles out. High-level bombers and dive bombers then struck Eastern and Sand Islands; the powerhouse, the hangar and the oil tanks were hit and the gasoline system was damaged, while the runways were spared. The Marine fighter group lost heavily.",
+    "text": "On the morning of 4 June a patrol plane reported many aircraft heading for Midway, and the first bombs fell at 0630 after Marine fighters had met the raiders 30 miles out. High-level bombers and dive bombers then struck Eastern and Sand Islands; the powerhouse, the hangar and the oil tanks were hit and the gasoline system was damaged, while the runways were spared. The Marine fighter group lost heavily.",
     "cite": [
       {
         "source": "oni-combat-narrative-midway",
@@ -61,7 +61,7 @@
       },
       {
         "source": "hough-pearl-harbor-to-guadalcanal",
-        "locator": "Part V, ch. 4, p. 222",
+        "locator": "Part V, ch. 4, p. 223",
         "quote": "This one and only air strike on Midway was over shortly after 0700."
       }
     ]
@@ -82,9 +82,9 @@
       ]
     },
     {
-      "label": "Japanese aircraft known lost to Marine fighters (ONI)",
-      "value": "at least 43, plus 10 credited to antiaircraft fire",
-      "low": 43,
+      "label": "Japanese aircraft shot down over Midway (ONI)",
+      "value": "at least 53: 43 known shot down by Marine fighters (not counting any downed by the missing pilots) plus 10 credited to antiaircraft fire",
+      "low": 53,
       "high": 53,
       "side": "axis",
       "cite": [
@@ -109,7 +109,7 @@
       "cite": [
         {
           "source": "hough-pearl-harbor-to-guadalcanal",
-          "locator": "Part V, ch. 4, p. 224",
+          "locator": "Part V, ch. 4, p. 225",
           "quote": "The Marine ground defense force had sustained 24 casualties"
         }
       ]
@@ -123,7 +123,7 @@
       "cite": [
         {
           "source": "hough-pearl-harbor-to-guadalcanal",
-          "locator": "Part V, ch. 5, p. 229",
+          "locator": "Part V, ch. 5, p. 230",
           "quote": "At a cost of 49 Marines killed and 53 wounded"
         }
       ]
@@ -137,7 +137,7 @@
       "cite": [
         {
           "source": "hough-pearl-harbor-to-guadalcanal",
-          "locator": "Part V, ch. 5, p. 229",
+          "locator": "Part V, ch. 5, p. 230",
           "quote": "At a cost of 49 Marines killed and 53 wounded"
         }
       ]
@@ -148,6 +148,11 @@
       "name": "Marine Aircraft Group 22 and the island's antiaircraft batteries (Sixth Defense Battalion)",
       "side": "allied",
       "cite": [
+        {
+          "source": "oni-combat-narrative-midway",
+          "locator": "ch. 5, The Enemy Attack on Midway, June 4, note 15",
+          "quote": "Commanding Marine Aircraft Group TWENTY-TWO"
+        },
         {
           "source": "oni-combat-narrative-midway",
           "locator": "ch. 5, The Enemy Attack on Midway, June 4",
