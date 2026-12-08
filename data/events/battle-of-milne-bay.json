@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened from the Wikidata import using Milner, Victory in Papua. End date 7 September is the day Milner says organised resistance ceased. Figures are Milner's only: no second source was read, so no range or disputed flag is given, and the Japanese figure is his rounded 'some 600'. The 321 figure is Australian ground casualties and excludes the few American losses and air-force losses. Geometry is still the Wikidata point (representative)."
   },
   "time": {

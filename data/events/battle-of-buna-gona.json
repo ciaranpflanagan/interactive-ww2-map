@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened from the Wikidata import using Milner, Victory in Papua. Start is the day the Allied advance against the beachhead began (16 November); the Japanese beachhead dates from the 21-22 July landing (see invasion-of-buna-gona). Casualty totals are Milner's Allied battle casualties (Americans include only those counted as battle casualties; he notes further non-battle losses such as shell shock). Japanese losses were not read and are left out. Geometry is still the Wikidata point (representative)."
+    "status": "agent-checked",
+    "notes": "Deepened from the Wikidata import using Milner, Victory in Papua. Start is the day the Allied advance against the beachhead began (16 November); the Japanese beachhead dates from the 21-22 July landing (see invasion-of-buna-gona). Milner's casualty totals (pp. 370-371) cover the whole six-month Papuan campaign, so the Australian total (5,698) and the Allied dead (3,095) were removed by check-sources as they include Kokoda and Milne Bay losses; only the American figure is kept, labelled as a campaign total, because US ground forces were committed only from mid-November. Japanese losses were not read and are left out. Geometry is still the Wikidata point (representative)."
   },
   "time": {
     "start": "1942-11-16",
@@ -65,27 +65,18 @@
         "source": "cmh-victory-in-papua",
         "locator": "p. 377",
         "quote": "When it finally ended on 22 January 1943"
+      },
+      {
+        "source": "cmh-victory-in-papua",
+        "locator": "p. 369",
+        "quote": "especially in the final beachhead phase of operations, had been rather one in which the troops suffered heavy casualties"
       }
     ]
   },
   "parent": "pacific-war",
   "facts": [
     {
-      "label": "Australian ground battle casualties",
-      "value": "5,698",
-      "low": 5698,
-      "high": 5698,
-      "side": "allied",
-      "cite": [
-        {
-          "source": "cmh-victory-in-papua",
-          "locator": "p. 370",
-          "quote": "5,698 battle casualties--1,731"
-        }
-      ]
-    },
-    {
-      "label": "American ground casualties",
+      "label": "American ground casualties, Papuan campaign (US ground forces committed from mid-November 1942)",
       "value": "2,848",
       "low": 2848,
       "high": 2848,
@@ -95,20 +86,11 @@
           "source": "cmh-victory-in-papua",
           "locator": "p. 370",
           "quote": "American ground casualties were 2,848"
-        }
-      ]
-    },
-    {
-      "label": "Allied dead",
-      "value": "3,095 Australians and Americans",
-      "low": 3095,
-      "high": 3095,
-      "side": "allied",
-      "cite": [
+        },
         {
           "source": "cmh-victory-in-papua",
-          "locator": "p. 371",
-          "quote": "All together 3,095 Australians and Americans lost their lives in the campaign"
+          "locator": "p. 370",
+          "quote": "The American ground commitment, dating from mid-November 1942"
         }
       ]
     }

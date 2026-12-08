@@ -9,7 +9,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Corrected from the Wikidata import: Wikidata gave a single date of 27 July 1942, but Milner places the landing at Basabua on the night of 21-22 July. Geometry is still the Wikidata point (representative)."
   },
   "time": {
