@@ -1,0 +1,121 @@
+{
+  "id": "battle-of-guam",
+  "name": "Battle of Guam (1944)",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q696900",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Guam_(1944)",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record for issue #267 (Part of #267), from Crowl, Campaign in the Marianas (CMH Green Book, HyperWar chapters XV-XX; printed page numbers read from the HyperWar page markers). DATES: W Day 21 July 1944; end 10 August 1944, when General Geiger announced that organized resistance had ended (Crowl notes mopping up went on for weeks, and some Japanese held out until after the war). GEOMETRY: a single representative point, the coordinate shown on the English Wikipedia article (page coordinates, read from the Wikipedia API); not drawn from a cited map. The landing beaches (Asan and Agat) and the Orote Peninsula have no shapes because Crowl's maps are images and were not read. CASUALTIES: Crowl gives the Japanese garrison at about 18,500 on the eve of the invasion and says that garrison was eventually killed or captured; it gives no separate Japanese death count. Civilian (Chamorro) losses are not covered in the chapters read and are left out. LEFT OUT: beach shapes, a landing track, Chamorro civilian deaths, a Commons image (images left alone for this pass). The Wikidata id Q696900 was read from the Wikipedia API pageprops; Wikidata itself was rate-limited and not fetched."
+  },
+  "time": {
+    "start": "1944-07-21",
+    "end": "1944-08-10",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XVII, The Fight for the Beachhead, W-Day (p. 339)",
+        "quote": "Conolly confirmed W Day as 21 July and H Hour as 0830"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XX, Guam Secured (pp. 436-437)",
+        "quote": "General Geiger at 1131 announced that organized resistance on Guam had ended"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      144.6631,
+      13.4028
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Guam (1944), page coordinates (13.4028, 144.6631) via the MediaWiki API, accessed 2026-12-09"
+      }
+    ]
+  },
+  "summary": {
+    "text": "US forces landed on Guam on 21 July 1944 on two sets of beaches, at Asan in the north and Agat in the south, after a long naval bombardment. The Marine and Army force took the Orote Peninsula and pushed north through jungle. Organized Japanese resistance was declared at an end on 10 August, although troops hiding in the jungle continued to fight or evade capture long afterwards.",
+    "cite": [
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XVII, The Fight for the Beachhead, W-Day Preliminary Bombardment (p. 339)",
+        "quote": "directed the bombardment of the Asan and Agat beaches, respectively"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XVII, The Fight for the Beachhead, W-Day (p. 339)",
+        "quote": "Conolly confirmed W Day as 21 July and H Hour as 0830"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XX, Guam Secured (p. 437)",
+        "quote": "General Geiger at 1131 announced that organized resistance on Guam had ended"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XX, Guam Secured (p. 437)",
+        "quote": "there still remained unaccounted for a large number of Japanese who had fled into the jungles in small groups and continued to harass the American garrison, even until after the end of the war"
+      }
+    ]
+  },
+  "parent": "pacific-war",
+  "facts": [
+    {
+      "label": "Japanese garrison on the eve of the invasion",
+      "value": "about 18,500 men",
+      "low": 18500,
+      "high": 18500,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XVI, The Enemy, Troops and Troop Dispositions (p. 329)",
+          "quote": "the Japanese defenders numbered about 18,500 men"
+        }
+      ]
+    },
+    {
+      "label": "Japanese garrison killed or captured",
+      "value": "the entire garrison, about 18,500, was eventually killed or captured (no separate death count given)",
+      "low": 18500,
+      "high": 18500,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XX, Guam Secured (p. 437)",
+          "quote": "the entire Japanese garrison on Guam, numbering about 18,500, was killed or captured"
+        }
+      ]
+    },
+    {
+      "label": "US casualties as of 10 August 1944",
+      "value": "7,800 casualties, of whom 2,124 were killed in action or died of wounds (Army 839, Navy 245, Marines 6,716)",
+      "low": 7800,
+      "high": 7800,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XX, Guam Secured (p. 437)",
+          "quote": "American casualties as of 10 August 1944 came to 7,800, of whom 2,124 were killed in action or died of wounds"
+        },
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XX, Guam Secured (p. 437)",
+          "quote": "the Army accounted for 839, the Navy for 245, while the remaining 6,716 were marines"
+        }
+      ]
+    }
+  ]
+}
