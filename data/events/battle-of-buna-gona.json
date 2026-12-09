@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened from the Wikidata import using Milner, Victory in Papua. Start is the day the Allied advance against the beachhead began (16 November); the Japanese beachhead dates from the 21-22 July landing (see invasion-of-buna-gona). Milner's casualty totals (pp. 370-371) cover the whole six-month Papuan campaign, so the Australian total (5,698) and the Allied dead (3,095) were removed by check-sources as they include Kokoda and Milne Bay losses; only the American figure is kept, labelled as a campaign total, because US ground forces were committed only from mid-November. Slice 2 (#266): added Milner's approximate Japanese loss total for the whole Papuan campaign (p. 372, an estimate; his note 17 says no final figure can be found), labelled as campaign-wide because it includes Milne Bay and Kokoda. A Buna–Gona-only Japanese figure was not found. Geometry is still the Wikidata point (representative)."
+    "status": "agent-checked",
+    "notes": "Deepened from the Wikidata import using Milner, Victory in Papua. Start is the day the Allied advance against the beachhead began (16 November); the Japanese beachhead dates from the 21-22 July landing (see invasion-of-buna-gona). Milner's casualty totals (pp. 370-371) cover the whole six-month Papuan campaign, so the Australian total (5,698) and the Allied dead (3,095) were removed by check-sources as they include Kokoda and Milne Bay losses; only the American figure is kept, labelled as a campaign total, because US ground forces were committed only from mid-November. Slice 2 (#266): added Milner's approximate Japanese loss total for the whole Papuan campaign (p. 372, an estimate derived from his figures for troops committed and evacuated; his note 17 says no final figure can be found for the total Japanese commitment), labelled as campaign-wide because it includes Milne Bay and Kokoda. A Buna–Gona-only Japanese figure was not found. Geometry is still the Wikidata point (representative)."
   },
   "time": {
     "start": "1942-11-16",
