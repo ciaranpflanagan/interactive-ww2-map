@@ -11,16 +11,27 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #267 (Part of #267) from Crowl & Love, Seizure of the Gilberts and Marshalls (CMH Green Book, HyperWar copy). DATES: start is the landing day (the volume gives 20 November, H Hour 0830); Wikidata's 21 November start was wrong. End is 23 November (D plus 3), when the last push reached the tip of Butaritari. GEOMETRY: still the Wikidata point for the atoll (representative). LEFT OUT: landing-beach shapes (Red 1, Red 2, Yellow) and approach track, no fetched map was read as coordinates; the Japanese casualty figure is the volume's estimate and the source's own total for the garrison is stated as 'about 300 combat troops and 500 laborers', recorded as given."
   },
   "time": {
-    "start": "1943-11-21",
+    "start": "1943-11-20",
     "end": "1943-11-23",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2670873 P580 / P582"
+        "source": "cmh-seizure-gilberts-marshalls",
+        "locator": "Ch. V, The Landings on Makin: Red Beaches",
+        "quote": "On 20 November sunrise at Makin came at 0612."
+      },
+      {
+        "source": "cmh-seizure-gilberts-marshalls",
+        "locator": "Ch. VIII, Makin Taken: Mop-Up (the last pinching-off of Japanese remnants)",
+        "quote": "the last remnants of the original Japanese forces were destined to be pinched off on 23 November, D plus 3."
+      },
+      {
+        "source": "cmh-seizure-gilberts-marshalls",
+        "locator": "Ch. VIII, Makin Taken: Mop-Up",
+        "quote": "By 1030 advanced elements of the 3d Battalion had reached the tip of Butaritari, and organized resistance was declared to be over."
       }
     ]
   },
@@ -39,12 +50,114 @@
     ]
   },
   "summary": {
-    "text": "Engagement of the Pacific Campaign of World War II from 20 to 23 November 1943.",
+    "text": "The 165th Regimental Combat Team of the US 27th Infantry Division landed on Butaritari, the main island of Makin Atoll in the Gilbert Islands, on 20 November 1943, on the west coast (Red Beaches) and on the lagoon shore (Yellow Beach). The defenders were a small garrison, mostly labour troops. Organized resistance ended on 23 November.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2670873 description"
+        "source": "cmh-seizure-gilberts-marshalls",
+        "locator": "Ch. V, The Landings on Makin: Red Beaches",
+        "quote": "the transport area off Red Beaches on the western coast of Butaritari"
+      },
+      {
+        "source": "cmh-seizure-gilberts-marshalls",
+        "locator": "Ch. V, The Landings on Makin: Red Beaches",
+        "quote": "William Hour for the landing on Yellow Beach on the north shore of the island would tentatively be 1030"
+      },
+      {
+        "source": "cmh-seizure-gilberts-marshalls",
+        "locator": "Ch. IV, p. 71",
+        "quote": "the Japanese had on the main island of Butaritari an estimated 798 men"
+      },
+      {
+        "source": "cmh-seizure-gilberts-marshalls",
+        "locator": "Ch. VIII, Makin Taken: Mop-Up",
+        "quote": "organized resistance was declared to be over."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Japanese garrison on Butaritari (estimate)",
+      "value": "about 798, most of them labour troops",
+      "low": 798,
+      "high": 798,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-seizure-gilberts-marshalls",
+          "locator": "Ch. IV, p. 71 (Japanese defenses on Makin)",
+          "quote": "the Japanese had on the main island of Butaritari an estimated 798 men under command of Lt. (j.g.) Seizo Ishikawa"
+        }
+      ]
+    },
+    {
+      "label": "Japanese accounted for by the end of the operation",
+      "value": "about 300 combat troops and 500 laborers",
+      "low": 800,
+      "high": 800,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-seizure-gilberts-marshalls",
+          "locator": "Ch. VIII, Profit and Loss",
+          "quote": "a total of about 300 combat troops and 500 laborers was accounted for at Makin"
+        }
+      ]
+    },
+    {
+      "label": "Japanese casualties at the end of the fighting (estimate)",
+      "value": "550, including 105 prisoners of war",
+      "low": 550,
+      "high": 550,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-seizure-gilberts-marshalls",
+          "locator": "Ch. VIII, Profit and Loss",
+          "quote": "enemy casualties were estimated to come to 550 including 105 prisoners of war"
+        }
+      ]
+    },
+    {
+      "label": "US 27th Division battle casualties",
+      "value": "218, of whom 58 were killed in action and 8 died of wounds",
+      "low": 218,
+      "high": 218,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-seizure-gilberts-marshalls",
+          "locator": "Ch. VIII, Profit and Loss",
+          "quote": "Total battle casualties came to 218, of which 58 were killed in action and 8 died of wounds."
+        }
+      ]
+    },
+    {
+      "label": "Battleship Mississippi turret explosion, 20 November",
+      "value": "43 killed, 19 wounded",
+      "low": 43,
+      "high": 43,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-seizure-gilberts-marshalls",
+          "locator": "Ch. VIII, Profit and Loss",
+          "quote": "the battleship Mississippi had a turret explosion resulting in the death of forty-three men and the wounding of nineteen others"
+        }
+      ]
+    },
+    {
+      "label": "Escort carrier Liscome Bay sunk by submarine torpedo, 24 November",
+      "value": "53 officers (including Rear Adm. Mullinix) and 591 enlisted men lost",
+      "low": 644,
+      "high": 644,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-seizure-gilberts-marshalls",
+          "locator": "Ch. VIII, Profit and Loss",
+          "quote": "Fifty-three officers, including Admiral Mullinix, and 591 enlisted men were lost"
+        }
+      ]
+    }
+  ]
 }
