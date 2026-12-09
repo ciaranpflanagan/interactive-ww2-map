@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Deepened from the Wikidata import using Milner, Victory in Papua. Start is the Basabua landing night (Milner dates the Kokoda thrust from it); end is 16 November 1942, the last day of Milner's Australian casualty period and the day the Buna–Gona offensive began, which is an editorial choice rather than a date Milner gives for the campaign's end. Geometry is still the single Wikidata point (representative); no track or area is drawn because no fetched source gave coordinates for the trail. The Australian casualty figure is ground troops only and excludes air and Japanese losses; Japanese losses on the trail are not given."
+    "status": "unreviewed",
+    "notes": "Deepened from the Wikidata import using Milner, Victory in Papua. Start is the Basabua landing night (Milner dates the Kokoda thrust from it); end is 16 November 1942, the last day of Milner's Australian casualty period and the day the Buna–Gona offensive began, which is an editorial choice rather than a date Milner gives for the campaign's end. Geometry is still the single Wikidata point (representative); no track or area is drawn because no fetched source gave coordinates for the trail. The Australian casualty figure is ground troops only and excludes air and Japanese losses; Japanese losses on the trail are not given. Slice 2 (#266): added an approximate timed track for the Australian counter-offensive only: Ioribaiwa (retaken 28 September, being the 26 September attack plus 'two days later' in Milner p. 100) to Kokoda (2 November). Positions are the Wikidata P625 points for Ioribaiwa Ridge and Kokoda; the map draws a straight line between them, not the trail's course. Isurava (Wikidata gives a coarse position) and Templeton's Crossing and Imita Ridge (no Wikidata coordinates found) are not drawn, and the Japanese advance is not drawn because no date for Isurava or the intermediate positions was read."
   },
   "time": {
     "start": "1942-07-21",
@@ -82,5 +82,51 @@
         }
       ]
     }
-  ]
+  ],
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1942-09-28",
+        "coordinates": [
+          147.51666667,
+          -9.28333333
+        ],
+        "cite": [
+          {
+            "source": "wikidata",
+            "locator": "Q31239975 P625 (Ioribaiwa Ridge)"
+          },
+          {
+            "source": "cmh-victory-in-papua",
+            "locator": "p. 100",
+            "quote": "began an all-out attack on Ioribaiwa, taking it with relative ease two days later"
+          },
+          {
+            "source": "cmh-victory-in-papua",
+            "locator": "p. 100",
+            "quote": "On 26 September, after aggressive patrol"
+          }
+        ]
+      },
+      {
+        "at": "1942-11-02",
+        "coordinates": [
+          147.7375,
+          -8.87777778
+        ],
+        "cite": [
+          {
+            "source": "wikidata",
+            "locator": "Q1771884 P625"
+          },
+          {
+            "source": "cmh-victory-in-papua",
+            "locator": "p. 104",
+            "quote": "it occupied Kokoda on 2 November"
+          }
+        ]
+      }
+    ]
+  }
 }
