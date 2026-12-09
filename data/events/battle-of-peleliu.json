@@ -9,17 +9,33 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #267 (Part of #267) from Hough, The Assault on Peleliu (USMC historical monograph, HyperWar chapters 1-3, 8 and 9). Page locators are the printed pages, read from the HyperWar page markers. DATES: landing 15 September 1944 (Ch. 1, p. 1). END DATE CHANGED from the former Wikidata value of 25 November to 27 November: Hough says that on 27 November, when the final attack jumped off, resistance 'seemed to disintegrate completely', and that at 1100 Colonel Watson reported the operation over; the chapter title also ends on 27 November. GEOMETRY: still the Wikidata point (representative); beaches (the Orange and White beaches) are left out because the monograph maps are images. CASUALTIES: Hough's Marine total is 6,526 casualties of whom 1,252 dead; Army (81st Division) casualties and a Japanese death total were not located in the chapters read and are left out. The garrison figure is the final pre-invasion intelligence estimate, which Hough calls accurate. LEFT OUT: beach shapes, Army casualties, a Japanese death count, the Angaur operation, a Commons image (images left alone for this pass). CHECK-SOURCES: the summary was reworded to match Hough (the 'cave-riddled' wording and the 81st Division 'relieved the Marines in October' were narrowed to what the cited passages say) and each sentence now carries a quote; the garrison quote is the total line of Hough's recapitulation table, which the HTML flattens onto the 'Navy, Airbase Personnel' row label."
   },
   "time": {
     "start": "1944-09-15",
-    "end": "1944-11-25",
+    "end": "1944-11-27",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q609030 P580 / P582"
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 1, Background (p. 1)",
+        "quote": "the Marines hit the Peleliu beaches on 15 September 1944"
+      },
+      {
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 8, The Wildcats Take Over (p. 178)",
+        "quote": "The units in assault jumped off in all zones at 0700 on 27 November"
+      },
+      {
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 8, The Wildcats Take Over (p. 178)",
+        "quote": "Resistance to this multisided attack seemed to disintegrate completely"
+      },
+      {
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 8, The Wildcats Take Over (p. 178)",
+        "quote": "reported officially to General Mueller that the Peleliu operation was over"
       }
     ]
   },
@@ -38,12 +54,84 @@
     ]
   },
   "summary": {
-    "text": "1944 battle between the United States and the Empire of Japan in the Pacific Theater of World War II.",
+    "text": "The 1st Marine Division landed on Peleliu in the southern Palau Islands on 15 September 1944, and within about a week the airfield and the supply beaches were in use. The Japanese garrison then held out in the Umurbrogol ridges for about two more months; units of the 81st Infantry Division began relieving the Marines there in mid-October. The final assault on the last pocket went in on 27 November.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q609030 description"
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 1, Background (p. 1)",
+        "quote": "Seizure of the southern Palaus"
+      },
+      {
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 3, D-Day on Peleliu (p. 36)",
+        "quote": "the 1st Marine Division had built up a tradition of extraordinary good luck in making its initial landings"
+      },
+      {
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 1, Background (p. 1)",
+        "quote": "the Marines hit the Peleliu beaches on 15 September 1944"
+      },
+      {
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 9, Conclusion (p. 182)",
+        "quote": "the basic mission of the entire operation was accomplished within a week"
+      },
+      {
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 9, Conclusion (p. 183)",
+        "quote": "all the beaches necessary for the landing of supplies were in use"
+      },
+      {
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 9, Conclusion (p. 183)",
+        "quote": "Two months before the last wretched Japanese combatant was exterminated in the Peleliu ridges"
+      },
+      {
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 8, The Wildcats Take Over (p. 171)",
+        "quote": "on 13 October the assault battalions were ordered to relieve the 5th Marines in the Umurbrogol on the 15th and 16th"
+      },
+      {
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 8, The Wildcats Take Over (p. 178), Map 20 caption",
+        "quote": "Six Weeks Attrition by 81st Infantry Division"
+      },
+      {
+        "source": "usmc-monograph-peleliu",
+        "locator": "Ch. 8, The Wildcats Take Over (p. 178)",
+        "quote": "The units in assault jumped off in all zones at 0700 on 27 November"
       }
     ]
-  }
+  },
+  "parent": "pacific-war",
+  "facts": [
+    {
+      "label": "Japanese forces on Peleliu and Ngesebus, final pre-invasion estimate",
+      "value": "10,320 to 10,700 (combatants about 6,100-6,300; the rest naval labour troops and airbase personnel)",
+      "low": 10320,
+      "high": 10700,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "usmc-monograph-peleliu",
+          "locator": "Ch. 2, Planning and Preparation, Intelligence Phase (p. 18), recapitulation table, total line",
+          "quote": "Navy, Airbase Personnel 10,320-10,700"
+        }
+      ]
+    },
+    {
+      "label": "US Marine Corps casualties",
+      "value": "6,526, of whom 1,252 listed as dead (killed in action, died of wounds, missing presumed dead)",
+      "low": 6526,
+      "high": 6526,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "usmc-monograph-peleliu",
+          "locator": "Ch. 9, Conclusion (p. 183)",
+          "quote": "total Marine Corps casualty figures of 6,526, of whom 1,252 are listed as dead"
+        }
+      ]
+    }
+  ]
 }
