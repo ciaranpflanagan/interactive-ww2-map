@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #267 (Part of #267) from Crowl & Love, Seizure of the Gilberts and Marshalls (CMH Green Book, HyperWar copy). DATES: start 31 January 1944 (the first islets, Carter and Cecil, were seized that morning); end 7 February, the last day the volume gives for occupying the northern islets; Kwajalein Island itself was declared secure on 4 February and Roi-Namur on 2 February. Wikidata's 3 February end was too early. GEOMETRY: still the Wikidata point for the atoll (representative). FACTS: the Marine figure covers the northern half only; the Army/southern figure covers southern Kwajalein only, both as the volume reports them, so no atoll-wide total is computed. LEFT OUT: landing beach shapes, a track for the approach, Majuro and Eniwetok (separate events), and a Commons image."
   },
   "time": {
@@ -30,7 +30,7 @@
       },
       {
         "source": "cmh-seizure-gilberts-marshalls",
-        "locator": "Ch. XVIII, Roi-Namur (aftermath)",
+        "locator": "Ch. XVIII, The Capture of Majuro and Roi-Namur: The Capture of Namur (closing paragraphs)",
         "quote": "Between 2 February and 7 February this regiment occupied some fifty-five islands in the northern part of the atoll."
       }
     ]
@@ -54,12 +54,12 @@
     "cite": [
       {
         "source": "cmh-seizure-gilberts-marshalls",
-        "locator": "Ch. XVII, End of the Battle for Southern Kwajalein",
+        "locator": "Ch. XVII, End of the Battle for Southern Kwajalein: Final Mop-up (closing paragraph)",
         "quote": "The Southern Landing Force thus completed its mission"
       },
       {
         "source": "cmh-seizure-gilberts-marshalls",
-        "locator": "Ch. XVIII, Roi-Namur (aftermath)",
+        "locator": "Ch. XVIII, The Capture of Majuro and Roi-Namur: The Capture of Namur (closing paragraphs)",
         "quote": "the 4th Marine Division had suffered only 737 casualties"
       },
       {
@@ -73,13 +73,11 @@
     {
       "label": "US losses, southern Kwajalein (7th Infantry Division operation)",
       "value": "142 killed, 845 wounded, 2 missing in action",
-      "low": 142,
-      "high": 845,
       "side": "Allied",
       "cite": [
         {
           "source": "cmh-seizure-gilberts-marshalls",
-          "locator": "Ch. XVII, End of the Battle for Southern Kwajalein",
+          "locator": "Ch. XVII, End of the Battle for Southern Kwajalein: Final Mop-up (closing paragraph)",
           "quote": "losses for the entire operation in southern Kwajalein reported as 142 killed, 845 wounded, and two missing in action"
         }
       ]
@@ -93,7 +91,7 @@
       "cite": [
         {
           "source": "cmh-seizure-gilberts-marshalls",
-          "locator": "Ch. XVII, End of the Battle for Southern Kwajalein",
+          "locator": "Ch. XVII, End of the Battle for Southern Kwajalein: Final Mop-up (closing paragraph)",
           "quote": "The best estimate of enemy losses was 4,938 dead and 206 prisoners, 79 of whom were Japanese and 127 Korean."
         }
       ]
@@ -107,7 +105,7 @@
       "cite": [
         {
           "source": "cmh-seizure-gilberts-marshalls",
-          "locator": "Ch. XVIII, Roi-Namur (aftermath)",
+          "locator": "Ch. XVIII, The Capture of Majuro and Roi-Namur: The Capture of Namur (closing paragraphs)",
           "quote": "the 4th Marine Division had suffered only 737 casualties, of which 190 were killed or died of wounds"
         }
       ]
@@ -121,7 +119,7 @@
       "cite": [
         {
           "source": "cmh-seizure-gilberts-marshalls",
-          "locator": "Ch. XVIII, Roi-Namur (aftermath)",
+          "locator": "Ch. XVIII, The Capture of Majuro and Roi-Namur: The Capture of Namur (closing paragraphs)",
           "quote": "Enemy losses totaled 3,563 including 3,472 enemy dead, 51 Japanese prisoners of war, and 40 Korean laborers captured."
         }
       ]

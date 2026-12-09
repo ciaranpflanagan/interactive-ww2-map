@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #267 (Part of #267) from Crowl & Love, Seizure of the Gilberts and Marshalls (CMH Green Book, HyperWar copy). DATES: start is the landing day (the volume gives 20 November, H Hour 0830); Wikidata's 21 November start was wrong. End is 23 November (D plus 3), when the last push reached the tip of Butaritari. GEOMETRY: still the Wikidata point for the atoll (representative). LEFT OUT: landing-beach shapes (Red 1, Red 2, Yellow) and approach track, no fetched map was read as coordinates; the Japanese casualty figure is the volume's estimate and the source's own total for the garrison is stated as 'about 300 combat troops and 500 laborers', recorded as given."
   },
   "time": {
@@ -25,7 +25,7 @@
       },
       {
         "source": "cmh-seizure-gilberts-marshalls",
-        "locator": "Ch. VIII, Makin Taken: Mop-Up (the last pinching-off of Japanese remnants)",
+        "locator": "Ch. VIII, Makin Taken: The Last Night (closing paragraph)",
         "quote": "the last remnants of the original Japanese forces were destined to be pinched off on 23 November, D plus 3."
       },
       {
