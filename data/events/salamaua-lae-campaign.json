@@ -1,0 +1,120 @@
+{
+  "id": "salamaua-lae-campaign",
+  "name": "Salamaua–Lae campaign",
+  "kind": "operation",
+  "theatre": "pacific",
+  "parent": "pacific-war",
+  "wikidata": "Q2917367",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salamaua%E2%80%93Lae_campaign",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "New record, drafted from Miller, Cartwheel, ch. XI. Start is 30 June 1943 (the Nassau Bay landing, which Miller lists as furthering Operation II) and end is 16 September 1943 (Lae entered); Wikidata gives 22 April 1943 for the start, a date Miller's pages read do not give, and that is not used. Geometry is the Wikidata point for the town of Lae (representative) standing for the whole Huon Gulf area. Casualty figures are the 162d Infantry's only (US Army regiment at Salamaua); Australian and overall Allied casualties were not found in the pages read. The Japanese figure 'almost 2,600 lives' covers the defence of Lae-Salamaua and the subsequent retreat; Miller gives no source in the quoted sentence and it is recorded as a single figure, not disputed. check-sources (PR #274): every Miller cite verified. Miller does not give a start date for the campaign as such (he says Operation II began with Wau in January 1943); 30 June is the Nassau Bay landing, an editorial start that the summary states plainly."
+  },
+  "time": {
+    "start": "1943-06-30",
+    "end": "1943-09-16",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 189",
+        "quote": "the 30 June landing of the MacKechnie Force at Nassau Bay"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 210",
+        "quote": "The advance elements of the 25th Brigade entered Lae from the west the next morning, 16 September"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      147.00083333,
+      -6.73027778
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q612250 P625 (Lae)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Allied forces seized the Huon Gulf ports of Salamaua and Lae in mid-1943. After the MacKechnie Force landed at Nassau Bay on 30 June, Australian and US troops pressed on Salamaua, partly to draw Japanese strength there from Lae. A seaborne landing east of Lae on 4 September and a parachute drop at Nadzab on 5 September led to the capture of Salamaua by the end of 12 September and of Lae on 16 September.",
+    "cite": [
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 189",
+        "quote": "the 30 June landing of the MacKechnie Force at Nassau Bay"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 190",
+        "quote": "They wanted the Japanese to believe that Salamaua and not Lae was the real objective"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 203",
+        "quote": "arrived at the landing beaches east of Lae at sunrise of 4 September"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 207",
+        "quote": "Capture of Nadzab had been spectacularly effected on 5 September"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 201",
+        "quote": "by the end of 12 September the airfield, the town"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 210",
+        "quote": "The advance elements of the 25th Brigade entered Lae from the west the next morning, 16 September"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "US 162d Infantry casualties at Salamaua to 12 September 1943",
+      "value": "102 killed and 447 wounded",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-cartwheel-reduction-of-rabaul",
+          "locator": "p. 202",
+          "quote": "One hundred and two had been killed, 447 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Japanese killed, as estimated by the 162d Infantry",
+      "value": "1,272",
+      "side": "japanese",
+      "cite": [
+        {
+          "source": "cmh-cartwheel-reduction-of-rabaul",
+          "locator": "p. 202",
+          "quote": "The 162d estimated it had killed 1,272 Japanese"
+        }
+      ]
+    },
+    {
+      "label": "Japanese lives lost in the defence of Lae-Salamaua and the retreat",
+      "value": "almost 2,600",
+      "side": "japanese",
+      "cite": [
+        {
+          "source": "cmh-cartwheel-reduction-of-rabaul",
+          "locator": "p. 212",
+          "quote": "almost 2,600 lives"
+        }
+      ]
+    }
+  ]
+}

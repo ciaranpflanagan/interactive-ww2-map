@@ -9,17 +9,23 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened from the Wikidata import using Miller, Cartwheel (pp. 36-38). Start is the 28 January dusk attack and end is 30 January, when Miller says the Japanese acknowledged failure and began to withdraw; Wikidata's 29-31 January was not supported by Miller and was replaced. Geometry is still the Wikidata point for Wau (representative); Miller gives only the distances cited and no coordinates. Casualties are not given in the pages read, so none are recorded. check-sources (PR #274): time.start/end corrected from 29-31 January (left over from Wikidata) to 28-30 January to match the cited Miller p. 38; summary wording on the 'last attempt' aligned with Miller."
   },
   "time": {
-    "start": "1943-01-29",
-    "end": "1943-01-31",
+    "start": "1943-01-28",
+    "end": "1943-01-30",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q743889 P580 / P582"
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 38",
+        "quote": "They struck at Wau in a dusk attack on 28 January"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 38",
+        "quote": "by 30 January acknowledged failure and began to withdraw"
       }
     ]
   },
@@ -38,12 +44,49 @@
     ]
   },
   "summary": {
-    "text": "1943 battle on the Pacific Theater of World War II.",
+    "text": "Japanese troops of the 18th Army, assembled at Salamaua, climbed into the Bulolo Valley and attacked the Australian-held airfield at Wau at dusk on 28 January 1943. Australian reinforcements were flown in over the following days, and by 30 January the Japanese had acknowledged failure and begun to withdraw. Miller writes that the defence frustrated the last Japanese attempt to attack Port Moresby overland.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q743889 description"
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 38",
+        "quote": "They struck at Wau in a dusk attack on 28 January"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 38",
+        "quote": "by 30 January acknowledged failure and began to withdraw"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 38",
+        "quote": "the last Japanese attempt to attack Port Moresby overland"
       }
     ]
-  }
+  },
+  "parent": "pacific-war",
+  "facts": [
+    {
+      "label": "Troop-carrier sorties flying in reinforcements and supplies",
+      "value": "194 planeloads (about one million pounds) in three days",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-cartwheel-reduction-of-rabaul",
+          "locator": "p. 38",
+          "quote": "In three days troop carriers of the Allied Air Forces flew in 194 planeloads, or one million pounds"
+        }
+      ]
+    },
+    {
+      "label": "Distance of Wau from Port Moresby",
+      "value": "145 air miles north by west",
+      "cite": [
+        {
+          "source": "cmh-cartwheel-reduction-of-rabaul",
+          "locator": "p. 36",
+          "quote": "lies 145 air miles north by west of Port"
+        }
+      ]
+    }
+  ]
 }

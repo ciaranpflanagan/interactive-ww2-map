@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened from the Wikidata import using Miller, Cartwheel. Start is 30 June 1943, which Miller calls D Day for Cartwheel. End 20 March 1944 is the Wikidata date and coincides with the Emirau landing that Miller's final chapter calls the finale; Miller's pages read do not state a formal end date for Cartwheel, so the end is an editorial choice. Geometry is still the Wikidata point at Rabaul (representative); the operation covered a wide area and no area is drawn. check-sources (PR #274): the 20 March 1944 end is Wikidata's P582, so that cite was restored; Miller p. 380 confirms Emirau was occupied on 20 March and that its conclusion ended the series of operations against Rabaul. Miller himself distinguishes CARTWHEEL from the later Bismarck Archipelago operations, so the end date reflects the common wider usage."
   },
   "time": {
     "start": "1943-06-30",
@@ -18,8 +18,23 @@
     "precision": "day",
     "cite": [
       {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 49",
+        "quote": "D Day for CARTWHEEL"
+      },
+      {
         "source": "wikidata",
-        "locator": "Q2026016 P580 / P582"
+        "locator": "Q2026016 P582"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 380",
+        "quote": "On 20 March, while"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 380",
+        "quote": "the long, hard-fought series of operations against Rabaul"
       }
     ]
   },
@@ -38,12 +53,34 @@
     ]
   },
   "summary": {
-    "text": "1943 major military strategy for the Allies in the Pacific theater of World War II.",
+    "text": "Operation Cartwheel was the Allied advance by South Pacific and Southwest Pacific forces towards the Japanese base at Rabaul. It followed Joint Chiefs of Staff orders of 2 July 1942, which set the capture of Rabaul as the third task after the Solomons and the north-east New Guinea coast, and began on 30 June 1943 with three invasions: in New Georgia, at Woodlark and Kiriwina, and at Nassau Bay. In March 1944 the Joint Chiefs of Staff ordered that Rabaul and Kavieng be isolated with minimum forces, and Emirau was occupied instead.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2026016 description"
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 5",
+        "quote": "orders of 2 July 1942"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 49",
+        "quote": "D Day for CARTWHEEL"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 49",
+        "quote": "in New Georgia, at Woodlark and Kiriwina, and at Nassau Bay in New Guinea"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 1",
+        "quote": "Reduction of Rabaul was therefore the primary mission"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 379",
+        "quote": "that Kavieng and Rabaul be isolated with minimum forces"
       }
     ]
-  }
+  },
+  "parent": "pacific-war"
 }
