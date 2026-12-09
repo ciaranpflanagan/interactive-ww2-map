@@ -1,0 +1,76 @@
+{
+  "id": "battle-of-surigao-strait",
+  "name": "Battle of Surigao Strait",
+  "kind": "naval",
+  "theatre": "pacific",
+  "parent": "battle-of-leyte-gulf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Surigao_Strait",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "New record for issue #275 (Part of #275), from the USN Official Chronology 1944 (HyperWar copy). The chronology dates it under 25 Oct without a time of night. Summary kept to what the chronology says. Left out: Wikidata id, casualties, order of battle (not found in sources fetched). Checked by check-sources (PR #278): summary reworded to the chronology's own description (TG 77.2 reinforced by TG 77.3 and TG 70.1)."
+  },
+  "time": {
+    "start": "1944-10-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "execute the classic maneuver of \"crossing the tee\" of the Japanese \"Southern Force\""
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      125.333,
+      10.417
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "see the destruction of battleships Fuso and Yamashiro, 10°25'N, 125°20'E"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 25 October 1944, in the Battle of Surigao Strait, TG 77.2 under Rear Admiral Oldendorf, reinforced by TG 77.3 and the motor torpedo boats of TG 70.1, crossed the 'T' of the Japanese Southern Force. The chronology records the destruction of the battleships Fuso and Yamashiro and the sinking of the destroyers Yamagumo, Asagumo and Michisio.",
+    "cite": [
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "see the destruction of battleships Fuso and Yamashiro, 10°25'N, 125°20'E"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "TG 77.2 (Rear Admiral Jesse B. Oldendorf)"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "augmented by TG 77.3 (Rear Admiral Russell S. Berkey) and TG 70.1 (39 motor torpedo boats) execute the classic maneuver of \"crossing the tee\" of the Japanese \"Southern Force\""
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "McDermut (DD-677) sinks destroyer Yamagumo"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "Denver (CL-58) sinks Asagumo"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "Hutchins (DD-476) (McManes's flagship) sinks Michisio"
+      }
+    ]
+  }
+}

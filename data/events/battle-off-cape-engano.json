@@ -1,0 +1,76 @@
+{
+  "id": "battle-off-cape-engano",
+  "name": "Battle off Cape Engaño",
+  "kind": "naval",
+  "theatre": "pacific",
+  "parent": "battle-of-leyte-gulf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_off_Cape_Engano",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "New record for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy). Point = Zuikaku's sinking position (approximate). The chronology uses the spelling 'Engano'. Chitose and Chiyoda sinkings are in the chronology; both included in the summary and cited. Left out: tracks for the Northern Force (only one day of positions) and casualty figures. Checked by check-sources (PR #278): light cruiser Tama removed from the summary, because the chronology records its sinking on 25 Oct east of Luzon Strait without tying it to the Northern Force or this battle."
+  },
+  "time": {
+    "start": "1944-10-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "in the Battle off Cape Engano, carrier aircraft from the Third Fleet (Admiral William F. Halsey, Jr.) strike the Japanese \"Northern Force\""
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      125.85,
+      19.333
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "sink carrier Zuikaku 220 nautical miles east-northeast of Cape Engano, 19°20'N, 125°51'E"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 25 October 1944 carrier aircraft of the US Third Fleet struck the Japanese Northern Force off Cape Engaño. Per the chronology, the carriers Zuikaku, Chitose, Chiyoda and Zuiho were sunk, as was the destroyer Hatsuzuki.",
+    "cite": [
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "in the Battle off Cape Engano, carrier aircraft from the Third Fleet (Admiral William F. Halsey, Jr.) strike the Japanese \"Northern Force\""
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "sink carrier Zuikaku 220 nautical miles east-northeast of Cape Engano"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "Carrier Zuiho is sunk"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "destroyer Hatsuzuki is sunk"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "carrier Chitose 235 nautical miles east of Cape Engano"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "carrier Chiyoda, damaged by planes from carriers Lexington and Franklin and small carrier Langley, is sunk"
+      }
+    ]
+  }
+}

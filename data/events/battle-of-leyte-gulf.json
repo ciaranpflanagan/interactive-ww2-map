@@ -3,25 +3,32 @@
   "name": "Battle of Leyte Gulf",
   "kind": "naval",
   "theatre": "pacific",
+  "parent": "pacific-war",
   "wikidata": "Q308999",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf",
   "zoom": {
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy, fetched in session): dates, summary, parentage and the Center Force track. The track joins four day-level positions the chronology prints for Center Force events: Atago sunk (23 Oct, Palawan Passage), Musashi sunk (24 Oct, Sibuyan Sea), Gambier Bay sunk (25 Oct, off Samar; the position of the US ship, the Japanese force was within gunnery range) and Noshiro sunk (26 Oct, south of Mindoro; the retiring force). Positions are where ships were sunk, not a logged track, and the straight segments cross land; accuracy approximate. The map point remains the Wikidata representative coordinate. LEFT OUT (no timed positions found in sources fetched this session): Southern Force and Northern Force tracks, casualty and ship-loss totals, order-of-battle figures. Only one source so far; secondary source (Morison / Green Book) still to be added. Checked by check-sources (PR #278): every cite verified against the fetched chronology; Center Force membership of each track ship added as cites."
   },
   "time": {
     "start": "1944-10-23",
-    "end": "1944-10-26",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q308999 P580 / P582"
+        "source": "usn-chronology-1944",
+        "locator": "23 October, Mon.",
+        "quote": "Battle for Leyte Gulf (a succession of distinct fleet engagements) opens."
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "26 October, Thu.",
+        "quote": "Pacific Battle for Leyte Gulf concludes"
       }
-    ]
+    ],
+    "end": "1944-10-26"
   },
   "geometry": {
     "type": "Point",
@@ -38,11 +45,169 @@
     ]
   },
   "summary": {
-    "text": "1944 the largest naval battle of World War II.",
+    "text": "A series of separate fleet engagements fought on 23–26 October 1944 as three Japanese forces moved toward Leyte to drive US forces from the Philippines: Sibuyan Sea, Surigao Strait, off Samar and off Cape Engaño. Per the US Navy chronology, the Japanese Center Force was attacked by US submarines on 23 October and by carrier aircraft on 24 October.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q308999 description"
+        "source": "usn-chronology-1944",
+        "locator": "23 October, Mon.",
+        "quote": "one of the three main bodies of the Japanese fleet moving toward Leyte in a major effort to drive U.S. forces from the Philippines"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "23 October, Mon.",
+        "quote": "Battle for Leyte Gulf (a succession of distinct fleet engagements) opens"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "23 October, Mon.",
+        "quote": "Darter and Dace (SS-247) attack what proves to be the \"Center Force\""
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "24 October, Tue.",
+        "quote": "planes from TG 38.2, TG 38.3, and TG 38.4 attack the Japanese \"Center Force\" (Vice Admiral Kurita Takeo) in the Sibuyan Sea"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "in the Battle of Surigao Strait"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "In the Battle off Samar"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "in the Battle off Cape Engano, carrier aircraft from the Third Fleet"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Commanders (Japanese forces)",
+      "value": "Center Force: Vice Admiral Kurita Takeo; Southern Force: Vice Admirals Nishimura Shoji and Shima Kiyohide; Northern Force: Vice Admiral Ozawa Jisaburo",
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "usn-chronology-1944",
+          "locator": "25 October, Wed.",
+          "quote": "the Japanese \"Southern Force\" (Vice Admiral Nishimura Shoji and Vice Admiral Shima Kiyohide)"
+        },
+        {
+          "source": "usn-chronology-1944",
+          "locator": "24 October, Tue.",
+          "quote": "the Japanese \"Center Force\" (Vice Admiral Kurita Takeo)"
+        },
+        {
+          "source": "usn-chronology-1944",
+          "locator": "24 October, Tue.",
+          "quote": "\"Northern Force\" (Vice Admiral Ozawa Jisaburo)"
+        }
+      ]
+    },
+    {
+      "label": "Commanders (US)",
+      "value": "Third Fleet: Admiral William F. Halsey Jr.; Seventh Fleet: Vice Admiral Thomas C. Kinkaid",
+      "side": "US",
+      "cite": [
+        {
+          "source": "usn-chronology-1944",
+          "locator": "24 October, Tue.",
+          "quote": "Commander Third Fleet (Admiral William F. Halsey Jr.)"
+        },
+        {
+          "source": "usn-chronology-1944",
+          "locator": "24 October, Tue.",
+          "quote": "Commander Seventh Fleet (Vice Admiral Thomas C. Kinkaid)"
+        }
+      ]
+    }
+  ],
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1944-10-23",
+        "coordinates": [
+          117.183,
+          9.4
+        ],
+        "cite": [
+          {
+            "source": "usn-chronology-1944",
+            "locator": "23 October, Mon.",
+            "quote": "Darter sinks heavy cruiser Atago and damages her sistership Takao, 09°24'N, 117°11'E"
+          },
+          {
+            "source": "usn-chronology-1944",
+            "locator": "23 October, Mon.",
+            "quote": "Darter and Dace (SS-247) attack what proves to be the \"Center Force\""
+          }
+        ]
+      },
+      {
+        "at": "1944-10-24",
+        "coordinates": [
+          122.583,
+          12.833
+        ],
+        "cite": [
+          {
+            "source": "usn-chronology-1944",
+            "locator": "24 October, Tue.",
+            "quote": "sink battleship Musashi south of Luzon, 12°50'N, 122°35'E"
+          },
+          {
+            "source": "usn-chronology-1944",
+            "locator": "24 October, Tue.",
+            "quote": "planes from TG 38.2, TG 38.3, and TG 38.4 attack the Japanese \"Center Force\" (Vice Admiral Kurita Takeo) in the Sibuyan Sea"
+          }
+        ]
+      },
+      {
+        "at": "1944-10-25",
+        "coordinates": [
+          126.2,
+          11.517
+        ],
+        "cite": [
+          {
+            "source": "usn-chronology-1944",
+            "locator": "25 October, Wed.",
+            "quote": "Heavy cruisers Chikuma, Haguro, and Chokai; light cruiser Noshiro; and a destroyer sink escort carrier Gambier Bay (CVE-73), 11°31'N, 126°12'E"
+          },
+          {
+            "source": "usn-chronology-1944",
+            "locator": "25 October, Wed.",
+            "quote": "the \"Center Force\" (Vice Admiral Kurita Takeo), which includes four battleships and five heavy cruisers, having passed into the Philippine Sea during the night, surprises TG 77.4"
+          }
+        ]
+      },
+      {
+        "at": "1944-10-26",
+        "coordinates": [
+          121.75,
+          11.583
+        ],
+        "cite": [
+          {
+            "source": "usn-chronology-1944",
+            "locator": "26 October, Thu.",
+            "quote": "sink light cruiser Noshiro south of Mindoro, 11°35'N, 121°45'E"
+          },
+          {
+            "source": "usn-chronology-1944",
+            "locator": "26 October, Thu.",
+            "quote": "attack retiring Japanese ships that have survived the previous days' action"
+          },
+          {
+            "source": "usn-chronology-1944",
+            "locator": "25 October, Wed.",
+            "quote": "Heavy cruisers Chikuma, Haguro, and Chokai; light cruiser Noshiro; and a destroyer sink escort carrier Gambier Bay (CVE-73), 11°31'N, 126°12'E"
+          }
+        ]
       }
     ]
   }
