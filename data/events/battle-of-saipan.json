@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #267 (Part of #267) from Crowl, Campaign in the Marianas (CMH Green Book, HyperWar copy). DATES: start 15 June 1944 (D-Day landings); end 9 July 1944, when Admiral Turner declared the island secured; mop-up continued afterwards. GEOMETRY: still the Wikidata point (representative); landing beach shapes are left out. CIVILIANS: the Green Book gives no civilian death total; the 8,000-10,000 range is from Wikipedia, which attributes it to the National Park Service and to Astroth (2019); those two sources could not be fetched here (nps.gov returned 403), so the range is unverified at its origin and is marked disputed. The Marpi Point suicides are cited to Crowl. JAPANESE LOSSES: Crowl gives only 'almost the entire garrison of about 30,000'; no exact count is stated. LEFT OUT: beach shapes, a track for the landing, the 1944 civilian internment numbers, and a Commons image. CHECKED (check-sources, PR #273): every Crowl quote found in the HyperWar chapters; page locators corrected from the page markers; summary cites added for the west-coast landing, the 2d Marine Division and 27th Division landings and the central/northern fighting. The Wikipedia civilian quote was confirmed in Battle of Saipan § Casualties, where 8,000 is sourced to the NPS American Memorial Park page and 10,000 to Astroth (2019) p. 166; neither origin could be fetched in the check session either (nps.gov and web.archive.org refused by the network), so the range remains a tertiary citation. Civilian fact side changed from Japanese to Civilian (the population included Okinawans, Koreans and Chamorros)."
   },
   "time": {
     "start": "1944-06-15",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q700705 P580 / P582"
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. V, D-Day Bombardment and Ship-to-Shore Movement (p. 83)",
+        "quote": "The first assault waves of the 8th Marines landed on the GREEN Beaches at approximately 0843"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XII, Final Victory (p. 264)",
+        "quote": "At 1615, 9 July 1944, Admiral Turner announced Saipan to be \"secured.\""
       }
     ]
   },
@@ -38,12 +44,136 @@
     ]
   },
   "summary": {
-    "text": "1944 battle of the Pacific campaign of World War II on the island of Saipan in the Mariana Islands.",
+    "text": "US forces landed on the west coast of Saipan on 15 June 1944: the 2nd and 4th Marine Divisions first, then the Army's 27th Infantry Division. After about three weeks of fighting through the island's centre and north, Admiral Turner declared Saipan secured on 9 July. Almost the whole Japanese garrison was killed, and hundreds of civilians died in mass suicides at Marpi Point.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q700705 description"
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. V, D-Day Bombardment and Ship-to-Shore Movement (p. 79)",
+        "quote": "Shortly after 0500 the gigantic convoy moved into the transport area off the west coast of Saipan"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. V, D-Day Bombardment and Ship-to-Shore Movement (p. 81)",
+        "quote": "the 2d Marine Division was landing with four battalion landing teams abreast"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. VI, First Landings of the 27th Infantry Division (p. 100)",
+        "quote": "the 1st and 2d Battalions of the 165th Infantry had landed"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Table of contents: Ch. IX, The Fight for Central Saipan--I; Ch. XI, The Fight for Central Saipan--II; Ch. XII, The Capture of Northern Saipan"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XII, Final Victory (pp. 265-266)",
+        "quote": "almost the entire Japanese garrison of about 30,000 men was wiped out"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XII, Final Victory (p. 265)",
+        "quote": "hundreds of civilians leapt from the cliffs of Marpi Point"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XII, Final Victory (p. 264)",
+        "quote": "At 1615, 9 July 1944, Admiral Turner announced Saipan to be \"secured.\""
       }
     ]
-  }
+  },
+  "parent": "pacific-war",
+  "facts": [
+    {
+      "label": "US casualties (killed, wounded, missing), Northern Troops and Landing Force",
+      "value": "14,111: 3,674 Army and 10,437 Marine Corps personnel",
+      "low": 14111,
+      "high": 14111,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XII, Final Victory (p. 265)",
+          "quote": "it is estimated that 3,674 Army and 10,437 Marine Corps personnel were killed, wounded, or missing in action"
+        }
+      ]
+    },
+    {
+      "label": "Japanese Army strength on Saipan before the invasion",
+      "value": "about 25,469 Army troops plus about 6,160 naval personnel",
+      "low": 31629,
+      "high": 31629,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. IV, Enemy Troop Strength and Dispositions on Saipan (p. 65)",
+          "quote": "Total strength of Japanese Army troops on Saipan on the eve of the American invasion was about 25,469. To this number must be added about 6,160 naval personnel."
+        }
+      ]
+    },
+    {
+      "label": "Japanese garrison lost",
+      "value": "almost the entire garrison of about 30,000 men",
+      "low": 30000,
+      "high": 30000,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XII, Final Victory (pp. 264-265)",
+          "quote": "almost the entire Japanese garrison of about 30,000 men was wiped out"
+        }
+      ]
+    },
+    {
+      "label": "Japanese counterattack of 7 July: enemy dead counted in the area",
+      "value": "4,311 dead counted (some killed earlier by naval gunfire or artillery); the number of attackers is unknown, with estimates of 1,500 to 3,000",
+      "low": 1500,
+      "high": 4311,
+      "disputed": true,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XII, 7 July Banzai Attack (p. 257)",
+          "quote": "A count taken later on the authorization of General Griner revealed 4,311 enemy dead in the area covered by the attackers"
+        },
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XII, 7 July Banzai Attack (pp. 257-258)",
+          "quote": "A captured intelligence officer of the 43d Division at first estimated that the total Japanese force came to no more than 1,500, but later revised this upward to 3,000."
+        }
+      ]
+    },
+    {
+      "label": "US losses, 1st and 2nd Battalions, 105th Infantry, 7 July",
+      "value": "406 officers and men killed and 512 wounded",
+      "low": 918,
+      "high": 918,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XII, 7 July Banzai Attack (p. 261)",
+          "quote": "406 officers and men were killed and 512 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Civilian deaths on Saipan",
+      "value": "an estimated 8,000 to 10,000, during or shortly after the fighting",
+      "low": 8000,
+      "high": 10000,
+      "disputed": true,
+      "side": "Civilian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Saipan § Casualties (revision 1390116263); article cites American Memorial Park (NPS, 2021) and Astroth (2019) p. 166",
+          "quote": "An estimated 8,000 to 10,000 died during or shortly after the fighting"
+        }
+      ]
+    }
+  ]
 }
