@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New record for issue #267 (Part of #267), from Crowl, Campaign in the Marianas (CMH Green Book, HyperWar chapters XV-XX; printed page numbers read from the HyperWar page markers). DATES: W Day 21 July 1944; end 10 August 1944, when General Geiger announced that organized resistance had ended (Crowl notes mopping up went on for weeks, and some Japanese held out until after the war). GEOMETRY: a single representative point, the coordinate shown on the English Wikipedia article (page coordinates, read from the Wikipedia API); not drawn from a cited map. The landing beaches (Asan and Agat) and the Orote Peninsula have no shapes because Crowl's maps are images and were not read. CASUALTIES: Crowl gives the Japanese garrison at about 18,500 on the eve of the invasion and says that garrison was eventually killed or captured; it gives no separate Japanese death count. Civilian (Chamorro) losses are not covered in the chapters read and are left out. LEFT OUT: beach shapes, a landing track, Chamorro civilian deaths, a Commons image (images left alone for this pass). The Wikidata id Q696900 was read from the Wikipedia API pageprops; Wikidata itself was rate-limited and not fetched."
   },
   "time": {
@@ -48,6 +48,11 @@
     "cite": [
       {
         "source": "cmh-campaign-marianas",
+        "locator": "Ch. XV, Plans and Preparations (p. 321)",
+        "quote": "For thirteen days the Japanese garrison on Guam was treated to the most spectacular display of shore bombardment that the U.S. Navy had yet produced"
+      },
+      {
+        "source": "cmh-campaign-marianas",
         "locator": "Ch. XVII, The Fight for the Beachhead, W-Day Preliminary Bombardment (p. 339)",
         "quote": "directed the bombardment of the Asan and Agat beaches, respectively"
       },
@@ -55,6 +60,16 @@
         "source": "cmh-campaign-marianas",
         "locator": "Ch. XVII, The Fight for the Beachhead, W-Day (p. 339)",
         "quote": "Conolly confirmed W Day as 21 July and H Hour as 0830"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XVIII, The Assault Completed (p. 370)",
+        "quote": "Orote was now, to all intents and purposes, secured"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XIX, Pursuit to the North (p. 383)",
+        "quote": "as marines and soldiers pressed further into the jungle"
       },
       {
         "source": "cmh-campaign-marianas",

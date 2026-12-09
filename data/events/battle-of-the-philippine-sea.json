@@ -9,8 +9,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #267 (Part of #267) from the Navy's official chronology (Cressman, HyperWar copy, entries for 19 and 20 June 1944). DATES: the chronology says the battle opened on 19 June and concluded on 20 June, matching the former Wikidata dates. GEOMETRY: still the Wikidata point (representative; roughly the middle of the area west of the Marianas); no shape is drawn. NO CARRIER TRACKS: the chronology gives positions for individual damaged or sunk ships (Bunker Hill and Wasp on 19 June; Taiho, Shokaku on 19 June; Hiyo and two tankers on 20 June) but gives no positions for either carrier force on more than one day, and only one US carrier position per day, so no timed route could be built without inference; the issue's tracks are left out until a source with task-force positions (e.g. Morison, vol. 8, or the CINCPAC action report) can be fetched. The chronology prints the submarine Cavalla with the hull number SS-244, which is Albacore's; the hull numbers are not used here. AIRCRAFT LOSSES: the chronology gives 395 (92%) Japanese carrier planes lost and 130 US planes and 76 pilots and crewmen lost over the two days; other histories give different figures and were not read, so these are single-source numbers. LEFT OUT: order of battle, the Japanese side's own account, carrier tracks, a Commons image (images left alone for this pass)."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #267 (Part of #267) from the Navy's official chronology (Cressman, HyperWar copy, entries for 19 and 20 June 1944). DATES: the chronology says the battle opened on 19 June and concluded on 20 June, matching the former Wikidata dates. GEOMETRY (changed by check-sources): the Wikidata point (20°N, 130°E) lay several hundred miles west-northwest of every position the chronology prints for the battle (about 11°50'-15°35'N, 133°30'-143°48'E), so the representative point is now the position where Hiyo was sunk on 20 June (15°30'N, 133°50'E), the main 20 June action; no shape is drawn. NO CARRIER TRACKS: the chronology gives positions for individual damaged or sunk ships (Bunker Hill and Wasp on 19 June; Taiho, Shokaku on 19 June; Hiyo and two tankers on 20 June) but gives no positions for either carrier force on more than one day, and only one US carrier position per day, so no timed route could be built without inference; the issue's tracks are left out until a source with task-force positions (e.g. Morison, vol. 8, or the CINCPAC action report) can be fetched. In the 19 June entry the chronology prints both Albacore and Cavalla as SS-244; its other entries give Albacore as SS-218 and Cavalla as SS-244, so the Albacore number there is a misprint. The quote keeps the printed text; hull numbers are not shown to readers. AIRCRAFT LOSSES: the chronology gives at least 300 Japanese aircraft lost on 19 June and 395 (92%) Japanese carrier planes lost and 130 US planes and 76 pilots and crewmen lost over the two days; other histories give different figures and were not read, so these are single-source numbers. LEFT OUT: order of battle, the Japanese side's own account, carrier tracks, a Commons image (images left alone for this pass)."
   },
   "time": {
     "start": "1944-06-19",
@@ -32,24 +32,35 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      130,
-      20
+      133.8333,
+      15.5
     ],
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q504347 P625"
+        "source": "usn-chronology-1944",
+        "locator": "20 June, Tue.",
+        "quote": "sink carrier Hiyo northwest of Yap Island, 15°30'N, 133°50'E"
       }
     ]
   },
   "summary": {
-    "text": "On 19 June 1944 the Japanese fleet under Vice Admiral Ozawa sent its carrier aircraft against the US Fifth Fleet covering the Saipan landings, and lost most of them. US submarines sank the carriers Taiho and Shokaku the same day. On the evening of 20 June, long-range strikes from Task Force 58 sank the carrier Hiyo and damaged several other ships before the Japanese withdrew.",
+    "text": "On 19 June 1944 the Japanese fleet under Vice Admiral Ozawa sent its carrier aircraft against the US Fifth Fleet covering the Saipan landings and lost at least 300 aircraft that day. US submarines sank the carriers Taiho and Shokaku the same day. Late on 20 June, strikes from Task Force 58 sank the carrier Hiyo and damaged several other ships.",
     "cite": [
       {
         "source": "usn-chronology-1944",
         "locator": "19 June, Mon.",
         "quote": "Japanese carrier-based aircraft attack Fifth Fleet (Admiral Raymond A. Spruance) covering Saipan operation"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "19 June, Mon.",
+        "quote": "The Japanese lose at least 300 aircraft"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "20 June, Tue.",
+        "quote": "launched late in the afternoon"
       },
       {
         "source": "usn-chronology-1944",
@@ -65,6 +76,11 @@
         "source": "usn-chronology-1944",
         "locator": "20 June, Tue.",
         "quote": "TBFs from Belleau Wood (VT 24) sink carrier Hiyo northwest of Yap Island"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "20 June, Tue.",
+        "quote": "TF 58 planes also damage carrier Zuikaku, small carriers Chiyoda and Ryuho"
       }
     ]
   },
