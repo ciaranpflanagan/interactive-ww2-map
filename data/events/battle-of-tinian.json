@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #267 (Part of #267) from Crowl, Campaign in the Marianas (CMH Green Book, HyperWar ch. XIII and XIV). Page locators are the printed pages, read from the HyperWar page markers. DATES: landing 24 July 1944 (JIG Day); island declared secured 1 August 1944. GEOMETRY: still the Wikidata point (representative); WHITE Beach shapes and the Sunharon Bay demonstration are left out. LEFT OUT: a Commons image, a landing track, the Japanese garrison table (the table figure 8,039 was not quoted), and Guam, which has no record yet. JAPANESE LOSSES: Crowl says the garrison of more than 8,000 was sacrificed, most of them killed; the counterattack dead counts are Marine estimates and Crowl notes they are probably exaggerated."
   },
   "time": {
     "start": "1944-07-24",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q176915 P580 / P582"
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XIV, Invasion and Capture (p. 291)",
+        "quote": "on WHITE Beach 1 at 0742, on WHITE Beach 2 at 0750"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XIV, Tinian Secured (p. 303)",
+        "quote": "at 1855 General Schmidt declared the island secured"
       }
     ]
   },
@@ -38,12 +44,114 @@
     ]
   },
   "summary": {
-    "text": "1944 battle of the Pacific campaign of World War II on the island of Tinian in the Mariana Islands.",
+    "text": "On 24 July 1944 the 4th Marine Division landed on two narrow beaches on Tinian's northwest coast and held a beachhead about a mile deep by nightfall. After a Japanese counterattack that night, the Marines advanced south over the island, and General Schmidt declared it secured on 1 August. Almost all of the Japanese garrison of more than 8,000 was lost.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q176915 description"
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XIV, Invasion and Capture (p. 291)",
+        "quote": "on WHITE Beach 1 at 0742, on WHITE Beach 2 at 0750"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XIV, Invasion and Capture (p. 293)",
+        "quote": "the 4th Marine Division had established a beachhead about 2,900 yards in width and almost a mile deep in the center"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XIV, Tinian Secured (p. 303)",
+        "quote": "at 1855 General Schmidt declared the island secured"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XIV, Tinian Secured (p. 303)",
+        "quote": "the Japanese sacrificed their entire garrison of more than eight thousand men, most of them killed"
       }
     ]
-  }
+  },
+  "parent": "pacific-war",
+  "facts": [
+    {
+      "label": "US casualties on D-Day, 24 July",
+      "value": "15 killed and 225 wounded",
+      "low": 240,
+      "high": 240,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XIV, Invasion and Capture (p. 293)",
+          "quote": "Casualties for the day had been light--15 killed and 225 wounded"
+        }
+      ]
+    },
+    {
+      "label": "US ground force casualties for the capture of Tinian (killed and wounded in action)",
+      "value": "328 killed and 1,571 wounded, almost all Marine Corps personnel",
+      "low": 1899,
+      "high": 1899,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XIV, Tinian Secured (p. 303)",
+          "quote": "a total of 328 killed and 1,571 wounded in action, almost all of them Marine Corps personnel"
+        }
+      ]
+    },
+    {
+      "label": "Japanese garrison",
+      "value": "more than 8,000 men, most of them killed",
+      "low": 8000,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XIV, Tinian Secured (p. 303)",
+          "quote": "their entire garrison of more than eight thousand men, most of them killed"
+        }
+      ]
+    },
+    {
+      "label": "Japanese naval personnel lost in the counterattack of the night of 24-25 July (estimate)",
+      "value": "an estimated 476 men; Crowl notes such dead counts are probably exaggerated",
+      "low": 476,
+      "high": 476,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XIV, Invasion and Capture (p. 294)",
+          "quote": "lost an estimated 476 men in the effort"
+        }
+      ]
+    },
+    {
+      "label": "Japanese counterattack of 1 August: size of the force",
+      "value": "between six and eight hundred",
+      "low": 600,
+      "high": 800,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XIV, Tinian Secured (p. 303)",
+          "quote": "the entire counterattacking force had numbered between six and eight hundred"
+        }
+      ]
+    },
+    {
+      "label": "Japanese reported killed in the three months after Tinian was turned over to the island commander",
+      "value": "542",
+      "low": 542,
+      "high": 542,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XIV, Tinian Secured (p. 303)",
+          "quote": "a total of 542 Japanese were reported killed"
+        }
+      ]
+    }
+  ]
 }
