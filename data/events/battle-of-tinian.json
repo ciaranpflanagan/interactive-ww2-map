@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #267 (Part of #267) from Crowl, Campaign in the Marianas (CMH Green Book, HyperWar ch. XIII and XIV). Page locators are the printed pages, read from the HyperWar page markers. DATES: landing 24 July 1944 (JIG Day); island declared secured 1 August 1944. GEOMETRY: still the Wikidata point (representative); WHITE Beach shapes and the Sunharon Bay demonstration are left out. LEFT OUT: a Commons image, a landing track, the Japanese garrison table (the table figure 8,039 was not quoted), and Guam, which has no record yet. JAPANESE LOSSES: Crowl says the garrison of more than 8,000 was sacrificed, most of them killed; the counterattack dead counts are Marine estimates and Crowl notes they are probably exaggerated."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #267 (Part of #267) from Crowl, Campaign in the Marianas (CMH Green Book, HyperWar ch. XIII and XIV). Page locators are the printed pages, read from the HyperWar page markers. DATES: landing 24 July 1944 (JIG Day); island declared secured 1 August 1944. GEOMETRY: still the Wikidata point (representative); WHITE Beach shapes and the Sunharon Bay demonstration are left out. LEFT OUT: a Commons image, a landing track, the Japanese garrison table (the table figure 8,039 was not quoted), and Guam, which has no record yet. JAPANESE LOSSES: Crowl says the garrison of more than 8,000 was sacrificed, most of them killed; the counterattack dead counts are Marine estimates and Crowl notes they are probably exaggerated. CHECKED (check-sources, PR #277): every quote found verbatim in the HyperWar copy of ch. XIV; summary wording on the garrison aligned with Crowl; the final counterattack dated to the night of 31 July-1 August."
   },
   "time": {
     "start": "1944-07-24",
@@ -44,7 +44,7 @@
     ]
   },
   "summary": {
-    "text": "On 24 July 1944 the 4th Marine Division landed on two narrow beaches on Tinian's northwest coast and held a beachhead about a mile deep by nightfall. After a Japanese counterattack that night, the Marines advanced south over the island, and General Schmidt declared it secured on 1 August. Almost all of the Japanese garrison of more than 8,000 was lost.",
+    "text": "On 24 July 1944 the 4th Marine Division landed on two narrow beaches on Tinian's northwest coast and held a beachhead about a mile deep by nightfall. After a Japanese counterattack that night, the Marines advanced south over the island, and General Schmidt declared it secured on 1 August. The Japanese lost their entire garrison of more than 8,000 men, most of them killed.",
     "cite": [
       {
         "source": "cmh-campaign-marianas",
@@ -53,8 +53,28 @@
       },
       {
         "source": "cmh-campaign-marianas",
+        "locator": "Ch. XIV, Invasion and Capture (p. 291)",
+        "quote": "the northwest coast of Tinian"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XIV, Invasion and Capture (p. 292)",
+        "quote": "the narrow, cliff-flanked beaches"
+      },
+      {
+        "source": "cmh-campaign-marianas",
         "locator": "Ch. XIV, Invasion and Capture (p. 293)",
         "quote": "the 4th Marine Division had established a beachhead about 2,900 yards in width and almost a mile deep in the center"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XIV, Invasion and Capture (p. 294)",
+        "quote": "The first commenced about 0200 and was undertaken exclusively by naval personnel"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XIV, Tinian Secured (p. 303)",
+        "quote": "both Marine divisions had reached the southern edge of the cliff line"
       },
       {
         "source": "cmh-campaign-marianas",
@@ -122,16 +142,26 @@
           "source": "cmh-campaign-marianas",
           "locator": "Ch. XIV, Invasion and Capture (p. 294)",
           "quote": "lost an estimated 476 men in the effort"
+        },
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XIV, note 23",
+          "quote": "the estimates are probably exaggerated"
         }
       ]
     },
     {
-      "label": "Japanese counterattack of 1 August: size of the force",
+      "label": "Japanese counterattack of the night of 31 July-1 August: size of the force",
       "value": "between six and eight hundred",
       "low": 600,
       "high": 800,
       "side": "Japanese",
       "cite": [
+        {
+          "source": "cmh-campaign-marianas",
+          "locator": "Ch. XIV, Tinian Secured (pp. 302-303)",
+          "quote": "at 0515 came the final banzai charge"
+        },
         {
           "source": "cmh-campaign-marianas",
           "locator": "Ch. XIV, Tinian Secured (p. 303)",
