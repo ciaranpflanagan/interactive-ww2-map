@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New record for issue #276 (Part of #276), drafted from Bartley, Iwo Jima: Amphibious Epic (USMC monograph, HyperWar). DATES: first LVT(A)s landed 19 February 1945 (D-Day); the island was declared secured at 1800 on 16 March; the last organised Japanese resistance held out until 26 March, which this record uses as the end date. Wikidata gives 8 February-26 March (the 8 February start is not supported by the monograph and is not used). GEOMETRY: a representative point from Wikidata (Q180182 P625), not a cited map; the landing beaches (Green, Red, Yellow, Blue) are named in the text but not drawn. LEFT OUT: a Japanese garrison strength and total Japanese dead (the monograph gives neither; sources such as Morison, the USSBS and Japanese records were not read in this pass), US Navy and Army losses beyond the Marine Corps total, the beach geometry, Mount Suribachi as a child event, and images. The 25,851 figure counts killed, died of wounds, wounded, missing and combat fatigue; the monograph's wording about who is included was not checked beyond the quoted sentence. Parent: pacific-war. The other issue #276 events (Okinawa, Tokyo, Hiroshima/Nagasaki, surrender) are not touched in this pass."
   },
   "time": {
@@ -123,8 +123,8 @@
       ]
     },
     {
-      "label": "Japanese killed by 147th Infantry patrols, April-May 1945",
-      "value": "1,602 killed and 867 prisoners",
+      "label": "Japanese killed by 147th Infantry patrols and ambushes, April-May 1945 (a further 867 taken prisoner)",
+      "value": "1,602",
       "low": 1602,
       "high": 1602,
       "side": "Japanese",
