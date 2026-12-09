@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy). Date 25 Oct. Point = Gambier Bay's sinking position (approximate; the US ship's position, standing for the action). Japanese heavy cruisers lost off Samar (Chikuma, Chokai, Suzuya) are recorded in the chronology and omitted from the summary for brevity. Left out: casualty totals and ship counts for the Japanese side (not found in sources fetched)."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy). Date 25 Oct. Point = Gambier Bay's sinking position (approximate; the US ship's position, standing for the action). Japanese heavy cruisers lost off Samar (Chikuma, Chokai, Suzuya) are recorded in the chronology and omitted from the summary for brevity. Left out: casualty totals and ship counts for the Japanese side (not found in sources fetched). Checked by check-sources (PR #278): summary reworded and cited clause by clause; St. Lo's loss is placed in the air attacks after the surface action, as the chronology has it."
   },
   "time": {
     "start": "1944-10-25",
@@ -40,12 +40,32 @@
     ]
   },
   "summary": {
-    "text": "On 25 October 1944 the Japanese Center Force, having passed through San Bernardino Strait, came upon the northernmost US escort-carrier unit off Samar. US destroyers, destroyer escorts and carrier aircraft forced it to retire. The US lost the escort carriers Gambier Bay (to gunfire) and St. Lo (to a kamikaze), the destroyers Hoel and Johnston and the destroyer escort Samuel B. Roberts.",
+    "text": "On 25 October 1944 the Japanese Center Force, having passed through San Bernardino Strait during the night, surprised the northernmost US escort-carrier unit off Samar. US destroyers, destroyer escorts and escort-carrier aircraft compelled it to retire. Japanese surface ships sank the escort carrier Gambier Bay, the destroyers Hoel and Johnston and the destroyer escort Samuel B. Roberts; kamikazes sank the escort carrier St. Lo in air attacks that followed.",
     "cite": [
       {
         "source": "usn-chronology-1944",
+        "locator": "24 October, Tue.",
+        "quote": "remnants of the \"Center Force\" transit San Bernadino Strait and head for Leyte Gulf"
+      },
+      {
+        "source": "usn-chronology-1944",
         "locator": "25 October, Wed.",
-        "quote": "Kurita's ships inflict severe damage but emerge bloodied"
+        "quote": "having passed into the Philippine Sea during the night, surprises TG 77.4 (Rear Admiral Thomas L.Sprague) off Samar"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "TU 77.4.3 (northernmost carrier force)"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "the \"small boys\" (destroyers and destroyer escorts) and planes from the escort carriers that compel Kurita to retire"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "25 October, Wed.",
+        "quote": "Heavy cruisers Chikuma, Haguro, and Chokai; light cruiser Noshiro; and a destroyer sink escort carrier Gambier Bay (CVE-73), 11°31'N, 126°12'E"
       },
       {
         "source": "usn-chronology-1944",
@@ -55,7 +75,7 @@
       {
         "source": "usn-chronology-1944",
         "locator": "25 October, Wed.",
-        "quote": "Kamikazes sink St.Lo, 11°13'N, 126°05'E"
+        "quote": "Following its ordeal off Samar, TU 77.4.3 (Rear Admiral Clifton A.F. Sprague) comes under Japanese air attack. Kamikazes sink St.Lo, 11°13'N, 126°05'E"
       }
     ]
   },

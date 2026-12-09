@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy). Date 24 Oct. Point = position given for Musashi's sinking (approximate: a ship event, not a battle centre). Left out: aircraft/ship counts and casualties (not found in sources fetched). Needs a second, secondary source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy). Date 24 Oct. Point = position given for Musashi's sinking (approximate: a ship event, not a battle centre). Left out: aircraft/ship counts and casualties (not found in sources fetched). Needs a second, secondary source. Checked by check-sources (PR #278): all cites verified against the fetched chronology."
   },
   "time": {
     "start": "1944-10-24",
