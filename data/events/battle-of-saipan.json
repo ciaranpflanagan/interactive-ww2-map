@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #267 (Part of #267) from Crowl, Campaign in the Marianas (CMH Green Book, HyperWar copy). DATES: start 15 June 1944 (D-Day landings); end 9 July 1944, when Admiral Turner declared the island secured; mop-up continued afterwards. GEOMETRY: still the Wikidata point (representative); landing beach shapes are left out. CIVILIANS: the Green Book gives no civilian death total; the 8,000-10,000 range is from Wikipedia, which attributes it to the National Park Service and to Astroth (2019); those two sources could not be fetched here (nps.gov returned 403), so the range is unverified at its origin and is marked disputed. The Marpi Point suicides are cited to Crowl. JAPANESE LOSSES: Crowl gives only 'almost the entire garrison of about 30,000'; no exact count is stated. LEFT OUT: beach shapes, a track for the landing, the 1944 civilian internment numbers, and a Commons image."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #267 (Part of #267) from Crowl, Campaign in the Marianas (CMH Green Book, HyperWar copy). DATES: start 15 June 1944 (D-Day landings); end 9 July 1944, when Admiral Turner declared the island secured; mop-up continued afterwards. GEOMETRY: still the Wikidata point (representative); landing beach shapes are left out. CIVILIANS: the Green Book gives no civilian death total; the 8,000-10,000 range is from Wikipedia, which attributes it to the National Park Service and to Astroth (2019); those two sources could not be fetched here (nps.gov returned 403), so the range is unverified at its origin and is marked disputed. The Marpi Point suicides are cited to Crowl. JAPANESE LOSSES: Crowl gives only 'almost the entire garrison of about 30,000'; no exact count is stated. LEFT OUT: beach shapes, a track for the landing, the 1944 civilian internment numbers, and a Commons image. CHECKED (check-sources, PR #273): every Crowl quote found in the HyperWar chapters; page locators corrected from the page markers; summary cites added for the west-coast landing, the 2d Marine Division and 27th Division landings and the central/northern fighting. The Wikipedia civilian quote was confirmed in Battle of Saipan § Casualties, where 8,000 is sourced to the NPS American Memorial Park page and 10,000 to Astroth (2019) p. 166; neither origin could be fetched in the check session either (nps.gov and web.archive.org refused by the network), so the range remains a tertiary citation. Civilian fact side changed from Japanese to Civilian (the population included Okinawans, Koreans and Chamorros)."
   },
   "time": {
     "start": "1944-06-15",
@@ -48,12 +48,31 @@
     "cite": [
       {
         "source": "cmh-campaign-marianas",
-        "locator": "Ch. XII, Final Victory (pp. 264-265)",
+        "locator": "Ch. V, D-Day Bombardment and Ship-to-Shore Movement (p. 79)",
+        "quote": "Shortly after 0500 the gigantic convoy moved into the transport area off the west coast of Saipan"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. V, D-Day Bombardment and Ship-to-Shore Movement (p. 81)",
+        "quote": "the 2d Marine Division was landing with four battalion landing teams abreast"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. VI, First Landings of the 27th Infantry Division (p. 100)",
+        "quote": "the 1st and 2d Battalions of the 165th Infantry had landed"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Table of contents: Ch. IX, The Fight for Central Saipan--I; Ch. XI, The Fight for Central Saipan--II; Ch. XII, The Capture of Northern Saipan"
+      },
+      {
+        "source": "cmh-campaign-marianas",
+        "locator": "Ch. XII, Final Victory (pp. 265-266)",
         "quote": "almost the entire Japanese garrison of about 30,000 men was wiped out"
       },
       {
         "source": "cmh-campaign-marianas",
-        "locator": "Ch. XII, Final Victory (p. 264)",
+        "locator": "Ch. XII, Final Victory (p. 265)",
         "quote": "hundreds of civilians leapt from the cliffs of Marpi Point"
       },
       {
@@ -117,12 +136,12 @@
       "cite": [
         {
           "source": "cmh-campaign-marianas",
-          "locator": "Ch. XII, 7 July Banzai Attack (pp. 256-257)",
+          "locator": "Ch. XII, 7 July Banzai Attack (p. 257)",
           "quote": "A count taken later on the authorization of General Griner revealed 4,311 enemy dead in the area covered by the attackers"
         },
         {
           "source": "cmh-campaign-marianas",
-          "locator": "Ch. XII, 7 July Banzai Attack (p. 257)",
+          "locator": "Ch. XII, 7 July Banzai Attack (pp. 257-258)",
           "quote": "A captured intelligence officer of the 43d Division at first estimated that the total Japanese force came to no more than 1,500, but later revised this upward to 3,000."
         }
       ]
@@ -147,11 +166,11 @@
       "low": 8000,
       "high": 10000,
       "disputed": true,
-      "side": "Japanese",
+      "side": "Civilian",
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Saipan § Casualties",
+          "locator": "Battle of Saipan § Casualties (revision 1390116263); article cites American Memorial Park (NPS, 2021) and Astroth (2019) p. 166",
           "quote": "An estimated 8,000 to 10,000 died during or shortly after the fighting"
         }
       ]
