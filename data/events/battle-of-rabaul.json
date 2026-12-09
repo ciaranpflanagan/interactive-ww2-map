@@ -3,7 +3,7 @@
   "name": "Battle of Rabaul",
   "kind": "battle",
   "theatre": "pacific",
-  "parent": "south-east-asian-theater-of-world-war-ii",
+  "parent": "pacific-war",
   "wikidata": "Q1572785",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rabaul_(1942)",
   "zoom": {
@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. check-sources (PR #155): end date dropped; Wikidata gives the end only to the month (February 1942), so 1942-02-01 was not a sourced day."
+    "notes": "Imported from Wikidata and partly corroborated. Miller, Cartwheel, p. 2 confirms that the Japanese captured Rabaul in January 1942; the 23 January start day still rests on Wikidata only. The end date remains omitted (see check-sources note in PR #155). Parent changed from the South-East Asian theatre record to pacific-war: Rabaul is on New Britain in the Bismarck Archipelago and Miller describes it as the Japanese base for the advance south in the Pacific. Casualties and the forces engaged were not found in the sources read, so none are recorded. Geometry is still the Wikidata point (representative)."
   },
   "time": {
     "start": "1942-01-23",
@@ -20,6 +20,11 @@
       {
         "source": "wikidata",
         "locator": "Q1572785 P580"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 2",
+        "quote": "The enemy's capture of Rabaul in January"
       }
     ]
   },
@@ -38,11 +43,22 @@
     ]
   },
   "summary": {
-    "text": "1942 battle.",
+    "text": "Japanese forces captured Rabaul on New Britain in January 1942. Its harbour and airfield sites gave them a base from which to advance south, and Rabaul remained the principal Japanese bastion in the area until the Allies' Cartwheel offensive isolated it in 1943-44.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1572785 description"
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 2",
+        "quote": "The enemy's capture of Rabaul in January"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 2",
+        "quote": "Rabaul possessed a magnificent harbor as well as sites for several"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 1",
+        "quote": "posed a double threat to the Allies from 1942 through the early months of 1944"
       }
     ]
   }

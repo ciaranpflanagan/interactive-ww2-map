@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened from the Wikidata import using Miller, Cartwheel, pp. 230-255. The 2 and 11 November dates are the first and last raids Miller describes in the November operations; Miller does not give a name or a formal start and end for this series, so the span 2-11 November follows Wikidata and is corroborated at both ends by Miller. The 12 October 1943 Fifth Air Force raid precedes the span and is recorded only as a fact. Allied damage claims are exaggerated according to Miller and no Allied claim figures are recorded. Geometry is still the Wikidata point at Rabaul (representative)."
   },
   "time": {
     "start": "1943-11-02",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2089635 P580 / P582"
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 232",
+        "quote": "On that day seventy-five B-25's escorted by P-38's attacked"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 254",
+        "quote": "in a double carrier strike against Rabaul on 11 November"
       }
     ]
   },
@@ -38,12 +44,79 @@
     ]
   },
   "summary": {
-    "text": "Air raid.",
+    "text": "In early November 1943 Allied aircraft struck Rabaul to protect the landing at Empress Augusta Bay on Bougainville. On 2 November Southwest Pacific B-25s met heavy fighter opposition, and carrier aircraft attacked on 5 and 11 November. The raids damaged Japanese cruisers and aircraft, and Miller concludes that after the Japanese withdrew their carrier aircraft to Truk on 12 November, Rabaul remained only a defensive position.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2089635 description"
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 232",
+        "quote": "Empress Augusta Bay, that Southwest Pacific aircraft again struck at Rabaul"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 253",
+        "quote": "at 0900, 5 November"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 254",
+        "quote": "in a double carrier strike against Rabaul on 11 November"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 255",
+        "quote": "ended Rabaul's offensive threat"
       }
     ]
-  }
+  },
+  "parent": "operation-cartwheel",
+  "facts": [
+    {
+      "label": "Fifth Air Force aircraft in the first big raid on Rabaul, 12 October 1943",
+      "value": "349",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-cartwheel-reduction-of-rabaul",
+          "locator": "p. 230",
+          "quote": "349 planes took part"
+        }
+      ]
+    },
+    {
+      "label": "Fifth Air Force B-25s in the raid of 2 November 1943",
+      "value": "75, escorted by P-38s",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-cartwheel-reduction-of-rabaul",
+          "locator": "p. 232",
+          "quote": "seventy-five B-25's escorted by P-38's"
+        }
+      ]
+    },
+    {
+      "label": "Japanese aircraft lost attacking the Montgomery carrier group, 11 November 1943",
+      "value": "35",
+      "side": "japanese",
+      "cite": [
+        {
+          "source": "cmh-cartwheel-reduction-of-rabaul",
+          "locator": "p. 254",
+          "quote": "They lost thirty-five planes"
+        }
+      ]
+    },
+    {
+      "label": "Japanese carrier aircraft destroyed in the RO operations, to the end of 11 November 1943",
+      "value": "121 of 173 sent from Truk",
+      "side": "japanese",
+      "cite": [
+        {
+          "source": "cmh-cartwheel-reduction-of-rabaul",
+          "locator": "p. 255",
+          "quote": "by the end of 11 November 121 planes had been destroyed"
+        }
+      ]
+    }
+  ]
 }
