@@ -9,8 +9,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened from the Wikidata import using Miller, Cartwheel, pp. 230-255. The 2 and 11 November dates are the first and last raids Miller describes in the November operations; Miller does not give a name or a formal start and end for this series, so the span 2-11 November follows Wikidata and is corroborated at both ends by Miller. The 12 October 1943 Fifth Air Force raid precedes the span and is recorded only as a fact. Allied damage claims are exaggerated according to Miller and no Allied claim figures are recorded. Geometry is still the Wikidata point at Rabaul (representative)."
+    "status": "agent-checked",
+    "notes": "Deepened from the Wikidata import using Miller, Cartwheel, pp. 230-255. The 2 and 11 November dates are the first and last raids Miller describes in the November operations; Miller does not give a name or a formal start and end for this series, so the span 2-11 November follows Wikidata and is corroborated at both ends by Miller. The 12 October 1943 Fifth Air Force raid precedes the span and is recorded only as a fact. Allied damage claims are exaggerated according to Miller and no Allied claim figures are recorded. Geometry is still the Wikidata point at Rabaul (representative). check-sources (PR #274): every Miller cite verified at the stated page."
   },
   "time": {
     "start": "1943-11-02",

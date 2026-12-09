@@ -10,8 +10,8 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "New record, drafted from Miller, Cartwheel, ch. XI. Start is 30 June 1943 (the Nassau Bay landing, which Miller lists as furthering Operation II) and end is 16 September 1943 (Lae entered); Wikidata gives 22 April 1943 for the start, a date Miller's pages read do not give, and that is not used. Geometry is the Wikidata point for the town of Lae (representative) standing for the whole Huon Gulf area. Casualty figures are the 162d Infantry's only (US Army regiment at Salamaua); Australian and overall Allied casualties were not found in the pages read. The Japanese figure 'almost 2,600 lives' covers the defence of Lae-Salamaua and the subsequent retreat; Miller gives no source in the quoted sentence and it is recorded as a single figure, not disputed."
+    "status": "agent-checked",
+    "notes": "New record, drafted from Miller, Cartwheel, ch. XI. Start is 30 June 1943 (the Nassau Bay landing, which Miller lists as furthering Operation II) and end is 16 September 1943 (Lae entered); Wikidata gives 22 April 1943 for the start, a date Miller's pages read do not give, and that is not used. Geometry is the Wikidata point for the town of Lae (representative) standing for the whole Huon Gulf area. Casualty figures are the 162d Infantry's only (US Army regiment at Salamaua); Australian and overall Allied casualties were not found in the pages read. The Japanese figure 'almost 2,600 lives' covers the defence of Lae-Salamaua and the subsequent retreat; Miller gives no source in the quoted sentence and it is recorded as a single figure, not disputed. check-sources (PR #274): every Miller cite verified. Miller does not give a start date for the campaign as such (he says Operation II began with Wau in January 1943); 30 June is the Nassau Bay landing, an editorial start that the summary states plainly."
   },
   "time": {
     "start": "1943-06-30",

@@ -9,12 +9,12 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened from the Wikidata import using Miller, Cartwheel (pp. 36-38). Start is the 28 January dusk attack and end is 30 January, when Miller says the Japanese acknowledged failure and began to withdraw; Wikidata's 29-31 January was not supported by Miller and was replaced. Geometry is still the Wikidata point for Wau (representative); Miller gives only the distances cited and no coordinates. Casualties are not given in the pages read, so none are recorded."
+    "status": "agent-checked",
+    "notes": "Deepened from the Wikidata import using Miller, Cartwheel (pp. 36-38). Start is the 28 January dusk attack and end is 30 January, when Miller says the Japanese acknowledged failure and began to withdraw; Wikidata's 29-31 January was not supported by Miller and was replaced. Geometry is still the Wikidata point for Wau (representative); Miller gives only the distances cited and no coordinates. Casualties are not given in the pages read, so none are recorded. check-sources (PR #274): time.start/end corrected from 29-31 January (left over from Wikidata) to 28-30 January to match the cited Miller p. 38; summary wording on the 'last attempt' aligned with Miller."
   },
   "time": {
-    "start": "1943-01-29",
-    "end": "1943-01-31",
+    "start": "1943-01-28",
+    "end": "1943-01-30",
     "precision": "day",
     "cite": [
       {
@@ -44,7 +44,7 @@
     ]
   },
   "summary": {
-    "text": "Japanese troops of the 18th Army, assembled at Salamaua, climbed into the Bulolo Valley and attacked the Australian-held airfield at Wau at dusk on 28 January 1943. Australian reinforcements were flown in over the following days, and by 30 January the Japanese had acknowledged failure and begun to withdraw. Miller regards the defence as the last Japanese attempt to attack Port Moresby overland.",
+    "text": "Japanese troops of the 18th Army, assembled at Salamaua, climbed into the Bulolo Valley and attacked the Australian-held airfield at Wau at dusk on 28 January 1943. Australian reinforcements were flown in over the following days, and by 30 January the Japanese had acknowledged failure and begun to withdraw. Miller writes that the defence frustrated the last Japanese attempt to attack Port Moresby overland.",
     "cite": [
       {
         "source": "cmh-cartwheel-reduction-of-rabaul",

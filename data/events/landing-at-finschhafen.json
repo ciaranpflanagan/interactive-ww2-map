@@ -4,13 +4,12 @@
   "kind": "landing",
   "theatre": "pacific",
   "parent": "pacific-war",
-  "wikidata": "Q15217719",
   "zoom": {
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "New record from Miller, Cartwheel, pp. 217-218. Geometry is the Wikidata point for the settlement of Finschhafen (representative); Scarlet Beach is described by Miller as six miles north of Finschhafen at the mouth of the Song River and is not drawn because no coordinates were found. Only the landing day is recorded; the later Huon Peninsula fighting is not covered. This record was added as a slice of the Huon Peninsula item of #266."
+    "status": "agent-checked",
+    "notes": "New record from Miller, Cartwheel, pp. 217-218. Geometry is the Wikidata point for the settlement of Finschhafen (representative); Scarlet Beach is described by Miller as six miles north of Finschhafen at the mouth of the Song River and is not drawn because no coordinates were found. Only the landing day is recorded; the later Huon Peninsula fighting is not covered. This record was added as a slice of the Huon Peninsula item of #266. check-sources (PR #274): removed wikidata Q15217719 from the record, because that item is the settlement of Finschhafen, not the landing; it is still used, correctly, as the source of the representative point."
   },
   "time": {
     "start": "1943-09-22",

@@ -10,12 +10,12 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata and partly corroborated. Miller, Cartwheel, p. 2 confirms that the Japanese captured Rabaul in January 1942; the 23 January start day still rests on Wikidata only. The end date remains omitted (see check-sources note in PR #155). Parent changed from the South-East Asian theatre record to pacific-war: Rabaul is on New Britain in the Bismarck Archipelago and Miller describes it as the Japanese base for the advance south in the Pacific. Casualties and the forces engaged were not found in the sources read, so none are recorded. Geometry is still the Wikidata point (representative)."
+    "status": "agent-checked",
+    "notes": "Imported from Wikidata and partly corroborated. Miller, Cartwheel, p. 2 confirms that the Japanese captured Rabaul in January 1942. The end date remains omitted (see check-sources note in PR #155). Parent changed from the South-East Asian theatre record to pacific-war: Rabaul is on New Britain in the Bismarck Archipelago and Miller describes it as the Japanese base for the advance south in the Pacific. Casualties and the forces engaged were not found in the sources read, so none are recorded. Geometry is still the Wikidata point (representative). check-sources (PR #274): summary's closing clause reworded to what Miller p. 1 says (a bastion posing a threat from 1942 through early 1944); 'principal' and 'Cartwheel isolated it' were not in the cited passage. The 23 January start day rested on Wikidata only, so time was reduced to month precision (January 1942), which Miller p. 2 supports."
   },
   "time": {
-    "start": "1942-01-23",
-    "precision": "day",
+    "start": "1942-01-01",
+    "precision": "month",
     "cite": [
       {
         "source": "wikidata",
@@ -43,7 +43,7 @@
     ]
   },
   "summary": {
-    "text": "Japanese forces captured Rabaul on New Britain in January 1942. Its harbour and airfield sites gave them a base from which to advance south, and Rabaul remained the principal Japanese bastion in the area until the Allies' Cartwheel offensive isolated it in 1943-44.",
+    "text": "Japanese forces captured Rabaul on New Britain in January 1942. Its harbour and airfield sites gave them a base from which to advance south, and Rabaul remained a Japanese bastion threatening the Allies until early 1944.",
     "cite": [
       {
         "source": "cmh-cartwheel-reduction-of-rabaul",

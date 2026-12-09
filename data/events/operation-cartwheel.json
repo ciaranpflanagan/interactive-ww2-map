@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened from the Wikidata import using Miller, Cartwheel. Start is 30 June 1943, which Miller calls D Day for Cartwheel. End 20 March 1944 is the Wikidata date and coincides with the Emirau landing that Miller's final chapter calls the finale; Miller's pages read do not state a formal end date for Cartwheel, so the end is an editorial choice. Geometry is still the Wikidata point at Rabaul (representative); the operation covered a wide area and no area is drawn."
+    "status": "agent-checked",
+    "notes": "Deepened from the Wikidata import using Miller, Cartwheel. Start is 30 June 1943, which Miller calls D Day for Cartwheel. End 20 March 1944 is the Wikidata date and coincides with the Emirau landing that Miller's final chapter calls the finale; Miller's pages read do not state a formal end date for Cartwheel, so the end is an editorial choice. Geometry is still the Wikidata point at Rabaul (representative); the operation covered a wide area and no area is drawn. check-sources (PR #274): the 20 March 1944 end is Wikidata's P582, so that cite was restored; Miller p. 380 confirms Emirau was occupied on 20 March and that its conclusion ended the series of operations against Rabaul. Miller himself distinguishes CARTWHEEL from the later Bismarck Archipelago operations, so the end date reflects the common wider usage."
   },
   "time": {
     "start": "1943-06-30",
@@ -23,9 +23,18 @@
         "quote": "D Day for CARTWHEEL"
       },
       {
+        "source": "wikidata",
+        "locator": "Q2026016 P582"
+      },
+      {
         "source": "cmh-cartwheel-reduction-of-rabaul",
         "locator": "p. 380",
         "quote": "On 20 March, while"
+      },
+      {
+        "source": "cmh-cartwheel-reduction-of-rabaul",
+        "locator": "p. 380",
+        "quote": "the long, hard-fought series of operations against Rabaul"
       }
     ]
   },
