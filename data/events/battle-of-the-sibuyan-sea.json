@@ -11,38 +11,46 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy). Date 24 Oct. Point = position given for Musashi's sinking (approximate: a ship event, not a battle centre). Left out: aircraft/ship counts and casualties (not found in sources fetched). Needs a second, secondary source."
   },
   "time": {
     "start": "1944-10-24",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q24943339 P585"
+        "source": "usn-chronology-1944",
+        "locator": "24 October, Tue.",
+        "quote": "planes from TG 38.2, TG 38.3, and TG 38.4 attack the Japanese \"Center Force\" (Vice Admiral Kurita Takeo) in the Sibuyan Sea"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      122.5,
-      12.75
+      122.583,
+      12.833
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q24943339 P625"
+        "source": "usn-chronology-1944",
+        "locator": "24 October, Tue.",
+        "quote": "sink battleship Musashi south of Luzon, 12°50'N, 122°35'E"
       }
     ]
   },
   "summary": {
-    "text": "1944 naval battle fought during World War II in the Philippines between the United Stated and Japan.",
+    "text": "On 24 October 1944 US carrier aircraft attacked the Japanese Center Force in the Sibuyan Sea, sinking the battleship Musashi and damaging the battleships Yamato and Nagato and other ships. The point marks the chronology's position for Musashi's loss.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q24943339 description"
+        "source": "usn-chronology-1944",
+        "locator": "24 October, Tue.",
+        "quote": "sink battleship Musashi south of Luzon, 12°50'N, 122°35'E"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "24 October, Tue.",
+        "quote": "damage battleships Yamato and Nagato, heavy cruiser Tone"
       }
     ]
   }
