@@ -1,0 +1,140 @@
+{
+  "id": "battle-of-iwo-jima",
+  "name": "Battle of Iwo Jima",
+  "kind": "battle",
+  "theatre": "pacific",
+  "wikidata": "Q180182",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record for issue #276 (Part of #276), drafted from Bartley, Iwo Jima: Amphibious Epic (USMC monograph, HyperWar). DATES: first LVT(A)s landed 19 February 1945 (D-Day); the island was declared secured at 1800 on 16 March; the last organised Japanese resistance held out until 26 March, which this record uses as the end date. Wikidata gives 8 February-26 March (the 8 February start is not supported by the monograph and is not used). GEOMETRY: a representative point from Wikidata (Q180182 P625), not a cited map; the landing beaches (Green, Red, Yellow, Blue) are named in the text but not drawn. LEFT OUT: a Japanese garrison strength and total Japanese dead (the monograph gives neither; sources such as Morison, the USSBS and Japanese records were not read in this pass), US Navy and Army losses beyond the Marine Corps total, the beach geometry, Mount Suribachi as a child event, and images. The 25,851 figure counts killed, died of wounds, wounded, missing and combat fatigue; the monograph's wording about who is included was not checked beyond the quoted sentence. Parent: pacific-war. The other issue #276 events (Okinawa, Tokyo, Hiroshima/Nagasaki, surrender) are not touched in this pass."
+  },
+  "time": {
+    "start": "1945-02-19",
+    "end": "1945-03-26",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "usmc-monograph-iwo-jima",
+        "locator": "Ch. III, D-Day--19 February 1945",
+        "quote": "The LVT(A)'s of the first wave set their tracks down on Iwo Jima at 0902"
+      },
+      {
+        "source": "usmc-monograph-iwo-jima",
+        "locator": "Ch. IX, The Final Phase",
+        "quote": "the enemy held out until 26 March (D-plus-35), ignoring all inducements to surrender"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      141.32,
+      24.78
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q180182 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 19 February 1945 the 4th and 5th Marine Divisions landed abreast on the Green, Red, Yellow and Blue beaches of Iwo Jima. Their D-Day advance fell short of its objective, and a small flag was raised on Mount Suribachi on 23 February. The island was declared secured on 16 March, but Japanese troops in the north held out until 26 March.",
+    "cite": [
+      {
+        "source": "usmc-monograph-iwo-jima",
+        "locator": "Ch. III, D-Day--19 February 1945",
+        "quote": "The LVT(A)'s of the first wave set their tracks down on Iwo Jima at 0902"
+      },
+      {
+        "source": "usmc-monograph-iwo-jima",
+        "locator": "Ch. III, D-Day--19 February 1945",
+        "quote": "General Rockey's 5th Division and General Cates' 4th Division landed abreast on beaches G REEN , R ED , Y ELLOW , and B LUE"
+      },
+      {
+        "source": "usmc-monograph-iwo-jima",
+        "locator": "Ch. III, Darkness D-Day",
+        "quote": "D-Day advances fell far short of the O-1 objective"
+      },
+      {
+        "source": "usmc-monograph-iwo-jima",
+        "locator": "Ch. IV, Hotrocks (D+1--D+4), photo caption",
+        "quote": "Small flag carried ashore by the 2d Battalion, 28th Marines is planted atop Mount Suribachi at 1020, 23 February 1945"
+      },
+      {
+        "source": "usmc-monograph-iwo-jima",
+        "locator": "Ch. IX, Battle for the Gorge",
+        "quote": "the island was declared secured"
+      },
+      {
+        "source": "usmc-monograph-iwo-jima",
+        "locator": "Ch. IX, The Final Phase",
+        "quote": "the enemy held out until 26 March (D-plus-35), ignoring all inducements to surrender"
+      }
+    ]
+  },
+  "parent": "pacific-war",
+  "facts": [
+    {
+      "label": "Marine Corps operation total casualties (killed, died of wounds, wounded, missing, combat fatigue)",
+      "value": "25,851",
+      "low": 25851,
+      "high": 25851,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "usmc-monograph-iwo-jima",
+          "locator": "Ch. IX, The Final Phase",
+          "quote": "Marine losses increased by 3,885 to bring the total for the operation to 25,851"
+        }
+      ]
+    },
+    {
+      "label": "Marines, soldiers and sailors who lost their lives",
+      "value": "6,821",
+      "low": 6821,
+      "high": 6821,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "usmc-monograph-iwo-jima",
+          "locator": "Ch. X, Recapitulation, Conclusion",
+          "quote": "the 6,821 Marines, soldiers, and sailors who lost their lives"
+        }
+      ]
+    },
+    {
+      "label": "Japanese prisoners of war taken by 26 March",
+      "value": "216",
+      "low": 216,
+      "high": 216,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "usmc-monograph-iwo-jima",
+          "locator": "Ch. IX, The Final Phase",
+          "quote": "as of 26 March only 216 prisoners of war had been taken"
+        }
+      ]
+    },
+    {
+      "label": "Japanese killed by 147th Infantry patrols, April-May 1945",
+      "value": "1,602 killed and 867 prisoners",
+      "low": 1602,
+      "high": 1602,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "usmc-monograph-iwo-jima",
+          "locator": "Ch. IX, The Final Phase",
+          "quote": "aggressive patrol and ambush activity by the 147th Infantry netted 867 prisoners and 1,602 Japanese killed"
+        }
+      ]
+    }
+  ]
+}
