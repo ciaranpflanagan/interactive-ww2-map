@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy, fetched in session). Start 17 Oct is the Ranger landings on Suluan and Dinagat (the chronology's own first Leyte entry); the main landing is 20 Oct. End 20 Dec is the chronology's 'organized Japanese resistance ends'; Wikidata gave 26 Dec, and other histories date the end of the campaign later, so the end here is the end of organized resistance, not the last fighting. Geometry is still the Wikidata point (representative). Left out (no source fetched this session): casualty figures, order of battle, Army (Green Book) detail of the land campaign, Leyte tracks. Secondary/official Army source (Cannon, Leyte: The Return to the Philippines) still to be added. Checked by check-sources (PR #281): every quote found under its dated heading; Wikidata P625 re-fetched and matches; summary 'Rangers took islands' reworded to 'landed on' (the chronology says they landed to destroy installations)."
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy, fetched in session). Start 17 Oct is the Ranger landings on Suluan and Dinagat (the chronology's own first Leyte entry); the main landing is 20 Oct. End 20 Dec is the chronology's 'organized Japanese resistance ends'; Wikidata gave 26 Dec, and other histories date the end of the campaign later, so the end here is the end of organized resistance, not the last fighting. Geometry is still the Wikidata point (representative). Left out (no source fetched this session): casualty figures, order of battle, Army (Green Book) detail of the land campaign, Leyte tracks. Secondary/official Army source (Cannon, Leyte: The Return to the Philippines) still to be added. Checked by check-sources (PR #281): every quote found under its dated heading; Wikidata P625 re-fetched and matches; summary 'Rangers took islands' reworded to 'landed on' (the chronology says they landed to destroy installations). Part 3 (this PR, Part of #275): added Cannon (Leyte: The Return to the Philippines, ch. XXII only) for the end-of-resistance date dispute (20 vs 25 Dec; time.end left at 20 Dec, the chronology's date, so the dispute is shown in a fact), US Army casualties, and the Japanese-casualty range. Cannon says the Japanese figures cannot be determined exactly. Still left out: the day-by-day land campaign (chapters 4-21 of Cannon not read), order of battle, Leyte tracks. Checked by check-sources (PR #290): Cannon ch. XXII and Smith ch. XXXIII re-fetched; every quote found on the printed page its locator gives (by the '--N--' end-of-page markers); USN chronology 20 Dec entry re-checked. Japanese-killed wording changed so it no longer dates the Sixth Army estimate 'to 26 Dec', which Cannon does not state."
   },
   "time": {
     "start": "1944-10-17",
@@ -108,6 +108,77 @@
           "source": "usn-chronology-1944",
           "locator": "20 October, Fri.",
           "quote": "U.S. Sixth Army (Lieutenant General Walter Krueger)"
+        }
+      ]
+    },
+    {
+      "label": "End of organized Japanese resistance on Leyte",
+      "value": "25 December 1944 (Cannon: MacArthur declared all organized resistance ended on the capture of Palompon) vs 20 December 1944 (US Navy chronology: 'Organized Japanese resistance ends on Leyte'). Cannon adds that US troops did not secure the west coast until early January 1945 and that the Eighth Army took over on 26 December.",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "usn-chronology-1944",
+          "locator": "20 December, Wed.",
+          "quote": "Organized Japanese resistance ends on Leyte."
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XXII 'Leyte Is Liberated', p. 361",
+          "quote": "declared that all organized resistance had ended"
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XXII 'Leyte Is Liberated', p. 361",
+          "quote": "On 26 December, General Eichelberger assumed control"
+        }
+      ]
+    },
+    {
+      "label": "US Army battle casualties, 20 Oct 1944-8 May 1945",
+      "value": "15,584 (3,504 killed, 11,991 wounded, 89 missing); Cannon's text rounds this to over 15,500, including more than 3,500 killed and nearly 12,000 wounded",
+      "low": 15584,
+      "high": 15584,
+      "side": "US",
+      "cite": [
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XXII, p. 367",
+          "quote": "The total Army casualties for the Leyte Campaign were over 15,500, including more than 3,500 killed and nearly 12,000 wounded"
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XXII, Table 4, p. 368",
+          "quote": "Total 15,584 3,504 11,991 89"
+        }
+      ]
+    },
+    {
+      "label": "Japanese killed on Leyte (estimates)",
+      "value": "estimates differ widely: about 48,790 killed by 17 March 1945 (Gen. Tomochika, 35th Army chief of staff, of 61,800 on Leyte) to about 80,557 (Sixth Army's estimate of 56,263 killed plus Eighth Army's estimate of 24,294 killed and found dead in the mop-up period, 26 Dec 1944-8 May 1945; the sum is this record's arithmetic, not a figure in the source). Smith gives 'another 70,000 lives, more or less'.",
+      "low": 48790,
+      "high": 80557,
+      "side": "Japanese",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XXII, p. 367",
+          "quote": "The Sixth Army estimated that it had killed 56,263 and captured 389 men"
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XXII, p. 368",
+          "quote": "killed and found dead 24,294 and captured 439 Japanese"
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XXII, p. 368",
+          "quote": "13,010 were alive and 48,790 had been killed by 17 March 1945"
+        },
+        {
+          "source": "smith-triumph-philippines",
+          "locator": "ch. XXXIII 'Conclusion', p. 652",
+          "quote": "The Japanese had already expended another 70,000 lives, more or less, in the defense of Leyte"
         }
       ]
     }
