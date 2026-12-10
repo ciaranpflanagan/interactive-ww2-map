@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1945 (HyperWar copy, fetched in session). The dates are not settled: the start (3 Feb) and end (3 Mar) in time are Wikidata-only, while the chronology records 'Japanese resistance in Manila ceases' under 24 February; both are recorded as a disputed fact and neither is chosen. Geometry is the Wikidata point (representative). LEFT OUT, no source fetched this session: the destruction of the city and civilian deaths (must be recorded with the same care as the battle; needs Army Green Book / Philippine sources), casualty figures, the order of battle, the Intramuros phase. This record is a skeleton and the issue stays open. Checked by check-sources (PR #281): chronology quotes found under their dated headings; Wikidata P580/P582/P625 re-fetched and match. Removed the summary sentence 'Civilian deaths and the destruction of the city are not yet recorded here': it presupposes facts no fetched source supports (they remain listed as left out above). Added the 31 January cite (Nasugbu landing 'designed to outflank the enemy forces defending Manila') to support 'part of the Luzon campaign'."
   },
   "time": {
     "start": "1945-02-03",
@@ -38,12 +38,42 @@
     ]
   },
   "summary": {
-    "text": "Battle in 1945 during World War II fought between Japan and the United States with the Commonwealth of the Philippines.",
+    "text": "The fight for Manila, the Philippine capital, in February 1945, part of the Luzon campaign. A Japanese river gunboat was scuttled as a blockship at Manila on 3 February, and the US Navy chronology records Japanese resistance in the city ceasing on 24 February.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q696931 description"
+        "source": "usn-chronology-1945",
+        "locator": "3 February, Sat.",
+        "quote": "Japanese river gunboat Karatsu [ex-Luzon (PR-7)] is scuttled as blockship at Manila."
+      },
+      {
+        "source": "usn-chronology-1945",
+        "locator": "24 February, Sat.",
+        "quote": "Japanese resistance in Manila ceases."
+      },
+      {
+        "source": "usn-chronology-1945",
+        "locator": "31 January, Wed.",
+        "quote": "designed to outflank the enemy forces defending Manila"
       }
     ]
-  }
+  },
+  "parent": "pacific-war",
+  "facts": [
+    {
+      "label": "End of Japanese resistance in Manila",
+      "value": "24 February 1945 (US Navy chronology) vs 3 March 1945 (Wikidata end date)",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "usn-chronology-1945",
+          "locator": "24 February, Sat.",
+          "quote": "Japanese resistance in Manila ceases."
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q696931 P582"
+        }
+      ]
+    }
+  ]
 }

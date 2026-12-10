@@ -9,14 +9,19 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1945 (HyperWar copy, fetched in session). Start 9 Jan is the Lingayen Gulf landing (chronology); end 15 Aug remains Wikidata-only and is unverified. Geometry is still the Wikidata point (representative). Left out (no Army source fetched this session): the land campaign (Clark, Bataan, Corregidor, the Shimbu/Kembu/Shobu lines), casualty figures, order of battle. Green Book (Smith, Triumph in the Philippines) still to be added. Checked by check-sources (PR #281): chronology quotes found under their dated headings; Wikidata P580/P582/P625 re-fetched and match (end 15 Aug remains Wikidata's date only)."
   },
   "time": {
     "start": "1945-01-09",
     "end": "1945-08-15",
     "precision": "day",
     "cite": [
+      {
+        "source": "usn-chronology-1945",
+        "locator": "9 January, Tue.",
+        "quote": "lands Sixth Army troops (Lieutenant General Walter Krueger, USA) at Lingayen Gulf"
+      },
       {
         "source": "wikidata",
         "locator": "Q703962 P580 / P582"
@@ -38,12 +43,48 @@
     ]
   },
   "summary": {
-    "text": "Major battle in the Philippines Campaign (1944–1945) against Empire of Japan.",
+    "text": "The US return to Luzon, the main island of the Philippines. Sixth Army troops landed at Lingayen Gulf on 9 January 1945 under cover of naval gunfire and escort-carrier aircraft, initially meeting little resistance but facing kamikaze and demolition-boat attacks on the fleet. A second landing at Nasugbu, south of Manila Bay, followed on 31 January, intended to outflank the forces defending Manila.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q703962 description"
+        "source": "usn-chronology-1945",
+        "locator": "9 January, Tue.",
+        "quote": "lands Sixth Army troops (Lieutenant General Walter Krueger, USA) at Lingayen Gulf"
+      },
+      {
+        "source": "usn-chronology-1945",
+        "locator": "9 January, Tue.",
+        "quote": "The troops initially encounter little resistance, but Japanese air attacks and assault demolition boats continue to vex the invasion forces"
+      },
+      {
+        "source": "usn-chronology-1945",
+        "locator": "31 January, Wed.",
+        "quote": "lands Army troops (two RCTs of the 11th Airborne Division) at Nasugbu, south of the entrance to Manila Bay"
+      },
+      {
+        "source": "usn-chronology-1945",
+        "locator": "31 January, Wed.",
+        "quote": "designed to outflank the enemy forces defending Manila"
       }
     ]
-  }
+  },
+  "parent": "pacific-war",
+  "facts": [
+    {
+      "label": "Commanders (US)",
+      "value": "General Douglas MacArthur (overall direction); Vice Admiral Thomas C. Kinkaid (TF 77); Lieutenant General Walter Krueger (Sixth Army)",
+      "side": "US",
+      "cite": [
+        {
+          "source": "usn-chronology-1945",
+          "locator": "9 January, Tue.",
+          "quote": "Under the overall direction of General Douglas MacArthur, USA, TF 77 (Vice Admiral Thomas C. Kinkaid)"
+        },
+        {
+          "source": "usn-chronology-1945",
+          "locator": "9 January, Tue.",
+          "quote": "Sixth Army troops (Lieutenant General Walter Krueger, USA)"
+        }
+      ]
+    }
+  ]
 }

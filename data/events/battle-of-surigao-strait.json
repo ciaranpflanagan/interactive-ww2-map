@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "New record for issue #275 (Part of #275), from the USN Official Chronology 1944 (HyperWar copy). The chronology dates it under 25 Oct without a time of night. Summary kept to what the chronology says. Left out: Wikidata id, casualties, order of battle (not found in sources fetched). Checked by check-sources (PR #278): summary reworded to the chronology's own description (TG 77.2 reinforced by TG 77.3 and TG 70.1)."
+    "notes": "New record for issue #275 (Part of #275), from the USN Official Chronology 1944 (HyperWar copy). The chronology dates it under 25 Oct without a time of night. Summary kept to what the chronology says. Left out: Wikidata id, casualties, order of battle (not found in sources fetched). Checked by check-sources (PR #278): summary reworded to the chronology's own description (TG 77.2 reinforced by TG 77.3 and TG 70.1). Southern Force track added (Part of #275): three day-level positions the chronology prints where Southern Force ships were sunk (Wakaba 24 Oct, Sulu Sea off Panay; Yamagumo 25 Oct, Surigao Strait; Abukuma 26 Oct, SW of Negros). Wakaba's membership is inferred from the chronology's sentence order (the same entry attacks the Southern Force and then names Wakaba); Abukuma's from its torpedoing in the Surigao action. Positions are where ships were sunk, not a logged track; straight segments cross land; approximate. Track checked by check-sources (PR #281): all three positions and dates match the chronology (DMS converted correctly). Wakaba's sinking is in the same sentence as the TG 38.4 attack on the Southern Force in the Sulu Sea, followed by damage to Fuso and Yamashiro; Abukuma is torpedoed in the Surigao action. The 26 Oct point is a damaged ship after the battle, not the force as a whole."
   },
   "time": {
     "start": "1944-10-25",
@@ -70,6 +70,68 @@
         "source": "usn-chronology-1944",
         "locator": "25 October, Wed.",
         "quote": "Hutchins (DD-476) (McManes's flagship) sinks Michisio"
+      }
+    ]
+  },
+  "track": {
+    "accuracy": "approximate",
+    "points": [
+      {
+        "at": "1944-10-24",
+        "coordinates": [
+          121.417,
+          11.833
+        ],
+        "cite": [
+          {
+            "source": "usn-chronology-1944",
+            "locator": "24 October, Tue.",
+            "quote": "planes from Franklin sink destroyer Wakaba off the west coast of Panay, 11°50'N, 121°25'E"
+          },
+          {
+            "source": "usn-chronology-1944",
+            "locator": "24 October, Tue.",
+            "quote": "attack Japanese \"Southern Force\" (Vice Admiral Nishimura Shoji and Vice Admiral Shima Kiyohide) as it proceeds through the Sulu Sea"
+          }
+        ]
+      },
+      {
+        "at": "1944-10-25",
+        "coordinates": [
+          125.333,
+          10.417
+        ],
+        "cite": [
+          {
+            "source": "usn-chronology-1944",
+            "locator": "25 October, Wed.",
+            "quote": "McDermut (DD-677) sinks destroyer Yamagumo, 10°25'N, 125°20'E"
+          },
+          {
+            "source": "usn-chronology-1944",
+            "locator": "25 October, Wed.",
+            "quote": "execute the classic maneuver of \"crossing the tee\" of the Japanese \"Southern Force\""
+          }
+        ]
+      },
+      {
+        "at": "1944-10-26",
+        "coordinates": [
+          122.5,
+          9.333
+        ],
+        "cite": [
+          {
+            "source": "usn-chronology-1944",
+            "locator": "26 October, Thu.",
+            "quote": "USAAF B-24s sink light cruiser Abukuma southwest of Negros Island, 09°20'N, 122°30'E"
+          },
+          {
+            "source": "usn-chronology-1944",
+            "locator": "25 October, Wed.",
+            "quote": "PT-137 torpedoes light cruiser Abukuma"
+          }
+        ]
       }
     ]
   }
