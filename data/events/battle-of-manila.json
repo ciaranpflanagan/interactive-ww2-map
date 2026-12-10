@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1945 (HyperWar copy, fetched in session). The dates are not settled: the start (3 Feb) and end (3 Mar) in time are Wikidata-only, while the chronology records 'Japanese resistance in Manila ceases' under 24 February; both are recorded as a disputed fact and neither is chosen. Geometry is the Wikidata point (representative). Extended in a second pass for issue #275 from Smith, Triumph in the Philippines (US Army Green Book, HyperWar copy fetched in session), chs. XV-XVI: end of organized resistance, US and Japanese casualties, the city's destruction and the civilian death estimate. The Smith volume gives a single estimate of civilian deaths and no range, so the figure is recorded as that source's estimate, not marked disputed because no second source has been fetched. LEFT OUT, no source fetched: Philippine or Japanese casualty figures and any alternative civilian death estimate; a breakdown of how civilians died; the order of battle; the Intramuros phase beyond the cited passages."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1945 (HyperWar copy, fetched in session). The dates are not settled: the start (3 Feb) and end (3 Mar) in time were first Wikidata-only (Smith now also gives 3 February through 3 March), while the chronology records 'Japanese resistance in Manila ceases' under 24 February; both are recorded as a disputed fact and neither is chosen. Geometry is the Wikidata point (representative). Extended in a second pass for issue #275 from Smith, Triumph in the Philippines (US Army Green Book, HyperWar copy fetched in session), chs. XV-XVI: end of organized resistance, US and Japanese casualties, the city's destruction and the civilian death estimate. The Smith volume gives a single estimate of civilian deaths and no range, so the figure is recorded as that source's estimate, not marked disputed because no second source has been fetched. LEFT OUT, no source fetched: Philippine or Japanese casualty figures and any alternative civilian death estimate; a breakdown of how civilians died; the order of battle; the Intramuros phase beyond the cited passages. Checked by check-sources (PR #284): every Smith quote found in the HyperWar ch. XVI text (re-fetched) at the stated page; added cites for the Table 5 totals (p. 307), the city's destruction, the 17-23 February artillery dates and the 23 February date of the hostage release; summary now quotes the casualty sentences it relies on, and the two USN chronology cites the rewritten summary no longer uses (3 Feb gunboat, 24 Feb) were dropped from it (the 24 February date stays cited in the disputed end fact)."
   },
   "time": {
     "start": "1945-02-03",
@@ -24,7 +24,7 @@
       {
         "source": "smith-triumph-philippines",
         "locator": "ch. XVI 'Conclusions', p. 306",
-        "quote": "from 3 February through 3 March"
+        "quote": "in the metropolitan area from 3 February through 3 March"
       }
     ]
   },
@@ -43,18 +43,8 @@
     ]
   },
   "summary": {
-    "text": "The fight for Manila, the Philippine capital, February-March 1945, part of the Luzon campaign. The US Army history dates the battle 3 February to 3 March and records the city largely destroyed, some 16,000 Japanese and over 1,000 US soldiers killed, and an estimated 100,000 Filipino civilian deaths.",
+    "text": "The fight for Manila, the Philippine capital, February-March 1945, part of the Luzon campaign. The US Army history dates the battle 3 February to 3 March and records the city largely destroyed, some 16,000 Japanese and over 1,000 US troops killed, and an estimated 100,000 Filipino civilian deaths.",
     "cite": [
-      {
-        "source": "usn-chronology-1945",
-        "locator": "3 February, Sat.",
-        "quote": "Japanese river gunboat Karatsu [ex-Luzon (PR-7)] is scuttled as blockship at Manila."
-      },
-      {
-        "source": "usn-chronology-1945",
-        "locator": "24 February, Sat.",
-        "quote": "Japanese resistance in Manila ceases."
-      },
       {
         "source": "usn-chronology-1945",
         "locator": "31 January, Wed.",
@@ -63,7 +53,17 @@
       {
         "source": "smith-triumph-philippines",
         "locator": "ch. XVI 'Conclusions', p. 306",
-        "quote": "from 3 February through 3 March"
+        "quote": "XIV Corps lost over 1,000 men killed and 5,500 wounded in the metropolitan area from 3 February through 3 March"
+      },
+      {
+        "source": "smith-triumph-philippines",
+        "locator": "ch. XVI 'Conclusions', p. 306",
+        "quote": "The Japanese lost some 16,000 men killed in and around Manila"
+      },
+      {
+        "source": "smith-triumph-philippines",
+        "locator": "ch. XVI 'Conclusions', p. 307",
+        "quote": "The city was a shambles after the battle was over"
       },
       {
         "source": "smith-triumph-philippines",
@@ -104,6 +104,11 @@
           "source": "smith-triumph-philippines",
           "locator": "ch. XVI 'Conclusions', p. 306",
           "quote": "XIV Corps lost over 1,000 men killed and 5,500 wounded"
+        },
+        {
+          "source": "smith-triumph-philippines",
+          "locator": "ch. XVI, Table 5 'Casualties in Battle for Manila', p. 307",
+          "quote": "Total 1,010 5,565 6,575"
         }
       ]
     },
@@ -142,6 +147,11 @@
         {
           "source": "smith-triumph-philippines",
           "locator": "ch. XVI 'Conclusions', p. 307",
+          "quote": "much of it destroyed, damaged beyond repair, or reparable only at great expense in time and money"
+        },
+        {
+          "source": "smith-triumph-philippines",
+          "locator": "ch. XVI 'Conclusions', p. 307",
           "quote": "39 of 100 or more large and small bridges had been destroyed, including the 6 over the Pasig River"
         },
         {
@@ -155,6 +165,11 @@
       "label": "Civilian hostages at Intramuros",
       "value": "About 3,000 civilian hostages (mostly women, children, nuns and priests) were let out of two churches on 23 February; US forces found most of the men dead in the dungeons of Fort Santiago, where the Japanese had murdered them",
       "cite": [
+        {
+          "source": "smith-triumph-philippines",
+          "locator": "ch. XVI, p. 300",
+          "quote": "The casualties of the 145th Infantry's two battalions for 23 February"
+        },
         {
           "source": "smith-triumph-philippines",
           "locator": "ch. XVI, p. 299",
@@ -180,6 +195,11 @@
           "source": "smith-triumph-philippines",
           "locator": "ch. XVI, p. 294",
           "quote": "Intramuros would be practically razed"
+        },
+        {
+          "source": "smith-triumph-philippines",
+          "locator": "ch. XVI, p. 294",
+          "quote": "a massive artillery preparation that would last from 17 to 23 February"
         }
       ]
     }
