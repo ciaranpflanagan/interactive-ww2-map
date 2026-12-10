@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "New record for issue #286 from Romanus and Sunderland, Stilwell's Command Problems (CMH Green Book), chapter 6, pp. 253-256. Start (17 May 1944, airstrip seized) and end (3 August 1944, Myitkyina declared secure) agree with Wikidata Q19840798 P580/P582. The point is Wikidata P625, kept as representative (Myitkyina town and its airstrips). The casualty table is the Green Book's 'direct cost to the Allies' and is a single source, so no range or disputed flag; Japanese losses are not given as a total there. The Green Book itself notes that some Chinese counted as killed may have been deserters or lost in fighting among Chinese units. Left out: Japanese strength and losses, the Chindit and Merrill's Marauders order of battle, and the wider Mogaung campaign."
+    "status": "agent-checked",
+    "notes": "New record for issue #286 from Romanus and Sunderland, Stilwell's Command Problems (CMH Green Book), chapter 6, pp. 228-254. Start (17 May 1944, airstrip seized) and end (3 August 1944, Myitkyina declared secure) agree with Wikidata Q19840798 P580/P582. The point is Wikidata P625, kept as representative (Myitkyina town and its airstrips). The casualty table is the Green Book's 'direct cost to the Allies' and is a single source, so no range or disputed flag; Japanese losses are not given as a total there. The Green Book itself notes that some Chinese counted as killed may have been deserters or lost in fighting among Chinese units. Left out: Japanese strength and losses, the Chindit and Merrill's Marauders order of battle, and the wider Mogaung campaign."
   },
   "time": {
     "start": "1944-05-17",

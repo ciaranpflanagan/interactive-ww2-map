@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #286 from Romanus and Sunderland, Stilwell's Command Problems (CMH Green Book), pp. 174 and 194. The end date (22 June 1944) is the date the Green Book gives for the Imphal-Kohima road reopening, which matches Wikidata; the siege of the garrison proper is 4-20 April. The Wikidata point (Kohima town) is kept as representative. Left out: casualties and strengths (the Green Book gives none for Kohima; a British or Indian official history is needed), the Shangshak link, and place-level geometry. The Indian official history was not found as fetchable text on HyperWar."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #286 from Romanus and Sunderland, Stilwell's Command Problems (CMH Green Book), p. 194. The end date (22 June 1944) is the date the Green Book gives for the Imphal-Kohima road reopening, which matches Wikidata; the siege of the garrison proper is 4-20 April. The Wikidata point (Kohima town) is kept as representative. Left out: casualties and strengths (the Green Book gives none for Kohima; a British or Indian official history is needed), the Shangshak link, and place-level geometry. The Indian official history was not found as fetchable text on HyperWar."
   },
   "time": {
     "start": "1944-04-04",
@@ -49,7 +49,7 @@
     ]
   },
   "summary": {
-    "text": "In April 1944 the Japanese 31st Division attacked Kohima, in the hills north of Imphal. A small garrison, reinforced by the 4th Battalion of the Queen's Own Royal West Kent Regiment, held out until relieved on 20 April, which gave 33 Corps time to gather around Dimapur. The Japanese kept blocking the road between Imphal and Kohima until 22 June.",
+    "text": "In April 1944 the Japanese 31st Division attacked Kohima, north of Imphal. A small garrison, reinforced by the 4th Battalion of the Queen's Own Royal West Kent Regiment, held out until relieved on 20 April, which gave 33 Corps time to gather around Dimapur. The Japanese kept blocking the road between Imphal and Kohima until 22 June.",
     "cite": [
       {
         "source": "romanus-sunderland-command-problems",
@@ -75,6 +75,11 @@
         "source": "romanus-sunderland-command-problems",
         "locator": "p. 194",
         "quote": "They held desperately until 22 June when the road was reopened."
+      },
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 194",
+        "quote": "Relief of Kohima left the Japanese still barring the road from Imphal north to Kohima."
       }
     ]
   },
