@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1945 (HyperWar copy, fetched in session). Start 9 Jan is the Lingayen Gulf landing (chronology); end 15 Aug remains Wikidata-only and is unverified. Geometry is still the Wikidata point (representative). Left out (no Army source fetched this session): the land campaign (Clark, Bataan, Corregidor, the Shimbu/Kembu/Shobu lines), casualty figures, order of battle. Green Book (Smith, Triumph in the Philippines) still to be added. Checked by check-sources (PR #281): chronology quotes found under their dated headings; Wikidata P580/P582/P625 re-fetched and match (end 15 Aug remains Wikidata's date only). Part 3 (this PR, Part of #275): end date 15 Aug now cites Smith (hostilities ended 15 Aug; Smith says fighting was ongoing, so it is the war's end, not a clean end of the campaign). Combined Luzon+Southern Philippines US casualty figure added; the 46,930 low/high is the sum of the two quoted figures (arithmetic by this record); Smith says 'almost 47,000'. Japanese Luzon casualty totals and the land campaign are still left out (only chapters XXIX and XXXIII read). Checked by check-sources (PR #290): Smith ch. XXIX and XXXIII re-fetched; every quote found on the printed page its locator gives. 'Engaged by about three Army divisions' corrected to Smith's 'major portions of three U.S. Army infantry divisions'."
+    "status": "unreviewed",
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1945 (HyperWar copy, fetched in session). Start 9 Jan is the Lingayen Gulf landing (chronology); end 15 Aug remains Wikidata-only and is unverified. Geometry is still the Wikidata point (representative). Left out (no Army source fetched this session): the land campaign (Clark, Bataan, Corregidor, the Shimbu/Kembu/Shobu lines), casualty figures, order of battle. Green Book (Smith, Triumph in the Philippines) still to be added. Checked by check-sources (PR #281): chronology quotes found under their dated headings; Wikidata P580/P582/P625 re-fetched and match (end 15 Aug remains Wikidata's date only). Part 3 (this PR, Part of #275): end date 15 Aug now cites Smith (hostilities ended 15 Aug; Smith says fighting was ongoing, so it is the war's end, not a clean end of the campaign). Combined Luzon+Southern Philippines US casualty figure added; the 46,930 low/high is the sum of the two quoted figures (arithmetic by this record); Smith says 'almost 47,000'. Japanese Luzon casualty totals and the land campaign are still left out (only chapters XXIX and XXXIII read). Checked by check-sources (PR #290): Smith ch. XXIX and XXXIII re-fetched; every quote found on the printed page its locator gives. 'Engaged by about three Army divisions' corrected to Smith's 'major portions of three U.S. Army infantry divisions'. Part 4 (this PR, Part of #275): added Smith's two Japanese totals from ch. XXXIII (p. 651). They are not a Luzon-only killed figure and the two numbers measure different things, so they are given as stated; the low/high fields hold the two figures only because the schema needs them. A Luzon-only Japanese death toll is still left out (not found in the chapters read). Needs an independent check."
   },
   "time": {
     "start": "1945-01-09",
@@ -123,6 +123,25 @@
           "source": "smith-triumph-philippines",
           "locator": "ch. XXXIII 'Conclusion', p. 652",
           "quote": "10,380 killed and 36,550 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Japanese forces contained or removed, Luzon and the central and southern islands",
+      "value": "Over 380,000 Japanese were contained or taken out of the war by Southwest Pacific forces on Luzon and the central and southern islands (a count of men rendered unavailable, not a death toll); almost 115,000, including noncombatant civilians, were still at large on 15 August 1945.",
+      "low": 115000,
+      "high": 380000,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "smith-triumph-philippines",
+          "locator": "ch. XXXIII, p. 651",
+          "quote": "almost 115,000 Japanese"
+        },
+        {
+          "source": "smith-triumph-philippines",
+          "locator": "ch. XXXIII, p. 651",
+          "quote": "contained or taken out of the war over 380,000 Japanese"
         }
       ]
     }
