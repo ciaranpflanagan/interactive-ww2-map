@@ -44,5 +44,26 @@
         "locator": "Q27548777 description"
       }
     ]
-  }
+  },
+  "modern": [
+    {
+      "name": "Isurava village, Kokoda Track",
+      "kind": "landmark",
+      "coordinates": [
+        147.73333,
+        -9.0
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Isurava, Papua New Guinea § coordinates (revision 1276864688)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Isurava, Papua New Guinea § lead (revision 1276864688)",
+          "quote": "a small village in Papua New Guinea, located in Oro Province, on the Kokoda Track"
+        }
+      ]
+    }
+  ]
 }

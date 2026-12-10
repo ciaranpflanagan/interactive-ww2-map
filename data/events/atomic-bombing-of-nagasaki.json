@@ -153,5 +153,34 @@
         }
       ]
     }
+  ],
+  "modern": [
+    {
+      "name": "Nagasaki Peace Park",
+      "kind": "memorial",
+      "coordinates": [
+        129.8632,
+        32.7757
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Nagasaki Peace Park § infobox coordinates (revision 1381056031)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Park established",
+          "value": "1955",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Nagasaki Peace Park § lead (revision 1381056031)",
+              "quote": "Established in 1955"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

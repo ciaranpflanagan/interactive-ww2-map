@@ -234,5 +234,47 @@
         }
       ]
     }
+  ],
+  "modern": [
+    {
+      "name": "Cornerstone of Peace (Itoman)",
+      "kind": "memorial",
+      "coordinates": [
+        127.72503,
+        26.09519
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Cornerstone of Peace § coordinates (revision 1387347712)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Unveiled",
+          "value": "23 June 1995",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Cornerstone of Peace § History (revision 1387347712)",
+              "quote": "unveiled on 23 June 1995"
+            }
+          ]
+        },
+        {
+          "label": "Names inscribed (as of June 2015)",
+          "value": "241,281",
+          "low": 241281,
+          "high": 241281,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Cornerstone of Peace § Names (revision 1387347712)",
+              "quote": "As of June 2015, there were 241,281 names"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

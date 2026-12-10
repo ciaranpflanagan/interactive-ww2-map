@@ -134,5 +134,60 @@
         }
       ]
     }
+  ],
+  "modern": [
+    {
+      "name": "Kranji War Cemetery",
+      "kind": "cemetery",
+      "coordinates": [
+        103.75778,
+        1.41972
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Kranji War Cemetery § infobox coordinates (revision 1356724923)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Designated Singapore's war cemetery",
+          "value": "1946",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Kranji War Cemetery § History (revision 1356724923)",
+              "quote": "After the war, in 1946, it was decided that Kranji would be designated as Singapore's war cemetery"
+            }
+          ]
+        },
+        {
+          "label": "Second World War casualties buried or commemorated",
+          "value": "4,461",
+          "low": 4461,
+          "high": 4461,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Kranji War Cemetery § lead (revision 1356724923)",
+              "quote": "There are 4,461 World War II casualties buried or commemorated at this cemetery"
+            }
+          ]
+        },
+        {
+          "label": "Names on the Singapore Memorial",
+          "value": "24,346",
+          "low": 24346,
+          "high": 24346,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Kranji War Cemetery § Singapore Memorial (revision 1356724923)",
+              "quote": "with the names of 24,346 Allied soldiers, sailors, and airmen inscribed on its walls"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

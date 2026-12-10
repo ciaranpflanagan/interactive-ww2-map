@@ -301,5 +301,34 @@
       ]
     }
   ],
-  "parent": "pacific-war"
+  "parent": "pacific-war",
+  "modern": [
+    {
+      "name": "USS Arizona Memorial",
+      "kind": "memorial",
+      "coordinates": [
+        -157.95,
+        21.365
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "USS Arizona Memorial § infobox coordinates (revision 1376676216)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Memorial dedicated",
+          "value": "30 May 1962",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "USS Arizona Memorial § History (revision 1376676216)",
+              "quote": "formally dedicated on May 30, 1962"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

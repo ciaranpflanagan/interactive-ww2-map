@@ -203,5 +203,47 @@
         }
       ]
     }
+  ],
+  "modern": [
+    {
+      "name": "Manila American Cemetery and Memorial",
+      "kind": "cemetery",
+      "coordinates": [
+        121.05,
+        14.541
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Manila American Cemetery § infobox coordinates (revision 1377386574)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Established",
+          "value": "1948",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Manila American Cemetery § Categories (revision 1377386574)",
+              "quote": "1948 establishments in the Philippines"
+            }
+          ]
+        },
+        {
+          "label": "Graves",
+          "value": "17,206",
+          "low": 17206,
+          "high": 17206,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Manila American Cemetery § lead (revision 1377386574)",
+              "quote": "With a total of 17,206 graves"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

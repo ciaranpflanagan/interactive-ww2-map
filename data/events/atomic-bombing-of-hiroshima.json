@@ -146,5 +146,45 @@
         }
       ]
     }
+  ],
+  "modern": [
+    {
+      "name": "Hiroshima Peace Memorial (Genbaku Dome)",
+      "kind": "memorial",
+      "coordinates": [
+        132.45361,
+        34.39556
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Hiroshima Peace Memorial § infobox coordinates (revision 1387347785)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "City council resolved to preserve the ruin",
+          "value": "1966",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hiroshima Peace Memorial § lead / History (revision 1387347785)",
+              "quote": "In 1966, the Hiroshima City Council adopted a resolution on the permanent preservation of the Genbaku Dome"
+            }
+          ]
+        },
+        {
+          "label": "UNESCO World Heritage listing",
+          "value": "1996",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hiroshima Peace Memorial § lead (revision 1387347785)",
+              "quote": "designated a UNESCO World Heritage Site in 1996"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

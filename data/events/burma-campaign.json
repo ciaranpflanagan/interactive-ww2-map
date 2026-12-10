@@ -46,5 +46,76 @@
         "locator": "Q221519 description"
       }
     ]
-  }
+  },
+  "modern": [
+    {
+      "name": "Thanbyuzayat War Cemetery",
+      "kind": "cemetery",
+      "coordinates": [
+        97.7184,
+        15.9727
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Thanbyuzayat War Cemetery § infobox coordinates (revision 1371944605)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Formally inaugurated",
+          "value": "10 December 1946",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Thanbyuzayat War Cemetery § History (revision 1371944605)",
+              "quote": "formally inaugurated on 10 December 1946"
+            }
+          ]
+        },
+        {
+          "label": "Second World War burials",
+          "value": "3,149 Commonwealth and 621 Dutch",
+          "low": 3770,
+          "high": 3770,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Thanbyuzayat War Cemetery § Burials (revision 1371944605)",
+              "quote": "There are 3,149 Commonwealth and 621 Dutch burials"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kanchanaburi War Cemetery",
+      "kind": "cemetery",
+      "coordinates": [
+        99.52556,
+        14.03167
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Kanchanaburi War Cemetery § infobox coordinates (revision 1365551639)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Graves",
+          "value": "6,982",
+          "low": 6982,
+          "high": 6982,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Kanchanaburi War Cemetery § lead (revision 1365551639)",
+              "quote": "The cemetery contains 6,982 graves"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

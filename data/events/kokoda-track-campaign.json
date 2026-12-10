@@ -128,5 +128,42 @@
         ]
       }
     ]
-  }
+  },
+  "modern": [
+    {
+      "name": "Port Moresby (Bomana) War Cemetery",
+      "kind": "cemetery",
+      "coordinates": [
+        147.2511,
+        -9.3958
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Port Moresby (Bomana) War Cemetery § infobox coordinates (revision 1321841907)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Commonwealth burials",
+          "value": "3,824–3,826",
+          "low": 3824,
+          "high": 3826,
+          "disputed": true,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Port Moresby (Bomana) War Cemetery § lead (revision 1321841907)",
+              "quote": "The remains of 3,826 Commonwealth soldiers, 699 of them unidentified"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Port Moresby (Bomana) War Cemetery § infobox (revision 1321841907)",
+              "quote": "3,824"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
