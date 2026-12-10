@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. CHECKED (check-sources, PR #289): the `modern` entries were verified against the cited Wikipedia revisions (raw wikitext fetched); quotes appear in the text and coordinates match the article's coord templates. Only the modern entries were checked; the rest of this record is still an unverified import."
   },
   "time": {
     "start": "1942-01-01",
@@ -76,8 +76,6 @@
         {
           "label": "Second World War burials",
           "value": "3,149 Commonwealth and 621 Dutch",
-          "low": 3770,
-          "high": 3770,
           "cite": [
             {
               "source": "wikipedia",
