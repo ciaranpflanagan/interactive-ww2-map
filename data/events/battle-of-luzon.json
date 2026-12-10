@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1945 (HyperWar copy, fetched in session). Start 9 Jan is the Lingayen Gulf landing (chronology); end 15 Aug remains Wikidata-only and is unverified. Geometry is still the Wikidata point (representative). Left out (no Army source fetched this session): the land campaign (Clark, Bataan, Corregidor, the Shimbu/Kembu/Shobu lines), casualty figures, order of battle. Green Book (Smith, Triumph in the Philippines) still to be added. Checked by check-sources (PR #281): chronology quotes found under their dated headings; Wikidata P580/P582/P625 re-fetched and match (end 15 Aug remains Wikidata's date only)."
+    "status": "unreviewed",
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1945 (HyperWar copy, fetched in session). Start 9 Jan is the Lingayen Gulf landing (chronology); end 15 Aug remains Wikidata-only and is unverified. Geometry is still the Wikidata point (representative). Left out (no Army source fetched this session): the land campaign (Clark, Bataan, Corregidor, the Shimbu/Kembu/Shobu lines), casualty figures, order of battle. Green Book (Smith, Triumph in the Philippines) still to be added. Checked by check-sources (PR #281): chronology quotes found under their dated headings; Wikidata P580/P582/P625 re-fetched and match (end 15 Aug remains Wikidata's date only). Part 3 (this PR, Part of #275): end date 15 Aug now cites Smith (hostilities ended 15 Aug; Smith says fighting was ongoing, so it is the war's end, not a clean end of the campaign). Combined Luzon+Southern Philippines US casualty figure added; the 46,930 low/high is the sum of the two quoted figures (arithmetic by this record); Smith says 'almost 47,000'. Japanese Luzon casualty totals and the land campaign are still left out (only chapters XXIX and XXXIII read)."
   },
   "time": {
     "start": "1945-01-09",
@@ -25,6 +25,16 @@
       {
         "source": "wikidata",
         "locator": "Q703962 P580 / P582"
+      },
+      {
+        "source": "smith-triumph-philippines",
+        "locator": "ch. XXXIII 'Conclusion', p. 651",
+        "quote": "On 15 August 1945 almost 115,000 Japanese"
+      },
+      {
+        "source": "smith-triumph-philippines",
+        "locator": "ch. XXIX 'Pursuit in Northern Luzon', p. 577",
+        "quote": "At the end of hostilities on 15 August"
       }
     ]
   },
@@ -83,6 +93,36 @@
           "source": "usn-chronology-1945",
           "locator": "9 January, Tue.",
           "quote": "Sixth Army troops (Lieutenant General Walter Krueger, USA)"
+        }
+      ]
+    },
+    {
+      "label": "End of the campaign",
+      "value": "15 August 1945 is the date hostilities ended, but fighting had not stopped: Smith writes that the campaign for Luzon and the Southern Philippines was 'not quite finished' and that the Shobu Group in northern Luzon was still engaged by about three Army divisions on that date.",
+      "cite": [
+        {
+          "source": "smith-triumph-philippines",
+          "locator": "ch. XXXIII 'Conclusion', p. 651",
+          "quote": "the campaign for the reconquest of Luzon and the Southern Philippines was not quite finished as of 15 August 1945"
+        },
+        {
+          "source": "smith-triumph-philippines",
+          "locator": "ch. XXXIII 'Conclusion', p. 651",
+          "quote": "On 15 August 1945 almost 115,000 Japanese"
+        }
+      ]
+    },
+    {
+      "label": "US ground-force battle casualties, Luzon and the Southern Philippines (combined; excludes Leyte-Samar)",
+      "value": "almost 47,000: 10,380 killed and 36,550 wounded (Sixth and Eighth Armies). Not a Luzon-only figure.",
+      "low": 46930,
+      "high": 46930,
+      "side": "US",
+      "cite": [
+        {
+          "source": "smith-triumph-philippines",
+          "locator": "ch. XXXIII 'Conclusion', p. 652",
+          "quote": "10,380 killed and 36,550 wounded"
         }
       ]
     }
