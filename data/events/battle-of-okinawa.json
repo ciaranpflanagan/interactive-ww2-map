@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Deepened for issue #276 (Part of #276) from the CMH Green Book Okinawa: The Last Battle (HyperWar), chapters III, IV and XVIII. DATES: start is L-Day, 1 April 1945. The end is 2 July 1945, when the Green Book says the Ryukyus campaign was declared ended; Wikidata's 23 June (the start of the mop-up) was replaced. Organised resistance ended about 21-22 June. GEOMETRY: still the Wikidata representative point (128, 26.5); the Hagushi beaches are named in the text but not drawn. FIGURES: all from one official history; Japanese and later Okinawan figures were not read, so none is set disputed. The ~110,000 Japanese dead is the Green Book's own approximation, and its footnote says only killed actually counted were used. LEFT OUT: a total of Okinawan civilian deaths (the chapters read give none, only the 80,000 who came out of the caves); British Pacific Fleet losses; the kamikaze totals for May-June (only 26 March-30 April is quoted); Japanese garrison strength; the Yamato's casualties; images. Parent: pacific-war. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim. Page locators corrected: mop-up start p. 471; Japanese dead pp. 473-474; prisoners and aircraft p. 474."
+    "notes": "Deepened for issue #276 (Part of #276) from the CMH Green Book Okinawa: The Last Battle (HyperWar), chapters III, IV and XVIII. DATES: start is L-Day, 1 April 1945. The end is 2 July 1945, when the Green Book says the Ryukyus campaign was declared ended; Wikidata's 23 June (the start of the mop-up) was replaced. Organised resistance ended about 21-22 June. GEOMETRY: still the Wikidata representative point (128, 26.5); the Hagushi beaches are named in the text but not drawn. FIGURES: all from one official history; Japanese and later Okinawan figures were not read, so none is set disputed. The ~110,000 Japanese dead is the Green Book's own approximation, and its footnote says only killed actually counted were used. LEFT OUT: a total of Okinawan civilian deaths (the chapters read give none, only the 80,000 who came out of the caves); British Pacific Fleet losses; Japanese garrison strength; the Yamato's casualties; images. Parent: pacific-war. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim. Page locators corrected: mop-up start p. 471; Japanese dead pp. 473-474; prisoners and aircraft p. 474. PR for #276 (second pass): added the whole-campaign Kamikaze totals from Ch. XIV p. 364 (1,465 planes in ten organised attacks, 1,900 sorties, 28 ships sunk by air action). STILL LEFT OUT: a total of Okinawan civilian deaths (Green Book Ch. XVI and XVIII, Appendix C read; none given); Japanese figures. CHECKED (check-sources, PR #285): the USSBS Report 3 and Green Book Ch. XIV cites were verified against the fetched HyperWar copies; quotes appear verbatim and page locators match the page markers."
   },
   "time": {
     "start": "1945-04-01",
@@ -184,6 +184,53 @@
           "source": "cmh-okinawa-last-battle",
           "locator": "Ch. XVIII, Okinawa Civilians, p. 468",
           "quote": "Eighty thousand Okinawa civilians"
+        }
+      ]
+    },
+    {
+      "label": "Organised Kamikaze attacks, 6 April-22 June 1945 (total planes employed in ten attacks)",
+      "value": "1,465",
+      "low": 1465,
+      "high": 1465,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-okinawa-last-battle",
+          "locator": "Ch. XIV, Enemy Air Attacks, p. 364",
+          "quote": "Between 6 April and 22 June there were ten organized Kamikaze attacks, employing a total of 1,465 planes"
+        }
+      ]
+    },
+    {
+      "label": "Suicide sorties against the fleet during the campaign, including small-scale attacks",
+      "value": "1,900",
+      "low": 1900,
+      "high": 1900,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-okinawa-last-battle",
+          "locator": "Ch. XIV, Enemy Air Attacks, p. 364",
+          "quote": "bringing the total number of suicide sorties during the campaign to 1,900"
+        }
+      ]
+    },
+    {
+      "label": "Allied ships sunk by Japanese air action during the campaign (a further 225 damaged; suicide planes sank 26 and damaged 164)",
+      "value": "28",
+      "low": 28,
+      "high": 28,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-okinawa-last-battle",
+          "locator": "Ch. XIV, Enemy Air Attacks, p. 364",
+          "quote": "Twenty-eight ships were sunk and 225 damaged by Japanese air action during the campaign"
+        },
+        {
+          "source": "cmh-okinawa-last-battle",
+          "locator": "Ch. XIV, Enemy Air Attacks, p. 364",
+          "quote": "Suicide planes accounted for 26 of the 28 vessels sunk and for 164 of the 225 damaged"
         }
       ]
     }
