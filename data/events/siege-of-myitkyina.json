@@ -1,0 +1,189 @@
+{
+  "id": "siege-of-myitkyina",
+  "name": "Siege of Myitkyina",
+  "kind": "battle",
+  "theatre": "pacific",
+  "parent": "burma-campaign",
+  "wikidata": "Q19840798",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New record for issue #286 from Romanus and Sunderland, Stilwell's Command Problems (CMH Green Book), chapter 6, pp. 253-256. Start (17 May 1944, airstrip seized) and end (3 August 1944, Myitkyina declared secure) agree with Wikidata Q19840798 P580/P582. The point is Wikidata P625, kept as representative (Myitkyina town and its airstrips). The casualty table is the Green Book's 'direct cost to the Allies' and is a single source, so no range or disputed flag; Japanese losses are not given as a total there. The Green Book itself notes that some Chinese counted as killed may have been deserters or lost in fighting among Chinese units. Left out: Japanese strength and losses, the Chindit and Merrill's Marauders order of battle, and the wider Mogaung campaign."
+  },
+  "time": {
+    "start": "1944-05-17",
+    "end": "1944-08-03",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 254",
+        "quote": "When Stilwell's men stood on the main airstrip at Myitkyina on 17 May 1944"
+      },
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 253",
+        "quote": "at 1545, 3 August, Myitkyina was officially called secure."
+      },
+      {
+        "source": "wikidata",
+        "locator": "Q19840798 P580 / P582"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      97.39361111111111,
+      25.386666666666667
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q19840798 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Allied forces seized the main Myitkyina airstrip on 17 May 1944, but the town was not taken at once: a series of attacks followed. Myitkyina was declared secure at 15:45 on 3 August 1944, with 187 prisoners taken.",
+    "cite": [
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 228",
+        "quote": "The seizure of the principal airstrip at Myitkyina on 17 May was a stunning"
+      },
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 251",
+        "quote": "the series of attacks made since 17 May had its cumulative effect."
+      },
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 253",
+        "quote": "at 1545, 3 August, Myitkyina was officially called secure."
+      },
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 253",
+        "quote": "One hundred eighty-seven Japanese prisoners were taken, most of them patients."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Japanese prisoners taken when Myitkyina was declared secure",
+      "value": "187",
+      "low": 187,
+      "high": 187,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "romanus-sunderland-command-problems",
+          "locator": "p. 253",
+          "quote": "One hundred eighty-seven Japanese prisoners were taken, most of them patients."
+        }
+      ]
+    },
+    {
+      "label": "Japanese withdrawing under Colonel Maruyama",
+      "value": "about 600",
+      "low": 600,
+      "high": 600,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "romanus-sunderland-command-problems",
+          "locator": "p. 253",
+          "quote": "Colonel Maruyama made good his withdrawal with about 600 men."
+        }
+      ]
+    },
+    {
+      "label": "Chinese killed at Myitkyina (direct cost to the Allies)",
+      "value": "972",
+      "low": 972,
+      "high": 972,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "romanus-sunderland-command-problems",
+          "locator": "p. 253",
+          "quote": "Chinese 972 3,184 188"
+        }
+      ]
+    },
+    {
+      "label": "Chinese wounded at Myitkyina",
+      "value": "3,184",
+      "low": 3184,
+      "high": 3184,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "romanus-sunderland-command-problems",
+          "locator": "p. 253",
+          "quote": "Chinese 972 3,184 188"
+        }
+      ]
+    },
+    {
+      "label": "Chinese sick at Myitkyina",
+      "value": "188",
+      "low": 188,
+      "high": 188,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "romanus-sunderland-command-problems",
+          "locator": "p. 253",
+          "quote": "Chinese 972 3,184 188"
+        }
+      ]
+    },
+    {
+      "label": "Americans killed at Myitkyina",
+      "value": "272",
+      "low": 272,
+      "high": 272,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "romanus-sunderland-command-problems",
+          "locator": "p. 253",
+          "quote": "American 272 955 980"
+        }
+      ]
+    },
+    {
+      "label": "Americans wounded at Myitkyina",
+      "value": "955",
+      "low": 955,
+      "high": 955,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "romanus-sunderland-command-problems",
+          "locator": "p. 253",
+          "quote": "American 272 955 980"
+        }
+      ]
+    },
+    {
+      "label": "Americans sick at Myitkyina",
+      "value": "980",
+      "low": 980,
+      "high": 980,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "romanus-sunderland-command-problems",
+          "locator": "p. 253",
+          "quote": "American 272 955 980"
+        }
+      ]
+    }
+  ]
+}
