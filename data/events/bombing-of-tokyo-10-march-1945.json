@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate, AAF in WWII Vol. V, ch. 20 (HyperWar). DATES: the chapter dates the mission by its departure day (9 March) and says the first fires were marked just after midnight, so this record keeps 10 March, the day the bombs fell. GEOMETRY: still the Wikidata representative point; the chapter describes the target as a rectangle about four by three miles but gives no coordinates, so no area is drawn. CASUALTIES: the 83,793 dead and 40,918 wounded are the official Japanese toll as reported by this one source; other estimates (higher figures are commonly quoted) were not read, so this is not marked disputed, but the true toll is uncertain. LEFT OUT: other estimates of dead, the USSBS Tokyo report, a drawn burned area, images."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate, AAF in WWII Vol. V, ch. 20 (HyperWar). DATES: the chapter dates the mission by its departure day (9 March) and says the first fires were marked just after midnight, so this record keeps 10 March, the day the bombs fell. GEOMETRY: still the Wikidata representative point; the chapter describes the target as a rectangle about four by three miles but gives no coordinates, so no area is drawn. CASUALTIES: the 83,793 dead and 40,918 wounded are the official Japanese toll as reported by this one source; other estimates (higher figures are commonly quoted) were not read, so this is not marked disputed, but the true toll is uncertain. LEFT OUT: other estimates of dead, the USSBS Tokyo report, a drawn burned area, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim. Midnight marking locator corrected to p. 615; a p. 615 cite added for the low-altitude attack."
   },
   "time": {
     "start": "1945-03-10",
@@ -19,7 +19,7 @@
     "cite": [
       {
         "source": "craven-cate-aaf-v-20",
-        "locator": "Night attack of 9-10 March, p. 614",
+        "locator": "Night attack of 9-10 March, p. 615",
         "quote": "a few minutes after midnight marked them with fires"
       },
       {
@@ -50,6 +50,11 @@
         "source": "craven-cate-aaf-v-20",
         "locator": "Night attack of 9-10 March, p. 614",
         "quote": "334 B-29's would take off"
+      },
+      {
+        "source": "craven-cate-aaf-v-20",
+        "locator": "Night attack of 9-10 March, p. 615",
+        "quote": "The three wings came in low, at altitudes varying from 4,900 to 9,200 feet"
       },
       {
         "source": "craven-cate-aaf-v-20",

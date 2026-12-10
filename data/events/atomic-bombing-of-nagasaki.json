@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate Vol. V ch. 23 (HyperWar) and the USN chronology. CASUALTIES: the Japanese official figures count verified cases only, and the USSBS gave minimum estimates; recorded as ranges (low = Japanese official, high = USSBS minimum), disputed. The USSBS and Manhattan Engineer District reports themselves and later estimates were not read. GEOMETRY: representative Wikidata point. The chapter says ground zero was about 900 feet east of the Urakami River and 500 yards north of the Mitsubishi arms plant but gives no coordinates, so it is not drawn. LEFT OUT: later and higher death estimates, the Nagasaki time of detonation, the bomb's yield and design, images."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate Vol. V ch. 23 (HyperWar) and the USN chronology. CASUALTIES: the Japanese official figures count verified cases only, and the USSBS gave minimum estimates; recorded as ranges (low = Japanese official, high = USSBS minimum), disputed. The USSBS and Manhattan Engineer District reports themselves and later estimates were not read. GEOMETRY: representative Wikidata point. The chapter says ground zero was about 900 feet east of the Urakami River and 500 yards north of the Mitsubishi arms plant but gives no coordinates, so it is not drawn. LEFT OUT: later and higher death estimates, the Nagasaki time of detonation, the bomb's yield and design, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim."
   },
   "time": {
     "start": "1945-08-09",

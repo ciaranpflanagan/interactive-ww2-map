@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate Vol. V ch. 23 (HyperWar) and the USN chronology. CASUALTIES: the chapter reports the Japanese authorities' 71,379 dead and missing and the USSBS estimate of 70,000-80,000, which the USSBS gave because it would not accept the precise figure; recorded as a range, disputed. The USSBS and Manhattan Engineer District reports themselves, and later estimates (which are higher), were not read in this pass. GEOMETRY: representative Wikidata point; the aiming point is described in the chapter (just south of an army headquarters, at the northern tip of the island holding the airport) but not given as coordinates. LEFT OUT: later and higher death estimates, long-term radiation deaths, the bomb's yield and design, images."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate Vol. V ch. 23 (HyperWar) and the USN chronology. CASUALTIES: the chapter reports the Japanese authorities' 71,379 dead and missing and the USSBS estimate of 70,000-80,000, which the USSBS gave because it would not accept the precise figure; recorded as a range, disputed. The USSBS and Manhattan Engineer District reports themselves, and later estimates (which are higher), were not read in this pass. GEOMETRY: representative Wikidata point; the aiming point is described in the chapter (just south of an army headquarters, at the northern tip of the island holding the airport) but not given as coordinates. LEFT OUT: later and higher death estimates, long-term radiation deaths, the bomb's yield and design, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim. A p. 715 cite added for 'first atomic attack'."
   },
   "time": {
     "start": "1945-08-06",
@@ -45,6 +45,11 @@
         "source": "usn-chronology-1945",
         "locator": "6 August, Mon., Pacific",
         "quote": "USAAF B-29 \"Enola Gay\" (509th Composite Group) drops atomic bomb on Hiroshima"
+      },
+      {
+        "source": "craven-cate-aaf-v-23",
+        "locator": "Hiroshima and Nagasaki, p. 715",
+        "quote": "a natural choice for the first atomic attack"
       },
       {
         "source": "craven-cate-aaf-v-23",

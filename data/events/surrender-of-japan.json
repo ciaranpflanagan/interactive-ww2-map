@@ -9,8 +9,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #276 (Part of #276) from the USN chronology (Cressman, HyperWar). The 14 August to 2 September span runs from the acceptance of Potsdam to the signing. GEOMETRY: representative Wikidata point in Tokyo Bay; the chronology says only 'at anchor in Tokyo Bay'. LEFT OUT: the Emperor's 15 August broadcast, the cease-fire details, surrenders elsewhere on 2 September and later, images."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #276 (Part of #276) from the USN chronology (Cressman, HyperWar). The 14 August to 2 September span runs from the acceptance of Potsdam to the signing. GEOMETRY: representative Wikidata point in Tokyo Bay; the chronology says only 'at anchor in Tokyo Bay'. LEFT OUT: the Emperor's 15 August broadcast, the cease-fire details, surrenders elsewhere on 2 September and later, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim."
   },
   "time": {
     "start": "1945-08-14",

@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #276 (Part of #276) from the USN chronology (Cressman, HyperWar). GEOMETRY: representative Wikidata point in Tokyo Bay. LEFT OUT: the text of the instrument, the other signatories, the time of the ceremony, images."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #276 (Part of #276) from the USN chronology (Cressman, HyperWar). GEOMETRY: representative Wikidata point in Tokyo Bay. LEFT OUT: the text of the instrument, the other signatories, the time of the ceremony, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim."
   },
   "time": {
     "start": "1945-09-02",

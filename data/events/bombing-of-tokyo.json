@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Deepened for issue #276 (Part of #276). This umbrella record keeps Wikidata's start date of 18 April 1942 (the Doolittle Raid; Wikidata Q59886 P580), still cited only to Wikidata and not verified here; the summary covers only the 1945 incendiary campaign, from Craven and Cate Vol. V ch. 20 (HyperWar). GEOMETRY: representative Wikidata point. LEFT OUT: the Doolittle Raid, the 24 November 1944 first B-29 raid and the other 1944-45 Tokyo raids, a campaign end date, casualty totals for the whole campaign, images."
+    "notes": "Deepened for issue #276 (Part of #276). This umbrella record keeps Wikidata's start date of 18 April 1942 (the Doolittle Raid; Wikidata Q59886 P580), still cited only to Wikidata and not verified here; the summary covers only the 1945 incendiary campaign, from Craven and Cate Vol. V ch. 20 (HyperWar). GEOMETRY: representative Wikidata point. LEFT OUT: the Doolittle Raid, the 24 November 1944 first B-29 raid and the other 1944-45 Tokyo raids, a campaign end date, casualty totals for the whole campaign, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim. Summary corrected: the chapter does not list which six missions make up the 56.3 square miles (it also describes a 25 February Tokyo test raid), so the claim that they began with 9-10 March was removed. Status left unreviewed because the start date (18 April 1942) is still cited only to Wikidata."
   },
   "time": {
     "start": "1942-04-18",
@@ -37,8 +37,18 @@
     ]
   },
   "summary": {
-    "text": "From March 1945 XXI Bomber Command switched to low-level night incendiary attacks on Japanese cities. Six such missions against Tokyo, beginning with the raid of 9-10 March, burned out 56.3 square miles, half of the city's area.",
+    "text": "In March 1945 XXI Bomber Command turned to maximum-effort incendiary attacks on Japanese cities from low altitude, beginning with the night raid on Tokyo of 9-10 March. By late May six incendiary missions had burned out 56.3 square miles of Tokyo, 50.8 per cent of the city's area.",
     "cite": [
+      {
+        "source": "craven-cate-aaf-v-20",
+        "locator": "Ch. 20, p. 614",
+        "quote": "launch a series of maximum-effort incendiary strikes, delivered from low altitudes"
+      },
+      {
+        "source": "craven-cate-aaf-v-20",
+        "locator": "Night attack of 9-10 March, p. 614",
+        "quote": "334 B-29's would take off"
+      },
       {
         "source": "craven-cate-aaf-v-20",
         "locator": "Tokyo, 23 and 25 May, p. 639",
