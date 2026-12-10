@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate Vol. V ch. 23 (HyperWar) and the USN chronology. CASUALTIES: the chapter reports the Japanese authorities' 71,379 dead and missing and the USSBS estimate of 70,000-80,000, which the USSBS gave because it would not accept the precise figure; recorded as a range, disputed. The USSBS and Manhattan Engineer District reports themselves, and later estimates (which are higher), were not read in this pass. GEOMETRY: representative Wikidata point; the aiming point is described in the chapter (just south of an army headquarters, at the northern tip of the island holding the airport) but not given as coordinates. LEFT OUT: later and higher death estimates, long-term radiation deaths, the bomb's yield and design, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim. A p. 715 cite added for 'first atomic attack'. PR for #276 (second pass): added the USSBS Report 3 (The Effects of Atomic Bombs on Hiroshima and Nagasaki, HyperWar) as a direct source; its 70,000-80,000 dead agrees with the Craven and Cate range, and it states that the exact number will never be known and that earlier estimates of dead and injured together ran 100,000-180,000. STILL NOT READ: the Manhattan Engineer District report and later (higher) estimates."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate Vol. V ch. 23 (HyperWar) and the USN chronology. CASUALTIES: the chapter reports the Japanese authorities' 71,379 dead and missing and the USSBS estimate of 70,000-80,000, which the USSBS gave because it would not accept the precise figure; recorded as a range, disputed. The USSBS and Manhattan Engineer District reports themselves, and later estimates (which are higher), were not read in this pass. GEOMETRY: representative Wikidata point; the aiming point is described in the chapter (just south of an army headquarters, at the northern tip of the island holding the airport) but not given as coordinates. LEFT OUT: later and higher death estimates, long-term radiation deaths, the bomb's yield and design, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim. A p. 715 cite added for 'first atomic attack'. PR for #276 (second pass): added the USSBS Report 3 (The Effects of Atomic Bombs on Hiroshima and Nagasaki, HyperWar) as a direct source; its 70,000-80,000 dead agrees with the Craven and Cate range, and it states that the exact number will never be known and that casualty estimates had generally ranged 100,000-180,000. STILL NOT READ: the Manhattan Engineer District report and later (higher) estimates. CHECKED (check-sources, PR #285): the USSBS Report 3 and Green Book Ch. XIV cites were verified against the fetched HyperWar copies; quotes appear verbatim and page locators match the page markers. Label of the 'other casualty estimates' fact corrected: the Survey does not say these estimates came before it or that they count dead and injured together."
   },
   "time": {
     "start": "1945-08-06",
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "label": "Casualty estimates before the Survey (dead and injured together)",
+      "label": "Other casualty estimates reported by the Survey (range)",
       "value": "100,000-180,000",
       "low": 100000,
       "high": 180000,
