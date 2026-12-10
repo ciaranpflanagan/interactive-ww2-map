@@ -3,7 +3,7 @@
   "name": "Battle of Toungoo",
   "kind": "battle",
   "theatre": "pacific",
-  "parent": "battle-of-yunnan-burma-road",
+  "parent": "burma-campaign",
   "wikidata": "Q691273",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Toungoo",
   "zoom": {
@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #286 from the CMH brochure Burma, 1942 (Newell), pp. 16-18. Parent changed from battle-of-yunnan-burma-road (a Wikidata import artefact; Toungoo is in the Sittang valley) to burma-campaign. The start date 30 March 1942 is still Wikidata-only and is NOT corroborated: the brochure says the 200th held twelve days and the Allies were retreating by the end of March, but gives no start date, so the date is unverified. The Wikidata point is kept as representative. Left out: start and end dates, casualties, Japanese order of battle (need Kirby vol. II or Stilwell's Mission)."
   },
   "time": {
     "start": "1942-03-30",
@@ -38,12 +38,49 @@
     ]
   },
   "summary": {
-    "text": "1942 battle.",
+    "text": "At Toungoo, on the Sittang valley route into northern Burma, the Chinese 200th Division held out for twelve days against repeated Japanese assaults, which the US Army brochure calls the longest defensive action by any Allied force in the 1942 campaign. When the division withdrew, the British Burma Corps at Prome was left exposed, and by the end of March the Allies were retreating north.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q691273 description"
+        "source": "cmh-campaign-burma-1942",
+        "locator": "p. 16",
+        "quote": "Chinese divisions focused on Toungoo along the Sittang."
+      },
+      {
+        "source": "cmh-campaign-burma-1942",
+        "locator": "p. 18",
+        "quote": "the Chinese 200th Division held at Toungoo for twelve days against repeated Japanese assaults"
+      },
+      {
+        "source": "cmh-campaign-burma-1942",
+        "locator": "p. 18",
+        "quote": "longest defensive action of any Allied force in the campaign"
+      },
+      {
+        "source": "cmh-campaign-burma-1942",
+        "locator": "p. 18",
+        "quote": "The subsequent withdrawal of the 200th Division exposed the Burma Corps at Prome to Japanese attack."
+      },
+      {
+        "source": "cmh-campaign-burma-1942",
+        "locator": "p. 18",
+        "quote": "by the end of March the Allies were retreating north"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Chinese 200th Division's defence of Toungoo",
+      "value": "12 days",
+      "low": 12,
+      "high": 12,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-campaign-burma-1942",
+          "locator": "p. 18",
+          "quote": "held at Toungoo for twelve days"
+        }
+      ]
+    }
+  ]
 }

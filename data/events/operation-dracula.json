@@ -11,17 +11,24 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #286 from the CMH brochure Central Burma (MacGarrigle), pp. 8 and 18-19. Dates: landing 2 May, Rangoon reached 3 May ('the following day'), link-up with Fourteenth Army 6 May (20 miles north of the city, p. 19). The brochure treats DRACULA as a plan to be used if forces were available (p. 8) and describes the 2 May landings without naming them as DRACULA; the identification rests on the p. 8 plan and the matching landings, and a British source should confirm the name. The Wikidata point is kept as representative. Left out: the units' names beyond 15 Corps, the number of paratroops, casualties."
   },
   "time": {
-    "start": "1945-05-01",
-    "precision": "month",
+    "start": "1945-05-02",
+    "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7097003 P585"
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 18",
+        "quote": "On 2 May, within a few hours after paratroopers had been dropped, amphibious forces of the British 15 Corps landed at the mouth of the Rangoon River."
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 18",
+        "quote": "On 6 May, the 15 Corps linked up with advance elements of the"
       }
-    ]
+    ],
+    "end": "1945-05-06"
   },
   "geometry": {
     "type": "Point",
@@ -38,11 +45,32 @@
     ]
   },
   "summary": {
-    "text": "May 1945 military operation.",
+    "text": "Operation Dracula was the planned sea and airborne assault on Rangoon. On 2 May 1945, a few hours after paratroopers were dropped, amphibious forces of the British 15 Corps landed at the mouth of the Rangoon River. They met only a small enemy rearguard, went up the river to Rangoon the next day, and on 6 May linked up with advance elements of the Fourteenth Army north of the city. The Japanese had already begun evacuating Rangoon.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7097003 description"
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 8",
+        "quote": "use them to launch a sea and airborne assault on Rangoon (Operation DRACULA)"
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 18",
+        "quote": "On 2 May, within a few hours after paratroopers had been dropped, amphibious forces of the British 15 Corps landed at the mouth of the Rangoon River."
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 18",
+        "quote": "Meeting only a small enemy rear guard, the troops proceeded up the river to Rangoon on the following day."
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 18",
+        "quote": "On 6 May, the 15 Corps linked up with advance elements of the"
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 18",
+        "quote": "The evacuation of Rangoon had already begun"
       }
     ]
   }

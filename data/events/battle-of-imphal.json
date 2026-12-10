@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #286 from the CMH brochure India-Burma (Hogan), p. 20, which gives Imphal one sentence. The start and end dates (8 March - 3 July 1944) remain Wikidata-only and are not corroborated by that sentence, which says only 'June and July'. The Wikidata point (Imphal) is kept as representative; the battle covered the Imphal plain and the approaches. Left out: dates, strengths, casualties (the brochure gives none), Kohima link-up; a British or Indian official history is needed."
   },
   "time": {
     "start": "1944-03-08",
@@ -39,11 +39,12 @@
     ]
   },
   "summary": {
-    "text": "Battle fought in 1944.",
+    "text": "At Imphal, on the India-Burma frontier, the British decisively defeated the invading Japanese Fifteenth Army in June and July 1944. The victory removed the threat to India and opened the way for a British counteroffensive into Burma.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q707238 description"
+        "source": "cmh-campaign-india-burma",
+        "locator": "p. 20",
+        "quote": "In June and July the British had decisively defeated the invading Japanese Fifteenth Army at Imphal, removing the threat to India and opening the way for a British counteroffensive into Burma."
       }
     ]
   }
