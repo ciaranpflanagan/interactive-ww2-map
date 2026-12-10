@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy, fetched in session). Start 17 Oct is the Ranger landings on Suluan and Dinagat (the chronology's own first Leyte entry); the main landing is 20 Oct. End 20 Dec is the chronology's 'organized Japanese resistance ends'; Wikidata gave 26 Dec, and other histories date the end of the campaign later, so the end here is the end of organized resistance, not the last fighting. Geometry is still the Wikidata point (representative). Left out (no source fetched this session): casualty figures, order of battle, Army (Green Book) detail of the land campaign, Leyte tracks. Secondary/official Army source (Cannon, Leyte: The Return to the Philippines) still to be added. Checked by check-sources (PR #281): every quote found under its dated heading; Wikidata P625 re-fetched and matches; summary 'Rangers took islands' reworded to 'landed on' (the chronology says they landed to destroy installations). Part 3 (this PR, Part of #275): added Cannon (Leyte: The Return to the Philippines, ch. XXII only) for the end-of-resistance date dispute (20 vs 25 Dec; time.end left at 20 Dec, the chronology's date, so the dispute is shown in a fact), US Army casualties, and the Japanese-casualty range. Cannon says the Japanese figures cannot be determined exactly. Still left out: the day-by-day land campaign (chapters 4-21 of Cannon not read), order of battle, Leyte tracks. Checked by check-sources (PR #290): Cannon ch. XXII and Smith ch. XXXIII re-fetched; every quote found on the printed page its locator gives (by the '--N--' end-of-page markers); USN chronology 20 Dec entry re-checked. Japanese-killed wording changed so it no longer dates the Sixth Army estimate 'to 26 Dec', which Cannon does not state."
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy, fetched in session). Start 17 Oct is the Ranger landings on Suluan and Dinagat (the chronology's own first Leyte entry); the main landing is 20 Oct. End 20 Dec is the chronology's 'organized Japanese resistance ends'; Wikidata gave 26 Dec, and other histories date the end of the campaign later, so the end here is the end of organized resistance, not the last fighting. Geometry is still the Wikidata point (representative). Left out (no source fetched this session): casualty figures, order of battle, Army (Green Book) detail of the land campaign, Leyte tracks. Secondary/official Army source (Cannon, Leyte: The Return to the Philippines) still to be added. Checked by check-sources (PR #281): every quote found under its dated heading; Wikidata P625 re-fetched and matches; summary 'Rangers took islands' reworded to 'landed on' (the chronology says they landed to destroy installations). Part 3 (this PR, Part of #275): added Cannon (Leyte: The Return to the Philippines, ch. XXII only) for the end-of-resistance date dispute (20 vs 25 Dec; time.end left at 20 Dec, the chronology's date, so the dispute is shown in a fact), US Army casualties, and the Japanese-casualty range. Cannon says the Japanese figures cannot be determined exactly. Still left out: the day-by-day land campaign (chapters 4-21 of Cannon not read), order of battle, Leyte tracks. Checked by check-sources (PR #290): Cannon ch. XXII and Smith ch. XXXIII re-fetched; every quote found on the printed page its locator gives (by the '--N--' end-of-page markers); USN chronology 20 Dec entry re-checked. Japanese-killed wording changed so it no longer dates the Sixth Army estimate 'to 26 Dec', which Cannon does not state. Part 4 (this PR, Part of #275): added Cannon chs. XVI, XX and XXI (HyperWar copy fetched in session) for four milestones of the land campaign: the 7 Dec Ormoc Bay landing, the first US troops in Ormoc, the 22 Dec link-up in Ormoc Valley and the fall of Palompon. The 10 Dec date for the Ormoc entry comes from Cannon's order for 'the attack on 10 December'; the passage giving 0900 does not repeat the date. The 25 Dec date for Palompon comes from the 77th Division's Christmas message. Still left out: the rest of the day-by-day campaign (chs. IV-XV, XVII-XIX only partly read), order of battle, Leyte tracks. Checked by check-sources (PR #291): Cannon chs. XVI, XX and XXI re-fetched; every quote found on the printed page its locator gives; the 7 Dec landing date confirmed ('landed that day at Deposito', 7 Dec, ch. XVI). Palompon value corrected: the landing was by the reinforced 1st Battalion, 305th Infantry (ch. XXI p. 349), not the whole division, and the Christmas message was General Bruce's; the 25 Dec date now cites p. 350 directly."
   },
   "time": {
     "start": "1944-10-17",
@@ -179,6 +179,104 @@
           "source": "smith-triumph-philippines",
           "locator": "ch. XXXIII 'Conclusion', p. 652",
           "quote": "The Japanese had already expended another 70,000 lives, more or less, in the defense of Leyte"
+        }
+      ]
+    },
+    {
+      "label": "Landing in Ormoc Bay, 7 December 1944",
+      "value": "The 77th Division landed near Deposito, on the east shore of Ormoc Bay south of Ormoc; the first wave landed at 0707 without opposition.",
+      "side": "US",
+      "cite": [
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XVI, p. 277",
+          "quote": "Deposito where the 77th Division was to land"
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XVI, p. 283",
+          "quote": "The first wave was landed at 0707"
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XVI, p. 283",
+          "quote": "There was no opposition, and the troops moved inland."
+        }
+      ]
+    },
+    {
+      "label": "First US troops enter Ormoc",
+      "value": "In the 77th Division's attack on Ormoc ordered for 10 December, Company A of the 776th Amphibian Tank Battalion moved into the city at 0900, the first American troops to enter it.",
+      "side": "US",
+      "cite": [
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XVI, p. 290",
+          "quote": "orders for the attack on 10 December. Ormoc was the target."
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XVI, p. 291",
+          "quote": "At 0900, Company A of the 776th Amphibian Tank Battalion"
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XVI, p. 291",
+          "quote": "the first American troops to enter the city"
+        }
+      ]
+    },
+    {
+      "label": "X and XXIV Corps join up in Ormoc Valley, 22 December 1944",
+      "value": "On 22 December the northern and southern forces met south of Kananga and Highway 2 was open from Ormoc to Pinamopoan; Cannon calls Ormoc Valley securely in Sixth Army hands, with only Palompon left as an exit for the Japanese.",
+      "side": "US",
+      "cite": [
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XX, p. 346",
+          "quote": "At 1115 on 22 December, Col. John H. Stadler"
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XX, p. 346",
+          "quote": "The X and XXIV Corps had joined hands."
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XX, p. 346",
+          "quote": "There remained only Palompon as an exit for the Japanese forces."
+        }
+      ]
+    },
+    {
+      "label": "Capture of Palompon, 25 December 1944",
+      "value": "Palompon, the last main port of entry still open to the Japanese on Leyte, fell at 1206 to an amphibious landing by the reinforced 1st Battalion, 305th Infantry, of the 77th Division, which the division commander called its Christmas contribution to the campaign.",
+      "side": "US",
+      "cite": [
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XXI, p. 349",
+          "quote": "The 1st Battalion, 305th Infantry, was to make the amphibious landing in the vicinity of Palompon"
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XXI, p. 350",
+          "quote": "The vessels took position off the landing beaches on the morning of 25 December."
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XXI, p. 351",
+          "quote": "which fell at 1206"
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XXI, p. 351",
+          "quote": "This closed the last main port of entrance on the island to the Japanese."
+        },
+        {
+          "source": "cannon-leyte",
+          "locator": "ch. XXI, p. 351",
+          "quote": "Christmas contribution to the Leyte Campaign is the capture of Palompon"
         }
       ]
     }
