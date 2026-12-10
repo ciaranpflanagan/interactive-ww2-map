@@ -10,16 +10,17 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #286 from the CMH brochure Burma, 1942 (Newell), p. 11. The date 23 February is derived from the source's 'eight days later' after the 15 February surrender of Singapore, and agrees with the Wikidata start date. The brochure gives no casualty figures, no location of the bridge and no detail of the fighting; none is stated. The Wikidata point is kept as representative. Left out: casualties, the demolition of the bridge, order of battle (a British or Indian official history is needed)."
   },
   "time": {
     "start": "1942-02-23",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1749008 P585"
+        "source": "cmh-campaign-burma-1942",
+        "locator": "p. 11 (Stilwell's journey to CBI)",
+        "quote": "Singapore surrendered with 80,000 troops on 15 February; eight days later the British-Indian brigades in Burma were crushed in the Battle of the Sittang Bridge"
       }
     ]
   },
@@ -38,11 +39,17 @@
     ]
   },
   "summary": {
-    "text": "1942 conflict.",
+    "text": "About 23 February 1942, eight days after Singapore's surrender, the British-Indian brigades in Burma were crushed in the battle at the Sittang Bridge, a defeat that left the path to Rangoon open to the Japanese advance.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1749008 description"
+        "source": "cmh-campaign-burma-1942",
+        "locator": "p. 11",
+        "quote": "Singapore surrendered with 80,000 troops on 15 February; eight days later the British-Indian brigades in Burma were crushed in the Battle of the Sittang Bridge"
+      },
+      {
+        "source": "cmh-campaign-burma-1942",
+        "locator": "p. 11",
+        "quote": "a defeat that effectively left the path to Rangoon open to the Japanese advance"
       }
     ]
   }

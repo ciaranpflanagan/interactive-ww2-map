@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #286 from the CMH brochure Central Burma (MacGarrigle), pp. 14-15. The Wikidata dates (January - March 1945, month precision) are kept: the brochure has 33 Corps meeting stubborn resistance north of Mandalay in late January, the 19 February bridgehead and 7 March arrival, and says the Japanese held an escape gap 'until the end of March'. The Wikidata point is kept as representative (a point near Meiktila); the action covered Meiktila, Thazi and Mandalay. Left out: the date Meiktila fell (the brochure gives none), casualties, the date Mandalay was cleared beyond 'two more weeks'; a British official history is needed."
   },
   "time": {
     "start": "1945-01-01",
@@ -39,12 +39,67 @@
     ]
   },
   "summary": {
-    "text": "Conflict.",
+    "text": "In February 1945 the British 4 Corps secured a bridgehead over the Irrawaddy about a hundred miles south of Mandalay, and an armoured column supplied entirely by air captured Meiktila, with its cluster of airstrips, and pushed on to Thazi on the Mandalay-Rangoon railway. That cut off a large body of Japanese troops to the north. Meanwhile the British 33 Corps reached Mandalay late on 7 March, but the city was not cleared for two more weeks.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q371298 description"
+        "source": "cmh-campaign-central-burma",
+        "locator": "pp. 14-15",
+        "quote": "by 19 February had established a bridgehead on the Irrawaddy River about one hundred miles south of Mandalay"
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 14",
+        "quote": "an armored column, completely supplied by air"
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 14",
+        "quote": "capture the critical town of Meiktila and its cluster of eight airstrips"
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 15",
+        "quote": "thereby cutting off some 30,000 Japanese troops to the north"
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 15",
+        "quote": "which it reached late on 7 March"
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 15",
+        "quote": "the city was not cleared for two more weeks"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Japanese troops north of Meiktila and Thazi cut off from supplies",
+      "value": "some 30,000",
+      "low": 30000,
+      "high": 30000,
+      "side": "japanese",
+      "cite": [
+        {
+          "source": "cmh-campaign-central-burma",
+          "locator": "p. 15",
+          "quote": "thereby cutting off some 30,000 Japanese troops to the north"
+        }
+      ]
+    },
+    {
+      "label": "Airstrips at Meiktila",
+      "value": "8",
+      "low": 8,
+      "high": 8,
+      "cite": [
+        {
+          "source": "cmh-campaign-central-burma",
+          "locator": "p. 14",
+          "quote": "cluster of eight airstrips"
+        }
+      ]
+    }
+  ]
 }

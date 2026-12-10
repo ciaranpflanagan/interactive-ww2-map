@@ -10,17 +10,22 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. CHECKED (check-sources, PR #289): the `modern` entries were verified against the cited Wikipedia revisions (raw wikitext fetched); quotes appear in the text and coordinates match the article's coord templates. Only the modern entries were checked; the rest of this record is still an unverified import."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #286 from the CMH brochures Burma 1942, India-Burma and Central Burma. The start (January 1942, month precision) is Wikidata-only and not corroborated. check-sources changed the end from Wikidata's July 1945 to August 1945, when the Central Burma brochure (p. 19) says fighting on the main front ended with Japan's surrender; scattered fighting went on for weeks after. The 97,000 is a count of enemy dead over the Imphal-to-1945 period only, as the source words it, not a campaign total. Wikidata point kept as representative (central Burma). CHECKED (check-sources, PR #289): the `modern` entries (Thanbyuzayat and Kanchanaburi war cemeteries) were verified against the cited Wikipedia revisions (raw wikitext fetched); quotes appear in the text and coordinates match the article's coord templates."
   },
   "time": {
     "start": "1942-01-01",
-    "end": "1945-07-01",
+    "end": "1945-08-01",
     "precision": "month",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q221519 P580 / P582"
+        "locator": "Q221519 P580 (start)"
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 19 (end)",
+        "quote": "The fighting on the main front in Burma ended when Japan surrendered to the Allies in August."
       }
     ]
   },
@@ -39,14 +44,46 @@
     ]
   },
   "summary": {
-    "text": "Series of battles fought in the British colony of Burma, South-East Asian theatre of World War II.",
+    "text": "The fighting over Burma between the Allies and Japan, 1942-45. The Allies lost Rangoon in early March 1942; British forces landed at the mouth of the Rangoon River on 2 May 1945 and went on to the city, and fighting on the main front ended with Japan's surrender in August 1945.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q221519 description"
+        "source": "cmh-campaign-burma-1942",
+        "locator": "p. 16",
+        "quote": "Following the fall of Rangoon in early March"
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 18",
+        "quote": "On 2 May, within a few hours after paratroopers had been dropped, amphibious forces of the British 15 Corps landed at the mouth of the Rangoon River."
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 18",
+        "quote": "the troops proceeded up the river to Rangoon"
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 19",
+        "quote": "The fighting on the main front in Burma ended when Japan surrendered to the Allies in August."
       }
     ]
   },
+  "facts": [
+    {
+      "label": "Japanese dead counted, Imphal campaign and the Allied counteroffensive (15 months)",
+      "value": "97,000",
+      "low": 97000,
+      "high": 97000,
+      "side": "japanese",
+      "cite": [
+        {
+          "source": "cmh-campaign-central-burma",
+          "locator": "p. 19",
+          "quote": "During the fifteen-month period of the Japanese Imphal campaign and the Allied counteroffensive, 97,000 enemy dead had been counted."
+        }
+      ]
+    }
+  ],
   "modern": [
     {
       "name": "Thanbyuzayat War Cemetery",
