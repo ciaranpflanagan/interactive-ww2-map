@@ -11,15 +11,16 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate Vol. V ch. 23 (HyperWar) and the USN chronology. CASUALTIES: the chapter reports the Japanese authorities' 71,379 dead and missing and the USSBS estimate of 70,000-80,000, which the USSBS gave because it would not accept the precise figure; recorded as a range, disputed. The USSBS and Manhattan Engineer District reports themselves, and later estimates (which are higher), were not read in this pass. GEOMETRY: representative Wikidata point; the aiming point is described in the chapter (just south of an army headquarters, at the northern tip of the island holding the airport) but not given as coordinates. LEFT OUT: later and higher death estimates, long-term radiation deaths, the bomb's yield and design, images."
   },
   "time": {
     "start": "1945-08-06",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q703203 P585"
+        "source": "usn-chronology-1945",
+        "locator": "6 August, Mon., Pacific",
+        "quote": "drops atomic bomb on Hiroshima"
       }
     ]
   },
@@ -38,12 +39,73 @@
     ]
   },
   "summary": {
-    "text": "Bombardment of Hiroshima in Japan carried out by the United States using an atomic bomb at the end of the Second World War on 6 August 1945.",
+    "text": "On the morning of 6 August 1945 the B-29 Enola Gay of the 509th Composite Group dropped the first atomic bomb used in war on Hiroshima, which exploded over the city at 0815 local time. The bomb and the fires it set destroyed about 4.7 square miles of the city.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q703203 description"
+        "source": "usn-chronology-1945",
+        "locator": "6 August, Mon., Pacific",
+        "quote": "USAAF B-29 \"Enola Gay\" (509th Composite Group) drops atomic bomb on Hiroshima"
+      },
+      {
+        "source": "craven-cate-aaf-v-23",
+        "locator": "Hiroshima, p. 721",
+        "quote": "At Hiroshima the bomb exploded at 0815 local time"
+      },
+      {
+        "source": "craven-cate-aaf-v-23",
+        "locator": "Hiroshima, p. 722",
+        "quote": "the area destroyed 4.7 square miles"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Dead and missing",
+      "value": "70,000-80,000 (Japanese authorities: 71,379 dead and missing)",
+      "low": 70000,
+      "high": 80000,
+      "side": "Civilian and military",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-23",
+          "locator": "Hiroshima, p. 722",
+          "quote": "figured by the Japanese authorities at 71,379 dead and missing"
+        },
+        {
+          "source": "craven-cate-aaf-v-23",
+          "locator": "Hiroshima, p. 722",
+          "quote": "USSBS, unwilling to accept these precise figures, figured the dead at between 70,000 and 80,000"
+        }
+      ]
+    },
+    {
+      "label": "Injured (Japanese authorities; USSBS put it at about the same as the dead)",
+      "value": "68,023",
+      "low": 68023,
+      "high": 68023,
+      "side": "Civilian and military",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-23",
+          "locator": "Hiroshima, p. 722",
+          "quote": "68,023 injured"
+        }
+      ]
+    },
+    {
+      "label": "Area destroyed (square miles)",
+      "value": "4.7",
+      "low": 4.7,
+      "high": 4.7,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-23",
+          "locator": "Hiroshima, p. 722",
+          "quote": "the area destroyed 4.7 square miles"
+        }
+      ]
+    }
+  ]
 }

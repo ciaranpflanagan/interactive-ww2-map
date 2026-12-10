@@ -11,15 +11,21 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate, AAF in WWII Vol. V, ch. 20 (HyperWar). DATES: the chapter dates the mission by its departure day (9 March) and says the first fires were marked just after midnight, so this record keeps 10 March, the day the bombs fell. GEOMETRY: still the Wikidata representative point; the chapter describes the target as a rectangle about four by three miles but gives no coordinates, so no area is drawn. CASUALTIES: the 83,793 dead and 40,918 wounded are the official Japanese toll as reported by this one source; other estimates (higher figures are commonly quoted) were not read, so this is not marked disputed, but the true toll is uncertain. LEFT OUT: other estimates of dead, the USSBS Tokyo report, a drawn burned area, images."
   },
   "time": {
     "start": "1945-03-10",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q51881408 P585"
+        "source": "craven-cate-aaf-v-20",
+        "locator": "Night attack of 9-10 March, p. 614",
+        "quote": "a few minutes after midnight marked them with fires"
+      },
+      {
+        "source": "craven-cate-aaf-v-20",
+        "locator": "Footnote to the 9 March mission, p. 614",
+        "quote": "they will be dated in this chapter by the day of departure"
       }
     ]
   },
@@ -38,12 +44,123 @@
     ]
   },
   "summary": {
-    "text": "1945 Firebombing raid on Tokyo (WWII).",
+    "text": "On the night of 9-10 March 1945, 334 B-29s of XXI Bomber Command took off from Guam, Saipan and Tinian and attacked a densely populated district of Tokyo with incendiaries from low altitude. The fires burned out about 15.8 square miles. The official toll was 83,793 dead and 40,918 injured, and about a million people lost their homes.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q51881408 description"
+        "source": "craven-cate-aaf-v-20",
+        "locator": "Night attack of 9-10 March, p. 614",
+        "quote": "334 B-29's would take off"
+      },
+      {
+        "source": "craven-cate-aaf-v-20",
+        "locator": "Night attack of 9-10 March, p. 616",
+        "quote": "an area of 15.8 square miles had been burned out"
+      },
+      {
+        "source": "craven-cate-aaf-v-20",
+        "locator": "Night attack of 9-10 March, p. 617",
+        "quote": "The official toll of casualties listed 83,793 dead and 40,918 wounded"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "B-29s despatched",
+      "value": "334",
+      "low": 334,
+      "high": 334,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-20",
+          "locator": "Night attack of 9-10 March, p. 614",
+          "quote": "334 B-29's would take off"
+        }
+      ]
+    },
+    {
+      "label": "B-29s lost",
+      "value": "14",
+      "low": 14,
+      "high": 14,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-20",
+          "locator": "Night attack of 9-10 March, p. 616",
+          "quote": "responsible for the loss of fourteen"
+        }
+      ]
+    },
+    {
+      "label": "Area burned out (square miles)",
+      "value": "15.8",
+      "low": 15.8,
+      "high": 15.8,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-20",
+          "locator": "Night attack of 9-10 March, p. 616",
+          "quote": "an area of 15.8 square miles had been burned out"
+        }
+      ]
+    },
+    {
+      "label": "Buildings destroyed (police records)",
+      "value": "267,171",
+      "low": 267171,
+      "high": 267171,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-20",
+          "locator": "Night attack of 9-10 March, p. 617",
+          "quote": "267,171 buildings were destroyed"
+        }
+      ]
+    },
+    {
+      "label": "People rendered homeless (police records)",
+      "value": "1,008,005",
+      "low": 1008005,
+      "high": 1008005,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-20",
+          "locator": "Night attack of 9-10 March, p. 617",
+          "quote": "1,008,005 persons were rendered homeless"
+        }
+      ]
+    },
+    {
+      "label": "Official toll: dead",
+      "value": "83,793",
+      "low": 83793,
+      "high": 83793,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-20",
+          "locator": "Night attack of 9-10 March, p. 617",
+          "quote": "83,793 dead and 40,918 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Official toll: wounded",
+      "value": "40,918",
+      "low": 40918,
+      "high": 40918,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-20",
+          "locator": "Night attack of 9-10 March, p. 617",
+          "quote": "83,793 dead and 40,918 wounded"
+        }
+      ]
+    }
+  ]
 }
