@@ -9,16 +9,23 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #276 (Part of #276) from the USN chronology (Cressman, HyperWar). The 14 August to 2 September span runs from the acceptance of Potsdam to the signing. GEOMETRY: representative Wikidata point in Tokyo Bay; the chronology says only 'at anchor in Tokyo Bay'. LEFT OUT: the Emperor's 15 August broadcast, the cease-fire details, surrenders elsewhere on 2 September and later, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim."
   },
   "time": {
-    "start": "1945-09-02",
+    "start": "1945-08-14",
+    "end": "1945-09-02",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q6540361 P585"
+        "source": "usn-chronology-1945",
+        "locator": "14 August, Tue., Pacific",
+        "quote": "Japan accepts the provisions of the Potsdam Declaration and agrees to surrender"
+      },
+      {
+        "source": "usn-chronology-1945",
+        "locator": "2 September, Sun., Pacific",
+        "quote": "Japanese surrender documents are signed on board battleship Missouri"
       }
     ]
   },
@@ -37,12 +44,24 @@
     ]
   },
   "summary": {
-    "text": "End of World War II, 2 September 1945.",
+    "text": "On 14 August 1945 Japan accepted the Potsdam Declaration and agreed to surrender, and General MacArthur was named Supreme Allied Commander to receive the capitulation. The surrender documents were signed on 2 September on board the battleship Missouri in Tokyo Bay.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q6540361 description"
+        "source": "usn-chronology-1945",
+        "locator": "14 August, Tue., Pacific",
+        "quote": "Japan accepts the provisions of the Potsdam Declaration and agrees to surrender"
+      },
+      {
+        "source": "usn-chronology-1945",
+        "locator": "14 August, Tue., Pacific",
+        "quote": "MacArthur is named Supreme Allied Commander to receive the enemy's capitulation"
+      },
+      {
+        "source": "usn-chronology-1945",
+        "locator": "2 September, Sun., Pacific",
+        "quote": "Japanese surrender documents are signed on board battleship Missouri (BB-63) at anchor in Tokyo Bay"
       }
     ]
-  }
+  },
+  "parent": "pacific-war"
 }

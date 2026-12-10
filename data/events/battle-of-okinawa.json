@@ -9,17 +9,23 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #276 (Part of #276) from the CMH Green Book Okinawa: The Last Battle (HyperWar), chapters III, IV and XVIII. DATES: start is L-Day, 1 April 1945. The end is 2 July 1945, when the Green Book says the Ryukyus campaign was declared ended; Wikidata's 23 June (the start of the mop-up) was replaced. Organised resistance ended about 21-22 June. GEOMETRY: still the Wikidata representative point (128, 26.5); the Hagushi beaches are named in the text but not drawn. FIGURES: all from one official history; Japanese and later Okinawan figures were not read, so none is set disputed. The ~110,000 Japanese dead is the Green Book's own approximation, and its footnote says only killed actually counted were used. LEFT OUT: a total of Okinawan civilian deaths (the chapters read give none, only the 80,000 who came out of the caves); British Pacific Fleet losses; the kamikaze totals for May-June (only 26 March-30 April is quoted); Japanese garrison strength; the Yamato's casualties; images. Parent: pacific-war. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim. Page locators corrected: mop-up start p. 471; Japanese dead pp. 473-474; prisoners and aircraft p. 474."
   },
   "time": {
     "start": "1945-04-01",
-    "end": "1945-06-23",
+    "end": "1945-07-02",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q192660 P580 / P582"
+        "source": "cmh-okinawa-last-battle",
+        "locator": "Ch. III, Winning the Okinawa Beachhead, p. 68",
+        "quote": "Dawn of Easter Sunday, 1 April 1945"
+      },
+      {
+        "source": "cmh-okinawa-last-battle",
+        "locator": "Ch. XVIII, Final Mop-up, p. 473",
+        "quote": "On 2 July the Ryukyus campaign was declared ended."
       }
     ]
   },
@@ -38,12 +44,148 @@
     ]
   },
   "summary": {
-    "text": "1945 major battle of the Pacific War.",
+    "text": "On 1 April 1945 (Easter Sunday) US Tenth Army landed on the Hagushi beaches of Okinawa from a fleet of about 1,300 ships. Tenth Army began a mop-up of the remaining Japanese forces on 23 June and the Ryukyus campaign was declared ended on 2 July. At sea, the Japanese answered with mass suicide-aircraft attacks on the fleet and a sortie by the battleship Yamato, which Task Force 58 aircraft sank on 7 April.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q192660 description"
+        "source": "cmh-okinawa-last-battle",
+        "locator": "Ch. III, Winning the Okinawa Beachhead, p. 68",
+        "quote": "an American fleet of 1,300 ships in the waters adjacent to Okinawa"
+      },
+      {
+        "source": "cmh-okinawa-last-battle",
+        "locator": "Ch. III, The Landing, p. 74",
+        "quote": "H Hour for the main assault on the Hagushi beaches"
+      },
+      {
+        "source": "cmh-okinawa-last-battle",
+        "locator": "Ch. XVIII, Final Mop-up, p. 471",
+        "quote": "On 23 June 1945 Tenth Army began a thorough and coordinated mop-up campaign"
+      },
+      {
+        "source": "cmh-okinawa-last-battle",
+        "locator": "Ch. IV, Enemy Counterattack by Air and Sea, p. 99",
+        "quote": "Task Force 58, which had started northeastward at 0400 that morning"
+      },
+      {
+        "source": "cmh-okinawa-last-battle",
+        "locator": "Ch. IV, Enemy Counterattack by Air and Sea, p. 99",
+        "quote": "Subsequent attacks succeeded in sinking the Yamato"
       }
     ]
-  }
+  },
+  "parent": "pacific-war",
+  "facts": [
+    {
+      "label": "US battle casualties (killed or missing and wounded), all services",
+      "value": "49,151 (12,520 killed or missing; 36,631 wounded)",
+      "low": 49151,
+      "high": 49151,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-okinawa-last-battle",
+          "locator": "Ch. XVIII, Victory: Cost and Value, p. 473",
+          "quote": "Total American battle casualties were 49,151, of which 12,520 were killed or missing and 36,631 wounded"
+        }
+      ]
+    },
+    {
+      "label": "US Navy casualties (killed and missing)",
+      "value": "4,907",
+      "low": 4907,
+      "high": 4907,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-okinawa-last-battle",
+          "locator": "Ch. XVIII, Victory: Cost and Value, p. 473",
+          "quote": "Navy casualties totaled 4,907 killed and missing and 4,824 wounded"
+        }
+      ]
+    },
+    {
+      "label": "US ships sunk",
+      "value": "36 (a further 368 damaged)",
+      "low": 36,
+      "high": 36,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-okinawa-last-battle",
+          "locator": "Ch. XVIII, Victory: Cost and Value, p. 473",
+          "quote": "The losses in ships were 36 sunk and 368 damaged"
+        }
+      ]
+    },
+    {
+      "label": "Japanese killed (approximate)",
+      "value": "~110,000",
+      "low": 110000,
+      "high": 110000,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-okinawa-last-battle",
+          "locator": "Ch. XVIII, Victory: Cost and Value, pp. 473-474",
+          "quote": "Approximately 110,000 of the enemy lost their lives"
+        }
+      ]
+    },
+    {
+      "label": "Japanese taken prisoner",
+      "value": "7,400",
+      "low": 7400,
+      "high": 7400,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-okinawa-last-battle",
+          "locator": "Ch. XVIII, Victory: Cost and Value, p. 474",
+          "quote": "7,400 more were taken prisoners"
+        }
+      ]
+    },
+    {
+      "label": "Japanese aircraft lost",
+      "value": "7,800",
+      "low": 7800,
+      "high": 7800,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "cmh-okinawa-last-battle",
+          "locator": "Ch. XVIII, Victory: Cost and Value, p. 474",
+          "quote": "The enemy lost 7,800 airplanes"
+        }
+      ]
+    },
+    {
+      "label": "Allied ships sunk by suicide attack, 26 March-30 April 1945 (a further 90 damaged)",
+      "value": "14",
+      "low": 14,
+      "high": 14,
+      "side": "Allied",
+      "cite": [
+        {
+          "source": "cmh-okinawa-last-battle",
+          "locator": "Ch. IV, Enemy Counterattack by Air and Sea, p. 102",
+          "quote": "Suicide attacks accounted for the sinking of 14 ships and the damaging of 90"
+        }
+      ]
+    },
+    {
+      "label": "Okinawan civilians who came out of caves at the south of the island in the last two weeks of June (a third to a half of them wounded)",
+      "value": "80,000",
+      "low": 80000,
+      "high": 80000,
+      "side": "Civilian",
+      "cite": [
+        {
+          "source": "cmh-okinawa-last-battle",
+          "locator": "Ch. XVIII, Okinawa Civilians, p. 468",
+          "quote": "Eighty thousand Okinawa civilians"
+        }
+      ]
+    }
+  ]
 }

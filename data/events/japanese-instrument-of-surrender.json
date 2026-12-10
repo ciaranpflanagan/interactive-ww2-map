@@ -10,16 +10,17 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #276 (Part of #276) from the USN chronology (Cressman, HyperWar). GEOMETRY: representative Wikidata point in Tokyo Bay. LEFT OUT: the text of the instrument, the other signatories, the time of the ceremony, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim."
   },
   "time": {
     "start": "1945-09-02",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q665554 P585"
+        "source": "usn-chronology-1945",
+        "locator": "2 September, Sun., Pacific",
+        "quote": "Japanese surrender documents are signed on board battleship Missouri"
       }
     ]
   },
@@ -38,11 +39,12 @@
     ]
   },
   "summary": {
-    "text": "1945 agreement ending hostilities in WWII.",
+    "text": "The Japanese Instrument of Surrender was signed on 2 September 1945 on board the battleship Missouri, at anchor in Tokyo Bay. General of the Army Douglas MacArthur signed for the Allied Powers and Fleet Admiral Chester Nimitz for the United States.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q665554 description"
+        "source": "usn-chronology-1945",
+        "locator": "2 September, Sun., Pacific",
+        "quote": "General of the Army Douglas MacArthur signs for the Allied Powers; Fleet Admiral Chester W. Nimitz signs for the U.S."
       }
     ]
   }

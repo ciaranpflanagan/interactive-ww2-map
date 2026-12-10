@@ -10,16 +10,17 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate Vol. V ch. 23 (HyperWar) and the USN chronology. CASUALTIES: the Japanese official figures count verified cases only, and the USSBS gave minimum estimates; recorded as ranges (low = Japanese official, high = USSBS minimum), disputed. The USSBS and Manhattan Engineer District reports themselves and later estimates were not read. GEOMETRY: representative Wikidata point. The chapter says ground zero was about 900 feet east of the Urakami River and 500 yards north of the Mitsubishi arms plant but gives no coordinates, so it is not drawn. LEFT OUT: later and higher death estimates, the Nagasaki time of detonation, the bomb's yield and design, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim."
   },
   "time": {
     "start": "1945-08-09",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4382340 P585"
+        "source": "usn-chronology-1945",
+        "locator": "9 August, Thu., Pacific",
+        "quote": "drops atomic bomb on Nagasaki"
       }
     ]
   },
@@ -38,12 +39,99 @@
     ]
   },
   "summary": {
-    "text": "Bombardment of Nagasaki in Japan carried out by the United States using an atomic bomb at the end of the Second World War on 9 August 1945.",
+    "text": "On 9 August 1945 the B-29 Bock's Car dropped the second atomic bomb on Nagasaki. Kokura had been the first-choice target. The blast destroyed about 1.45 square miles of the city, and the casualty figures reported by the Japanese authorities are lower than the USSBS estimates.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4382340 description"
+        "source": "usn-chronology-1945",
+        "locator": "9 August, Thu., Pacific",
+        "quote": "USAAF B-29 \"Bock's Car\" (509th Composite Group) drops atomic bomb on Nagasaki"
+      },
+      {
+        "source": "craven-cate-aaf-v-23",
+        "locator": "Nagasaki, p. 725",
+        "quote": "The total area destroyed was calculated as 1.45 square miles out of a total of 3.84"
+      },
+      {
+        "source": "craven-cate-aaf-v-23",
+        "locator": "Hiroshima and Nagasaki, p. 719",
+        "quote": "First choice was given to Kokura"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Killed",
+      "value": "23,753-35,000 (Japanese official: 23,753; USSBS minimum estimate: 35,000)",
+      "low": 23753,
+      "high": 35000,
+      "side": "Civilian and military",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-23",
+          "locator": "Nagasaki, p. 725",
+          "quote": "official Japanese figures of 23,753 killed, 1,927 missing, and 23,345 injured"
+        },
+        {
+          "source": "craven-cate-aaf-v-23",
+          "locator": "Nagasaki, p. 725",
+          "quote": "USSBS estimated as minimum figures for the same categories 35,000, 5,000, and 60,000"
+        }
+      ]
+    },
+    {
+      "label": "Missing",
+      "value": "1,927-5,000 (Japanese official: 1,927; USSBS minimum estimate: 5,000)",
+      "low": 1927,
+      "high": 5000,
+      "side": "Civilian and military",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-23",
+          "locator": "Nagasaki, p. 725",
+          "quote": "official Japanese figures of 23,753 killed, 1,927 missing, and 23,345 injured"
+        },
+        {
+          "source": "craven-cate-aaf-v-23",
+          "locator": "Nagasaki, p. 725",
+          "quote": "USSBS estimated as minimum figures for the same categories 35,000, 5,000, and 60,000"
+        }
+      ]
+    },
+    {
+      "label": "Injured",
+      "value": "23,345-60,000 (Japanese official: 23,345; USSBS minimum estimate: 60,000)",
+      "low": 23345,
+      "high": 60000,
+      "side": "Civilian and military",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-23",
+          "locator": "Nagasaki, p. 725",
+          "quote": "official Japanese figures of 23,753 killed, 1,927 missing, and 23,345 injured"
+        },
+        {
+          "source": "craven-cate-aaf-v-23",
+          "locator": "Nagasaki, p. 725",
+          "quote": "USSBS estimated as minimum figures for the same categories 35,000, 5,000, and 60,000"
+        }
+      ]
+    },
+    {
+      "label": "Area destroyed (square miles, of 3.84 in the target area)",
+      "value": "1.45",
+      "low": 1.45,
+      "high": 1.45,
+      "side": "Japanese",
+      "cite": [
+        {
+          "source": "craven-cate-aaf-v-23",
+          "locator": "Nagasaki, p. 725",
+          "quote": "The total area destroyed was calculated as 1.45 square miles out of a total of 3.84"
+        }
+      ]
+    }
+  ]
 }
