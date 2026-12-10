@@ -10,14 +10,24 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #286 from Romanus and Sunderland, Stilwell's Command Problems (CMH Green Book), p. 194. The end date (22 June 1944) is the date the Green Book gives for the Imphal-Kohima road reopening, which matches Wikidata; the siege of the garrison proper is 4-20 April. The Wikidata point (Kohima town) is kept as representative. Left out: casualties and strengths (the Green Book gives none for Kohima; a British or Indian official history is needed), the Shangshak link, and place-level geometry. The Indian official history was not found as fetchable text on HyperWar."
   },
   "time": {
     "start": "1944-04-04",
     "end": "1944-06-22",
     "precision": "day",
     "cite": [
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 194 (start)",
+        "quote": "From the 4th of April until relieved on the 20th, the small garrison of Kohima held off the Japanese 31st Division."
+      },
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 194 (end)",
+        "quote": "They held desperately until 22 June when the road was reopened."
+      },
       {
         "source": "wikidata",
         "locator": "Q383614 P580 / P582"
@@ -39,12 +49,54 @@
     ]
   },
   "summary": {
-    "text": "1944 battle around Kohima, Nagaland, India.",
+    "text": "In April 1944 the Japanese 31st Division attacked Kohima, north of Imphal. A small garrison, reinforced by the 4th Battalion of the Queen's Own Royal West Kent Regiment, held out until relieved on 20 April, which gave 33 Corps time to gather around Dimapur. The Japanese kept blocking the road between Imphal and Kohima until 22 June.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q383614 description"
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 194",
+        "quote": "The Japanese had thrown a full division against the town with its small and hastily improvised garrison."
+      },
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 194",
+        "quote": "the leading battalion of the 161st, the 4th Battalion Queen's Own Royal West Kent Regiment, Lt. Col. H. J. Laverty commanding, succeeded in entering Kohima to reinforce the garrison before the Japanese surrounded the town."
+      },
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 194",
+        "quote": "From the 4th of April until relieved on the 20th, the small garrison of Kohima held off the Japanese 31st Division."
+      },
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 194",
+        "quote": "The time won by the gallant defense of Kohima permitted 33 Corps to concentrate around Dimapur, to relieve Kohima, and then advance to the relief of Imphal."
+      },
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 194",
+        "quote": "They held desperately until 22 June when the road was reopened."
+      },
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 194",
+        "quote": "Relief of Kohima left the Japanese still barring the road from Imphal north to Kohima."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Japanese division committed against Kohima",
+      "value": "1 division (the 31st)",
+      "low": 1,
+      "high": 1,
+      "side": "japanese",
+      "cite": [
+        {
+          "source": "romanus-sunderland-command-problems",
+          "locator": "p. 194",
+          "quote": "The Japanese had thrown a full division against the town"
+        }
+      ]
+    }
+  ]
 }
