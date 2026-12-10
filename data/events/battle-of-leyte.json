@@ -10,16 +10,22 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy, fetched in session). Start 17 Oct is the Ranger landings on Suluan and Dinagat (the chronology's own first Leyte entry); the main landing is 20 Oct. End 20 Dec is the chronology's 'organized Japanese resistance ends'; Wikidata gave 26 Dec, and other histories date the end of the campaign later, so the end here is the end of organized resistance, not the last fighting. Geometry is still the Wikidata point (representative). Left out (no source fetched this session): casualty figures, order of battle, Army (Green Book) detail of the land campaign, Leyte tracks. Secondary/official Army source (Cannon, Leyte: The Return to the Philippines) still to be added."
   },
   "time": {
     "start": "1944-10-17",
-    "end": "1944-12-26",
+    "end": "1944-12-20",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q717004 P580 / P582"
+        "source": "usn-chronology-1944",
+        "locator": "17 October, Tue.",
+        "quote": "lands army troops (6th Ranger Battalion) on Suluan and Dinagat Islands at the entrance to Leyte Gulf"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "20 December, Wed.",
+        "quote": "Organized Japanese resistance ends on Leyte."
       }
     ]
   },
@@ -38,12 +44,72 @@
     ]
   },
   "summary": {
-    "text": "1944 amphibious invasion of Leyte in the Philippines by American and Filipino guerrilla forces during WWII.",
+    "text": "US Sixth Army landings and land campaign on Leyte, in the central Philippines. Rangers took islands at the mouth of Leyte Gulf on 17 October 1944, and four Army divisions landed on Leyte on 20 October under General MacArthur, supported by Seventh and Third Fleet ships. A further landing on the eastern shore of Ormoc Bay followed on 7 December, and the US Navy chronology records the end of organized Japanese resistance on 20 December.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q717004 description"
+        "source": "usn-chronology-1944",
+        "locator": "17 October, Tue.",
+        "quote": "lands army troops (6th Ranger Battalion) on Suluan and Dinagat Islands"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "20 October, Fri.",
+        "quote": "land four divisions of the U.S. Sixth Army (Lieutenant General Walter Krueger) on Leyte"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "20 October, Fri.",
+        "quote": "Under the overall command of General Douglas MacArthur, who makes good on his promise to \"return\" to the Philippines"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "7 December, Thu.",
+        "quote": "lands Army troops (77th Infantry) on the eastern shore of Ormoc Bay"
+      },
+      {
+        "source": "usn-chronology-1944",
+        "locator": "20 December, Wed.",
+        "quote": "Organized Japanese resistance ends on Leyte."
       }
     ]
-  }
+  },
+  "parent": "pacific-war",
+  "facts": [
+    {
+      "label": "US divisions landed, 20 October 1944",
+      "value": "4",
+      "low": 4,
+      "high": 4,
+      "side": "US",
+      "cite": [
+        {
+          "source": "usn-chronology-1944",
+          "locator": "20 October, Fri.",
+          "quote": "land four divisions of the U.S. Sixth Army (Lieutenant General Walter Krueger) on Leyte"
+        }
+      ]
+    },
+    {
+      "label": "Commanders (US)",
+      "value": "General Douglas MacArthur (overall); Vice Admiral Thomas C. Kinkaid (Seventh Fleet); Lieutenant General Walter Krueger (Sixth Army)",
+      "side": "US",
+      "cite": [
+        {
+          "source": "usn-chronology-1944",
+          "locator": "20 October, Fri.",
+          "quote": "Under the overall command of General Douglas MacArthur"
+        },
+        {
+          "source": "usn-chronology-1944",
+          "locator": "20 October, Fri.",
+          "quote": "Vice Admiral Thomas C. Kinkaid, Commander Seventh Fleet"
+        },
+        {
+          "source": "usn-chronology-1944",
+          "locator": "20 October, Fri.",
+          "quote": "U.S. Sixth Army (Lieutenant General Walter Krueger)"
+        }
+      ]
+    }
+  ]
 }
