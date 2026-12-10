@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #286 from the CMH brochure Burma, 1942 (Newell), pp. 16-18. Parent changed from battle-of-yunnan-burma-road (a Wikidata import artefact; Toungoo is in the Sittang valley) to burma-campaign. The start date 30 March 1942 is still Wikidata-only and is NOT corroborated: the brochure says the 200th held twelve days and the Allies were retreating by the end of March, but gives no start date, so the date is unverified. The Wikidata point is kept as representative. Left out: start and end dates, casualties, Japanese order of battle (need Kirby vol. II or Stilwell's Mission)."
   },
   "time": {
@@ -38,12 +38,12 @@
     ]
   },
   "summary": {
-    "text": "At Toungoo, on the Sittang valley route into northern Burma, the Chinese 200th Division held out for twelve days against repeated Japanese assaults, which the US Army brochure calls the longest defensive action by any Allied force in the 1942 campaign. When the division withdrew, the British Burma Corps at Prome was left exposed, and by the end of March the Allies were retreating north.",
+    "text": "At Toungoo, on the Sittang valley route into the heart of Burma, the Chinese 200th Division held out for twelve days against repeated Japanese assaults, which the US Army brochure calls the longest defensive action by any Allied force in the 1942 campaign. When the division withdrew, the British Burma Corps at Prome was left exposed, and by the end of March the Allies were retreating north.",
     "cite": [
       {
         "source": "cmh-campaign-burma-1942",
         "locator": "p. 16",
-        "quote": "Chinese divisions focused on Toungoo along the Sittang."
+        "quote": "the two valley routes leading north along the Irrawaddy and Sittang Rivers into the heart of Burma. While the British forces concentrated at Prome along the Irrawaddy, Chinese divisions focused on Toungoo along the Sittang."
       },
       {
         "source": "cmh-campaign-burma-1942",

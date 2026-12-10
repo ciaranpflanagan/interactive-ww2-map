@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #286 from the CMH brochure Central Burma (MacGarrigle), pp. 14-15. The Wikidata dates (January - March 1945, month precision) are kept: the brochure has 33 Corps meeting stubborn resistance north of Mandalay in late January, the 19 February bridgehead and 7 March arrival, and says the Japanese held an escape gap 'until the end of March'. The Wikidata point is kept as representative (a point near Meiktila); the action covered Meiktila, Thazi and Mandalay. Left out: the date Meiktila fell (the brochure gives none), casualties, the date Mandalay was cleared beyond 'two more weeks'; a British official history is needed."
   },
   "time": {

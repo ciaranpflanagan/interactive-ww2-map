@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Deepened for issue #286 from the CMH brochure Burma, 1942 (Newell), p. 11. The date 23 February is derived from the source's 'eight days later' after the 15 February surrender of Singapore, and agrees with the Wikidata start date. The brochure gives no casualty figures, no location of the bridge and no detail of the fighting; none is stated. The Wikidata point is kept as representative. Left out: casualties, the demolition of the bridge, order of battle (a British or Indian official history is needed)."
   },
   "time": {

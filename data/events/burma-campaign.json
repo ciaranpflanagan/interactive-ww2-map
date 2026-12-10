@@ -10,17 +10,22 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #286 from the CMH brochures Burma 1942, India-Burma and Central Burma. The Wikidata dates (1 January 1942 - 1 July 1945, month precision) are kept as imported and are not corroborated; note that the Central Burma brochure puts the fall of Rangoon to the Japanese in early March 1942 and the fighting's end at the August 1945 surrender, so the Wikidata end date does not match. The 97,000 is a count of enemy dead over the Imphal-to-1945 period only, as the source words it, not a campaign total. Wikidata point kept as representative (central Burma)."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #286 from the CMH brochures Burma 1942, India-Burma and Central Burma. The start (January 1942, month precision) is Wikidata-only and not corroborated. check-sources changed the end from Wikidata's July 1945 to August 1945, when the Central Burma brochure (p. 19) says fighting on the main front ended with Japan's surrender; scattered fighting went on for weeks after. The 97,000 is a count of enemy dead over the Imphal-to-1945 period only, as the source words it, not a campaign total. Wikidata point kept as representative (central Burma)."
   },
   "time": {
     "start": "1942-01-01",
-    "end": "1945-07-01",
+    "end": "1945-08-01",
     "precision": "month",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q221519 P580 / P582"
+        "locator": "Q221519 P580 (start)"
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 19 (end)",
+        "quote": "The fighting on the main front in Burma ended when Japan surrendered to the Allies in August."
       }
     ]
   },
@@ -39,7 +44,7 @@
     ]
   },
   "summary": {
-    "text": "The fighting over Burma between the Allies and Japan, 1942-45. The Allies lost Rangoon in early March 1942 and retook it in May 1945, and fighting on the main front ended with Japan's surrender in August 1945.",
+    "text": "The fighting over Burma between the Allies and Japan, 1942-45. The Allies lost Rangoon in early March 1942; British forces landed at the mouth of the Rangoon River on 2 May 1945 and went on to the city, and fighting on the main front ended with Japan's surrender in August 1945.",
     "cite": [
       {
         "source": "cmh-campaign-burma-1942",
@@ -49,7 +54,12 @@
       {
         "source": "cmh-campaign-central-burma",
         "locator": "p. 18",
-        "quote": "amphibious forces of the British 15 Corps landed at the mouth of the Rangoon River"
+        "quote": "On 2 May, within a few hours after paratroopers had been dropped, amphibious forces of the British 15 Corps landed at the mouth of the Rangoon River."
+      },
+      {
+        "source": "cmh-campaign-central-burma",
+        "locator": "p. 18",
+        "quote": "the troops proceeded up the river to Rangoon"
       },
       {
         "source": "cmh-campaign-central-burma",
