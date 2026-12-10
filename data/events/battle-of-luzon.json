@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1945 (HyperWar copy, fetched in session). Start 9 Jan is the Lingayen Gulf landing (chronology); end 15 Aug remains Wikidata-only and is unverified. Geometry is still the Wikidata point (representative). Left out (no Army source fetched this session): the land campaign (Clark, Bataan, Corregidor, the Shimbu/Kembu/Shobu lines), casualty figures, order of battle. Green Book (Smith, Triumph in the Philippines) still to be added."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1945 (HyperWar copy, fetched in session). Start 9 Jan is the Lingayen Gulf landing (chronology); end 15 Aug remains Wikidata-only and is unverified. Geometry is still the Wikidata point (representative). Left out (no Army source fetched this session): the land campaign (Clark, Bataan, Corregidor, the Shimbu/Kembu/Shobu lines), casualty figures, order of battle. Green Book (Smith, Triumph in the Philippines) still to be added. Checked by check-sources (PR #281): chronology quotes found under their dated headings; Wikidata P580/P582/P625 re-fetched and match (end 15 Aug remains Wikidata's date only)."
   },
   "time": {
     "start": "1945-01-09",

@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy, fetched in session). Start 17 Oct is the Ranger landings on Suluan and Dinagat (the chronology's own first Leyte entry); the main landing is 20 Oct. End 20 Dec is the chronology's 'organized Japanese resistance ends'; Wikidata gave 26 Dec, and other histories date the end of the campaign later, so the end here is the end of organized resistance, not the last fighting. Geometry is still the Wikidata point (representative). Left out (no source fetched this session): casualty figures, order of battle, Army (Green Book) detail of the land campaign, Leyte tracks. Secondary/official Army source (Cannon, Leyte: The Return to the Philippines) still to be added."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1944 (HyperWar copy, fetched in session). Start 17 Oct is the Ranger landings on Suluan and Dinagat (the chronology's own first Leyte entry); the main landing is 20 Oct. End 20 Dec is the chronology's 'organized Japanese resistance ends'; Wikidata gave 26 Dec, and other histories date the end of the campaign later, so the end here is the end of organized resistance, not the last fighting. Geometry is still the Wikidata point (representative). Left out (no source fetched this session): casualty figures, order of battle, Army (Green Book) detail of the land campaign, Leyte tracks. Secondary/official Army source (Cannon, Leyte: The Return to the Philippines) still to be added. Checked by check-sources (PR #281): every quote found under its dated heading; Wikidata P625 re-fetched and matches; summary 'Rangers took islands' reworded to 'landed on' (the chronology says they landed to destroy installations)."
   },
   "time": {
     "start": "1944-10-17",
@@ -44,7 +44,7 @@
     ]
   },
   "summary": {
-    "text": "US Sixth Army landings and land campaign on Leyte, in the central Philippines. Rangers took islands at the mouth of Leyte Gulf on 17 October 1944, and four Army divisions landed on Leyte on 20 October under General MacArthur, supported by Seventh and Third Fleet ships. A further landing on the eastern shore of Ormoc Bay followed on 7 December, and the US Navy chronology records the end of organized Japanese resistance on 20 December.",
+    "text": "US Sixth Army landings and land campaign on Leyte, in the central Philippines. Rangers landed on islands at the mouth of Leyte Gulf on 17 October 1944, and four Army divisions landed on Leyte on 20 October under General MacArthur, supported by Seventh and Third Fleet ships. A further landing on the eastern shore of Ormoc Bay followed on 7 December, and the US Navy chronology records the end of organized Japanese resistance on 20 December.",
     "cite": [
       {
         "source": "usn-chronology-1944",
