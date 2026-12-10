@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate Vol. V ch. 23 (HyperWar) and the USN chronology. CASUALTIES: the Japanese official figures count verified cases only, and the USSBS gave minimum estimates; recorded as ranges (low = Japanese official, high = USSBS minimum), disputed. The USSBS and Manhattan Engineer District reports themselves and later estimates were not read. GEOMETRY: representative Wikidata point. The chapter says ground zero was about 900 feet east of the Urakami River and 500 yards north of the Mitsubishi arms plant but gives no coordinates, so it is not drawn. LEFT OUT: later and higher death estimates, the Nagasaki time of detonation, the bomb's yield and design, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim. PR for #276 (second pass): added USSBS Report 3 as a direct source for the 'over 35,000 dead' estimate and the 50,000-100,000 range of other casualty estimates it reports. STILL NOT READ: the Manhattan Engineer District report and later estimates. CHECKED (check-sources, PR #285): the USSBS Report 3 and Green Book Ch. XIV cites were verified against the fetched HyperWar copies; quotes appear verbatim and page locators match the page markers. Label of the 'other casualty estimates' fact corrected: the Survey does not say these estimates came before it or that they count dead and injured together."
+    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate Vol. V ch. 23 (HyperWar) and the USN chronology. CASUALTIES: the Japanese official figures count verified cases only, and the USSBS gave minimum estimates; recorded as ranges (low = Japanese official, high = USSBS minimum), disputed. The USSBS and Manhattan Engineer District reports themselves and later estimates were not read. GEOMETRY: representative Wikidata point. The chapter says ground zero was about 900 feet east of the Urakami River and 500 yards north of the Mitsubishi arms plant but gives no coordinates, so it is not drawn. LEFT OUT: later and higher death estimates, the Nagasaki time of detonation, the bomb's yield and design, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim. PR for #276 (second pass): added USSBS Report 3 as a direct source for the 'over 35,000 dead' estimate and the 50,000-100,000 range of other casualty estimates it reports. STILL NOT READ: the Manhattan Engineer District report and later estimates. CHECKED (check-sources, PR #285): the USSBS Report 3 and Green Book Ch. XIV cites were verified against the fetched HyperWar copies; quotes appear verbatim and page locators match the page markers. Label of the 'other casualty estimates' fact corrected: the Survey does not say these estimates came before it or that they count dead and injured together. CHECKED (check-sources, PR #289): the `modern` entries were verified against the cited Wikipedia revisions (raw wikitext fetched); quotes appear in the text and coordinates match the article's coord templates."
   },
   "time": {
     "start": "1945-08-09",
@@ -150,6 +150,35 @@
           "source": "ussbs-effects-atomic-bombs",
           "locator": "Ch. II, The Effects of the Atomic Bombings, General Effects, 1. Casualties, p. 15",
           "quote": "between 50,000 and 100,000 for Nagasaki"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Nagasaki Peace Park",
+      "kind": "memorial",
+      "coordinates": [
+        129.8632,
+        32.7757
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Nagasaki Peace Park § infobox coordinates (revision 1381056031)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Park established",
+          "value": "1955",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Nagasaki Peace Park § lead (revision 1381056031)",
+              "quote": "Established in 1955"
+            }
+          ]
         }
       ]
     }

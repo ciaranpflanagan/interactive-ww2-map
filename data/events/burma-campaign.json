@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Deepened for issue #286 from the CMH brochures Burma 1942, India-Burma and Central Burma. The start (January 1942, month precision) is Wikidata-only and not corroborated. check-sources changed the end from Wikidata's July 1945 to August 1945, when the Central Burma brochure (p. 19) says fighting on the main front ended with Japan's surrender; scattered fighting went on for weeks after. The 97,000 is a count of enemy dead over the Imphal-to-1945 period only, as the source words it, not a campaign total. Wikidata point kept as representative (central Burma)."
+    "notes": "Deepened for issue #286 from the CMH brochures Burma 1942, India-Burma and Central Burma. The start (January 1942, month precision) is Wikidata-only and not corroborated. check-sources changed the end from Wikidata's July 1945 to August 1945, when the Central Burma brochure (p. 19) says fighting on the main front ended with Japan's surrender; scattered fighting went on for weeks after. The 97,000 is a count of enemy dead over the Imphal-to-1945 period only, as the source words it, not a campaign total. Wikidata point kept as representative (central Burma). CHECKED (check-sources, PR #289): the `modern` entries (Thanbyuzayat and Kanchanaburi war cemeteries) were verified against the cited Wikipedia revisions (raw wikitext fetched); quotes appear in the text and coordinates match the article's coord templates."
   },
   "time": {
     "start": "1942-01-01",
@@ -80,6 +80,75 @@
           "source": "cmh-campaign-central-burma",
           "locator": "p. 19",
           "quote": "During the fifteen-month period of the Japanese Imphal campaign and the Allied counteroffensive, 97,000 enemy dead had been counted."
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Thanbyuzayat War Cemetery",
+      "kind": "cemetery",
+      "coordinates": [
+        97.7184,
+        15.9727
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Thanbyuzayat War Cemetery § infobox coordinates (revision 1371944605)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Formally inaugurated",
+          "value": "10 December 1946",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Thanbyuzayat War Cemetery § History (revision 1371944605)",
+              "quote": "formally inaugurated on 10 December 1946"
+            }
+          ]
+        },
+        {
+          "label": "Second World War burials",
+          "value": "3,149 Commonwealth and 621 Dutch",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Thanbyuzayat War Cemetery § Burials (revision 1371944605)",
+              "quote": "There are 3,149 Commonwealth and 621 Dutch burials"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kanchanaburi War Cemetery",
+      "kind": "cemetery",
+      "coordinates": [
+        99.52556,
+        14.03167
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Kanchanaburi War Cemetery § infobox coordinates (revision 1365551639)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Graves",
+          "value": "6,982",
+          "low": 6982,
+          "high": 6982,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Kanchanaburi War Cemetery § lead (revision 1365551639)",
+              "quote": "The cemetery contains 6,982 graves"
+            }
+          ]
         }
       ]
     }

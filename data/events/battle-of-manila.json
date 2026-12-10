@@ -10,7 +10,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1945 (HyperWar copy, fetched in session). The dates are not settled: the start (3 Feb) and end (3 Mar) in time were first Wikidata-only (Smith now also gives 3 February through 3 March), while the chronology records 'Japanese resistance in Manila ceases' under 24 February; both are recorded as a disputed fact and neither is chosen. Geometry is the Wikidata point (representative). Extended in a second pass for issue #275 from Smith, Triumph in the Philippines (US Army Green Book, HyperWar copy fetched in session), chs. XV-XVI: end of organized resistance, US and Japanese casualties, the city's destruction and the civilian death estimate. The Smith volume gives a single estimate of civilian deaths and no range, so the figure is recorded as that source's estimate, not marked disputed because no second source has been fetched. LEFT OUT, no source fetched: Philippine or Japanese casualty figures and any alternative civilian death estimate; a breakdown of how civilians died; the order of battle; the Intramuros phase beyond the cited passages. Checked by check-sources (PR #284): every Smith quote found in the HyperWar ch. XVI text (re-fetched) at the stated page; added cites for the Table 5 totals (p. 307), the city's destruction, the 17-23 February artillery dates and the 23 February date of the hostage release; summary now quotes the casualty sentences it relies on, and the two USN chronology cites the rewritten summary no longer uses (3 Feb gunboat, 24 Feb) were dropped from it (the 24 February date stays cited in the disputed end fact)."
+    "notes": "Deepened for issue #275 (Part of #275) from the USN Official Chronology 1945 (HyperWar copy, fetched in session). The dates are not settled: the start (3 Feb) and end (3 Mar) in time were first Wikidata-only (Smith now also gives 3 February through 3 March), while the chronology records 'Japanese resistance in Manila ceases' under 24 February; both are recorded as a disputed fact and neither is chosen. Geometry is the Wikidata point (representative). Extended in a second pass for issue #275 from Smith, Triumph in the Philippines (US Army Green Book, HyperWar copy fetched in session), chs. XV-XVI: end of organized resistance, US and Japanese casualties, the city's destruction and the civilian death estimate. The Smith volume gives a single estimate of civilian deaths and no range, so the figure is recorded as that source's estimate, not marked disputed because no second source has been fetched. LEFT OUT, no source fetched: Philippine or Japanese casualty figures and any alternative civilian death estimate; a breakdown of how civilians died; the order of battle; the Intramuros phase beyond the cited passages. Checked by check-sources (PR #284): every Smith quote found in the HyperWar ch. XVI text (re-fetched) at the stated page; added cites for the Table 5 totals (p. 307), the city's destruction, the 17-23 February artillery dates and the 23 February date of the hostage release; summary now quotes the casualty sentences it relies on, and the two USN chronology cites the rewritten summary no longer uses (3 Feb gunboat, 24 Feb) were dropped from it (the 24 February date stays cited in the disputed end fact). CHECKED (check-sources, PR #289): the `modern` entries were verified against the cited Wikipedia revisions (raw wikitext fetched); quotes appear in the text and coordinates match the article's coord templates."
   },
   "time": {
     "start": "1945-02-03",
@@ -200,6 +200,48 @@
           "source": "smith-triumph-philippines",
           "locator": "ch. XVI, p. 294",
           "quote": "a massive artillery preparation that would last from 17 to 23 February"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Manila American Cemetery and Memorial",
+      "kind": "cemetery",
+      "coordinates": [
+        121.05,
+        14.541
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Manila American Cemetery § infobox coordinates (revision 1377386574)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Established",
+          "value": "1948",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Manila American Cemetery § infobox (established) and Categories (revision 1377386574)",
+              "quote": "1948 establishments in the Philippines"
+            }
+          ]
+        },
+        {
+          "label": "Graves",
+          "value": "17,206",
+          "low": 17206,
+          "high": 17206,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Manila American Cemetery § lead (revision 1377386574)",
+              "quote": "With a total of 17,206 graves"
+            }
+          ]
         }
       ]
     }

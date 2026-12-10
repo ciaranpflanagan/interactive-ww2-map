@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate Vol. V ch. 23 (HyperWar) and the USN chronology. CASUALTIES: the chapter reports the Japanese authorities' 71,379 dead and missing and the USSBS estimate of 70,000-80,000, which the USSBS gave because it would not accept the precise figure; recorded as a range, disputed. The USSBS and Manhattan Engineer District reports themselves, and later estimates (which are higher), were not read in this pass. GEOMETRY: representative Wikidata point; the aiming point is described in the chapter (just south of an army headquarters, at the northern tip of the island holding the airport) but not given as coordinates. LEFT OUT: later and higher death estimates, long-term radiation deaths, the bomb's yield and design, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim. A p. 715 cite added for 'first atomic attack'. PR for #276 (second pass): added the USSBS Report 3 (The Effects of Atomic Bombs on Hiroshima and Nagasaki, HyperWar) as a direct source; its 70,000-80,000 dead agrees with the Craven and Cate range, and it states that the exact number will never be known and that casualty estimates had generally ranged 100,000-180,000. STILL NOT READ: the Manhattan Engineer District report and later (higher) estimates. CHECKED (check-sources, PR #285): the USSBS Report 3 and Green Book Ch. XIV cites were verified against the fetched HyperWar copies; quotes appear verbatim and page locators match the page markers. Label of the 'other casualty estimates' fact corrected: the Survey does not say these estimates came before it or that they count dead and injured together."
+    "notes": "Deepened for issue #276 (Part of #276) from Craven and Cate Vol. V ch. 23 (HyperWar) and the USN chronology. CASUALTIES: the chapter reports the Japanese authorities' 71,379 dead and missing and the USSBS estimate of 70,000-80,000, which the USSBS gave because it would not accept the precise figure; recorded as a range, disputed. The USSBS and Manhattan Engineer District reports themselves, and later estimates (which are higher), were not read in this pass. GEOMETRY: representative Wikidata point; the aiming point is described in the chapter (just south of an army headquarters, at the northern tip of the island holding the airport) but not given as coordinates. LEFT OUT: later and higher death estimates, long-term radiation deaths, the bomb's yield and design, images. CHECKED (check-sources, PR #282): every cite in the 1945 additions was verified against the fetched HyperWar copies; quotes appear verbatim. A p. 715 cite added for 'first atomic attack'. PR for #276 (second pass): added the USSBS Report 3 (The Effects of Atomic Bombs on Hiroshima and Nagasaki, HyperWar) as a direct source; its 70,000-80,000 dead agrees with the Craven and Cate range, and it states that the exact number will never be known and that casualty estimates had generally ranged 100,000-180,000. STILL NOT READ: the Manhattan Engineer District report and later (higher) estimates. CHECKED (check-sources, PR #285): the USSBS Report 3 and Green Book Ch. XIV cites were verified against the fetched HyperWar copies; quotes appear verbatim and page locators match the page markers. Label of the 'other casualty estimates' fact corrected: the Survey does not say these estimates came before it or that they count dead and injured together. CHECKED (check-sources, PR #289): the `modern` entries were verified against the cited Wikipedia revisions (raw wikitext fetched); quotes appear in the text and coordinates match the article's coord templates."
   },
   "time": {
     "start": "1945-08-06",
@@ -143,6 +143,46 @@
           "source": "ussbs-effects-atomic-bombs",
           "locator": "Ch. II, The Effects of the Atomic Bombings, Hiroshima, printed pp. 4-6 (page markers for 4 and 5 are missing in the HyperWar copy)",
           "quote": "about 245,000 people in the city at the time of the attack"
+        }
+      ]
+    }
+  ],
+  "modern": [
+    {
+      "name": "Hiroshima Peace Memorial (Genbaku Dome)",
+      "kind": "memorial",
+      "coordinates": [
+        132.45361,
+        34.39556
+      ],
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Hiroshima Peace Memorial § infobox coordinates (revision 1387347785)"
+        }
+      ],
+      "facts": [
+        {
+          "label": "City council resolved to preserve the ruin",
+          "value": "1966",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hiroshima Peace Memorial § lead / History (revision 1387347785)",
+              "quote": "In 1966, the Hiroshima City Council adopted a resolution on the permanent preservation of the Genbaku Dome"
+            }
+          ]
+        },
+        {
+          "label": "UNESCO World Heritage listing",
+          "value": "1996",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hiroshima Peace Memorial § lead (revision 1387347785)",
+              "quote": "designated a UNESCO World Heritage Site in 1996"
+            }
+          ]
         }
       ]
     }
