@@ -10,7 +10,7 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Geometry is the town of Rzhev, standing in for the whole salient. End date from Wikipedia."
   },
   "time": {

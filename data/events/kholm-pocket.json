@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Encircled 22 January by Ziemke & Bauer (Wikipedia: 23 January). No sourced Soviet loss figure: Wikipedia's has no reference. The point is the Wikidata coordinate and stands in for a wider area."
+    "status": "agent-checked",
+    "notes": "Encircled 22 January by Ziemke & Bauer (Wikipedia: 23 January). No loss figures: Wikipedia gives some for both sides but without a reference. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
     "start": "1942-01-22",
@@ -25,7 +25,7 @@
       },
       {
         "source": "cmh-moscow-to-stalingrad",
-        "locator": "ch. IX, p. 197",
+        "locator": "ch. IX, p. 198",
         "quote": "During the morning of the 5th"
       }
     ]
@@ -54,7 +54,7 @@
       },
       {
         "source": "cmh-moscow-to-stalingrad",
-        "locator": "ch. IX, p. 197",
+        "locator": "ch. IX, p. 198",
         "quote": "a predawn tank and infantry attack reached the western edge of the pocket"
       }
     ]
@@ -77,18 +77,6 @@
           "source": "wikipedia",
           "locator": "Kholm Pocket (revision 1390520936) § infobox",
           "quote": "5,500"
-        }
-      ]
-    },
-    {
-      "label": "German casualties",
-      "value": "1,500 killed and 2,000 wounded",
-      "side": "axis",
-      "cite": [
-        {
-          "source": "wikipedia",
-          "locator": "Kholm Pocket (revision 1390520936) § infobox",
-          "quote": "1,500 killed 2,000 wounded"
         }
       ]
     }

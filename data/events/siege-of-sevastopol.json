@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Start date from Wikipedia. The two German casualty figures cover different periods: 35,866 is June–July 1942; about 150,000 is the figure Ziemke & Bauer quote from a Soviet history and call high. The point is the Wikidata coordinate and stands in for a wider area."
+    "status": "agent-checked",
+    "notes": "Start date from Wikipedia. The two Axis casualty figures cover different periods: 35,866 is June–July 1942 and combines 27,412 German and 8,454 Romanian losses; about 150,000 is the figure Ziemke & Bauer quote from a Soviet history and call high. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
     "start": "1941-10-30",
@@ -45,11 +45,11 @@
     ]
   },
   "summary": {
-    "text": "The siege of the Soviet Black Sea naval base of Sevastopol. A first German assault in December 1941 failed; the final assault opened in June 1942, and the last fort fell on 4 July.",
+    "text": "The siege of the Soviet Black Sea naval base of Sevastopol. A German assault in December 1941 failed; the final assault opened in June 1942, and the last fort fell on 4 July.",
     "cite": [
       {
         "source": "cmh-moscow-to-stalingrad",
-        "locator": "ch. VI, pp. 105-108",
+        "locator": "ch. VI, pp. 105-115",
         "quote": "Eleventh Army's assault at Sevastopol began on the morning of 17 December"
       },
       {
@@ -95,8 +95,8 @@
       ]
     },
     {
-      "label": "German casualties",
-      "value": "35,866 (June–July 1942); up to about 150,000 by a Soviet estimate for Eleventh Army that Ziemke & Bauer consider high",
+      "label": "Axis casualties",
+      "value": "35,866 German and Romanian (June–July 1942); up to about 150,000 by a Soviet estimate for Eleventh Army that Ziemke & Bauer consider high",
       "low": 35866,
       "high": 150000,
       "side": "axis",

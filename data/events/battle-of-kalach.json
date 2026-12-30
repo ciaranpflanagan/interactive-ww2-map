@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Dates from Wikipedia (its infobox starts on 25 July; Wikidata had 23 July). The German official history dates the encircling attack from 7 August. The point is the Wikidata coordinate and stands in for a wider area."
+    "status": "agent-checked",
+    "notes": "Dates from Wikipedia (its infobox starts on 25 July; Wikidata had 23 July). The US Army histories date the encircling attack from 7 August. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
     "start": "1942-07-25",
@@ -56,35 +56,15 @@
   "facts": [
     {
       "label": "Soviet prisoners",
-      "value": "35,000–50,000",
-      "low": 35000,
+      "value": "50,000",
+      "low": 50000,
       "high": 50000,
       "side": "allied",
-      "disputed": true,
       "cite": [
-        {
-          "source": "wikipedia",
-          "locator": "Battle of Kalach (revision 1370444546) § infobox",
-          "quote": "35,000 captured"
-        },
         {
           "source": "cmh-stalingrad-to-berlin",
           "locator": "ch. III, p. 40",
           "quote": "taking 50,000 prisoners"
-        }
-      ]
-    },
-    {
-      "label": "German killed",
-      "value": "5,000–6,000",
-      "low": 5000,
-      "high": 6000,
-      "side": "axis",
-      "cite": [
-        {
-          "source": "wikipedia",
-          "locator": "Battle of Kalach (revision 1370444546) § infobox",
-          "quote": "5,000–6,000 killed"
         }
       ]
     }

@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "This record is the fighting inside the city from the 13 September assault to the eve of the Soviet counter-offensive. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {

@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Ziemke dates the blow on Hungarian Second Army to 13 January; end date from Wikipedia. Loss figures are as Wikipedia reports Soviet and Hungarian sources; Soviet losses were not found with a reference. The point is the Wikidata coordinate and stands in for a wider area."
+    "status": "agent-checked",
+    "notes": "Ziemke dates the blow on Hungarian Second Army to 13 January; end date from Wikipedia. The prisoner figures are as Wikipedia reports Soviet sources; Soviet losses were not found with a reference. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
     "start": "1943-01-13",
@@ -62,36 +62,15 @@
   "facts": [
     {
       "label": "Axis prisoners (Soviet figures)",
-      "value": "71,000–86,000",
+      "value": "71,000 captured; about 86,000 prisoners in total",
       "low": 71000,
       "high": 86000,
       "side": "axis",
-      "disputed": true,
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Ostrogozhsk–Rossosh offensive (revision 1390152825) § Aftermath",
           "quote": "71,000 captured, with about 86,000 prisoners taken in total"
-        }
-      ]
-    },
-    {
-      "label": "Hungarian losses (Hungarian sources)",
-      "value": "more than 100,000 – 126,000",
-      "low": 100000,
-      "high": 126000,
-      "side": "axis",
-      "disputed": true,
-      "cite": [
-        {
-          "source": "wikipedia",
-          "locator": "Ostrogozhsk–Rossosh offensive (revision 1390152825) § Hungarian losses",
-          "quote": "counted more than 100,000 casualties"
-        },
-        {
-          "source": "wikipedia",
-          "locator": "Ostrogozhsk–Rossosh offensive (revision 1390152825) § Hungarian losses",
-          "quote": "put the loss at 126,000 men"
         }
       ]
     }

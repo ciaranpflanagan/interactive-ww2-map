@@ -10,7 +10,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "The two Soviet strength figures are close but from different historians. No Soviet loss figure for 19–23 November was found. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
@@ -49,7 +49,7 @@
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",
-        "locator": "ch. III, p. 52",
+        "locator": "ch. III, pp. 52-53",
         "quote": "tie down Sixth Army"
       },
       {

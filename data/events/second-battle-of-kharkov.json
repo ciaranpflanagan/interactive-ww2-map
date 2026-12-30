@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Dates and outcome from Ziemke & Bauer ch. XIII. Soviet and German loss figures differ in kind: the German figure is a prisoner count, the Soviet-side figure total casualties. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
@@ -60,7 +60,7 @@
       "value": "240,000",
       "low": 240000,
       "high": 240000,
-      "side": "axis",
+      "side": "allied",
       "cite": [
         {
           "source": "cmh-moscow-to-stalingrad",

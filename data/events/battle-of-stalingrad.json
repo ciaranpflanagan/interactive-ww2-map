@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Pocket shapes traced from Ziemke & Bauer Map 44 (https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/maps/USA-EF-Decision-44.jpg), georeferenced by a least-squares affine fit on Gumrak station, Karpovka, Rynok, Karpovskaya station and Beketovka (Wikidata coordinates; residuals under 0.7 km). The first shape is the 10 January front, shown from 16 December because Map 43 shows the pocket then; the outline between those dates is not mapped separately. No cited map shows it between 23 November and 15 December, so none is drawn. The start date (23 August, the panzer drive to the Volga) is one of several conventions; some start the battle on 17 July. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {

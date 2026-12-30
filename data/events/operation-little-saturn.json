@@ -10,7 +10,7 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Geometry is the village of Novaya Kalitva, at the western end of the breakthrough sector. End date from Wikipedia; Ziemke & Bauer's Map 43 carries the advance to 19 January 1943."
   },
   "time": {
@@ -45,7 +45,7 @@
     ]
   },
   "summary": {
-    "text": "A Soviet offensive on the middle Don that broke through the Italian Eighth Army from 16 December 1942, a reduced form of the planned Operation Saturn. It drove in behind Army Group Don while a German force was trying to relieve Stalingrad.",
+    "text": "A Soviet offensive on the middle Don that broke through the Italian Eighth Army from 16 December 1942, a reduced form of the planned Operation Saturn. It opened the northern flank of Army Group Don while a German force was trying to relieve Stalingrad.",
     "cite": [
       {
         "source": "cmh-moscow-to-stalingrad",
@@ -59,7 +59,7 @@
       },
       {
         "source": "cmh-moscow-to-stalingrad",
-        "locator": "ch. XXIII, p. 486",
+        "locator": "ch. XXIII, pp. 486-488",
         "quote": "broke into the Italian Eighth Army's line on the Don east of Novaya Kalitva"
       }
     ]

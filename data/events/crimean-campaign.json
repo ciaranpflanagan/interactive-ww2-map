@@ -10,7 +10,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Start date rests on Wikipedia only. The Kerch landings of December 1941 and the May 1942 reconquest have no record of their own yet; their figures are kept here. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
@@ -54,7 +54,7 @@
       },
       {
         "source": "cmh-moscow-to-stalingrad",
-        "locator": "ch. VI, p. 105",
+        "locator": "ch. VI, pp. 105-115",
         "quote": "amphibious attack on the Kerch Peninsula"
       },
       {

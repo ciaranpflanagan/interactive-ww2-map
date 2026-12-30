@@ -9,7 +9,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Start and end dates are those of the Soviet defensive operation as listed by Wikipedia; German attacks towards Ordzhonikidze continued into the autumn. No casualty figures found. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
@@ -39,7 +39,7 @@
     ]
   },
   "summary": {
-    "text": "German First Panzer Army crossed the Terek at Mozdok on 2 September 1942, aiming for Ordzhonikidze and Grozny. Soviet defences held it short of Malgobek's heights.",
+    "text": "German First Panzer Army crossed the Terek at Mozdok on 2 September 1942, aiming for Ordzhonikidze and Grozny. It stalled within a mile of Malgobek without reaching the heights to the south.",
     "cite": [
       {
         "source": "cmh-moscow-to-stalingrad",

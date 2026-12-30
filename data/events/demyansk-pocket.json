@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Start is the day the last German land supply line was cut. The end is the day Wikipedia says the siege was broken; its infobox runs the operation to 20 May. The Soviet loss figures (Krivosheev, via Wikipedia) may cover the whole Demyansk operation from 7 January. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {

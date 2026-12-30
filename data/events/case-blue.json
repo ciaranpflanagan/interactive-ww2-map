@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "End date (24 November) is Wikipedia's convention; the official histories do not give a single end date. Casualty totals are Wikipedia's, citing Mercatante (2012), not seen directly. The point is the Wikidata coordinate and stands in for a wider area."
+    "status": "agent-checked",
+    "notes": "End date (24 November) is Wikipedia's convention; the official histories do not give a single end date. The Soviet casualty total is Wikipedia's, citing Mercatante (2012), not seen directly. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
     "start": "1942-06-28",
@@ -79,26 +79,12 @@
       "value": "88,000",
       "low": 88000,
       "high": 88000,
-      "side": "axis",
+      "side": "allied",
       "cite": [
         {
           "source": "cmh-moscow-to-stalingrad",
           "locator": "ch. XVI, p. 348",
           "quote": "The haul of prisoners, 88,000 thus far"
-        }
-      ]
-    },
-    {
-      "label": "Axis casualties (excluding the Caucasus)",
-      "value": "c. 350,000",
-      "low": 350000,
-      "high": 350000,
-      "side": "axis",
-      "cite": [
-        {
-          "source": "wikipedia",
-          "locator": "Case Blue (revision 1391202795) § infobox",
-          "quote": "Total: 350,000"
         }
       ]
     },

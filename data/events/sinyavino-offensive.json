@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Dates follow Ziemke & Bauer's account of the main battle; Wikipedia dates the operation 19 August – 10 October. The lower Soviet total adds Ziemke & Bauer's 12,000 prisoners to \"three times as many wounded or killed\" (about 36,000). The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
@@ -70,7 +70,7 @@
       "cite": [
         {
           "source": "cmh-moscow-to-stalingrad",
-          "locator": "ch. XX, p. 422",
+          "locator": "ch. XX, pp. 422-423",
           "quote": "twelve thousand men who were taken prisoner and an estimated three times as many wounded or killed"
         },
         {
@@ -89,7 +89,7 @@
       "cite": [
         {
           "source": "cmh-moscow-to-stalingrad",
-          "locator": "ch. XX, p. 422",
+          "locator": "ch. XX, pp. 422-423",
           "quote": "the Germans who took over twenty-six thousand casualties"
         }
       ]
