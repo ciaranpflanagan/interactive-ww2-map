@@ -7,11 +7,11 @@
   "wikidata": "Q509417",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Korsun%E2%80%93Cherkassy",
   "zoom": {
-    "min": 7
+    "min": 6
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. End date 17 February follows the existing record and the breakout on the night of 16–17 February; Wikipedia's infobox gives 16 February. German loss totals in print vary very widely and are not given here."
   },
   "time": {
     "start": "1944-01-24",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q509417 P580 / P582"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XI, p. 227",
+        "quote": "On 24 January a Second Ukrainian Front reconnaissance in force against Eighth Army"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XI, p. 234",
+        "quote": "The attack began on time an hour before midnight on 16 February."
       }
     ]
   },
@@ -39,12 +45,124 @@
     ]
   },
   "summary": {
-    "text": "1944 battle of the Dnieper–Carpathian Offensive in World War II.",
+    "text": "Soviet spearheads met at Shpola on 28 January and cut off two German corps in a salient west of Cherkassy. Relief attacks stalled in mud, and on the night of 16 February the trapped troops broke out on their own with heavy losses in men and equipment.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q509417 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XI, p. 228",
+        "quote": "On the afternoon of the 28th air reconnaissance showed that the spearheads had met at Shpola."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XI, p. 233",
+        "quote": "III Panzer Corps would not get through to the pocket in time"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XI, p. 234",
+        "quote": "The attack began on time an hour before midnight on 16 February."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German corps troops encircled",
+      "value": "56,000, including several thousand Russian auxiliaries",
+      "low": 56000,
+      "high": 56000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XI, p. 228",
+          "quote": "The XI Corps and XXXXII Corps--56,000 troops, including several thousand Russian auxiliaries--were encircled."
+        }
+      ]
+    },
+    {
+      "label": "Strength of the pocket at the breakout",
+      "value": "about 45,000, including 1,500 wounded to be left behind",
+      "low": 45000,
+      "high": 45000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XI, p. 234",
+          "quote": "The total strength of the pocket, including Russian auxiliaries, stood at about 45,000 men, including 1,500 wounded who were to be left behind."
+        }
+      ]
+    },
+    {
+      "label": "Troops who escaped the pocket",
+      "value": "30,000",
+      "low": 30000,
+      "high": 30000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XI, p. 237",
+          "quote": "In all, 30,000 troops escaped from the pocket."
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "24,286 killed or missing and 55,902 wounded and sick",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Korsun–Cherkassy § Infobox (revision 1390329041)",
+          "quote": "24,286 killed or missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Korsun–Cherkassy § Infobox (revision 1390329041)",
+          "quote": "55,902 wounded and sick"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First and Second Ukrainian Fronts",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XI, p. 226",
+          "quote": "Zhukov, since he was co-ordinating the two fronts' offensives"
+        },
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XI, p. 227",
+          "quote": "On 24 January a Second Ukrainian Front reconnaissance in force"
+        }
+      ]
+    },
+    {
+      "name": "XI and XXXXII Corps",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XI, p. 228",
+          "quote": "The XI Corps and XXXXII Corps--56,000 troops"
+        }
+      ]
+    },
+    {
+      "name": "III and XXXXVII Panzer Corps (relief attack)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XI, p. 228",
+          "quote": "He told First Panzer Army to shift III Panzer Corps to its extreme right flank and Eighth Army to put XXXXVII Panzer Corps on its extreme left."
+        }
+      ]
+    }
+  ]
 }

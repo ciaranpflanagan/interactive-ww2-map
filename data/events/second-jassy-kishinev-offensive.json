@@ -1,0 +1,150 @@
+{
+  "id": "second-jassy-kishinev-offensive",
+  "name": "Jassy–Kishinev Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "eastern-front",
+  "wikidata": "Q311765",
+  "wikipedia": "https://en.wikipedia.org/wiki/Second_Jassy%E2%80%93Kishinev_offensive",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #311. The point is a placeholder anchor at Iași (Wikidata Q46852), not a claim about the front line."
+  },
+  "time": {
+    "start": "1944-08-20",
+    "end": "1944-08-29",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVI, p. 350",
+        "quote": "The day dawned hot and sunny on 20 August 1944."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Second Jassy–Kishinev offensive § Infobox (revision 1389574248)",
+        "quote": "20–29 August 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.588889,
+      47.162222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q46852 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Second and Third Ukrainian Fronts attacked near Iași and Tiraspol. Romania changed sides on 23 August, and German Sixth Army was encircled and destroyed.",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVI, p. 350",
+        "quote": "The Soviet artillery laid down heavy barrages on two fairly narrow sectors, one northwest of Iasi, the other south of Tiraspol."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVI, p. 352",
+        "quote": "Rumania would join the United Nations against the common enemy--Germany"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVI, p. 354",
+        "quote": "On the 26th Tolbukhin's troops took Kagul, completing the ring around Sixth Army"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Soviet strength (Soviet figures)",
+      "value": "929,000 men",
+      "low": 929000,
+      "high": 929000,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XVI, p. 350",
+          "quote": "All together Malinovskiy and Tolbukhin had 90 divisions and 6 tank and mechanized corps, 929,000 men."
+        }
+      ]
+    },
+    {
+      "label": "German formations written off",
+      "value": "Five corps staffs and eighteen divisions",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XVI, p. 356",
+          "quote": "the army group was forced to write off as lost the five corps staffs and eighteen divisions in the two pockets."
+        }
+      ]
+    },
+    {
+      "label": "German killed, wounded or captured",
+      "value": "150,000",
+      "low": 150000,
+      "high": 150000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Second Jassy–Kishinev offensive § Infobox (revision 1389574248)",
+          "quote": "150,000 killed,<br>wounded or captured{{sfn|Frieser|2007|p=812}}"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "13,197 irrecoverable and 53,933 wounded or sick",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Second Jassy–Kishinev offensive § Infobox (revision 1389574248)",
+          "quote": "13,197 irrecoverable losses"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Second Jassy–Kishinev offensive § Infobox (revision 1389574248)",
+          "quote": "53,933 wounded or sick"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Second and Third Ukrainian Fronts",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XVI, p. 350",
+          "quote": "By the time the infantry of Second and Third Ukrainian Fronts jumped off"
+        }
+      ]
+    },
+    {
+      "name": "Army Group South Ukraine",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XVI, p. 353",
+          "quote": "The 24th and 25th were days of unmitigated disaster for Army Group South Ukraine."
+        }
+      ]
+    }
+  ]
+}

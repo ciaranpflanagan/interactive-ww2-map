@@ -7,20 +7,26 @@
   "wikidata": "Q691968",
   "wikipedia": "https://en.wikipedia.org/wiki/Kamenets%E2%80%93Podolsky_pocket",
   "zoom": {
-    "min": 7
+    "min": 6
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Dates changed from the Wikidata import (25 March – 15 April) to the pocket's 23 March – 10 April. No casualty figures found that were clearly for the pocket alone."
   },
   "time": {
-    "start": "1944-03-25",
-    "end": "1944-04-15",
+    "start": "1944-03-23",
+    "end": "1944-04-10",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q691968 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Kamenets–Podolsky pocket § Infobox (revision 1376627230)",
+        "quote": "Kamenets-Podolsky pocket: 23 March–10 April 1944"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIII, p. 282",
+        "quote": "By the 10th the army had its front behind the Seret"
       }
     ]
   },
@@ -39,12 +45,87 @@
     ]
   },
   "summary": {
-    "text": "1944 World War II battle.",
+    "text": "Zhukov's tanks cut off German First Panzer Army north of the Dniester. Instead of retreating south over the river, the army moved west as a travelling pocket, met an SS panzer corps sent to its relief at Buchach on 6 April and escaped.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q691968 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIII, p. 280",
+        "quote": "With the river at its back, the army was as good as encircled."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIII, p. 281",
+        "quote": "The effect would be to create an ambulatory pocket which would move west along the Dnestr like a giant amoeba."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIII, p. 282",
+        "quote": "On the 6th the points of II SS Panzer Corps and the First Panzer Army north group met at Buchach on the Strypa River."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Surrender demand",
+      "value": "On 2 April Zhukov called on the army to surrender; it kept moving west",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIII, p. 282",
+          "quote": "On 2 April Zhukov called on the army to surrender before the end of the day."
+        }
+      ]
+    },
+    {
+      "label": "Link-up with the relief force",
+      "value": "6 April, at Buchach",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIII, p. 282",
+          "quote": "On the 6th the points of II SS Panzer Corps and the First Panzer Army north group met at Buchach"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Ukrainian Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIII, p. 275",
+          "quote": "When Vatutin was seriously wounded on 29 February on an inspection tour Zhukov took command."
+        },
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIII, p. 276",
+          "quote": "On 4 March First Ukrainian Front attacked."
+        }
+      ]
+    },
+    {
+      "name": "First Panzer Army",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIII, p. 280",
+          "quote": "they cut First Panzer Army's lifeline"
+        }
+      ]
+    },
+    {
+      "name": "II SS Panzer Corps (relief)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIII, p. 282",
+          "quote": "II SS Panzer Corps attacked from the Fourth Panzer Army flank"
+        }
+      ]
+    }
+  ]
 }

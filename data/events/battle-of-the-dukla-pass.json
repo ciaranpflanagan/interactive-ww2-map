@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Wikipedia's casualty box does not line up with its side columns, so only the article text's figure for both sides is given."
   },
   "time": {
     "start": "1944-09-08",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q60270 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of the Dukla Pass § Infobox (revision 1383490066)",
+        "quote": "8 September – 28 October 1944"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVI, p. 359",
+        "quote": "Fourth Ukrainian Front on 9 September had begun an attempt to break through First Panzer Army and into the Dukla Pass"
       }
     ]
   },
@@ -39,12 +45,77 @@
     ]
   },
   "summary": {
-    "text": "1944 conflict.",
+    "text": "A Soviet offensive with Czechoslovak troops through the Carpathians toward Slovakia, meant to help the Slovak National Uprising. The pass was taken on 6 October after heavy fighting, but the aim of relieving the uprising was not achieved.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q60270 description"
+        "source": "wikipedia",
+        "locator": "Battle of the Dukla Pass § lead (revision 1383490066)",
+        "quote": "was not achieved"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVI, p. 362",
+        "quote": "on 6 October the Russians took the pass"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Casualties, both sides",
+      "value": "Over 70,000",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Dukla Pass § lead (revision 1383490066)",
+          "quote": "with over 70,000 casualties on both sides"
+        }
+      ]
+    },
+    {
+      "label": "Pass taken",
+      "value": "6 October 1944",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XVI, p. 362",
+          "quote": "on 6 October the Russians took the pass"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Soviet forces",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XVI, p. 359",
+          "quote": "Fourth Ukrainian Front on 9 September had begun an attempt to break through"
+        }
+      ]
+    },
+    {
+      "name": "Czechoslovak troops",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Dukla Pass § Infobox (revision 1383490066)",
+          "quote": "[[Czechoslovak government-in-exile|Czechoslovakia]]"
+        }
+      ]
+    },
+    {
+      "name": "First Panzer Army",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XVI, p. 359",
+          "quote": "to break through First Panzer Army and into the Dukla Pass"
+        }
+      ]
+    }
+  ]
 }

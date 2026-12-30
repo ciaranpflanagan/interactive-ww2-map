@@ -1,0 +1,200 @@
+{
+  "id": "operation-bagration",
+  "name": "Operation Bagration",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "eastern-front",
+  "wikidata": "Q151052",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Bagration",
+  "zoom": {
+    "min": 4
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #311. The point is a placeholder anchor at Minsk (Wikidata Q2280), not a claim about the front line. Ziemke dates the start 22 June; he notes that Soviet accounts use 23 June. The end date follows Wikipedia."
+  },
+  "time": {
+    "start": "1944-06-22",
+    "end": "1944-08-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 319",
+        "quote": "On the morning of 22 June, the third anniversary of the invasion, the offensive against Army Group Center began."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bagration § Infobox (revision 1389778697)",
+        "quote": "22 June – 19 August 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.561837,
+      53.902246
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2280 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Soviet summer offensive against German Army Group Center in Belorussia. Vitebsk, Orsha, Mogilev, Bobruysk and then Minsk fell, and the advance carried on into Lithuania and eastern Poland.",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 318",
+        "quote": "The first phase objective was to chop out the German strongpoints and communications hubs, Vitebsk, Orsha, Mogilev, and Bobruysk."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 323",
+        "quote": "By then the Russians were in Orsha."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 323",
+        "quote": "Toward midnight another message from Busch relayed Hitler's decision to let Mogilev be given up."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 325",
+        "quote": "The next day Rokossovskiy's and Chernyakovskiy's troops took Minsk."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Bagration § Infobox (revision 1389778697)",
+        "quote": "Red Army retakes all of Byelorussia, most of Lithuania, and gains foothold in eastern Poland"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Forces at the start of the offensive",
+      "value": "1.2 million Soviet combat troops against slightly over 700,000 in Army Group Center",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 315",
+          "quote": "the number of Soviet combat troops in the offensive zone, from west of Vitebsk to south of Bobruysk, was 1.2 million--against an Army Group Center total strength of slightly over 700,000."
+        }
+      ]
+    },
+    {
+      "label": "German divisions lost in the first twelve days",
+      "value": "25",
+      "low": 25,
+      "high": 25,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 325",
+          "quote": "In twelve days Army Group Center had lost 25 divisions."
+        }
+      ]
+    },
+    {
+      "label": "German Fourth Army losses",
+      "value": "130,000 of 165,000 men",
+      "low": 130000,
+      "high": 130000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 325",
+          "quote": "Of its original 165,000-man strength, Fourth Army lost 130,000."
+        }
+      ]
+    },
+    {
+      "label": "German casualties, whole operation",
+      "value": "300,000 to about 539,000 (estimates differ)",
+      "low": 300000,
+      "high": 539480,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bagration § Infobox (revision 1389778697)",
+          "quote": "300,000–375,000 killed, missing or captured{{sfn|Zaloga|1996|p=71}}"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bagration § Infobox (revision 1389778697)",
+          "quote": "399,102{{sfn|Frieser|2007|pp=593–594}}"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bagration § Infobox (revision 1389778697)",
+          "quote": "~450,000 combat casualties{{sfn|Glantz|House|1995|p=132}}"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bagration § Infobox (revision 1389778697)",
+          "quote": "539,480 killed, missing or captured"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "770,888 (Glantz and House)",
+      "low": 770888,
+      "high": 770888,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bagration § Infobox (revision 1389778697)",
+          "quote": "770,888 (including ~550,000 combat casualties)"
+        }
+      ]
+    },
+    {
+      "label": "German prisoners paraded through Moscow, 17 July",
+      "value": "57,000",
+      "low": 57000,
+      "high": 57000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 329",
+          "quote": "On the 17th, the day the Russians marched 57,000 German prisoners through the main streets of Moscow"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Baltic and First, Second and Third Belorussian Fronts",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 314",
+          "quote": "During May and the first three weeks in June the First Baltic and the First, Second, and Third Belorussian Fronts received increases"
+        }
+      ]
+    },
+    {
+      "name": "Army Group Center",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 319",
+          "quote": "On the morning of 22 June, the third anniversary of the invasion, the offensive against Army Group Center began."
+        }
+      ]
+    }
+  ]
+}

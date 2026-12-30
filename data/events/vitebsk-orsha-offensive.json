@@ -3,24 +3,30 @@
   "name": "Vitebsk–Orsha Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-bagration",
   "wikidata": "Q714649",
   "wikipedia": "https://en.wikipedia.org/wiki/Vitebsk%E2%80%93Orsha_offensive",
   "zoom": {
-    "min": 5
+    "min": 6
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Start follows Ziemke (22 June; Wikipedia and Soviet accounts give 23 June). Wikipedia's strength and loss figures are flagged there as uncited and were left out."
   },
   "time": {
-    "start": "1944-06-23",
+    "start": "1944-06-22",
     "end": "1944-06-28",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714649 P580 / P582"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 319",
+        "quote": "On the morning of 22 June, the third anniversary of the invasion, the offensive against Army Group Center began."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Vitebsk–Orsha offensive § Infobox (revision 1370749311)",
+        "quote": "23–28 June 1944"
       }
     ]
   },
@@ -39,12 +45,81 @@
     ]
   },
   "summary": {
-    "text": "1944 military offensive.",
+    "text": "The northern opening of Operation Bagration. First Baltic and Third Belorussian Fronts broke through Third Panzer Army on both sides of Vitebsk, encircled German divisions in the city and pushed on toward Orsha.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714649 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 319",
+        "quote": "The First Baltic and Third Belorussian Fronts attacked northwest and southeast of"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 320",
+        "quote": "The next day the Russians tore through Third Panzer Army and closed in behind Vitebsk."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German divisions encircled at Vitebsk",
+      "value": "Five",
+      "low": 5,
+      "high": 5,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 321",
+          "quote": "Five divisions were encircled and as good as lost at Vitebsk."
+        }
+      ]
+    },
+    {
+      "label": "German breakout",
+      "value": "Permission for four of the five divisions to break out came too late",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 321",
+          "quote": "Busch secured Hitler's permission to let four of the five divisions encircled at Vitebsk break out--too late."
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Baltic Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 318",
+          "quote": "First Baltic Front, under General Armii Ivan K. Bagramyan, was to attack northwest of Vitebsk"
+        }
+      ]
+    },
+    {
+      "name": "Third Belorussian Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 318",
+          "quote": "Third Belorussian Front, commanded by General Polkovnik I. D. Chernyakovskiy"
+        }
+      ]
+    },
+    {
+      "name": "Third Panzer Army",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 320",
+          "quote": "Third Panzer Army was in desperate trouble"
+        }
+      ]
+    }
+  ]
 }

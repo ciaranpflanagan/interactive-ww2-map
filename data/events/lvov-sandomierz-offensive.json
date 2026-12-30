@@ -1,0 +1,137 @@
+{
+  "id": "lvov-sandomierz-offensive",
+  "name": "Lvov–Sandomierz Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "eastern-front",
+  "wikidata": "Q313748",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lvov%E2%80%93Sandomierz_offensive",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #311. The point is a placeholder anchor at Lviv (Wikidata Q36036), not a claim about the front line. Ziemke dates the opening attack 13 July; the end date follows Wikipedia."
+  },
+  "time": {
+    "start": "1944-07-13",
+    "end": "1944-08-29",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 332",
+        "quote": "opened his attack toward Rava Russkaya on 13 July"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Lvov–Sandomierz offensive § Infobox (revision 1386243210)",
+        "quote": "13 July – 29 August 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.031592,
+      49.841952
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q36036 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Konev's First Ukrainian Front broke German Army Group North Ukraine, encircled a corps near Brody, took Lviv and crossed the Vistula at Baranów, then held a bridgehead there that took in Sandomierz.",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 332",
+        "quote": "XIII Corps (five German divisions and the SS Division Galicia), was encircled."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 337",
+        "quote": "In two more days First Panzer Army lost L'vov"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 339",
+        "quote": "First Tank Army began taking its armor across the Vistula at Baranow."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 343",
+        "quote": "After taking Sandomierz on 18 August First Ukrainian"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "German casualties",
+      "value": "136,860 (Frieser) to 143,833 (army group casualty reports, 11 July – 31 August)",
+      "low": 136860,
+      "high": 143833,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Lvov–Sandomierz offensive § Infobox (revision 1386243210)",
+          "quote": "136,860 overall"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Lvov–Sandomierz offensive § Infobox (revision 1386243210)",
+          "quote": "'''143,833 in total'''"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "289,296 (65,001 killed, missing or captured; 224,295 wounded)",
+      "low": 289296,
+      "high": 289296,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Lvov–Sandomierz offensive § Infobox (revision 1386243210)",
+          "quote": "'''289,296 in total'''"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Lvov–Sandomierz offensive § Infobox (revision 1386243210)",
+          "quote": "65,001 killed, missing or captured"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Ukrainian Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 330",
+          "quote": "Konev's First Ukrainian Front had ten armies, three of them tank armies."
+        }
+      ]
+    },
+    {
+      "name": "Army Group North Ukraine",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 332",
+          "quote": "After 18 July the whole Army Group North Ukraine front from Stanislav north was in motion."
+        }
+      ]
+    }
+  ]
+}

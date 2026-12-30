@@ -3,23 +3,30 @@
   "name": "Bobruysk Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-bagration",
   "wikidata": "Q2653174",
   "wikipedia": "https://en.wikipedia.org/wiki/Bobruysk_offensive",
   "zoom": {
-    "min": 5
+    "min": 6
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Start follows Ziemke (First Belorussian Front attacked on 24 June); Wikipedia gives 23 June. Wikipedia's uncited strength and German loss figures were left out."
   },
   "time": {
-    "start": "1944-06-28",
+    "start": "1944-06-24",
+    "end": "1944-06-28",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2653174 P585"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 320",
+        "quote": "On the 24th First Belorussian Front hit Ninth Army"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Bobruysk offensive § Infobox (revision 1370604782)",
+        "quote": "23–28 June 1944"
       }
     ]
   },
@@ -38,12 +45,77 @@
     ]
   },
   "summary": {
-    "text": "June 1944 military offensive in the Byelorussian Soviet Socialist Republic, part of Operation Bagration.",
+    "text": "First Belorussian Front under Rokossovsky broke into German Ninth Army and, within days, trapped two of its corps in and east of Bobruysk before driving on toward Minsk and Slutsk.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2653174 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 320",
+        "quote": "On the 24th First Belorussian Front hit Ninth Army"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 322",
+        "quote": "Ten Soviet divisions had closed the pocket."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, pp. 322-323",
+        "quote": "Rokossovskiy, just beginning to hit his stride, lost no time in striking out for Minsk and behind Second Army toward Slutsk'."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German troops trapped in and east of Bobruysk",
+      "value": "70,000",
+      "low": 70000,
+      "high": 70000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 322",
+          "quote": "Two corps, a total of 70,000 German troops, were trapped in and east of Bobruysk."
+        }
+      ]
+    },
+    {
+      "label": "Soviet killed and missing",
+      "value": "7,061",
+      "low": 7061,
+      "high": 7061,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Bobruysk offensive § Infobox (revision 1370604782)",
+          "quote": "7,061 killed and missing"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Belorussian Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 318",
+          "quote": "Rokossovskiy's First Belorussian Front (formerly Belorussian Front)"
+        }
+      ]
+    },
+    {
+      "name": "Ninth Army",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 322",
+          "quote": "Ninth Army was the first to succumb."
+        }
+      ]
+    }
+  ]
 }

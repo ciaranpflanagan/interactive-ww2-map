@@ -1,0 +1,154 @@
+{
+  "id": "crimean-offensive-1944",
+  "name": "Crimean Offensive (1944)",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "eastern-front",
+  "wikidata": "Q673265",
+  "wikipedia": "https://en.wikipedia.org/wiki/Crimean_offensive",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #311, separate from the 1941–42 Crimean campaign record. The point is a placeholder anchor at Simferopol (Wikidata Q19566). German and Romanian casualty totals on Wikipedia are partly flagged as uncited and were left out."
+  },
+  "time": {
+    "start": "1944-04-08",
+    "end": "1944-05-12",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIII, p. 291",
+        "quote": "The next morning Fourth Ukrainian Front attacked."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Crimean offensive § Infobox (revision 1370614031)",
+        "quote": "8 April – 12 May 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      34.100039,
+      44.948376
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q19566 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Soviet forces broke through from the Perekop Isthmus and Kerch and drove German Seventeenth Army and its Romanian divisions back into Sevastopol. The assault of 5–7 May took the heights around the city, and the evacuation that followed left many men behind.",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIII, p. 291",
+        "quote": "The isthmus line held, but the Rumanian 10th Division holding half of the Sivash bridgehead line was badly shaken the first day and collapsed the next."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIII, p. 293",
+        "quote": "On 16 April, the Russians close behind them, the Seventeenth Army rear guard went into the main Sevastopol line."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIII, p. 294",
+        "quote": "By the end of the day the Russians had smashed through to the Sapun Heights"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIII, p. 295",
+        "quote": "The result was a tragic fiasco."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Casualties in the first ten days",
+      "value": "13,131 German and 17,652 Romanian",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIII, p. 293",
+          "quote": "Casualties in the first ten days numbered 13,131 Germans and 17,652 Rumanians."
+        }
+      ]
+    },
+    {
+      "label": "Left behind at Sevastopol",
+      "value": "26,700 of 64,700 men still there in the first week of May",
+      "low": 26700,
+      "high": 26700,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIII, p. 295",
+          "quote": "Of 64,700 men still at Sevastopol in the first week of May, 26,700 were left on the beach to fall into Soviet hands."
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "84,839 (17,754 killed or missing; 67,065 wounded or sick)",
+      "low": 84839,
+      "high": 84839,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Crimean offensive § Infobox (revision 1370614031)",
+          "quote": "'''84,839'''"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Crimean offensive § Infobox (revision 1370614031)",
+          "quote": "17,754 killed or missing<br />67,065 wounded or sick"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Fourth Ukrainian Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIII, p. 291",
+          "quote": "The next morning Fourth Ukrainian Front attacked."
+        }
+      ]
+    },
+    {
+      "name": "Independent Coastal Army",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIII, p. 293",
+          "quote": "Independent Coastal Army (the former North Caucasus Front) began applying pressure from the east."
+        }
+      ]
+    },
+    {
+      "name": "Seventeenth Army (German and Romanian)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIII, p. 293",
+          "quote": "The ration strength of Seventeenth Army stood at 75,546 Germans and 45,887 Rumanians."
+        }
+      ]
+    }
+  ]
+}

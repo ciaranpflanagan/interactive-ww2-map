@@ -3,15 +3,15 @@
   "name": "Mogilev Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-bagration",
   "wikidata": "Q2509903",
   "wikipedia": "https://en.wikipedia.org/wiki/Mogilev_offensive",
   "zoom": {
-    "min": 5
+    "min": 6
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line."
   },
   "time": {
     "start": "1944-06-23",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2509903 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Mogilev offensive § Infobox (revision 1370628364)",
+        "quote": "June 23, 1944 &ndash; June 28, 1944"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 320",
+        "quote": "the Third and Second Belorussian Fronts drove toward Orsha end Mogilev"
       }
     ]
   },
@@ -39,12 +45,61 @@
     ]
   },
   "summary": {
-    "text": "1944 Red Army offensive in Byelorussia.",
+    "text": "Second Belorussian Front's part of Operation Bagration, against the centre of German Fourth Army's bridgehead east of the Dnieper. The Russians crossed the river north of Mogilev on 26 June; Hitler agreed to give up the city late on 28 June.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2509903 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 318",
+        "quote": "was to break open the center of the Fourth Army bridgehead east of the Dnepr, take Mogilev"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 323",
+        "quote": "Zakharov's lead elements crossed the Dnepr north of Mogilev on 26 June."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 323",
+        "quote": "Toward midnight another message from Busch relayed Hitler's decision to let Mogilev be given up."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German losses (Soviet estimate)",
+      "value": "33,000 killed and 3,250 taken prisoner",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Mogilev offensive § Infobox (revision 1370628364)",
+          "quote": "33,000 killed<br>3,250 POW (Soviet est)"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Second Belorussian Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 318",
+          "quote": "Second Belorussian Front, composed of the Thirty-third, Forty-ninth, and Fiftieth Armies"
+        }
+      ]
+    },
+    {
+      "name": "Fourth Army",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 318",
+          "quote": "to break open the center of the Fourth Army bridgehead east of the Dnepr"
+        }
+      ]
+    }
+  ]
 }
