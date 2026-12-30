@@ -134,7 +134,7 @@ Operations in World War II*; the UK official history (Kirby, *The War Against Ja
 figures disagree with Allied ones more often than not: record ranges and set `disputed`.
 
 ## M10 The Eastern Front (in depth)
-Chosen by the maintainer (#295). The Eastern Front has 241 events, all unreviewed Wikidata imports, with duplicates and no
+Chosen by the maintainer (#295). The Eastern Front started with 241 events, all unreviewed Wikidata imports, and no
 records for some of its largest operations (Barbarossa, Bagration). Each campaign gets the Normandy treatment, in
 chronological order, deepening the imported records rather than duplicating them. The clean-up slice goes first, because
 the 1941–45 slices build on its ids and parent events; Finland can run alongside it.
@@ -146,7 +146,7 @@ the 1941–45 slices build on its ids and parent events; Finland can run alongsi
 - [x] 1941: Operation Barbarossa (new record), from the frontier battles and Brest through Smolensk, Uman and Kiev to Moscow (#298: #314)
 - [x] 1942: Second Kharkov, the Crimea and Sevastopol, Case Blue, Stalingrad and Operation Uranus, plus Mars and Little Saturn (#299: #306). Leftovers are in #307
 - [x] 1943: Third Kharkov, Kursk and Prokhorovka, the Leningrad corridor, and the Dnieper (#300: #308)
-- [ ] 1944: Korsun–Cherkassy, Operation Bagration (new record) and its offensives, Lvov–Sandomierz, Jassy–Kishinev, the Baltic and the Warsaw Uprising are done (#311: #318). Still open (#317): the relief of Leningrad, and the Minsk, Polotsk and Lublin–Brest offensives
+- [ ] 1944: Korsun–Cherkassy, Operation Bagration (new record) and its offensives, Lvov–Sandomierz, Jassy–Kishinev, the Tallinn and Riga offensives, and the Warsaw Uprising are done (#311: #318). Still open (#317): the relief of Leningrad, and the Minsk, Polotsk and Lublin–Brest offensives. The 1944 Narva and Memel records are still bare imports
 - [x] 1945: Vistula–Oder, East Prussia and Königsberg, Budapest, the Seelow Heights and Berlin (#312: #319). Leftovers are in #320
 - [x] Civilian toll, prisoners and atrocities, recorded with the same care as battles: the Leningrad siege deaths, Babi Yar, Katyn, the Warsaw Uprising's civilians, the liberation of Auschwitz, and Soviet prisoners of war (#313: #321). Museum sources are blocked here, so these rest mainly on Wikipedia
 - [ ] Present-day places: memorials and cemeteries (e.g. the Mamayev Kurgan, the Piskaryovskoye Cemetery, the Brest Fortress) (#322)
