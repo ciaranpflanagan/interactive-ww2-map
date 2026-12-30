@@ -3,6 +3,7 @@
   "name": "Kamenets-Podolsky Pocket",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q691968",
   "wikipedia": "https://en.wikipedia.org/wiki/Kamenets%E2%80%93Podolsky_pocket",
   "zoom": {

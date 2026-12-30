@@ -3,6 +3,7 @@
   "name": "Case Blue",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q158287",
   "wikipedia": "https://en.wikipedia.org/wiki/Case_Blue",
   "zoom": {

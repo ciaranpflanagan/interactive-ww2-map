@@ -3,6 +3,7 @@
   "name": "Battle of Jaksicami",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q20034938",
   "zoom": {
     "min": 7
@@ -40,7 +41,7 @@
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q20034938 description"
+        "locator": "Q20034938 label"
       }
     ]
   }

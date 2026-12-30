@@ -3,6 +3,7 @@
   "name": "Tallinn Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q481578",
   "wikipedia": "https://en.wikipedia.org/wiki/Tallinn_offensive",
   "zoom": {

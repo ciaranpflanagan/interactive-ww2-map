@@ -3,6 +3,7 @@
   "name": "Moonsund Landing Operation",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q2008158",
   "wikipedia": "https://en.wikipedia.org/wiki/Moonsund_operation",
   "zoom": {

@@ -3,6 +3,7 @@
   "name": "Capture of Gorlovka",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q136763494",
   "zoom": {
     "min": 7
@@ -40,7 +41,7 @@
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q136763494 description"
+        "locator": "Q136763494 label"
       }
     ]
   }

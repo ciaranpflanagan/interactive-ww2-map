@@ -3,6 +3,7 @@
   "name": "Battle of Stalingrad",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q38789",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
   "zoom": {

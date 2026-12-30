@@ -3,6 +3,7 @@
   "name": "Kholm Pocket",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q305133",
   "wikipedia": "https://en.wikipedia.org/wiki/Kholm_Pocket",
   "zoom": {

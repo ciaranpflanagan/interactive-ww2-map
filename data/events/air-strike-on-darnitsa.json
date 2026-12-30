@@ -3,6 +3,7 @@
   "name": "Air strike on Darnitsa",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q9370605",
   "zoom": {
     "min": 5

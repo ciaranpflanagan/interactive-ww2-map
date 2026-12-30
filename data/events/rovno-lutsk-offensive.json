@@ -3,6 +3,7 @@
   "name": "Rovno–Lutsk Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q4395266",
   "wikipedia": "https://en.wikipedia.org/wiki/Rovno%E2%80%93Lutsk_offensive",
   "zoom": {

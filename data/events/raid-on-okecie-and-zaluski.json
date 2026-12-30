@@ -1,9 +1,10 @@
 {
-  "id": "battle-of-brody-q2888208",
-  "name": "Battle of Brody",
+  "id": "raid-on-okecie-and-zaluski",
+  "name": "Raid on Okęcie and Załuski",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q2888208",
+  "parent": "siege-of-warsaw",
+  "wikidata": "Q131101333",
   "zoom": {
     "min": 7
   },
@@ -12,36 +13,35 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1944-07-14",
-    "end": "1944-07-22",
+    "start": "1939-09-12",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q2888208 P580 / P582"
+        "locator": "Q131101333 P585"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      24.885833333,
-      49.918888888
+      20.967222222,
+      52.165833333
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q2888208 P625"
+        "locator": "Q131101333 P625"
       }
     ]
   },
   "summary": {
-    "text": "1944 battle.",
+    "text": "Part of the siege of Warsaw in September 1939.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q2888208 description"
+        "locator": "Q131101333 description"
       }
     ]
   }

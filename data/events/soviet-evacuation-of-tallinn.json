@@ -3,6 +3,7 @@
   "name": "Soviet evacuation of Tallinn",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q836124",
   "wikipedia": "https://en.wikipedia.org/wiki/Soviet_evacuation_of_Tallinn",
   "zoom": {

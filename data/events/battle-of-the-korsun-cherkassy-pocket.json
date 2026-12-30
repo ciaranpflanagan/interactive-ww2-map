@@ -3,6 +3,7 @@
   "name": "Battle of the Korsun–Cherkassy Pocket",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q509417",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Korsun%E2%80%93Cherkassy",
   "zoom": {

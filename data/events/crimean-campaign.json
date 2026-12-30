@@ -3,6 +3,7 @@
   "name": "Crimean Campaign",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q700937",
   "wikipedia": "https://en.wikipedia.org/wiki/Crimean_campaign",
   "zoom": {

@@ -3,6 +3,7 @@
   "name": "Defense of Brest Fortress",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q611789",
   "wikipedia": "https://en.wikipedia.org/wiki/Defense_of_Brest_Fortress",
   "zoom": {

@@ -3,6 +3,7 @@
   "name": "Battle of Kalach",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q1645870",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kalach",
   "zoom": {

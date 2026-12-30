@@ -1,9 +1,10 @@
 {
-  "id": "battle-of-ko-o",
-  "name": "Battle of Koło",
+  "id": "battle-of-kaluszyn",
+  "name": "Battle of Kałuszyn",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q114840683",
+  "wikidata": "Q4871407",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ka%C5%82uszyn",
   "zoom": {
     "min": 7
   },
@@ -12,36 +13,36 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1945-01-19",
-    "end": "1945-01-20",
+    "start": "1939-09-11",
+    "end": "1939-09-12",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q114840683 P580 / P582"
+        "locator": "Q4871407 P580 / P582"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      18.647222222,
-      52.201944444
+      21.8117,
+      52.2083
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q114840683 P625"
+        "locator": "Q4871407 P625"
       }
     ]
   },
   "summary": {
-    "text": "1945 siege.",
+    "text": "Battle of the Invasion of Poland 1939.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q114840683 description"
+        "locator": "Q4871407 description"
       }
     ]
   }

@@ -3,6 +3,7 @@
   "name": "Zhitomir–Berdichev Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q2525805",
   "wikipedia": "https://en.wikipedia.org/wiki/Zhitomir%E2%80%93Berdichev_offensive",
   "zoom": {

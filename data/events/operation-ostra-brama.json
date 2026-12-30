@@ -3,6 +3,7 @@
   "name": "Operation Ostra Brama",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q719515",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Ostra_Brama",
   "zoom": {

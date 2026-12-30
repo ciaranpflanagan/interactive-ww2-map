@@ -3,6 +3,7 @@
   "name": "Battle of Prudnik",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q57452634",
   "zoom": {
     "min": 7

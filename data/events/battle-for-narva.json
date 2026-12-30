@@ -1,8 +1,9 @@
 {
   "id": "battle-for-narva",
-  "name": "Battle for Narva",
+  "name": "Battle of Narva (1944)",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q7885422",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Narva_(1944)",
   "zoom": {

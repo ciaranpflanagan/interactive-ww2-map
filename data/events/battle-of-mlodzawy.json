@@ -1,9 +1,10 @@
 {
-  "id": "battle-of-pu-tusk",
-  "name": "Battle of Pułtusk",
+  "id": "battle-of-mlodzawy",
+  "name": "Battle of Młodzawy",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q3180520",
+  "parent": "eastern-front",
+  "wikidata": "Q20034940",
   "zoom": {
     "min": 7
   },
@@ -12,35 +13,35 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1939-09-06",
+    "start": "1944-07-31",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q3180520 P585"
+        "locator": "Q20034940 P585"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      21.083889,
-      52.705
+      20.504722,
+      50.461944
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q3180520 P625"
+        "locator": "Q20034940 P625"
       }
     ]
   },
   "summary": {
-    "text": "1939 battle.",
+    "text": "Battle of Młodzawy.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q3180520 description"
+        "locator": "Q20034940 label"
       }
     ]
   }

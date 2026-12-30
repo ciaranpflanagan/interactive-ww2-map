@@ -1,26 +1,26 @@
 {
-  "id": "narva-offensive-q15612126",
-  "name": "Narva Offensive",
-  "kind": "operation",
+  "id": "narva-offensive-18-march-1944",
+  "name": "Narva offensive (18–24 March 1944)",
+  "kind": "battle",
   "theatre": "eastern-front",
   "parent": "battle-for-narva",
-  "wikidata": "Q15612126",
-  "wikipedia": "https://en.wikipedia.org/wiki/Narva_offensive_(July_1944)",
+  "wikidata": "Q6966494",
+  "wikipedia": "https://en.wikipedia.org/wiki/Narva_offensive_(18%E2%80%9324_March_1944)",
   "zoom": {
-    "min": 5
+    "min": 7
   },
   "review": {
     "status": "unreviewed",
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1944-07-24",
-    "end": "1944-07-30",
+    "start": "1944-03-18",
+    "end": "1944-03-24",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q15612126 P580 / P582"
+        "locator": "Q6966494 P580 / P582"
       }
     ]
   },
@@ -34,16 +34,16 @@
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q15612126 P625"
+        "locator": "Q6966494 P625"
       }
     ]
   },
   "summary": {
-    "text": "July 1944 campaign fought between the German army detachment \"Narwa\" and the Soviet Leningrad Front.",
+    "text": "March 1944 battle in Estonia during WW II.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q15612126 description"
+        "locator": "Q6966494 description"
       }
     ]
   }

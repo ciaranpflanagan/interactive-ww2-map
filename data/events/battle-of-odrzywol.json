@@ -1,10 +1,9 @@
 {
-  "id": "battle-of-smolensk-q275019",
-  "name": "Battle of Smolensk",
+  "id": "battle-of-odrzywol",
+  "name": "Battle of Odrzywoł",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q275019",
-  "wikipedia": "https://en.wikipedia.org/wiki/Smolensk_operation",
+  "wikidata": "Q110390183",
   "zoom": {
     "min": 7
   },
@@ -13,36 +12,35 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1943-08-07",
-    "end": "1943-10-02",
+    "start": "1939-09-08",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q275019 P580 / P582"
+        "locator": "Q110390183 P585"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      32.05,
-      54.7833
+      20.493333,
+      51.548889
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q275019 P625"
+        "locator": "Q110390183 P625"
       }
     ]
   },
   "summary": {
-    "text": "Recapture of the city by the Soviet 39th, 43rd and 10th Guards armies.",
+    "text": "Battle of Odrzywoł.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q275019 description"
+        "locator": "Q110390183 label"
       }
     ]
   }

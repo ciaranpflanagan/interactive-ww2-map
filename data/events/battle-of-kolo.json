@@ -1,9 +1,10 @@
 {
-  "id": "liberation-of-odz",
-  "name": "Liberation of Łódź",
+  "id": "battle-of-kolo",
+  "name": "Battle of Koło",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q9380570",
+  "parent": "eastern-front",
+  "wikidata": "Q114840683",
   "zoom": {
     "min": 7
   },
@@ -13,34 +14,35 @@
   },
   "time": {
     "start": "1945-01-19",
+    "end": "1945-01-20",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q9380570 P585"
+        "locator": "Q114840683 P580 / P582"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      19.454722,
-      51.776667
+      18.647222222,
+      52.201944444
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q9380570 P625"
+        "locator": "Q114840683 P625"
       }
     ]
   },
   "summary": {
-    "text": "Liberation of Łódź.",
+    "text": "1945 siege.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q9380570 description"
+        "locator": "Q114840683 description"
       }
     ]
   }

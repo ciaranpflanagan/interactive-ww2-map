@@ -3,6 +3,7 @@
   "name": "Barents Sea submarine campaign (1941)",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q55604899",
   "wikipedia": "https://en.wikipedia.org/wiki/Barents_Sea_submarine_campaign_(1941)",
   "zoom": {
@@ -41,7 +42,7 @@
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q55604899 description"
+        "locator": "Q55604899 label"
       }
     ]
   }

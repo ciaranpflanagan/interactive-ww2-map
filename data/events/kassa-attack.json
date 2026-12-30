@@ -3,6 +3,7 @@
   "name": "Kassa attack",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q1035922",
   "wikipedia": "https://en.wikipedia.org/wiki/Bombing_of_Kassa",
   "zoom": {

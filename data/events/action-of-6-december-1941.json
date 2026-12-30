@@ -3,6 +3,7 @@
   "name": "Action of 6 December 1941",
   "kind": "naval",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q43080115",
   "wikipedia": "https://en.wikipedia.org/wiki/Action_of_6_December_1941",
   "zoom": {
@@ -41,7 +42,7 @@
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q43080115 description"
+        "locator": "Q43080115 label"
       }
     ]
   }
