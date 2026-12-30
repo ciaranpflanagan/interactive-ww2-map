@@ -3,6 +3,7 @@
   "name": "Battle of Carei",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q23747405",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Carei",
   "zoom": {

@@ -3,6 +3,7 @@
   "name": "Battle of Studzianki",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q4872455",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Studzianki",
   "zoom": {

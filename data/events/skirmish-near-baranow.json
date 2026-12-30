@@ -3,6 +3,7 @@
   "name": "Skirmish near Baranów",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q20035078",
   "zoom": {
     "min": 7

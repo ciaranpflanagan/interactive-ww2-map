@@ -3,6 +3,7 @@
   "name": "Battle of Ceber",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q4870681",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ceber",
   "zoom": {

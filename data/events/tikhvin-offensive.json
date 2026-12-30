@@ -3,6 +3,7 @@
   "name": "Tikhvin offensive",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q1657889",
   "wikipedia": "https://en.wikipedia.org/wiki/Tikhvin_Offensive",
   "zoom": {

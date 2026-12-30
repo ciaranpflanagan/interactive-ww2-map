@@ -1,10 +1,11 @@
 {
-  "id": "battle-of-w-adypol",
-  "name": "Battle of Władypol",
+  "id": "battle-of-kurylowka",
+  "name": "Battle of Kuryłówka",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q9173719",
-  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_W%C5%82adypol",
+  "parent": "eastern-front",
+  "wikidata": "Q1497922",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kury%C5%82%C3%B3wka",
   "zoom": {
     "min": 7
   },
@@ -13,35 +14,35 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1939-09-27",
+    "start": "1945-05-07",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q9173719 P585"
+        "locator": "Q1497922 P585"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      23.157222,
-      49.647778
+      22.4647,
+      50.2972
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q9173719 P625"
+        "locator": "Q1497922 P625"
       }
     ]
   },
   "summary": {
-    "text": "1939 battle.",
+    "text": "1945 battle.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q9173719 description"
+        "locator": "Q1497922 description"
       }
     ]
   }

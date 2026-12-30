@@ -3,6 +3,7 @@
   "name": "Heiligenbeil Pocket",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q508062",
   "wikipedia": "https://en.wikipedia.org/wiki/Heiligenbeil_Pocket",
   "zoom": {

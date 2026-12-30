@@ -3,6 +3,7 @@
   "name": "Siege of Sevastopol",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q154860",
   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Sevastopol_(1941%E2%80%931942)",
   "zoom": {

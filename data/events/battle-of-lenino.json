@@ -3,6 +3,7 @@
   "name": "Battle of Lenino",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q2341305",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lenino",
   "zoom": {

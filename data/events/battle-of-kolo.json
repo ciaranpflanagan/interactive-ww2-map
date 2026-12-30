@@ -1,47 +1,48 @@
 {
-  "id": "paw-okoma-massacre",
-  "name": "Pawłokoma massacre",
-  "kind": "atrocity",
+  "id": "battle-of-kolo",
+  "name": "Battle of Koło",
+  "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q1966827",
-  "wikipedia": "https://en.wikipedia.org/wiki/Paw%C5%82okoma_massacre",
+  "parent": "eastern-front",
+  "wikidata": "Q114840683",
   "zoom": {
-    "min": 10
+    "min": 7
   },
   "review": {
     "status": "unreviewed",
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1945-03-03",
+    "start": "1945-01-19",
+    "end": "1945-01-20",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1966827 P585"
+        "locator": "Q114840683 P580 / P582"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      22.288333333,
-      49.815
+      18.647222222,
+      52.201944444
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1966827 P625"
+        "locator": "Q114840683 P625"
       }
     ]
   },
   "summary": {
-    "text": "World War II massacre.",
+    "text": "1945 siege.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1966827 description"
+        "locator": "Q114840683 description"
       }
     ]
   }

@@ -3,6 +3,7 @@
   "name": "Mogilev Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q2509903",
   "wikipedia": "https://en.wikipedia.org/wiki/Mogilev_offensive",
   "zoom": {

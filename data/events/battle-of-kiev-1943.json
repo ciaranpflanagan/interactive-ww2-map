@@ -1,49 +1,49 @@
 {
-  "id": "narva-offensive-q15612126",
-  "name": "Narva Offensive",
-  "kind": "operation",
+  "id": "battle-of-kiev-1943",
+  "name": "Battle of Kiev (1943)",
+  "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "battle-for-narva",
-  "wikidata": "Q15612126",
-  "wikipedia": "https://en.wikipedia.org/wiki/Narva_offensive_(July_1944)",
+  "parent": "eastern-front",
+  "wikidata": "Q700960",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1943)",
   "zoom": {
-    "min": 5
+    "min": 7
   },
   "review": {
     "status": "unreviewed",
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1944-07-24",
-    "end": "1944-07-30",
+    "start": "1943-11-03",
+    "end": "1943-12-22",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q15612126 P580 / P582"
+        "locator": "Q700960 P580 / P582"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      28.2,
-      59.38333333
+      30.523333333,
+      50.45
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q15612126 P625"
+        "locator": "Q700960 P625"
       }
     ]
   },
   "summary": {
-    "text": "July 1944 campaign fought between the German army detachment \"Narwa\" and the Soviet Leningrad Front.",
+    "text": "1943 battle, part of the Eastern Front of World War II.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q15612126 description"
+        "locator": "Q700960 description"
       }
     ]
   }

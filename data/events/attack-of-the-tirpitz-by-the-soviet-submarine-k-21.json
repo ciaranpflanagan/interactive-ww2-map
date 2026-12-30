@@ -3,6 +3,7 @@
   "name": "attack of the Tirpitz by the Soviet submarine K-21",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q105064210",
   "wikipedia": "https://en.wikipedia.org/wiki/Attack_on_the_battleship_Tirpitz_by_submarine_K-21",
   "zoom": {

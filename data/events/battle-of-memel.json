@@ -3,6 +3,7 @@
   "name": "Battle of Memel",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q3620958",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Memel",
   "zoom": {

@@ -3,6 +3,7 @@
   "name": "Liberation of Auschwitz concentration camp",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q83780345",
   "wikipedia": "https://en.wikipedia.org/wiki/Liberation_of_Auschwitz_concentration_camp",
   "zoom": {

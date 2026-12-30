@@ -3,6 +3,7 @@
   "name": "Vilnius Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q2661048",
   "wikipedia": "https://en.wikipedia.org/wiki/Vilnius_offensive",
   "zoom": {

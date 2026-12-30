@@ -3,6 +3,7 @@
   "name": "Vitebsk–Orsha Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q714649",
   "wikipedia": "https://en.wikipedia.org/wiki/Vitebsk%E2%80%93Orsha_offensive",
   "zoom": {

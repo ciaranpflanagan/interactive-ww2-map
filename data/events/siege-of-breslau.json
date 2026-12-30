@@ -3,6 +3,7 @@
   "name": "Siege of Breslau",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q664581",
   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Breslau",
   "zoom": {

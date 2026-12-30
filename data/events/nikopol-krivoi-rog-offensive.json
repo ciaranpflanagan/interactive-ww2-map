@@ -3,6 +3,7 @@
   "name": "Nikopol–Krivoi Rog Offensive",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q4321178",
   "wikipedia": "https://en.wikipedia.org/wiki/Nikopol%E2%80%93Krivoi_Rog_offensive",
   "zoom": {

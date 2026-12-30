@@ -3,6 +3,7 @@
   "name": "Battle of Ořechov",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q11156113",
   "zoom": {
     "min": 7

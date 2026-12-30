@@ -1,47 +1,47 @@
 {
-  "id": "battle-of-brody-q2888208",
-  "name": "Battle of Brody",
-  "kind": "battle",
+  "id": "pawlokoma-massacre",
+  "name": "Pawłokoma massacre",
+  "kind": "atrocity",
   "theatre": "eastern-front",
-  "wikidata": "Q2888208",
+  "wikidata": "Q1966827",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paw%C5%82okoma_massacre",
   "zoom": {
-    "min": 7
+    "min": 10
   },
   "review": {
     "status": "unreviewed",
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1944-07-14",
-    "end": "1944-07-22",
+    "start": "1945-03-03",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q2888208 P580 / P582"
+        "locator": "Q1966827 P585"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      24.885833333,
-      49.918888888
+      22.288333333,
+      49.815
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q2888208 P625"
+        "locator": "Q1966827 P625"
       }
     ]
   },
   "summary": {
-    "text": "1944 battle.",
+    "text": "World War II massacre.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q2888208 description"
+        "locator": "Q1966827 description"
       }
     ]
   }

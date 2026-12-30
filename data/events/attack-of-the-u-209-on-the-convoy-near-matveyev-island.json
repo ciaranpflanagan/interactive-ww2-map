@@ -3,6 +3,7 @@
   "name": "Attack of the U-209 on the convoy near Matveyev Island",
   "kind": "naval",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q48942015",
   "zoom": {
     "min": 5

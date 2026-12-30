@@ -3,6 +3,7 @@
   "name": "Battle of Rossieny",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q1528565",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Raseiniai",
   "zoom": {

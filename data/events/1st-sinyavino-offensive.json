@@ -3,6 +3,7 @@
   "name": "1st Sinyavino Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q4028035",
   "zoom": {
     "min": 5

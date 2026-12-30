@@ -3,6 +3,7 @@
   "name": "Battle of Skalbmierz",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q20034837",
   "zoom": {
     "min": 7

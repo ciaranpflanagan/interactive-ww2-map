@@ -3,6 +3,7 @@
   "name": "Bukrin Bridgehead",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q4098652",
   "zoom": {
     "min": 7

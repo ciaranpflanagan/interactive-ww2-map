@@ -3,6 +3,7 @@
   "name": "Battle of Bydgoszcz",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q131139926",
   "zoom": {
     "min": 7

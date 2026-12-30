@@ -1,10 +1,10 @@
 {
-  "id": "battle-of-kury-owka",
-  "name": "Battle of Kuryłówka",
+  "id": "battle-of-mlodzawy",
+  "name": "Battle of Młodzawy",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q1497922",
-  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kury%C5%82%C3%B3wka",
+  "parent": "eastern-front",
+  "wikidata": "Q20034940",
   "zoom": {
     "min": 7
   },
@@ -13,35 +13,35 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1945-05-07",
+    "start": "1944-07-31",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1497922 P585"
+        "locator": "Q20034940 P585"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      22.4647,
-      50.2972
+      20.504722,
+      50.461944
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1497922 P625"
+        "locator": "Q20034940 P625"
       }
     ]
   },
   "summary": {
-    "text": "1945 battle.",
+    "text": "Battle of Młodzawy.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1497922 description"
+        "locator": "Q20034940 description"
       }
     ]
   }

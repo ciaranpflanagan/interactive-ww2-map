@@ -3,6 +3,7 @@
   "name": "Raid on Constanța",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q29025221",
   "wikipedia": "https://en.wikipedia.org/wiki/Raid_on_Constan%C8%9Ba",
   "zoom": {

@@ -3,6 +3,7 @@
   "name": "Siege of Odesa 1941",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q682409",
   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Odessa",
   "zoom": {

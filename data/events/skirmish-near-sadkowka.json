@@ -3,6 +3,7 @@
   "name": "Skirmish near Sadkówka",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q24945173",
   "zoom": {
     "min": 7

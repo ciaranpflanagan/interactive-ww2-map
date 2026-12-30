@@ -3,6 +3,7 @@
   "name": "Battle of Porkuni",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q4872082",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Porkuni",
   "zoom": {

@@ -1,9 +1,10 @@
 {
-  "id": "liberation-of-odz",
-  "name": "Liberation of Łódź",
+  "id": "battle-of-brody-1944",
+  "name": "Battle of Brody (1944)",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q9380570",
+  "parent": "eastern-front",
+  "wikidata": "Q2888208",
   "zoom": {
     "min": 7
   },
@@ -12,35 +13,36 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1945-01-19",
+    "start": "1944-07-14",
+    "end": "1944-07-22",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q9380570 P585"
+        "locator": "Q2888208 P580 / P582"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      19.454722,
-      51.776667
+      24.885833333,
+      49.918888888
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q9380570 P625"
+        "locator": "Q2888208 P625"
       }
     ]
   },
   "summary": {
-    "text": "Liberation of Łódź.",
+    "text": "1944 battle.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q9380570 description"
+        "locator": "Q2888208 description"
       }
     ]
   }

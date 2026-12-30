@@ -3,6 +3,7 @@
   "name": "Second Battle of Kharkov",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q155620",
   "wikipedia": "https://en.wikipedia.org/wiki/Second_Battle_of_Kharkov",
   "zoom": {

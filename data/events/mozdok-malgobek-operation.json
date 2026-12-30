@@ -3,6 +3,7 @@
   "name": "Mozdok-Malgobek Operation",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q4299617",
   "zoom": {
     "min": 5

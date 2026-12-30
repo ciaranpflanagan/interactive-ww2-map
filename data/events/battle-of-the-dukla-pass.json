@@ -3,6 +3,7 @@
   "name": "Battle of the Dukla Pass",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q60270",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Dukla_Pass",
   "zoom": {

@@ -1,0 +1,61 @@
+{
+  "id": "eastern-front",
+  "name": "Eastern Front (1941–45)",
+  "kind": "campaign",
+  "theatre": "eastern-front",
+  "wikidata": "Q189266",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eastern_Front_(World_War_II)",
+  "zoom": {
+    "min": 3
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Umbrella record for issue #296 so that 1941–45 Eastern Front records can share a parent. The point is a placeholder anchor (Minsk, Wikidata Q2280), not a claim about the front's extent. 8 May 1945 is the date the surrender took effect in Central European Time; Ziemke notes that some units did not at once comply. Poland 1939 and Finland are not under this record. No casualty or force facts yet."
+  },
+  "time": {
+    "start": "1941-06-22",
+    "end": "1945-05-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. I, \"BARBAROSSA\", p. 10",
+        "quote": "When Operation BARBAROSSA began on 22 June 1941"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, \"Surrender\", pp. 497-498",
+        "quote": "was set at 2301 Central European Time on 8 May"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.561837,
+      53.902246
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2280 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The war between Germany and the Soviet Union, from the start of Operation Barbarossa on 22 June 1941 to the German surrender taking effect on 8 May 1945.",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. I, \"BARBAROSSA\", p. 10",
+        "quote": "When Operation BARBAROSSA began on 22 June 1941"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, \"Surrender\", pp. 497-498",
+        "quote": "was set at 2301 Central European Time on 8 May"
+      }
+    ]
+  }
+}

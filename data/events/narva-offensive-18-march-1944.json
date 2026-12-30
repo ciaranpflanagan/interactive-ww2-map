@@ -1,10 +1,11 @@
 {
-  "id": "battle-of-omza",
-  "name": "Battle of Łomża",
+  "id": "narva-offensive-18-march-1944",
+  "name": "Narva offensive (18–24 March 1944)",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q3019352",
-  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_%C5%81om%C5%BCa_(1939)",
+  "parent": "eastern-front",
+  "wikidata": "Q6966494",
+  "wikipedia": "https://en.wikipedia.org/wiki/Narva_offensive_(18%E2%80%9324_March_1944)",
   "zoom": {
     "min": 7
   },
@@ -13,36 +14,36 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1939-09-07",
-    "end": "1939-09-10",
+    "start": "1944-03-18",
+    "end": "1944-03-24",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q3019352 P580 / P582"
+        "locator": "Q6966494 P580 / P582"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      22.0833,
-      53.1833
+      28.2,
+      59.38333333
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q3019352 P625"
+        "locator": "Q6966494 P625"
       }
     ]
   },
   "summary": {
-    "text": "1939 battle.",
+    "text": "March 1944 battle in Estonia during WW II.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q3019352 description"
+        "locator": "Q6966494 description"
       }
     ]
   }

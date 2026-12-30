@@ -3,6 +3,7 @@
   "name": "Battle of Żory (1945)",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q9173830",
   "zoom": {
     "min": 7

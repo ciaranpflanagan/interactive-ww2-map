@@ -3,6 +3,7 @@
   "name": "Battle of Königsberg",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q671528",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_K%C3%B6nigsberg",
   "zoom": {

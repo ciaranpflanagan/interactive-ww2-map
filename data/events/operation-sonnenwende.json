@@ -3,6 +3,7 @@
   "name": "Operation Sonnenwende",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q638112",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Solstice",
   "zoom": {

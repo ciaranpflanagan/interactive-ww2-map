@@ -3,6 +3,7 @@
   "name": "Siege of Budapest",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q155103",
   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Budapest",
   "zoom": {

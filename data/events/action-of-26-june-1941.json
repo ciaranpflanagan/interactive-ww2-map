@@ -3,6 +3,7 @@
   "name": "Action of 26 June 1941",
   "kind": "naval",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q48998827",
   "wikipedia": "https://en.wikipedia.org/wiki/Action_of_26_June_1941",
   "zoom": {

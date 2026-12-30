@@ -3,6 +3,7 @@
   "name": "Battle of Jaksicami",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q20034938",
   "zoom": {
     "min": 7

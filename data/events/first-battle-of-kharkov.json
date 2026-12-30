@@ -3,6 +3,7 @@
   "name": "First Battle of Kharkov",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q697658",
   "wikipedia": "https://en.wikipedia.org/wiki/First_Battle_of_Kharkov",
   "zoom": {
