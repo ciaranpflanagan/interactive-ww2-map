@@ -3,6 +3,7 @@
   "name": "Battle of Hanko",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q384680",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hanko_(1941)",
   "zoom": {

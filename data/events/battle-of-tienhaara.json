@@ -3,6 +3,7 @@
   "name": "Battle of Tienhaara",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q2756240",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tienhaara",
   "zoom": {

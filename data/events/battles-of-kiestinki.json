@@ -3,6 +3,7 @@
   "name": "Battles of Kiestinki",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q18693631",
   "wikipedia": "https://en.wikipedia.org/wiki/Battles_of_Kiestinki",
   "zoom": {

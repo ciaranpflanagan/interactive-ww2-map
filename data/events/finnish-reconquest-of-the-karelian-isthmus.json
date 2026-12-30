@@ -3,6 +3,7 @@
   "name": "Finnish reconquest of the Karelian Isthmus",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q2701353",
   "wikipedia": "https://en.wikipedia.org/wiki/Finnish_invasion_of_the_Karelian_Isthmus",
   "zoom": {

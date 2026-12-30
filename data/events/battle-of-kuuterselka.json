@@ -3,6 +3,7 @@
   "name": "Battle of Kuuterselkä",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q7114127",
   "zoom": {
     "min": 7

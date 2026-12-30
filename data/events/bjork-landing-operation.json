@@ -3,6 +3,7 @@
   "name": "Björk Landing Operation",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q4101366",
   "zoom": {
     "min": 5

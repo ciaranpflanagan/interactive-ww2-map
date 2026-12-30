@@ -3,6 +3,7 @@
   "name": "Battle of Tolvajärvi",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "winter-war",
   "wikidata": "Q639989",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tolvaj%C3%A4rvi",
   "zoom": {
@@ -10,15 +11,17 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. "
   },
   "time": {
     "start": "1939-12-12",
+    "end": "1939-12-23",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q639989 P585"
+        "source": "wikipedia",
+        "locator": "Battle of Tolvajärvi § Infobox, date (revision 1379959828)",
+        "quote": "12{{ndash}}23 December 1939"
       }
     ]
   },
@@ -37,12 +40,93 @@
     ]
   },
   "summary": {
-    "text": "1939 first large offensive victory for the Finns in the Winter War.",
+    "text": "The first large Finnish offensive victory of the Winter War: Group Talvela drove Soviet forces back from Tolvajärvi and Ägläjärvi, north of Lake Ladoga.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q639989 description"
+        "source": "wikipedia",
+        "locator": "Battle of Tolvajärvi § Lead (revision 1379959828)",
+        "quote": "It was the first large offensive victory for the Finns in the Winter War."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Tolvajärvi § Battle (revision 1379959828)",
+        "quote": "On 23 December, the Finnish troops reached the Aittojoki River."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Finnish casualties",
+      "value": "630 killed, 1,320 wounded",
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Tolvajärvi § Aftermath (citing Chew 1971) (revision 1379959828)",
+          "quote": "630 killed and 1,320 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Soviet killed",
+      "value": "4,000–5,000",
+      "low": 4000,
+      "high": 5000,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Tolvajärvi § Infobox, casualties2 (revision 1379959828)",
+          "quote": "4,000–5,000 killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Tolvajärvi § Aftermath (revision 1379959828)",
+          "quote": "4,000 dead"
+        }
+      ]
+    },
+    {
+      "label": "Soviet wounded",
+      "value": "5,000 or more",
+      "low": 5000,
+      "high": 5000,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Tolvajärvi § Infobox, casualties2 (revision 1379959828)",
+          "quote": "5,000+ wounded"
+        }
+      ]
+    },
+    {
+      "label": "Finnish strength",
+      "value": "4,000",
+      "low": 4000,
+      "high": 4000,
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Tolvajärvi § Infobox, strength1 (revision 1379959828)",
+          "quote": "4,000 men"
+        }
+      ]
+    },
+    {
+      "label": "Soviet strength",
+      "value": "20,000",
+      "low": 20000,
+      "high": 20000,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Tolvajärvi § Infobox, strength2 (revision 1379959828)",
+          "quote": "20,000 men"
+        }
+      ]
+    }
+  ]
 }

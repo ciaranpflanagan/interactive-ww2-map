@@ -3,6 +3,7 @@
   "name": "Battle of Ilomantsi",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q2354840",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ilomantsi_(1944)",
   "zoom": {
@@ -10,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. The sources cover different periods, which explains much of the spread."
   },
   "time": {
     "start": "1944-07-26",
@@ -18,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2354840 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Ilomantsi (1944) § Infobox, date (revision 1372388331)",
+        "quote": "26 July 1944 – 13 August 1944"
       }
     ]
   },
@@ -38,12 +40,93 @@
     ]
   },
   "summary": {
-    "text": "1944 battle of the Continuation War.",
+    "text": "Finnish Group Raappana encircled two Soviet rifle divisions near Ilomantsi; the Soviet troops broke out, abandoning their heavy equipment. It was the last major Soviet attack against Finland.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2354840 description"
+        "source": "wikipedia",
+        "locator": "Battle of Ilomantsi (1944) § Lead (revision 1372388331)",
+        "quote": "the last major Soviet attack against Finland was stopped here"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Ilomantsi (1944) § Battle (revision 1372388331)",
+        "quote": "allow the encircled Soviet forces to escape through the dense forests by abandoning their heavy equipment"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Finnish dead and missing",
+      "value": "400–542",
+      "low": 400,
+      "high": 542,
+      "side": "Finland",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Ilomantsi (1944) § Infobox, casualties1 (revision 1372388331)",
+          "quote": "400 killed or missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Ilomantsi (1944) § Infobox, casualties1 (battle deaths, 24 July – 13 August) (revision 1372388331)",
+          "quote": "542 battle deaths"
+        }
+      ]
+    },
+    {
+      "label": "Finnish wounded",
+      "value": "1,300",
+      "low": 1300,
+      "high": 1300,
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Ilomantsi (1944) § Infobox, casualties1 (revision 1372388331)",
+          "quote": "1,300 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Soviet killed or killed and missing",
+      "value": "1,500–3,200",
+      "low": 1500,
+      "high": 3200,
+      "side": "Soviet Union",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Ilomantsi (1944) § Infobox, casualties2 (including the last week of July) (revision 1372388331)",
+          "quote": "3,200 killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Ilomantsi (1944) § Infobox, casualties2 (1–11 August only, citing Raunio & Kilin 2009, pp. 290–291) (revision 1372388331)",
+          "quote": "1,500 KIA & MIA"
+        }
+      ]
+    },
+    {
+      "label": "Soviet wounded",
+      "value": "3,450–3,500",
+      "low": 3450,
+      "high": 3500,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Ilomantsi (1944) § Infobox, casualties2 (revision 1372388331)",
+          "quote": "3,450 wounded"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Ilomantsi (1944) § Infobox, casualties2 (1–11 August only) (revision 1372388331)",
+          "quote": "3,500 WIA"
+        }
+      ]
+    }
+  ]
 }

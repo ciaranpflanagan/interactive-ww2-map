@@ -3,6 +3,7 @@
   "name": "Battle of Honkaniemi",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "winter-war",
   "wikidata": "Q2594918",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Honkaniemi",
   "zoom": {

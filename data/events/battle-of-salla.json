@@ -3,6 +3,7 @@
   "name": "Battle of Salla",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "winter-war",
   "wikidata": "Q715182",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Salla_(1939)",
   "zoom": {

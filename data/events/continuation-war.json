@@ -1,0 +1,147 @@
+{
+  "id": "continuation-war",
+  "name": "Continuation War",
+  "kind": "campaign",
+  "theatre": "eastern-front",
+  "wikipedia": "https://en.wikipedia.org/wiki/Continuation_War",
+  "zoom": {
+    "min": 4
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The single point is a placeholder anchor (the Battle of Ilomantsi position), not the extent of the war. No parent yet: the Eastern Front record is being added under issue #296."
+  },
+  "time": {
+    "start": "1941-06-25",
+    "end": "1944-09-19",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Continuation War § Infobox, date (revision 1390666594)",
+        "quote": "25 June 1941 – 19 September 1944"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      31.526,
+      62.718
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2354840 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The second Soviet–Finnish war of the Second World War, fought by Finland alongside Germany from June 1941 until the Moscow Armistice of September 1944, under which Finland also ceded Petsamo.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Continuation War § Lead (revision 1390666594)",
+        "quote": "It began with a Finnish declaration of war on 25 June 1941 and ended on 19 September 1944 with the Moscow Armistice."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Continuation War § Lead (revision 1390666594)",
+        "quote": "was a conflict fought by Finland and Nazi Germany against the Soviet Union"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Continuation War § Lead (revision 1390666594)",
+        "quote": "additionally ceded Petsamo"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Finnish dead or missing",
+      "value": "63,200",
+      "low": 63200,
+      "high": 63200,
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Continuation War § Infobox, casualties1 (citing Kinnunen & Kivimäki 2011, p. 172) (revision 1390666594)",
+          "quote": "63,200 dead or missing"
+        }
+      ]
+    },
+    {
+      "label": "Finnish wounded",
+      "value": "158,000",
+      "low": 158000,
+      "high": 158000,
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Continuation War § Infobox, casualties1 (revision 1390666594)",
+          "quote": "158,000 wounded"
+        }
+      ]
+    },
+    {
+      "label": "German dead or missing",
+      "value": "23,200",
+      "low": 23200,
+      "high": 23200,
+      "side": "Germany",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Continuation War § Infobox, casualties1 (citing Nenye et al. 2016, p. 320) (revision 1390666594)",
+          "quote": "23,200 dead or missing"
+        }
+      ]
+    },
+    {
+      "label": "German wounded",
+      "value": "60,400",
+      "low": 60400,
+      "high": 60400,
+      "side": "Germany",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Continuation War § Infobox, casualties1 (revision 1390666594)",
+          "quote": "60,400 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Soviet dead or missing",
+      "value": "250,000–305,000",
+      "low": 250000,
+      "high": 305000,
+      "side": "Soviet Union",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Continuation War § Infobox, casualties2 (citing Krivosheev 1997 and others) (revision 1390666594)",
+          "quote": "250,000–305,000 dead"
+        }
+      ]
+    },
+    {
+      "label": "Soviet wounded and sick",
+      "value": "575,000",
+      "low": 575000,
+      "high": 575000,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Continuation War § Infobox, casualties2 (revision 1390666594)",
+          "quote": "575,000 medical"
+        }
+      ]
+    }
+  ]
+}

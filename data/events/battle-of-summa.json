@@ -3,6 +3,7 @@
   "name": "Battle of Summa",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "winter-war",
   "wikidata": "Q3486941",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Summa",
   "zoom": {
@@ -10,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. The casualty figures have no reference in the article and it does not say which phases they cover."
   },
   "time": {
     "start": "1939-12-16",
@@ -18,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3486941 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Summa § Infobox, date (revision 1370274871)",
+        "quote": "16–22 December 1939"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Summa § Infobox, date (revision 1370274871)",
+        "quote": "1–15 February 1940"
       }
     ]
   },
@@ -38,12 +45,48 @@
     ]
   },
   "summary": {
-    "text": "Battle during Winter War (1939-1940).",
+    "text": "Fought in two phases for the Summa sector of the Mannerheim Line on the road to Viipuri: the Finns held in December 1939, and Soviet forces broke through in February 1940.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3486941 description"
+        "source": "wikipedia",
+        "locator": "Battle of Summa § Lead (revision 1370274871)",
+        "quote": "in two phases, first in December 1939 and then in February 1940"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Summa § Infobox, result (revision 1370274871)",
+        "quote": "Second battle: Soviet victory"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Finnish casualties",
+      "value": "3,000",
+      "low": 3000,
+      "high": 3000,
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Summa § Infobox, casualties1 (revision 1370274871)",
+          "quote": "3,000"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "5,000–7,000",
+      "low": 5000,
+      "high": 7000,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Summa § Infobox, casualties2 (revision 1370274871)",
+          "quote": "5,000 – 7,000"
+        }
+      ]
+    }
+  ]
 }

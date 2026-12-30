@@ -3,6 +3,7 @@
   "name": "Battle of Vyborg Bay",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q2081621",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vyborg_Bay_(1944)",
   "zoom": {
@@ -10,16 +11,17 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. No whole-battle casualty total was found; the figures are partial."
   },
   "time": {
-    "start": "1944-07-01",
+    "start": "1944-06-30",
     "end": "1944-07-10",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2081621 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Vyborg Bay (1944) § Infobox, date (revision 1370592777)",
+        "quote": "30 June – 10 July 1944"
       }
     ]
   },
@@ -38,12 +40,60 @@
     ]
   },
   "summary": {
-    "text": "1944 battle.",
+    "text": "Soviet landings took the main islands of Vyborg Bay, but failed to gain a bridgehead on the northern shore held by Finnish and German troops.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2081621 description"
+        "source": "wikipedia",
+        "locator": "Battle of Vyborg Bay (1944) § Aftermath (revision 1370592777)",
+        "quote": "managed to capture the islands dominating Vyborg Bay, but failed to gain a bridgehead on the northern shore of the bay"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Vyborg Bay (1944) § Conclusion of fighting (revision 1370592777)",
+        "quote": "the German 122nd Infantry Division began to take over the defensive positions from the Finns"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Finnish losses in the fighting for Teikari (Finnish estimate)",
+      "value": "300 killed, 530 wounded and missing",
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Vyborg Bay (1944) § 5 July (citing Irincheev 2019, p. 222) (revision 1370592777)",
+          "quote": "300 killed and 530 wounded and missing"
+        }
+      ]
+    },
+    {
+      "label": "Soviet 224th Rifle Division losses, 30 June – 9 July",
+      "value": "2,623, including 1,280 killed",
+      "low": 2623,
+      "high": 2623,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Vyborg Bay (1944) § Conclusion of fighting (citing Irincheev 2019, p. 232) (revision 1370592777)",
+          "quote": "lost 2,623 men, more than half its troops, between 30 June and 9 July, including 1,280 killed"
+        }
+      ]
+    },
+    {
+      "label": "Soviet 124th Rifle Division losses",
+      "value": "roughly 500",
+      "low": 500,
+      "high": 500,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Vyborg Bay (1944) § Conclusion of fighting (revision 1370592777)",
+          "quote": "The losses of the 124th Rifle Division in the battle were roughly 500 men."
+        }
+      ]
+    }
+  ]
 }
