@@ -10,7 +10,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is Kyiv as a representative anchor for a front hundreds of miles long. Wikidata starts the battle on 24 August, Wikipedia on 26 August."
   },
   "time": {
@@ -40,7 +40,7 @@
     ]
   },
   "summary": {
-    "text": "The Soviet drive to the Dnieper and across it. Army Groups Center and South fell back to the river, but the Red Army seized bridgeheads before the Germans could build a solid line, and broke out of one north of Kiev.",
+    "text": "The Soviet drive to the Dnieper and across it. Army Group South fell back behind the river, but the Red Army seized bridgeheads before the Germans could build a solid line, and broke out of one north of Kiev.",
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",

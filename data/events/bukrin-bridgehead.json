@@ -9,7 +9,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. The end date is that of the last breakout attempt; the bridgehead itself was still held afterwards."
   },
   "time": {

@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Ziemke describes fighting in this sector from 10 January 1944; the dates here are those of the Soviet operation of that name."
   },
   "time": {
@@ -55,7 +55,7 @@
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
-          "locator": "ch. XI",
+          "locator": "ch. XI, p. 243",
           "quote": "On 7 February the last German troops east of Nikopol crossed the Dnepr"
         }
       ]

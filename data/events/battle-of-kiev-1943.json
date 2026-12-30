@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. German casualties are left out: Wikipedia's only source for them is a dead link."
   },
   "time": {
@@ -49,7 +49,7 @@
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",
-        "locator": "ch. IX, \"Kiev and the Crimea\""
+        "locator": "ch. IX, \"Kiev and the Crimea\" and \"A Lesson in Maneuver\", pp. 184-189"
       }
     ]
   },
@@ -60,7 +60,7 @@
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
-          "locator": "ch. IX",
+          "locator": "ch. IX, p. 185",
           "quote": "During the night of 5 November the battle swept through the streets of Kiev, and the next morning the last Germans retreated south"
         }
       ]

@@ -10,7 +10,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. The popular description of this as the largest tank battle in history is disputed by modern historians; it is deliberately not repeated. Soviet postwar claims of German losses are not recorded."
   },
   "time": {
@@ -80,9 +80,9 @@
     },
     {
       "label": "Soviet tanks and self-propelled guns destroyed or damaged, 12 July",
-      "value": "About 300 to more than 400",
+      "value": "About 300 to 650",
       "low": 300,
-      "high": 400,
+      "high": 650,
       "disputed": true,
       "cite": [
         {
@@ -99,6 +99,11 @@
           "source": "wikipedia",
           "locator": "Battle of Prokhorovka § Casualties and losses, citing Glantz & House 1995, p. 167 (revision 1391369320)",
           "quote": "lost at least 400 tanks"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Prokhorovka § Casualties and losses, citing Nipe 2012, pp. 85-86 (revision 1391369320)",
+          "quote": "600–650 tanks of the 5th Guards Tank Army were damaged or destroyed while fighting both the II SS-Panzer Corps and III Panzer Corps on 12 July"
         }
       ]
     },

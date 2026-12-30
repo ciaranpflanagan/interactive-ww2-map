@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is the city of Orel (Oryol), the salient's centre, as a representative anchor."
   },
   "time": {
@@ -117,7 +117,7 @@
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
-          "locator": "ch. VII, pp. 137-141"
+          "locator": "ch. VII, pp. 136-141"
         }
       ]
     },
@@ -128,6 +128,11 @@
         {
           "source": "cmh-stalingrad-to-berlin",
           "locator": "ch. VII, pp. 136-139"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Kutuzov § Offensive (revision 1370693332)",
+          "quote": "The Soviet Central Front followed them hesitantly at first"
         }
       ]
     }

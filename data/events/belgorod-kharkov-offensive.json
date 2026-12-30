@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is Belgorod as a representative anchor."
   },
   "time": {
@@ -81,7 +81,6 @@
       "value": "25,068–26,289",
       "low": 25068,
       "high": 26289,
-      "disputed": true,
       "cite": [
         {
           "source": "wikipedia",

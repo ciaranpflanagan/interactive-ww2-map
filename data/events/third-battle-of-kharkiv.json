@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Wikipedia ends the battle on 15 March; Ziemke dates Manstein's declaration of completion to 17 March and the fall of Belgorod to 18 March."
   },
   "time": {

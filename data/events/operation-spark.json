@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Ziemke says fighting around the corridor went on until the first week of April; the dates here are for the operation itself."
   },
   "time": {
@@ -89,7 +89,7 @@
     },
     {
       "label": "Soviet casualties",
-      "value": "33,940 killed and 71,142 wounded (official Soviet-era figures as compiled by Krivosheev)",
+      "value": "33,940 killed and 71,142 wounded (official Soviet data compiled by Krivosheev)",
       "cite": [
         {
           "source": "wikipedia",
@@ -112,6 +112,10 @@
         {
           "source": "cmh-stalingrad-to-berlin",
           "locator": "ch. VI, p. 111"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Iskra § Infobox (revision 1370633404)"
         }
       ]
     },

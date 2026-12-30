@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Wikipedia's infobox lists a 'Soviet sources' figure of 200,000–250,000 in the German column; read as a Soviet estimate of German losses. A checker should confirm that reading."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Wikipedia's infobox gives the 'Soviet sources' figure of 200,000–250,000 in its German casualty column, so it is a Soviet estimate of German losses."
   },
   "time": {
     "start": "1943-08-07",
@@ -44,7 +44,7 @@
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",
-        "locator": "ch. VIII, pp. 141-171"
+        "locator": "ch. VIII, pp. 158-171"
       },
       {
         "source": "wikipedia",

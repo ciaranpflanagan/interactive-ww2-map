@@ -10,7 +10,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Wikidata ended the operation on 14 January; Wikipedia's infobox gives 31 January, used here."
   },
   "time": {

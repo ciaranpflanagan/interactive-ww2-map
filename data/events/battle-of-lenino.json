@@ -10,7 +10,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Casualty totals in men (about 3,000 Polish, 1,800 German) are left out: Wikipedia marks them 'citation needed'."
   },
   "time": {
@@ -40,11 +40,11 @@
     ]
   },
   "summary": {
-    "text": "The first battle of the Polish 1st Tadeusz Kościuszko Infantry Division, attacking alongside Soviet troops near Lenino in Belarus. The attack made only limited gains at heavy cost and the division was withdrawn.",
+    "text": "The first battle of the Soviet-backed Polish forces: the Polish 1st Tadeusz Kościuszko Infantry Division attacked alongside Soviet troops near Lenino in Belarus. The attack made only limited gains at heavy cost and the division was withdrawn.",
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Battle of Lenino § Lead, Main assault, Aftermath (revision 1380693736)"
+        "locator": "Battle of Lenino § Lead, Main assault, Results and casualties, Influence (revision 1380693736)"
       }
     ]
   },
@@ -54,7 +54,6 @@
       "value": "Roughly 25–33% of its personnel",
       "low": 25,
       "high": 33,
-      "disputed": true,
       "cite": [
         {
           "source": "wikipedia",

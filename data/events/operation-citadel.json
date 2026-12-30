@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is the town of Kursk, the offensive's objective, used as a representative anchor. Wikipedia gives 12 July as the end on the northern side and 17 July on the southern; Ziemke dates Hitler's decision to 13 July."
   },
   "time": {
