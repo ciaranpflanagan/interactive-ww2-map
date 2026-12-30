@@ -140,16 +140,16 @@ chronological order, deepening the imported records rather than duplicating them
 the 1941–45 slices build on its ids and parent events; Finland can run alongside it.
 
 ### Data, in chronological order
-- [ ] Clean up the skeleton: merge duplicate imports, fix ids that lost Polish letters in the import, and add an Eastern Front parent event (#296)
-- [ ] Poland 1939: the German and Soviet invasions (Westerplatte, the Bzura, Warsaw), with a parent event
-- [ ] Finland: the Winter War (1939–40) and the Continuation War (1941–44), with a parent for each (#297)
-- [ ] 1941: Operation Barbarossa (new record), from the frontier battles and Brest through Smolensk, Uman and Kiev to Moscow (#298)
-- [ ] 1942: Second Kharkov, the Crimea and Sevastopol, Case Blue, Stalingrad and Operation Uranus (#299)
-- [ ] 1943: Third Kharkov, Kursk and Prokhorovka, the Leningrad corridor, and the Dnieper (#300)
-- [ ] 1944: the relief of Leningrad, Korsun–Cherkassy, Operation Bagration (new record) and its offensives, Lvov–Sandomierz, Jassy–Kishinev, the Baltic and the Warsaw Uprising
-- [ ] 1945: Vistula–Oder, East Prussia and Königsberg, Budapest, the Seelow Heights and Berlin
-- [ ] Civilian toll, prisoners and atrocities, recorded with the same care as battles: the Leningrad siege deaths, Babi Yar, Katyn, the Warsaw Uprising's civilians, the liberation of Auschwitz, and Soviet prisoners of war
-- [ ] Present-day places: memorials and cemeteries (e.g. the Mamayev Kurgan, the Piskaryovskoye Cemetery, the Brest Fortress)
+- [x] Clean up the skeleton: the suspected duplicates were different events and now carry their year, ids that lost Polish letters were fixed, and an Eastern Front parent event was added (#296: #302; importer fix #305: #309)
+- [x] Poland 1939: the German and Soviet invasions (Westerplatte, the Bzura, Warsaw), with a parent event (#310: #315). Unsourced casualty figures are in #316
+- [x] Finland: the Winter War (1939–40) and the Continuation War (1941–44), with a parent for each (#297: #304). Corroboration from official sources is in #303
+- [x] 1941: Operation Barbarossa (new record), from the frontier battles and Brest through Smolensk, Uman and Kiev to Moscow (#298: #314)
+- [x] 1942: Second Kharkov, the Crimea and Sevastopol, Case Blue, Stalingrad and Operation Uranus, plus Mars and Little Saturn (#299: #306). Leftovers are in #307
+- [x] 1943: Third Kharkov, Kursk and Prokhorovka, the Leningrad corridor, and the Dnieper (#300: #308)
+- [ ] 1944: Korsun–Cherkassy, Operation Bagration (new record) and its offensives, Lvov–Sandomierz, Jassy–Kishinev, the Baltic and the Warsaw Uprising are done (#311: #318). Still open (#317): the relief of Leningrad, and the Minsk, Polotsk and Lublin–Brest offensives
+- [x] 1945: Vistula–Oder, East Prussia and Königsberg, Budapest, the Seelow Heights and Berlin (#312: #319). Leftovers are in #320
+- [x] Civilian toll, prisoners and atrocities, recorded with the same care as battles: the Leningrad siege deaths, Babi Yar, Katyn, the Warsaw Uprising's civilians, the liberation of Auschwitz, and Soviet prisoners of war (#313: #321). Museum sources are blocked here, so these rest mainly on Wikipedia
+- [ ] Present-day places: memorials and cemeteries (e.g. the Mamayev Kurgan, the Piskaryovskoye Cemetery, the Brest Fortress) (#322)
 
 Preferred sources: the US Army Center of Military History studies, which are public domain (Ziemke, *Stalingrad to
 Berlin*; Ziemke & Bauer, *Moscow to Stalingrad*; the DA Pamphlet 20-series German-report studies). history.army.mil is
