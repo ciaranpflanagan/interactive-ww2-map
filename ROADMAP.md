@@ -137,17 +137,17 @@ figures disagree with Allied ones more often than not: record ranges and set `di
 Chosen by the maintainer (#295). The Eastern Front has 241 events, all unreviewed Wikidata imports, with duplicates and no
 records for some of its largest operations (Barbarossa, Bagration). Each campaign gets the Normandy treatment, in
 chronological order, deepening the imported records rather than duplicating them. The clean-up slice goes first, because
-the later slices build on its ids and parent events.
+the 1941–45 slices build on its ids and parent events; Finland can run alongside it.
 
 ### Data, in chronological order
 - [ ] Clean up the skeleton: merge duplicate imports, fix ids that lost Polish letters in the import, and add an Eastern Front parent event (#296)
+- [ ] Poland 1939: the German and Soviet invasions (Westerplatte, the Bzura, Warsaw), with a parent event
 - [ ] Finland: the Winter War (1939–40) and the Continuation War (1941–44), with a parent for each (#297)
 - [ ] 1941: Operation Barbarossa (new record), from the frontier battles and Brest through Smolensk, Uman and Kiev to Moscow (#298)
 - [ ] 1942: Second Kharkov, the Crimea and Sevastopol, Case Blue, Stalingrad and Operation Uranus (#299)
 - [ ] 1943: Third Kharkov, Kursk and Prokhorovka, the Leningrad corridor, and the Dnieper (#300)
 - [ ] 1944: the relief of Leningrad, Korsun–Cherkassy, Operation Bagration (new record) and its offensives, Lvov–Sandomierz, Jassy–Kishinev, the Baltic and the Warsaw Uprising
 - [ ] 1945: Vistula–Oder, East Prussia and Königsberg, Budapest, the Seelow Heights and Berlin
-- [ ] Poland 1939: the German and Soviet invasions (Westerplatte, the Bzura, Warsaw), with a parent event
 - [ ] Civilian toll, prisoners and atrocities, recorded with the same care as battles: the Leningrad siege deaths, Babi Yar, Katyn, the Warsaw Uprising's civilians, the liberation of Auschwitz, and Soviet prisoners of war
 - [ ] Present-day places: memorials and cemeteries (e.g. the Mamayev Kurgan, the Piskaryovskoye Cemetery, the Brest Fortress)
 
