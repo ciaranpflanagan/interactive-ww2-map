@@ -3,7 +3,7 @@
   "name": "Battle of the Oder–Neisse",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "battle-of-berlin",
   "wikidata": "Q13423520",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Oder%E2%80%93Neisse",
   "zoom": {
@@ -11,15 +11,17 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted for issue #312. Dates were month-precision from Wikidata. The strength and casualty figures in the Wikipedia infobox have no reference and are left out. Coordinates are still Wikidata's."
   },
   "time": {
-    "start": "1945-04-01",
-    "precision": "month",
+    "start": "1945-04-16",
+    "end": "1945-04-19",
+    "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q13423520 P585"
+        "source": "wikipedia",
+        "locator": "Battle of the Oder–Neisse § Lead (revision 1392577034)",
+        "quote": "fought over four days, from 16 April until 19 April 1945"
       }
     ]
   },
@@ -38,12 +40,69 @@
     ]
   },
   "summary": {
-    "text": "1945 battle in second World War.",
+    "text": "The breakthrough phase of the Berlin operation. First Belorussian Front attacked across the Oder and First Ukrainian Front across the Neisse before dawn on 16 April; Konev's forces broke in quickly on the Neisse while Zhukov's were held up below the Seelow Heights.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q13423520 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, \"Konev Breaks Through\", p. 474",
+        "quote": "First Belorussian and First Ukrainian Fronts attacked before dawn on 16 April"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Oder–Neisse § Lead (revision 1392577034)",
+        "quote": "initial breakthrough phase was fought over four days"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Neisse crossing on the first day",
+      "value": "Konev's infantry crossed the Neisse and broke in as deep as six miles",
+      "low": 6,
+      "high": 6,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 474",
+          "quote": "Konev's infantry crossed the Neisse between Muskau and Forst and north of Goerlitz, breaking in as deep as six miles"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Belorussian Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 474",
+          "quote": "First Belorussian and First Ukrainian Fronts attacked before dawn on 16 April"
+        }
+      ]
+    },
+    {
+      "name": "First Ukrainian Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 474",
+          "quote": "First Belorussian and First Ukrainian Fronts attacked before dawn on 16 April"
+        }
+      ]
+    },
+    {
+      "name": "German Army Group Vistula and Army Group Center",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Oder–Neisse § Infobox (revision 1392577034)",
+          "quote": "Gotthard Heinrici Ferdinand Schörner"
+        }
+      ]
+    }
+  ]
 }

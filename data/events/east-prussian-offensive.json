@@ -1,0 +1,138 @@
+{
+  "id": "east-prussian-offensive",
+  "name": "East Prussian Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "eastern-front",
+  "wikidata": "Q636087",
+  "wikipedia": "https://en.wikipedia.org/wiki/East_Prussian_offensive",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #312. Point is Olsztyn (Allenstein) as a representative anchor. End date is Wikipedia's; German holdouts surrendered in May."
+  },
+  "time": {
+    "start": "1945-01-13",
+    "end": "1945-04-25",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "East Prussian offensive § Infobox (revision 1370616342)",
+        "quote": "13 January – 25 April 1945"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, \"Army Group Center Isolated\", p. 429",
+        "quote": "The next day, opening the offensive in earnest, Third Belorussian Front hit Third Panzer Army"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      20.494166666667,
+      53.78
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q82765 (Olsztyn, formerly Allenstein) P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Soviet offensive against East Prussia by Second and Third Belorussian Fronts. By late January Second Belorussian Front had reached the Baltic coast and cut off the German army group there, which was then split into pockets around Koenigsberg, on the Samland Peninsula and at Heiligenbeil.",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, \"Army Group Center Isolated\", p. 430",
+        "quote": "the Russian lead detachment reached the coast, and Army Group Center was isolated"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, \"The Oder, West Prussia, and East Prussia\", p. 445",
+        "quote": "had isolated Koenigsberg"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Soviet strength",
+      "value": "about 1,670,000 troops, 3,300 tanks and self-propelled guns",
+      "low": 1670000,
+      "high": 1670000,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, p. 417",
+          "quote": "the Second and Third Belorussian Fronts had 1,670,000 men, over 28,000 artillery pieces and mortars, and 3,300 tanks and self-propelled artillery"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "126,464 dead or missing; 458,314 wounded and sick",
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "East Prussian offensive § Infobox, citing Glantz & House (1995) p. 300 (revision 1370616342)",
+          "quote": "126,464 dead or missing"
+        }
+      ]
+    },
+    {
+      "label": "Civilian evacuation",
+      "value": "About 1,300,000 of East Prussia's 2,300,000 people had been evacuated by mid-February 1945",
+      "low": 1300000,
+      "high": 1300000,
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, p. 432",
+          "quote": "By mid-February 1,300,000 of the 2,300,000 total population were evacuated"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Second Belorussian Front (Rokossovsky)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, \"The Stavka's Plans\", p. 419",
+          "quote": "North of the Vistula bend Second Belorussian Front, Rokossovskiy in command"
+        }
+      ]
+    },
+    {
+      "name": "Third Belorussian Front (Chernyakhovsky)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, \"The Stavka's Plans\", p. 419",
+          "quote": "Chernyakovskiy's Third Belorussian Front was to attack due west"
+        }
+      ]
+    },
+    {
+      "name": "German Army Group Center, renamed Army Group North on 26 January",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, p. 426",
+          "quote": "Army Group Center became Army Group North"
+        }
+      ]
+    }
+  ]
+}

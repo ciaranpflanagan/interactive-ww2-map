@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted for issue #312. Coordinates are still Wikidata's."
   },
   "time": {
     "start": "1945-03-04",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3503720 P580 / P582"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, p. 459",
+        "quote": "On 4 March First Guards Tank Army reached the coast, isolated Kolberg"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, p. 460",
+        "quote": "The garrison held out until the 18th"
       }
     ]
   },
@@ -39,12 +45,95 @@
     ]
   },
   "summary": {
-    "text": "1945 during World War II.",
+    "text": "The fight for the Baltic port of Kolberg (now Kołobrzeg). Cut off on 4 March, the German garrison held out against Soviet and then mainly Polish troops until 18 March while civilians and refugees were evacuated by sea.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3503720 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, p. 460",
+        "quote": "The garrison held out until the 18th. By then 80,000 inhabitants and refugees had been evacuated by sea"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Kolberg (1945) § Infobox (revision 1388372623)",
+        "quote": "Primarily until 7 March"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Evacuated by sea",
+      "value": "80,000 inhabitants and refugees",
+      "low": 80000,
+      "high": 80000,
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XX, p. 460",
+          "quote": "80,000 inhabitants and refugees had been evacuated by sea"
+        }
+      ]
+    },
+    {
+      "label": "German strength",
+      "value": "8,000–15,000",
+      "low": 8000,
+      "high": 15000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kolberg (1945) § Infobox (revision 1388372623)",
+          "quote": "8,000 – 15,000 personnel"
+        }
+      ]
+    },
+    {
+      "label": "Polish casualties",
+      "value": "1,206 dead and missing; 3,000 wounded",
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kolberg (1945) § Infobox (revision 1388372623)",
+          "quote": "1,206 killed and missing 3,000 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Destruction",
+      "value": "More than 80 per cent of the city destroyed",
+      "low": 80,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kolberg (1945) § Aftermath (revision 1388372623)",
+          "quote": "Over 80% of the city was destroyed in the heavy fighting"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Polish Army (Popławski)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kolberg (1945) § Battle (revision 1388372623)",
+          "quote": "the Polish First Army"
+        }
+      ]
+    },
+    {
+      "name": "First Guards Tank Army",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XX, p. 459",
+          "quote": "First Guards Tank Army reached the coast, isolated Kolberg"
+        }
+      ]
+    }
+  ]
 }

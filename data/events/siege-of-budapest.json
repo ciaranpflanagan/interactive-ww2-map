@@ -11,16 +11,17 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted for issue #312. Start moved from 29 December (Wikidata; the date of the Soviet surrender ultimatum) to the encirclement on 26 December. Civilian figures include deaths caused by both sides; Wikipedia's 76,000 total (including deaths in labour and prisoner camps) is left out. Coordinates are still Wikidata's."
   },
   "time": {
-    "start": "1944-12-29",
+    "start": "1944-12-26",
     "end": "1945-02-13",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q155103 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Siege of Budapest § Infobox (revision 1389469479)",
+        "quote": "26 December 1944 (Completion of the encirclement of Budapest) – 13 February 1945"
       }
     ]
   },
@@ -39,12 +40,144 @@
     ]
   },
   "summary": {
-    "text": "Soviet siege of Budapest 1944-1945.",
+    "text": "The Soviet siege of the Hungarian capital, with its civilian population trapped inside. German relief attacks in January 1945 failed, the garrison abandoned Pest on 18 January, and a breakout from Buda on the night of 11 February was destroyed with very heavy loss. The city fell on 13 February.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q155103 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, \"The Budapest Relief\", p. 433",
+        "quote": "Almost the entire population, normally over a million, was trapped in the city"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, pp. 436-437",
+        "quote": "Pfeffer-Wildenbruch had evacuated Pest"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, p. 449",
+        "quote": "That night the defenders had attempted to force their way out"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Siege of Budapest § Aftermath (revision 1389469479)",
+        "quote": "The remaining defenders finally surrendered 13 February 1945"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "In the pocket on 27 January",
+      "value": "34,000 German and Hungarian troops, 10,000 wounded and 300,000 Hungarian civilians",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, p. 437",
+          "quote": "34,000 German and Hungarian troops, 10,000 wounded, and 300,000 Hungarian civilians"
+        }
+      ]
+    },
+    {
+      "label": "Breakout of 11 February",
+      "value": "Of about 28,000–30,000 who tried, fewer than 700 reached German lines",
+      "low": 28000,
+      "high": 30000,
+      "side": "German and Hungarian",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XX, p. 449",
+          "quote": "Of close to 30,000 Germans and Hungarians--10,600 wounded were left behind--less than 700 reached the German lines"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Budapest § Breakout and surrender (revision 1389469479)",
+          "quote": "some 28,000 German and Hungarian troops"
+        }
+      ]
+    },
+    {
+      "label": "Civilian deaths in the siege",
+      "value": "about 38,000, from military action, starvation, disease, executions and other causes",
+      "low": 38000,
+      "high": 38000,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Budapest § Impact on civilians, citing Ungváry (revision 1389469479)",
+          "quote": "some 38,000 civilians died during the siege"
+        }
+      ]
+    },
+    {
+      "label": "Civilians executed",
+      "value": "7,000–15,000; the higher figure is for Jews killed in mass executions by the Arrow Cross Party",
+      "low": 7000,
+      "high": 15000,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Budapest § Infobox (revision 1389469479)",
+          "quote": "7,000 executed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Budapest § Impact on civilians (revision 1389469479)",
+          "quote": "15,000 were killed in mass executions of Jews by the far-right Hungarian nationalist Arrow Cross Party"
+        }
+      ]
+    },
+    {
+      "label": "Rapes by Soviet troops",
+      "value": "estimates range from 5,000 to 200,000",
+      "low": 5000,
+      "high": 200000,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Budapest § Impact on civilians, citing Pető (2003) p. 129 (revision 1389469479)",
+          "quote": "estimates vary from 5,000 to 200,000"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "320,082 in 108 days of fighting for Budapest, including action outside the city",
+      "low": 320082,
+      "high": 320082,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Budapest § Aftermath, citing Ungváry (2005) p. 378 (revision 1389469479)",
+          "quote": "including losses incurred in action outside of the city, the Soviet forces suffered 320,082 casualties"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Second and Third Ukrainian Fronts",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, p. 437",
+          "quote": "the Second and Third Ukrainian Fronts"
+        }
+      ]
+    },
+    {
+      "name": "IX SS Mountain Corps and Hungarian troops (Pfeffer-Wildenbruch)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, p. 437",
+          "quote": "again called on IX SS Mountain Corps to hold out until it was relieved"
+        }
+      ]
+    }
+  ]
 }

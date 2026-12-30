@@ -3,7 +3,7 @@
   "name": "Heiligenbeil Pocket",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "east-prussian-offensive",
   "wikidata": "Q508062",
   "wikipedia": "https://en.wikipedia.org/wiki/Heiligenbeil_Pocket",
   "zoom": {
@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted for issue #312. Start date and the Soviet loss claim come from Wikipedia only. Coordinates are still Wikidata's."
   },
   "time": {
     "start": "1945-01-26",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q508062 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Heiligenbeil Pocket § Infobox (revision 1379771174)",
+        "quote": "26 January – 29 March 1945"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, p. 461",
+        "quote": "before Hitler on the 29th finally allowed the army to retreat across the Frisches Haff"
       }
     ]
   },
@@ -39,12 +45,79 @@
     ]
   },
   "summary": {
-    "text": "1945 part of the Eastern Front of World War II.",
+    "text": "The pocket on the Frisches Haff coast in which the German Fourth Army was compressed by Third Belorussian Front. The beachhead shrank until Hitler on 29 March allowed the army to retreat across the lagoon to the Frische Nehrung.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q508062 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, p. 445",
+        "quote": "Third Belorussian Front had confined Fourth Army to a 35- by 15-mile beachhead around Heiligenbeil"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, p. 461",
+        "quote": "before Hitler on the 29th finally allowed the army to retreat across the Frisches Haff to the Nehrung"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Size of the beachhead",
+      "value": "35 by 15 miles in late February, 10 by 2 miles in March",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XX, pp. 445, 461",
+          "quote": "Third Belorussian Front had pushed Fourth Army into a ten by two mile beachhead west of Heiligenbeil"
+        }
+      ]
+    },
+    {
+      "label": "Fourth Army at the withdrawal",
+      "value": "60,000 able-bodied men and 70,000 wounded",
+      "side": "German",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XX, p. 461",
+          "quote": "By then the army had left 60,000 able-bodied men and 70,000 wounded"
+        }
+      ]
+    },
+    {
+      "label": "German losses (Soviet claim)",
+      "value": "80,000 killed and 50,000 captured",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Heiligenbeil Pocket § Infobox, citing a Soviet wartime communiqué (revision 1379771174)",
+          "quote": "80,000 killed 50,000 captured"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "German Fourth Army",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XX, p. 445",
+          "quote": "confined Fourth Army to a 35- by 15-mile beachhead around Heiligenbeil"
+        }
+      ]
+    },
+    {
+      "name": "Third Belorussian Front (Chernyakhovsky, then Vasilevsky)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XX, p. 445",
+          "quote": "the front commander, Chernyakovskiy, was killed and Vasilevskiy took command"
+        }
+      ]
+    }
+  ]
 }

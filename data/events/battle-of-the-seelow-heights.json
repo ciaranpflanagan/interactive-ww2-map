@@ -3,15 +3,15 @@
   "name": "Battle of the Seelow Heights",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "battle-of-the-oder-neisse",
   "wikidata": "Q7879625",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Seelow_Heights",
   "zoom": {
-    "min": 7
+    "min": 8
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted for issue #312. Isaev's figure is for 1st Belorussian Front only. Coordinates are still Wikidata's."
   },
   "time": {
     "start": "1945-04-16",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7879625 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of the Seelow Heights § Infobox (revision 1392573275)",
+        "quote": "16–19 April 1945"
       }
     ]
   },
@@ -39,12 +40,111 @@
     ]
   },
   "summary": {
-    "text": "1945 engagement between German and Soviet forces during World War Two.",
+    "text": "First Belorussian Front's assault on the heights west of the Oder, the main German line in front of Berlin. The opening attack on 16 April, lit by searchlights, became confused and failed to break the line; Soviet forces broke in further on 18 April and through by 19 April.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q7879625 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 474",
+        "quote": "had to cross the marshy bottomland of the Oder and Alte Oder and take the Seelow Heights"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, pp. 474-475",
+        "quote": "On the 18th Sokolovskiy drew his armor together more tightly and broke in"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Seelow Heights § Infobox (revision 1392573275)",
+        "quote": "16–19 April 1945"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet strength",
+      "value": "about 1,000,000 men, 3,059 tanks",
+      "low": 1000000,
+      "high": 1000000,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Seelow Heights § Infobox (revision 1392573275)",
+          "quote": "1,000,000 men 3,059 tanks"
+        }
+      ]
+    },
+    {
+      "label": "German strength",
+      "value": "112,143 men, 587 tanks",
+      "low": 112143,
+      "high": 112143,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Seelow Heights § Infobox (revision 1392573275)",
+          "quote": "112,143 men 587 tanks"
+        }
+      ]
+    },
+    {
+      "label": "Soviet dead",
+      "value": "5,000–6,000 killed and missing (Isaev) to 30,000 killed (Hastings, Beevor)",
+      "low": 5000,
+      "high": 30000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Seelow Heights § Infobox, citing Isaev (2010) (revision 1392573275)",
+          "quote": "5,000–6,000 killed and missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Seelow Heights § Infobox, citing Hastings (2005) p. 468 and Beevor (2002) p. 244 (revision 1392573275)",
+          "quote": "30,000 killed"
+        }
+      ]
+    },
+    {
+      "label": "German dead",
+      "value": "12,000",
+      "low": 12000,
+      "high": 12000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Seelow Heights § Infobox, citing Hastings (2005) p. 468 (revision 1392573275)",
+          "quote": "12,000 killed"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Belorussian Front (Zhukov)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 474",
+          "quote": "First Belorussian Front, the stronger"
+        }
+      ]
+    },
+    {
+      "name": "German Ninth Army (Busse)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 475",
+          "quote": "Ninth Army held its front together through the day"
+        }
+      ]
+    }
+  ]
 }
