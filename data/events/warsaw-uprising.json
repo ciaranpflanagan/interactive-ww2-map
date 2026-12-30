@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Military side deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Civilian deaths, the Wola and Ochota massacres and expulsions are deliberately left to the civilian slice of M10. Checked by check-sources (PR #318): every cite verified, no values changed."
   },
   "time": {
     "start": "1944-08-01",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1402078 P580 / P582"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 340",
+        "quote": "In Warsaw on 1 August the Polish Armia Krajowa (Home Army), under General Tadeusz Bor-Komorowski, staged an insurrection."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 345",
+        "quote": "on 2 October his representatives signed the capitulation."
       }
     ]
   },
@@ -39,12 +45,141 @@
     ]
   },
   "summary": {
-    "text": "Major World War II operation by the Polish resistance Home Army.",
+    "text": "The Polish Home Army rose against the German occupiers as the Red Army neared Warsaw. The insurgents took much of the city centre but not the Vistula bridges, received little Soviet help and capitulated on 2 October.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1402078 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 340",
+        "quote": "They moved quickly to take over the heart of the city and the through streets, but the key points the insurgents needed"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 341",
+        "quote": "Stalin was obviously not interested in helping the insurgents achieve their objectives"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 345",
+        "quote": "on 2 October his representatives signed the capitulation."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Home Army strength",
+      "value": "20,000–49,000",
+      "low": 20000,
+      "high": 49000,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Warsaw Uprising § Infobox (revision 1390207283)",
+          "quote": "20,000<ref name=\"BW\"/>–49,000"
+        }
+      ]
+    },
+    {
+      "label": "German strength at the start",
+      "value": "13,000–25,000",
+      "low": 13000,
+      "high": 25000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Warsaw Uprising § Infobox (revision 1390207283)",
+          "quote": "13,000<ref>Borodziej, p. 75.</ref>–25,000"
+        }
+      ]
+    },
+    {
+      "label": "Polish resistance losses",
+      "value": "15,200 killed and missing; 15,000 taken prisoner",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Warsaw Uprising § Infobox (revision 1390207283)",
+          "quote": "15,200 killed and missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Warsaw Uprising § Infobox (revision 1390207283)",
+          "quote": "15,000 [[prisoner of war|POW]]"
+        }
+      ]
+    },
+    {
+      "label": "Polish First Army casualties",
+      "value": "5,660",
+      "low": 5660,
+      "high": 5660,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Warsaw Uprising § Infobox (revision 1390207283)",
+          "quote": "'''Polish First Army''': 5,660 casualties"
+        }
+      ]
+    },
+    {
+      "label": "German killed and missing",
+      "value": "2,000–17,000 (estimates differ widely)",
+      "low": 2000,
+      "high": 17000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Warsaw Uprising § Infobox (revision 1390207283)",
+          "quote": "2,000–17,000"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Polish Home Army",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 340",
+          "quote": "the Polish Armia Krajowa (Home Army), under General Tadeusz Bor-Komorowski, staged an insurrection."
+        }
+      ]
+    },
+    {
+      "name": "Polish First Army",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 345",
+          "quote": "During the night of 16-17 September Polish First Army"
+        }
+      ]
+    },
+    {
+      "name": "German SS and police units under von dem Bach-Zelewski",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 344",
+          "quote": "had turned the operations against the insurgents over to General von dem Bach-Zelewski"
+        },
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 344",
+          "quote": "The units engaged were mostly SS and police"
+        }
+      ]
+    }
+  ]
 }

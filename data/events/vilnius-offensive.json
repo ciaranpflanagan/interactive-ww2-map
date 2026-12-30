@@ -3,23 +3,25 @@
   "name": "Vilnius Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-bagration",
   "wikidata": "Q2661048",
   "wikipedia": "https://en.wikipedia.org/wiki/Vilnius_offensive",
   "zoom": {
-    "min": 5
+    "min": 6
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Checked by check-sources (PR #318): every cite verified, no values changed."
   },
   "time": {
-    "start": "1944-07-01",
-    "precision": "month",
+    "start": "1944-07-05",
+    "end": "1944-07-13",
+    "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2661048 P585"
+        "source": "wikipedia",
+        "locator": "Vilnius offensive § Infobox (revision 1376814676)",
+        "quote": "5 July – 13 July 1944"
       }
     ]
   },
@@ -38,12 +40,81 @@
     ]
   },
   "summary": {
-    "text": "1944 offensive of World War II.",
+    "text": "Third Belorussian Front's drive on Vilnius after the fall of Minsk. The city's German garrison was surrounded and the city taken; part of the garrison broke out.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2661048 description"
+        "source": "wikipedia",
+        "locator": "Vilnius offensive § lead (revision 1376814676)",
+        "quote": "During the offensive, Soviet forces encircled and captured the city of Vilnius"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 327",
+        "quote": "The first town was surrounded and the latter two were lost."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German soldiers who broke out",
+      "value": "3,000",
+      "low": 3000,
+      "high": 3000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Vilnius offensive § lead (revision 1376814676)",
+          "quote": "3,000 German soldiers of the encircled garrison managed to break out"
+        }
+      ]
+    },
+    {
+      "label": "German losses in Vilnius (Soviet estimate)",
+      "value": "8,000 killed and 5,000 captured",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Vilnius offensive § Infobox (revision 1376814676)",
+          "quote": "8,000 killed; 5,000 captured in Vilnius alone (Soviet estimate)"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Third Belorussian Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Vilnius offensive § Prelude (revision 1376814676)",
+          "quote": "to the 3rd Belorussian Front on 4 July"
+        }
+      ]
+    },
+    {
+      "name": "Polish Home Army",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Vilnius offensive § Infobox (revision 1376814676)",
+          "quote": "{{flag|Polish Underground State}}"
+        }
+      ]
+    },
+    {
+      "name": "Vilnius garrison",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Vilnius offensive § Deployments (revision 1376814676)",
+          "quote": "Garrison of Vilnius"
+        }
+      ]
+    }
+  ]
 }

@@ -3,14 +3,14 @@
   "name": "Battle of Brody (1944)",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "lvov-sandomierz-offensive",
   "wikidata": "Q2888208",
   "zoom": {
-    "min": 7
+    "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Ziemke does not name Brody in the encirclement passage: he places the pocket forty miles east of Lviv. The dates are those of the Wikidata record, which match Ziemke's 14 July flank attack and 22 July breakout attempt. Checked by check-sources (PR #318): sources differ on the numbers trapped and escaped, so both are given as disputed ranges."
   },
   "time": {
     "start": "1944-07-14",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2888208 P580 / P582"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 332",
+        "quote": "On 14 July two armies hit the First Panzer Army left flank due east of L'vov."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 333",
+        "quote": "During the day XIII Corps staged its breakout attempt, but it had too far to go."
       }
     ]
   },
@@ -38,12 +44,89 @@
     ]
   },
   "summary": {
-    "text": "1944 battle.",
+    "text": "Part of the Lvov–Sandomierz offensive. Soviet armoured spearheads met west of Lviv on 18 July and encircled German XIII Corps, including the SS Division Galicia; most of the trapped troops did not get out.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2888208 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 332",
+        "quote": "On the 18th Soviet armored spearheads from the north and south met on the Bug River thirty miles west of L'vov."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 332",
+        "quote": "XIII Corps (five German divisions and the SS Division Galicia), was encircled."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 333",
+        "quote": "Of 30,000 men in the pocket no more than 5,000 escaped."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Men in the pocket",
+      "value": "30,000 (Ziemke) to 45,000 (Wikipedia)",
+      "low": 30000,
+      "high": 45000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 333",
+          "quote": "Of 30,000 men in the pocket no more than 5,000 escaped."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Lvov–Sandomierz offensive § Encirclement at Brody (Brody Cauldron) (revision 1386243210)",
+          "quote": "45,000 men of the XIII Army Corps were trapped around Brody"
+        }
+      ],
+      "disputed": true
+    },
+    {
+      "label": "Men who escaped",
+      "value": "No more than 5,000 (Ziemke) to approximately 15,000 (Wikipedia)",
+      "low": 5000,
+      "high": 15000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 333",
+          "quote": "Of 30,000 men in the pocket no more than 5,000 escaped."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Lvov–Sandomierz offensive § Annihilation at Brody: objectives redefined (revision 1386243210)",
+          "quote": "approximately 15,000 men reached German lines"
+        }
+      ],
+      "disputed": true
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Ukrainian Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 330",
+          "quote": "Konev's First Ukrainian Front had ten armies, three of them tank armies."
+        }
+      ]
+    },
+    {
+      "name": "XIII Corps (including SS Division Galicia)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 332",
+          "quote": "XIII Corps (five German divisions and the SS Division Galicia), was encircled."
+        }
+      ]
+    }
+  ]
 }

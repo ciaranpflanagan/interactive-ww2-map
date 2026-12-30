@@ -3,24 +3,25 @@
   "name": "Operation Ostra Brama",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-bagration",
   "wikidata": "Q719515",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Ostra_Brama",
   "zoom": {
-    "min": 7
+    "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. End date changed from the Wikidata import (15 July) to Wikipedia's 13 July. Checked by check-sources (PR #318): the same article gives a higher nominal strength, added to the range."
   },
   "time": {
     "start": "1944-07-07",
-    "end": "1944-07-15",
+    "end": "1944-07-13",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q719515 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Ostra Brama § Infobox (revision 1378417283)",
+        "quote": "7–13 July 1944"
       }
     ]
   },
@@ -39,12 +40,58 @@
     ]
   },
   "summary": {
-    "text": "1944 battle.",
+    "text": "The Polish Home Army's attempt, part of Operation Tempest, to take Vilnius from the Germans ahead of the Red Army. The attempt failed.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q719515 description"
+        "source": "wikipedia",
+        "locator": "Operation Ostra Brama § lead (revision 1378417283)",
+        "quote": "attempted takeover of"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Ostra Brama § Infobox (revision 1378417283)",
+        "quote": "Operation failed"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Home Army strength",
+      "value": "about 6,000–9,000; 10,000–15,000 on paper",
+      "low": 6000,
+      "high": 15000,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Ostra Brama § Infobox (revision 1378417283)",
+          "quote": "~6,000{{Sfn|Borodziej|2006|pp=54–57}}"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Ostra Brama § Infobox (revision 1378417283)",
+          "quote": "9,000{{Sfn|Encyklopedia PWN|2023}}"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Ostra Brama § Prelude (revision 1378417283)",
+          "quote": "he commanded between 10,000 and 15,000 partisan troops"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Polish Home Army (Vilnius and Nowogródek districts)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Ostra Brama § Background (revision 1378417283)",
+          "quote": "The Home Army's Vilnius and Nowogródek districts planned to conquer the city before the Soviets did."
+        }
+      ]
+    }
+  ]
 }
