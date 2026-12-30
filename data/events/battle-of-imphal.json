@@ -11,13 +11,18 @@
   },
   "review": {
     "status": "agent-checked",
-    "notes": "Deepened for issue #286 from the CMH brochure India-Burma (Hogan), p. 20, which gives Imphal one sentence. The start and end dates (8 March - 3 July 1944) remain Wikidata-only and are not corroborated by that sentence, which says only 'June and July'. The Wikidata point (Imphal) is kept as representative; the battle covered the Imphal plain and the approaches. Left out: dates, strengths, casualties (the brochure gives none), Kohima link-up; a British or Indian official history is needed."
+    "notes": "Deepened for issue #286 from the CMH brochure India-Burma (Hogan), p. 20, which gives Imphal one sentence. The start and end dates (8 March - 3 July 1944) remain Wikidata-only and are not corroborated by that sentence, which says only 'June and July'. The Wikidata point (Imphal) is kept as representative; the battle covered the Imphal plain and the approaches. Revised for issue #286: the start date (8 March 1944) is now corroborated by Romanus and Sunderland, Stilwell's Command Problems, p. 174; the end date (3 July) is still Wikidata-only (the Green Book says the road to Kohima reopened on 22 June, p. 194). Left out: strengths, casualties, the end date's corroboration; a British or Indian official history is needed."
   },
   "time": {
     "start": "1944-03-08",
     "end": "1944-07-03",
     "precision": "day",
     "cite": [
+      {
+        "source": "romanus-sunderland-command-problems",
+        "locator": "p. 174 (start)",
+        "quote": "The Japanese offensive began on 8 March, a week earlier than had been expected"
+      },
       {
         "source": "wikidata",
         "locator": "Q707238 P580 / P582"

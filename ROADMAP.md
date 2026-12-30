@@ -114,17 +114,18 @@ Deepen the imported records rather than duplicating them.
   that draw correctly across the 180° meridian (Midway, the approach to Pearl Harbor, the Aleutians)
 
 ### Data, in chronological order
-- [ ] December 1941: Pearl Harbor (new record, with the carrier force's approach as a track), Wake Island, Hong Kong, the Doolittle Raid (Apr 1942) (#250). The records are done (#256). Still open: images for Wake, Hong Kong and the Doolittle Raid; Pearl Harbor civilian casualties (NHHC and NPS could not be fetched); Doolittle tracks (carrier approach, bomber routes); more vertices on the Pearl Harbor approach track; a Pacific War umbrella event as a parent
-- [ ] The Japanese offensive, Dec 1941–May 1942: Malaya and Singapore, the Philippines (Bataan, Corregidor), the Java Sea (#251)
-- [ ] Coral Sea and Midway (May–Jun 1942), with the carrier forces as tracks (#252)
-- [ ] Guadalcanal (Aug 1942–Feb 1943): the landings, Savo Island, the land battles and the naval battles (#253)
-- [ ] Papua and New Guinea (1942–44): Kokoda, Milne Bay, Buna–Gona
-- [ ] The Central Pacific (1943–44): Tarawa, Kwajalein, the Marianas (Saipan, Guam, Tinian), the Philippine Sea, Peleliu
-- [ ] The return to the Philippines (1944–45): Leyte, Leyte Gulf (tracks), Luzon, Manila, including the destruction of Manila and its civilian toll
-- [ ] 1945: Iwo Jima (new record), Okinawa, the firebombing of Japan, Hiroshima and Nagasaki, the surrender
-- [ ] Burma and China (CBI): the 1942 retreat, Imphal and Kohima, the 1945 reconquest
-- [ ] Civilian toll, prisoners and atrocities, with the same care as battles (e.g. the Bataan Death March, the Burma Railway, Sook Ching, the Manila massacre)
-- [ ] Present-day places: memorials, cemeteries and museums (e.g. the USS Arizona Memorial, Hiroshima Peace Memorial, Kranji War Cemetery)
+Source gaps (positions, figures and pages no fetchable source gives) are tracked in #262, and images wait on #268 (Wikimedia rate-limits downloads here).
+- [x] December 1941: Pearl Harbor (new record, with part of the carrier force's approach as a track), Wake Island, Hong Kong, the Doolittle Raid, and a Pacific War parent event (#250: #256, #261)
+- [x] The Japanese offensive, Dec 1941–May 1942: Malaya and Singapore (Jitra, Slim River, Gemas, Muar), the Philippines (Bataan, Corregidor, Legaspi), the Java Sea (#251: #258, #265)
+- [x] Coral Sea and Midway (May–Jun 1942), with the US carriers at both and the Japanese force at Midway as tracks (#252: #257, #259, #264)
+- [x] Guadalcanal (Aug 1942–Feb 1943): the land battles, the naval battles, Henderson Field, Koli Point and the evacuation (#253: #260, #263)
+- [x] Papua and New Guinea (1942–44): Kokoda (the Australian counter-offensive as a track), Milne Bay, Buna–Gona, Wau, Salamaua–Lae, Finschhafen, Cartwheel and Rabaul (#266: #270, #272, #274)
+- [x] The Central Pacific (1943–44): Tarawa, Makin, Kwajalein, Saipan, Guam (new record), Tinian, the Philippine Sea, Peleliu (#267: #269, #271, #273, #277, #279). No Philippine Sea carrier tracks: no fetched source gives the forces' daily positions
+- [x] The return to the Philippines (1944–45): Leyte, Leyte Gulf (Center and Southern Force tracks), Luzon, and Manila, including the destruction of the city and its civilian toll (#275: #278, #281, #284, #290, #291)
+- [ ] 1945: Iwo Jima (new record), Okinawa, the Tokyo fire raid, Hiroshima and Nagasaki, and the surrender are done (#280, #282, #285). Still open (#276): the Manhattan Engineer District report, Okinawan civilian deaths, and the Iwo Jima garrison and loss figures
+- [x] Burma and China (CBI): the campaign, Sittang Bridge, Toungoo, Imphal, Kohima, Myitkyina, Meiktila–Mandalay and Dracula (#286: #288, #292). The other 1942 and 1944–45 battles have no fetchable source yet (#262)
+- [ ] Civilian toll, prisoners and atrocities, with the same care as battles: the Bataan Death March, the Burma Railway, Sook Ching, Parit Sulong, Sandakan (#283). Manila is done under #275
+- [x] Present-day places: memorials and cemeteries (the USS Arizona Memorial, Hiroshima and Nagasaki, Kranji, Manila, Bomana and the Burma Railway cemeteries) (#287: #289)
 
 Preferred sources: the US Army "Green Books" (Pacific and CBI volumes) and the US Marine Corps operational histories and
 monographs (public domain; HyperWar copies on www.ibiblio.org where they exist); Morison, *History of United States Naval
