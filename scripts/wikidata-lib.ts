@@ -65,7 +65,11 @@ export function assignTheatre(qid: string, parts: PartGraph, lonLat: [number, nu
   return { theatre: theatreByRegion(lonLat[0], lonLat[1]) };
 }
 
-export const slug = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+/** Letters NFD leaves whole (no base letter + accent), so the slug would otherwise drop them. Lower case only. */
+const TRANSLITERATE: Record<string, string> = { ł: 'l', ø: 'o', đ: 'd', ð: 'd', ħ: 'h', ı: 'i', ß: 'ss', æ: 'ae', œ: 'oe', þ: 'th' };
+export const slug = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+  .replace(/[łøđðħıßæœþ]/g, (c) => TRANSLITERATE[c])
+  .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export const PREC: Record<string, string> = { '11': 'day', '10': 'month' }; // coarser than month is not useful on a timeline
 export const day = (t: string) => t.replace(/^\+/, '').slice(0, 10);
 export const WINDOW = { start: '1939-09-01', end: '1945-09-02' };
