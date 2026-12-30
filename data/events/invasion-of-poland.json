@@ -9,7 +9,7 @@
     "min": 4
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Umbrella record for issue #310. The point is a placeholder anchor (Warsaw, Wikidata Q270). The German Army figures are from a post-war US Army study using German records; Wikipedia figures were not traced further."
   },
   "time": {
@@ -53,8 +53,8 @@
       },
       {
         "source": "da-pam-20-255",
-        "locator": "p. 124",
-        "quote": "the Russian movement into Poland did not conflict with the nonaggression pact"
+        "locator": "p. 123",
+        "quote": "that Soviet troops would move into Poland at 0600 that same day"
       },
       {
         "source": "da-pam-20-255",

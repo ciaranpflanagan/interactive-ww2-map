@@ -10,7 +10,7 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Cited to Wikipedia; the underlying works were not read. Point is the Wikidata coordinate (representative)."
   },
   "time": {

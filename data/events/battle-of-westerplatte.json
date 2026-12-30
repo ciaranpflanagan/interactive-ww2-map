@@ -10,7 +10,7 @@
     "min": 11
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Casualties are cited through Wikipedia to Komorowski, which was not read. Point is the Wikidata coordinate (representative)."
   },
   "time": {
@@ -90,6 +90,7 @@
       "low": 182,
       "high": 240,
       "side": "Polish",
+      "disputed": true,
       "cite": [
         {
           "source": "wikipedia",

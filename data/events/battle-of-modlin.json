@@ -10,7 +10,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "German losses and Polish dead in the Wikipedia infobox carry no reference and are left out. Point is the Wikidata coordinate (representative)."
   },
   "time": {

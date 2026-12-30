@@ -10,7 +10,7 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "The import dated the start 9 September (the start of the land assault on the peninsula); the article dates the battle from 1 September. Point is the Wikidata coordinate (representative)."
   },
   "time": {

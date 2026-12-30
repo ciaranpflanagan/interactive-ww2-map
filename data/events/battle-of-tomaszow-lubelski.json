@@ -10,7 +10,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Total casualty and prisoner figures in the Wikipedia article (infobox losses, about 11,000 captured) carry no reference and are left out. Point is the Wikidata coordinate (representative)."
   },
   "time": {

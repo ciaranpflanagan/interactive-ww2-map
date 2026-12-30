@@ -9,7 +9,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Groups the German side of the 1939 campaign. The point is a placeholder anchor (Łódź, Wikidata Q580)."
   },
   "time": {

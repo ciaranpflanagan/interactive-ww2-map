@@ -10,7 +10,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Casualty figures for the fighting in the Wikipedia article carry no reference and are left out. Wikipedia dates the fighting 2–5 October, Kennedy 4–6 October. Point is the Wikidata coordinate (representative)."
   },
   "time": {

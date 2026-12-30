@@ -10,7 +10,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Losses are cited through Wikipedia; Krivosheev was not read. Point is the Wikidata coordinate (representative)."
   },
   "time": {

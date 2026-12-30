@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Dead and total prisoners are cited through Wikipedia to works not read. The 40,000 figure is one day's prisoners, not a competing total. Point is the Wikidata coordinate (representative)."
   },
   "time": {

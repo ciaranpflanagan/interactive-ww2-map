@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Military dead in the Wikipedia infobox carry no reference and are left out. The 15,000–25,000 civilian range is read from the invasion article's account of civilian losses in Warsaw during the campaign. Point is the Wikidata coordinate (representative)."
   },
   "time": {

@@ -10,8 +10,8 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "The infobox mentions far higher estimates of German dead (about 900) without a clear source; not recorded as a range. Point is the Wikidata coordinate (representative)."
+    "status": "agent-checked",
+    "notes": "The article infobox gives 900 Polish infantry, citing the same page of Moczulski as the 350–720 in the introduction; the introduction and the body (720 or at most 360) agree with each other and are followed here. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-09-07",
@@ -77,7 +77,7 @@
     },
     {
       "label": "Polish survivors",
-      "value": "About 70 of 720",
+      "value": "About 70 of 720 (exact losses are unknown)",
       "low": 70,
       "high": 70,
       "side": "Polish",
@@ -91,7 +91,7 @@
     },
     {
       "label": "German dead",
-      "value": "'Several dozen' in the Wehrmacht's own release; true losses unknown",
+      "value": "'Several dozen' in the Wehrmacht's own release; some estimates are about 900; true losses unknown",
       "side": "German",
       "disputed": true,
       "cite": [
@@ -99,6 +99,11 @@
           "source": "wikipedia",
           "locator": "Battle of Wizna § Casualties, citing Wiśniewski, p. 35 (revision 1391309844)",
           "quote": "An official release by the Wehrmacht mentioned \"several dozen dead\"."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Wizna § Infobox, citing Wiśniewski, p. 35 (revision 1391309844)",
+          "quote": "Several dozen dead according to German reports but some historians estimate and Heinz Guderian 900~"
         }
       ]
     }

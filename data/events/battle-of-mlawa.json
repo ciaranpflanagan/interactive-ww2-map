@@ -10,7 +10,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Battle casualty figures in the Wikipedia infobox (1,800 German and 200 Polish killed) carry no reference and are left out. The infobox gives 1–10 September; the lead and Kennedy support the main fighting on 1–3 September. Point is the Wikidata coordinate (representative)."
   },
   "time": {

@@ -10,8 +10,8 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Aftermath figures are cited through Wikipedia to works that were not read; the article infobox gives a combined 500 Polish killed, missing or wounded. Point is the Wikidata coordinate (representative)."
+    "status": "agent-checked",
+    "notes": "German loss figures are cited through Wikipedia to works that were not read; the Polish figures carry no footnote of their own in the article, and the article infobox gives a combined 500 Polish killed, missing or wounded. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-09-01",
@@ -89,7 +89,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Mokra § Casualties, citing Neumann 1989 and Polskie Siły Zbrojne 1954 (revision 1381886049)",
+          "locator": "Battle of Mokra § Casualties (revision 1381886049)",
           "quote": "The Polish brigade lost 200 killed and 300 wounded"
         }
       ]

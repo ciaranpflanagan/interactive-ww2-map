@@ -10,7 +10,7 @@
     "min": 12
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Cited to Wikipedia (tertiary). The casualty figures rest on a Polish web article that was not read. Point is the Wikidata coordinate (representative)."
   },
   "time": {
