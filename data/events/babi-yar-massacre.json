@@ -1,0 +1,132 @@
+{
+  "id": "babi-yar-massacre",
+  "name": "Babi Yar massacre",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "parent": "operation-barbarossa",
+  "wikidata": "Q48766",
+  "wikipedia": "https://en.wikipedia.org/wiki/Babi_Yar",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). New record. The dates are those of the first massacre; killings at the ravine continued until 1943. The point is the article's coordinate for the ravine. Checked by check-sources (PR #321)."
+  },
+  "time": {
+    "start": "1941-09-29",
+    "end": "1941-09-30",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Babi Yar § Lead (revision 1392430923)",
+        "quote": "took place on 29–30 September 1941"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      30.44888889,
+      50.47138889
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Babi Yar § page coordinates (revision 1392430923)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 29–30 September 1941, ten days after Axis forces occupied Kyiv, German SS and police units with Ukrainian auxiliaries, supported by the German army, shot the city's Jews at the Babi Yar ravine. Killings continued there during the occupation; other victims included Soviet prisoners of war, communists and Roma.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Babi Yar § Massacres of September 1941 (revision 1392430923)",
+        "quote": "Axis forces, mainly German, occupied Kyiv on 19 September 1941."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Babi Yar § Lead (revision 1392430923)",
+        "quote": "in which some 33,771 Jews were murdered"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Babi Yar § Massacres of September 1941 (revision 1392430923)",
+        "quote": "worked together with the SS and SD to plan and execute the mass-murder of the Jews of Kyiv"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Babi Yar § Massacres of September 1941 (revision 1392430923)",
+        "quote": "by units of the Ukrainian auxiliary police"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Babi Yar § Lead (revision 1392430923)",
+        "quote": "Other victims of massacres at the site included Soviet prisoners of war, communists and Romanies"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Jews shot, 29–30 September 1941",
+      "value": "33,771 (German operational report)",
+      "low": 33771,
+      "high": 33771,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Babi Yar § Massacres of September 1941 (revision 1392430923)",
+          "quote": "33,771 Jews from Kyiv and its suburbs were systematically shot dead"
+        }
+      ]
+    },
+    {
+      "label": "Killed at Babi Yar during the whole occupation",
+      "value": "100,000–150,000 (estimates vary)",
+      "low": 100000,
+      "high": 150000,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Babi Yar § Lead (revision 1392430923)",
+          "quote": "a total of between 100,000 and 150,000 people were murdered at Babi Yar during the German occupation"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Babi Yar § Number of victims (revision 1392430923)",
+          "quote": "Estimates of the total number of people who were murdered at Babi Yar during the Nazi occupation vary."
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Sonderkommando 4a of Einsatzgruppe C and German police battalions",
+      "side": "axis",
+      "role": "Perpetrators",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Babi Yar § Massacres of September 1941 (revision 1392430923)",
+          "quote": "Sonderkommando 4a of Einsatzgruppe C and Police Battalion 45"
+        }
+      ]
+    },
+    {
+      "name": "Ukrainian auxiliary police",
+      "side": "axis",
+      "role": "Perpetrators",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Babi Yar § Massacres of September 1941 (revision 1392430923)",
+          "quote": "by units of the Ukrainian auxiliary police"
+        }
+      ]
+    }
+  ]
+}

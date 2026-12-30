@@ -3,22 +3,24 @@
   "name": "Nemmersdorf massacre",
   "kind": "atrocity",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q125955",
   "wikipedia": "https://en.wikipedia.org/wiki/Nemmersdorf_massacre",
   "zoom": {
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). Details and numbers are disputed and the event was used in German wartime propaganda; the counts are the article infobox's. The point is the article's coordinate for Nemmersdorf (present-day Mayakovskoye). Checked by check-sources (PR #321)."
   },
   "time": {
     "start": "1944-10-21",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q125955 P585"
+        "source": "wikipedia",
+        "locator": "Nemmersdorf massacre § Lead (revision 1384570285)",
+        "quote": "On 21 October 1944, Soviet soldiers killed many German civilians"
       }
     ]
   },
@@ -28,21 +30,97 @@
       22.06555556,
       54.52
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q125955 P625"
+        "source": "wikipedia",
+        "locator": "Nemmersdorf massacre § page coordinates (revision 1384570285)"
       }
     ]
   },
   "summary": {
-    "text": "Massacre perpetrated by Red Army soldiers in the late stages of World War II.",
+    "text": "On 21 October 1944 Red Army soldiers killed German civilians and French and Belgian prisoners of war at Nemmersdorf in East Prussia. German forces regained the village, and Nazi propaganda publicised the killings. Historians who have re-examined the evidence since 1991 mostly hold that the accounts were embellished; the details and numbers remain disputed.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q125955 description"
+        "source": "wikipedia",
+        "locator": "Nemmersdorf massacre § Lead (revision 1384570285)",
+        "quote": "On 21 October 1944, Soviet soldiers killed many German civilians as well as French and Belgian POWs."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Nemmersdorf massacre § Incident (revision 1384570285)",
+        "quote": "regained control of Nemmersdorf and discovered the massacre"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Nemmersdorf massacre § Evidence (revision 1384570285)",
+        "quote": "to accuse the Soviet Army of having killed dozens of civilians at Nemmersdorf"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Nemmersdorf massacre § Reinvestigation (revision 1384570285)",
+        "quote": "the dominant view among scholars became that the massacre had been embellished"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Nemmersdorf massacre § Reinvestigation (revision 1384570285)",
+        "quote": "but the details and numbers are disputed"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German civilians killed",
+      "value": "about 74 (numbers disputed)",
+      "low": 74,
+      "high": 74,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Nemmersdorf massacre § Infobox (revision 1384570285)",
+          "quote": "~74 German civilians"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Nemmersdorf massacre § Reinvestigation (revision 1384570285)",
+          "quote": "the details and numbers are disputed"
+        }
+      ]
+    },
+    {
+      "label": "French and Belgian prisoners of war killed",
+      "value": "about 50 (numbers disputed)",
+      "low": 50,
+      "high": 50,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Nemmersdorf massacre § Infobox (revision 1384570285)",
+          "quote": "~50 French and Belgian POWs"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Nemmersdorf massacre § Reinvestigation (revision 1384570285)",
+          "quote": "the details and numbers are disputed"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "2nd Guards Tank Corps, Red Army",
+      "side": "allied",
+      "role": "Perpetrators",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Nemmersdorf massacre § Infobox (revision 1384570285)",
+          "quote": "2nd Guards Tank Corps"
+        }
+      ]
+    }
+  ]
 }

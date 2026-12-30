@@ -3,46 +3,149 @@
   "name": "Liepāja Massacres",
   "kind": "atrocity",
   "theatre": "eastern-front",
+  "parent": "operation-barbarossa",
   "wikidata": "Q2915791",
   "wikipedia": "https://en.wikipedia.org/wiki/Liep%C4%81ja_massacres",
   "zoom": {
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). Dated to 1941, when most of the victims were killed; shootings and the ghetto continued after that. The point is the article's single coordinate for Liepāja; the shootings took place at several sites, the largest at Šķēde north of the city. The article gives two slightly different counts for 15–17 December. Checked by check-sources (PR #321)."
   },
   "time": {
     "start": "1941-06-29",
-    "precision": "day",
+    "end": "1941-12-31",
+    "precision": "month",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2915791 P580"
+        "source": "wikipedia",
+        "locator": "Liepāja massacres § German invasion (revision 1374372563)",
+        "quote": "from entering the city until June 29, 1941"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liepāja massacres § Lead (revision 1374372563)",
+        "quote": "most of them in 1941"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      21.009722222,
-      56.482777777
+      21.00972222,
+      56.48277778
     ],
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2915791 P625"
+        "source": "wikipedia",
+        "locator": "Liepāja massacres § page coordinates (revision 1374372563)"
       }
     ]
   },
   "summary": {
-    "text": "Series of mass executions in Latvia.",
+    "text": "A series of mass shootings in and near Liepāja, Latvia, after the German occupation in 1941, carried out by German SS, SD and police detachments with Latvian auxiliaries. Most of the victims were Jews; Roma, communists and people with mental illness were also killed. The largest shooting was in the dunes at Šķēde on 15–17 December 1941.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2915791 description"
+        "source": "wikipedia",
+        "locator": "Liepāja massacres § Lead (revision 1374372563)",
+        "quote": "were a series of mass executions, many public or semi-public, in and near the city of Liepāja"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liepāja massacres § Lead (revision 1374372563)",
+        "quote": "Latvian auxiliary police and militia forces"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liepāja massacres § Lead (revision 1374372563)",
+        "quote": "also killed Roma (c.100), communists, the mentally ill"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liepāja massacres § Lead (revision 1374372563)",
+        "quote": "was conducted by German and collaborator forces from December 15 to 17, 1941"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Jews shot in Liepāja",
+      "value": "about 5,000 of the 5,700 trapped there",
+      "low": 5000,
+      "high": 5000,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liepāja massacres § Lead (revision 1374372563)",
+          "quote": "About 5,000 of the 5,700 Jews trapped in Liepāja were shot, most of them in 1941."
+        }
+      ]
+    },
+    {
+      "label": "Jews shot at Šķēde, 15–17 December 1941",
+      "value": "2,731–2,749",
+      "low": 2731,
+      "high": 2749,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liepāja massacres § Lead (revision 1374372563)",
+          "quote": "of 2,731 Jews and 23 communists"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Liepāja massacres § Tabular summary (revision 1374372563)",
+          "quote": "2,749"
+        }
+      ]
+    },
+    {
+      "label": "Roma killed",
+      "value": "about 100; a German police log of May 1942 records 174",
+      "low": 100,
+      "high": 174,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liepāja massacres § Lead (revision 1374372563)",
+          "quote": "also killed Roma (c.100)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Liepāja massacres § Massacres of the Roma (revision 1374372563)",
+          "quote": "174 Roma had been killed by shooting"
+        }
+      ],
+      "disputed": true
+    }
+  ],
+  "participants": [
+    {
+      "name": "Einsatzgruppen, SD and Order Police detachments",
+      "side": "axis",
+      "role": "Perpetrators",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liepāja massacres § Lead (revision 1374372563)",
+          "quote": "The main perpetrators were detachments of the Einsatzgruppen, the Sicherheitsdienst (SD), the Ordnungspolizei (ORPO)"
+        }
+      ]
+    },
+    {
+      "name": "Latvian auxiliary police and militia",
+      "side": "axis",
+      "role": "Perpetrators",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liepāja massacres § Lead (revision 1374372563)",
+          "quote": "Latvian auxiliary police and militia forces"
+        }
+      ]
+    }
+  ]
 }
