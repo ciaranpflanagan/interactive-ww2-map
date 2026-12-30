@@ -3,6 +3,7 @@
   "name": "Operation Beowulf",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q319581",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Beowulf",
   "zoom": {

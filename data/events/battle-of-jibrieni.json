@@ -3,6 +3,7 @@
   "name": "Battle of Jibrieni",
   "kind": "naval",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q43079601",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Jibrieni",
   "zoom": {

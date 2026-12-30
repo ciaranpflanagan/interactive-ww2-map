@@ -3,6 +3,7 @@
   "name": "Third Battle of Kharkiv",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q157873",
   "wikipedia": "https://en.wikipedia.org/wiki/Third_Battle_of_Kharkov",
   "zoom": {

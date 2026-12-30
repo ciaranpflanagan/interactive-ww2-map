@@ -3,6 +3,7 @@
   "name": "Battle of Kolberg",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q3503720",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kolberg_(1945)",
   "zoom": {

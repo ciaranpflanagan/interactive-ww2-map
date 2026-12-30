@@ -3,6 +3,7 @@
   "name": "Battle of Rivne",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q4872208",
   "zoom": {
     "min": 7

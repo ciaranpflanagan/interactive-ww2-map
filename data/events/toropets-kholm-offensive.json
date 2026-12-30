@@ -3,6 +3,7 @@
   "name": "Toropets–Kholm Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q23965844",
   "wikipedia": "https://en.wikipedia.org/wiki/Toropets%E2%80%93Kholm_offensive",
   "zoom": {

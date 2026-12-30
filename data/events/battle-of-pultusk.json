@@ -1,10 +1,9 @@
 {
-  "id": "battle-of-kury-owka",
-  "name": "Battle of Kuryłówka",
+  "id": "battle-of-pultusk",
+  "name": "Battle of Pułtusk",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q1497922",
-  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kury%C5%82%C3%B3wka",
+  "wikidata": "Q3180520",
   "zoom": {
     "min": 7
   },
@@ -13,35 +12,35 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1945-05-07",
+    "start": "1939-09-06",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1497922 P585"
+        "locator": "Q3180520 P585"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      22.4647,
-      50.2972
+      21.083889,
+      52.705
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1497922 P625"
+        "locator": "Q3180520 P625"
       }
     ]
   },
   "summary": {
-    "text": "1945 battle.",
+    "text": "1939 battle.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1497922 description"
+        "locator": "Q3180520 description"
       }
     ]
   }

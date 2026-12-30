@@ -3,6 +3,7 @@
   "name": "Tartu Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q3744498",
   "wikipedia": "https://en.wikipedia.org/wiki/Tartu_offensive",
   "zoom": {

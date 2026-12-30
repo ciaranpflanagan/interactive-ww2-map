@@ -1,9 +1,10 @@
 {
-  "id": "battle-of-kamionka-strumi-owa",
-  "name": "Battle of Kamionka Strumiłowa",
+  "id": "battle-of-jaroslaw",
+  "name": "Battle of Jarosław",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q27767300",
+  "wikidata": "Q4871309",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Jaros%C5%82aw",
   "zoom": {
     "min": 7
   },
@@ -12,26 +13,27 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1939-09-21",
+    "start": "1939-09-10",
+    "end": "1939-09-11",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q27767300 P585"
+        "locator": "Q4871309 P580 / P582"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      24.343278,
-      50.109111
+      22.6667,
+      50.0167
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q27767300 P625"
+        "locator": "Q4871309 P625"
       }
     ]
   },
@@ -40,7 +42,7 @@
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q27767300 description"
+        "locator": "Q4871309 description"
       }
     ]
   }

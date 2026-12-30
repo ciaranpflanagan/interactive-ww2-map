@@ -3,6 +3,7 @@
   "name": "Battle of Tehumardi",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q2065459",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tehumardi",
   "zoom": {

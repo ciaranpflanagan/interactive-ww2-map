@@ -3,6 +3,7 @@
   "name": "Battle of the Oder–Neisse",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q13423520",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Oder%E2%80%93Neisse",
   "zoom": {

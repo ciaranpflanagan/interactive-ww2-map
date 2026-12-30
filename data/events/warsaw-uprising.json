@@ -3,6 +3,7 @@
   "name": "Warsaw Uprising",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q1402078",
   "wikipedia": "https://en.wikipedia.org/wiki/Warsaw_Uprising",
   "zoom": {

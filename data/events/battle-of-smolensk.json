@@ -1,8 +1,9 @@
 {
   "id": "battle-of-smolensk",
-  "name": "Battle of Smolensk",
+  "name": "Battle of Smolensk (1941)",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q162357",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1941)",
   "zoom": {

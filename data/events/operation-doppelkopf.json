@@ -3,6 +3,7 @@
   "name": "Operation Doppelkopf",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q823909",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Doppelkopf",
   "zoom": {

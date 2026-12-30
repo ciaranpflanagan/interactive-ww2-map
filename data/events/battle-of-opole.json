@@ -3,6 +3,7 @@
   "name": "Battle of Opole",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q11688153",
   "zoom": {
     "min": 7
@@ -41,7 +42,7 @@
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q11688153 description"
+        "locator": "Q11688153 label"
       }
     ]
   }

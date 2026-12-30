@@ -3,6 +3,7 @@
   "name": "Battle of Radovychi",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q113409402",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Radovychi",
   "zoom": {

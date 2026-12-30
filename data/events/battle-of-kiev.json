@@ -1,8 +1,9 @@
 {
   "id": "battle-of-kiev",
-  "name": "Battle of Kiev",
+  "name": "Battle of Kiev (1941)",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q162284",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1941)",
   "zoom": {

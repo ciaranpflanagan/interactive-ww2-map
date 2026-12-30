@@ -3,6 +3,7 @@
   "name": "Bobruysk Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q2653174",
   "wikipedia": "https://en.wikipedia.org/wiki/Bobruysk_offensive",
   "zoom": {

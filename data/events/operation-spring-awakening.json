@@ -3,6 +3,7 @@
   "name": "Operation Spring Awakening",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q155995",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Spring_Awakening",
   "zoom": {

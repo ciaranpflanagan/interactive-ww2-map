@@ -1,10 +1,9 @@
 {
-  "id": "battle-of-kiev-q700960",
-  "name": "Battle of Kiev",
+  "id": "battle-of-kamionka-strumilowa",
+  "name": "Battle of Kamionka Strumiłowa",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q700960",
-  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1943)",
+  "wikidata": "Q27767300",
   "zoom": {
     "min": 7
   },
@@ -13,36 +12,35 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1943-11-03",
-    "end": "1943-12-22",
+    "start": "1939-09-21",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q700960 P580 / P582"
+        "locator": "Q27767300 P585"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      30.523333333,
-      50.45
+      24.343278,
+      50.109111
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q700960 P625"
+        "locator": "Q27767300 P625"
       }
     ]
   },
   "summary": {
-    "text": "1943 battle, part of the Eastern Front of World War II.",
+    "text": "1939 battle.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q700960 description"
+        "locator": "Q27767300 description"
       }
     ]
   }

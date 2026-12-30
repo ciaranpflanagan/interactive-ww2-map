@@ -3,6 +3,7 @@
   "name": "Riga Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q2662170",
   "wikipedia": "https://en.wikipedia.org/wiki/Riga_offensive_(1944)",
   "zoom": {

@@ -3,6 +3,7 @@
   "name": "Siege of Leningrad",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q151860",
   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Leningrad",
   "zoom": {

@@ -3,6 +3,7 @@
   "name": "Battle of the Seelow Heights",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q7879625",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Seelow_Heights",
   "zoom": {

@@ -1,10 +1,10 @@
 {
-  "id": "narva-offensive",
-  "name": "Narva Offensive",
+  "id": "liberation-of-lodz",
+  "name": "Liberation of Łódź",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q6966494",
-  "wikipedia": "https://en.wikipedia.org/wiki/Narva_offensive_(18%E2%80%9324_March_1944)",
+  "parent": "eastern-front",
+  "wikidata": "Q9380570",
   "zoom": {
     "min": 7
   },
@@ -13,36 +13,35 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1944-03-18",
-    "end": "1944-03-24",
+    "start": "1945-01-19",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q6966494 P580 / P582"
+        "locator": "Q9380570 P585"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      28.2,
-      59.38333333
+      19.454722,
+      51.776667
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q6966494 P625"
+        "locator": "Q9380570 P625"
       }
     ]
   },
   "summary": {
-    "text": "March 1944 battle in Estonia during WW II.",
+    "text": "Liberation of Łódź.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q6966494 description"
+        "locator": "Q9380570 label"
       }
     ]
   }

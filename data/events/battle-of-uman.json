@@ -3,6 +3,7 @@
   "name": "Battle of Uman",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q327078",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Uman",
   "zoom": {

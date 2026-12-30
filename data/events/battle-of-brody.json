@@ -1,8 +1,9 @@
 {
   "id": "battle-of-brody",
-  "name": "Battle of Brody",
+  "name": "Battle of Brody (1941)",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q708213",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Brody_(1941)",
   "zoom": {

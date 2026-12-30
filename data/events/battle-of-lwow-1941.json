@@ -1,47 +1,49 @@
 {
-  "id": "paw-okoma-massacre",
-  "name": "Pawłokoma massacre",
-  "kind": "atrocity",
+  "id": "battle-of-lwow-1941",
+  "name": "Battle of Lwów (1941)",
+  "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q1966827",
-  "wikipedia": "https://en.wikipedia.org/wiki/Paw%C5%82okoma_massacre",
+  "parent": "eastern-front",
+  "wikidata": "Q96149130",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lw%C3%B3w_(1941)",
   "zoom": {
-    "min": 10
+    "min": 7
   },
   "review": {
     "status": "unreviewed",
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1945-03-03",
+    "start": "1941-06-22",
+    "end": "1941-06-30",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1966827 P585"
+        "locator": "Q96149130 P580 / P582"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      22.288333333,
-      49.815
+      24.032222222,
+      49.8425
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1966827 P625"
+        "locator": "Q96149130 P625"
       }
     ]
   },
   "summary": {
-    "text": "World War II massacre.",
+    "text": "1941 battle.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q1966827 description"
+        "locator": "Q96149130 description"
       }
     ]
   }

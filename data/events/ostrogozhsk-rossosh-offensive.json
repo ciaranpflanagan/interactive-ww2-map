@@ -3,6 +3,7 @@
   "name": "Ostrogozhsk–Rossosh Offensive",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q562797",
   "wikipedia": "https://en.wikipedia.org/wiki/Ostrogozhsk%E2%80%93Rossosh_offensive",
   "zoom": {

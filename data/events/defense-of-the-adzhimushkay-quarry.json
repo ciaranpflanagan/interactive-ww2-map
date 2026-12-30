@@ -3,6 +3,7 @@
   "name": "Defense of the Adzhimushkay quarry",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q1984212",
   "wikipedia": "https://en.wikipedia.org/wiki/Defense_of_the_Adzhimushkay_quarry",
   "zoom": {

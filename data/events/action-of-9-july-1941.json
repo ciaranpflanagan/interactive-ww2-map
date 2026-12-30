@@ -3,6 +3,7 @@
   "name": "Action of 9 July 1941",
   "kind": "naval",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q43080120",
   "wikipedia": "https://en.wikipedia.org/wiki/Action_of_9_July_1941",
   "zoom": {

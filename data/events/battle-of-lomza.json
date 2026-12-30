@@ -1,9 +1,10 @@
 {
-  "id": "battle-of-m-odzawy",
-  "name": "Battle of Młodzawy",
+  "id": "battle-of-lomza",
+  "name": "Battle of Łomża",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q20034940",
+  "wikidata": "Q3019352",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_%C5%81om%C5%BCa_(1939)",
   "zoom": {
     "min": 7
   },
@@ -12,35 +13,36 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1944-07-31",
+    "start": "1939-09-07",
+    "end": "1939-09-10",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q20034940 P585"
+        "locator": "Q3019352 P580 / P582"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      20.504722,
-      50.461944
+      22.0833,
+      53.1833
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q20034940 P625"
+        "locator": "Q3019352 P625"
       }
     ]
   },
   "summary": {
-    "text": "Battle of Młodzawy.",
+    "text": "1939 battle.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q20034940 description"
+        "locator": "Q3019352 description"
       }
     ]
   }

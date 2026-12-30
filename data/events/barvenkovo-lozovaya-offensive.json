@@ -3,6 +3,7 @@
   "name": "Barvenkovo–Lozovaya offensive",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q3937377",
   "wikipedia": "https://en.wikipedia.org/wiki/Barvenkovo%E2%80%93Lozovaya_offensive",
   "zoom": {

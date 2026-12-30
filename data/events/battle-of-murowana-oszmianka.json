@@ -3,6 +3,7 @@
   "name": "Battle of Murowana Oszmianka",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q4871829",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Murowana_Oszmianka",
   "zoom": {

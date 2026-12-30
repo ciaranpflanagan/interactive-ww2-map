@@ -1,10 +1,11 @@
 {
-  "id": "battle-of-w-adypol",
-  "name": "Battle of Władypol",
+  "id": "battle-of-kiev-1943",
+  "name": "Battle of Kiev (1943)",
   "kind": "battle",
   "theatre": "eastern-front",
-  "wikidata": "Q9173719",
-  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_W%C5%82adypol",
+  "parent": "eastern-front",
+  "wikidata": "Q700960",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1943)",
   "zoom": {
     "min": 7
   },
@@ -13,35 +14,36 @@
     "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
   },
   "time": {
-    "start": "1939-09-27",
+    "start": "1943-11-03",
+    "end": "1943-12-22",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q9173719 P585"
+        "locator": "Q700960 P580 / P582"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      23.157222,
-      49.647778
+      30.523333333,
+      50.45
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q9173719 P625"
+        "locator": "Q700960 P625"
       }
     ]
   },
   "summary": {
-    "text": "1939 battle.",
+    "text": "1943 battle, part of the Eastern Front of World War II.",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q9173719 description"
+        "locator": "Q700960 description"
       }
     ]
   }

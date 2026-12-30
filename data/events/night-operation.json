@@ -3,6 +3,7 @@
   "name": "Night operation",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "eastern-front",
   "wikidata": "Q117730161",
   "zoom": {
     "min": 7
