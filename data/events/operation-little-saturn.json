@@ -1,0 +1,83 @@
+{
+  "id": "operation-little-saturn",
+  "name": "Operation Little Saturn",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "battle-of-stalingrad",
+  "wikidata": "Q52315",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Little_Saturn",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Geometry is the village of Novaya Kalitva, at the western end of the breakthrough sector. End date from Wikipedia; Ziemke & Bauer's Map 43 carries the advance to 19 January 1943."
+  },
+  "time": {
+    "start": "1942-12-16",
+    "end": "1942-12-30",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XXIII, p. 486",
+        "quote": "On 16 December"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Little Saturn (revision 1389558896) § infobox",
+        "quote": "16–30 December 1942"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      40.013611,
+      50.076944
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q4322131 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "A Soviet offensive on the middle Don that broke through the Italian Eighth Army from 16 December 1942, a reduced form of the planned Operation Saturn. It opened the northern flank of Army Group Don while a German force was trying to relieve Stalingrad.",
+    "cite": [
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XXIII, p. 485",
+        "quote": "SATURN became MALYY SATURN"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XXIII, p. 479",
+        "quote": "the relief, under the code name WINTERGEWITTER"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XXIII, pp. 486-488",
+        "quote": "broke into the Italian Eighth Army's line on the Don east of Novaya Kalitva"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Width of the breach after four days",
+      "value": "100 miles",
+      "low": 100,
+      "high": 100,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. XXIII, p. 486",
+          "quote": "In four days, Southwest Front had ripped open a 100-mile-wide hole."
+        }
+      ]
+    }
+  ]
+}

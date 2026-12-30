@@ -3,24 +3,25 @@
   "name": "Battle of Kalach",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "battle-of-stalingrad",
   "wikidata": "Q1645870",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kalach",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Dates from Wikipedia (its infobox starts on 25 July; Wikidata had 23 July). The US Army histories date the encircling attack from 7 August. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
-    "start": "1942-07-23",
+    "start": "1942-07-25",
     "end": "1942-08-11",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1645870 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Kalach (revision 1370444546) § infobox",
+        "quote": "July 25 – August 11, 1942"
       }
     ]
   },
@@ -39,12 +40,33 @@
     ]
   },
   "summary": {
-    "text": "1942 WWII battle of the Eastern Front.",
+    "text": "German Sixth Army's fight for the Soviet bridgehead over the Don at Kalach. An attack from 7 August encircled much of the Soviet Sixty-second Army and cleared the way towards Stalingrad.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1645870 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XIX, p. 384",
+        "quote": "From the northeast and southwest, tight against the river, XIV and XXIV Panzer Corps struck into the Kalach bridgehead on the morning of 7 August."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. III, p. 40"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet prisoners",
+      "value": "50,000",
+      "low": 50000,
+      "high": 50000,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. III, p. 40",
+          "quote": "taking 50,000 prisoners"
+        }
+      ]
+    }
+  ]
 }

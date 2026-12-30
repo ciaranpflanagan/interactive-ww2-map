@@ -1,0 +1,97 @@
+{
+  "id": "operation-mars",
+  "name": "Operation Mars",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "eastern-front",
+  "wikidata": "Q311787",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Mars",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Geometry is the town of Rzhev, standing in for the whole salient. End date from Wikipedia."
+  },
+  "time": {
+    "start": "1942-11-25",
+    "end": "1942-12-20",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VI, p. 106",
+        "quote": "The offensive began on the morning of 25 November"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Mars (revision 1386767036) § infobox",
+        "quote": "25 November – 20 December 1942"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      34.327569,
+      56.265583
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q191465 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "A Soviet offensive by West and Kalinin Fronts to cut off the German Ninth Army in the Rzhev salient, launched days after the Stalingrad counter-offensive. It failed with heavy losses.",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VI, p. 106"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XXIII, p. 485",
+        "quote": "West Front and Kalinin Front began MARS on the morning of 25 November"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Soviet casualties",
+      "value": "215,674 (70,373 killed or missing, 145,301 wounded or sick; Krivosheev) – 335,000 (Glantz)",
+      "low": 215674,
+      "high": 335000,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mars (revision 1386767036) § infobox",
+          "quote": "70,373 irrecoverable 145,301 wounded or sick"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mars (revision 1386767036) § Casualties",
+          "quote": "100,000 killed 235,000 wounded"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "about 40,000",
+      "low": 40000,
+      "high": 40000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Mars (revision 1386767036) § infobox",
+          "quote": "40,000 combat casualties"
+        }
+      ]
+    }
+  ]
+}

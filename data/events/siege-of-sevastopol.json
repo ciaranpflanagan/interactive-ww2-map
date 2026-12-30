@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Start date from Wikipedia. The two Axis casualty figures cover different periods: 35,866 is June–July 1942 and combines 27,412 German and 8,454 Romanian losses; about 150,000 is the figure Ziemke & Bauer quote from a Soviet history and call high. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
     "start": "1941-10-30",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q154860 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Siege of Sevastopol (1941–1942) (revision 1389556184) § infobox",
+        "quote": "30 October 1941 – 4 July 1942"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XV, p. 321",
+        "quote": "The battle ended on 4 July."
       }
     ]
   },
@@ -39,12 +45,74 @@
     ]
   },
   "summary": {
-    "text": "World War II Eastern Front battle (1941–1942).",
+    "text": "The siege of the Soviet Black Sea naval base of Sevastopol. A German assault in December 1941 failed; the final assault opened in June 1942, and the last fort fell on 4 July.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q154860 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. VI, pp. 105-115",
+        "quote": "Eleventh Army's assault at Sevastopol began on the morning of 17 December"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XV, p. 321",
+        "quote": "The last of the forts to fall (on 4 July)"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet prisoners, June–July 1942",
+      "value": "over 90,000 (German count); 95,000",
+      "low": 90000,
+      "high": 95000,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. XV, p. 321",
+          "quote": "Eleventh Army counted \"over 90,000\" prisoners."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Sevastopol (1941–1942) (revision 1389556184) § infobox",
+          "quote": "95,000 captured"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties, 30 October 1941 – 4 July 1942",
+      "value": "200,481",
+      "low": 200481,
+      "high": 200481,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Sevastopol (1941–1942) (revision 1389556184) § infobox",
+          "quote": "200,481 men"
+        }
+      ]
+    },
+    {
+      "label": "Axis casualties",
+      "value": "35,866 German and Romanian (June–July 1942); up to about 150,000 by a Soviet estimate for Eleventh Army that Ziemke & Bauer consider high",
+      "low": 35866,
+      "high": 150000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Sevastopol (1941–1942) (revision 1389556184) § infobox",
+          "quote": "35,866 men"
+        },
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. XV, p. 321",
+          "quote": "\"approximately 150,000\" casualties (a figure which seems high)"
+        }
+      ]
+    }
+  ]
 }

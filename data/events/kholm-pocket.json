@@ -10,17 +10,23 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Encircled 22 January by Ziemke & Bauer (Wikipedia: 23 January). No loss figures: Wikipedia gives some for both sides but without a reference. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
-    "start": "1942-01-23",
+    "start": "1942-01-22",
     "end": "1942-05-05",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q305133 P580 / P582"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. VIII, p. 149",
+        "quote": "a day later Third Shock encircled Kholm"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. IX, p. 198",
+        "quote": "During the morning of the 5th"
       }
     ]
   },
@@ -39,12 +45,40 @@
     ]
   },
   "summary": {
-    "text": "1942 conflict.",
+    "text": "A small German garrison under Generalmajor Scherer was surrounded at Kholm in January 1942 and supplied by air until a relief force reached it on 5 May.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q305133 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. IX, p. 188",
+        "quote": "commanded by Generalmajor Theodor Scherer were beginning their second month under siege in Kholm"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. IX, p. 198",
+        "quote": "a predawn tank and infantry attack reached the western edge of the pocket"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German garrison",
+      "value": "3,500 (late February) – 5,500",
+      "low": 3500,
+      "high": 5500,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. IX, p. 186",
+          "quote": "In the last week of February, 3,500"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Kholm Pocket (revision 1390520936) § infobox",
+          "quote": "5,500"
+        }
+      ]
+    }
+  ]
 }
