@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #311. The point is a placeholder anchor at Iași (Wikidata Q46852), not a claim about the front line."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #311. The point is a placeholder anchor at Iași (Wikidata Q46852), not a claim about the front line. Checked by check-sources (PR #318): Soviet strength differs between sources, so it is a disputed range."
   },
   "time": {
     "start": "1944-08-20",
@@ -67,17 +67,23 @@
   "facts": [
     {
       "label": "Soviet strength (Soviet figures)",
-      "value": "929,000 men",
+      "value": "929,000 (Ziemke) to 1,314,200 (Krivosheev, via Wikipedia)",
       "low": 929000,
-      "high": 929000,
+      "high": 1314200,
       "side": "allied",
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
           "locator": "ch. XVI, p. 350",
           "quote": "All together Malinovskiy and Tolbukhin had 90 divisions and 6 tank and mechanized corps, 929,000 men."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Second Jassy–Kishinev offensive § Infobox (revision 1389574248)",
+          "quote": "1,314,200"
         }
-      ]
+      ],
+      "disputed": true
     },
     {
       "label": "German formations written off",

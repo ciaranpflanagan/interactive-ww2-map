@@ -10,8 +10,8 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #311, separate from the 1941–42 Crimean campaign record. The point is a placeholder anchor at Simferopol (Wikidata Q19566). German and Romanian casualty totals on Wikipedia are partly flagged as uncited and were left out."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #311, separate from the 1941–42 Crimean campaign record. The point is a placeholder anchor at Simferopol (Wikidata Q19566). German and Romanian casualty totals on Wikipedia are partly flagged as uncited and were left out. Checked by check-sources (PR #318): summary corrected, since Ziemke says the isthmus line held and the Sivash line gave way."
   },
   "time": {
     "start": "1944-04-08",
@@ -45,12 +45,17 @@
     ]
   },
   "summary": {
-    "text": "Soviet forces broke through from the Perekop Isthmus and Kerch and drove German Seventeenth Army and its Romanian divisions back into Sevastopol. The assault of 5–7 May took the heights around the city, and the evacuation that followed left many men behind.",
+    "text": "Soviet forces broke the Romanian-held part of the line at the Sivash, pressed west from Kerch and drove German Seventeenth Army and its Romanian divisions back into Sevastopol. The assault of 5–7 May took the heights around the city, and the evacuation that followed left many men behind.",
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",
         "locator": "ch. XIII, p. 291",
         "quote": "The isthmus line held, but the Rumanian 10th Division holding half of the Sivash bridgehead line was badly shaken the first day and collapsed the next."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIII, p. 293",
+        "quote": "Independent Coastal Army (the former North Caucasus Front) began applying pressure from the east."
       },
       {
         "source": "cmh-stalingrad-to-berlin",

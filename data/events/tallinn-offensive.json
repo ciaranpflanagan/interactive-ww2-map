@@ -10,8 +10,8 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Wikipedia's strength figures were not used: their footnotes could not be matched to a side from the article text."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Wikipedia's strength figures were not used: their footnotes could not be matched to a side from the article text. Checked by check-sources (PR #318): every cite verified, no values changed."
   },
   "time": {
     "start": "1944-09-17",

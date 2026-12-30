@@ -10,8 +10,8 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Start follows Ziemke (First Belorussian Front attacked on 24 June); Wikipedia gives 23 June. Wikipedia's uncited strength and German loss figures were left out."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Start follows Ziemke (First Belorussian Front attacked on 24 June); Wikipedia gives 23 June. Wikipedia's uncited strength and German loss figures were left out. Checked by check-sources (PR #318): no values changed."
   },
   "time": {
     "start": "1944-06-24",

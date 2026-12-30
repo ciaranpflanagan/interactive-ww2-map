@@ -10,8 +10,8 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Start follows Ziemke (22 June; Wikipedia and Soviet accounts give 23 June). Wikipedia's strength and loss figures are flagged there as uncited and were left out."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Start follows Ziemke (22 June; Wikipedia and Soviet accounts give 23 June). Wikipedia's strength and loss figures are flagged there as uncited and were left out. Checked by check-sources (PR #318): every cite verified, no values changed."
   },
   "time": {
     "start": "1944-06-22",

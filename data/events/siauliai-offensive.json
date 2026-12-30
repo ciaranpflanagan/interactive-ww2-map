@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. The offensive ran past the 19 August end given for Operation Bagration as a whole; Wikipedia treats it as part of Bagration's third phase. No casualty figures found."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. The offensive ran past the 19 August end given for Operation Bagration as a whole; Wikipedia treats it as part of Bagration's third phase. No casualty figures found. Checked by check-sources (PR #318): every cite verified, no values changed."
   },
   "time": {
     "start": "1944-07-05",

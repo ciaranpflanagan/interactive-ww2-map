@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Wikipedia's casualty box does not line up with its side columns, so only the article text's figure for both sides is given."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Checked by check-sources (PR #318): Wikipedia's \"over 70,000 casualties on both sides\" was removed because the same article's infobox gives much higher losses for the two sides together. Start follows Wikipedia (8 September); Ziemke gives 9 September."
   },
   "time": {
     "start": "1944-09-08",
@@ -60,17 +60,6 @@
     ]
   },
   "facts": [
-    {
-      "label": "Casualties, both sides",
-      "value": "Over 70,000",
-      "cite": [
-        {
-          "source": "wikipedia",
-          "locator": "Battle of the Dukla Pass § lead (revision 1383490066)",
-          "quote": "with over 70,000 casualties on both sides"
-        }
-      ]
-    },
     {
       "label": "Pass taken",
       "value": "6 October 1944",

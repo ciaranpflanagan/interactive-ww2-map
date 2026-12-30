@@ -10,8 +10,8 @@
     "min": 4
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #311. The point is a placeholder anchor at Minsk (Wikidata Q2280), not a claim about the front line. Ziemke dates the start 22 June; he notes that Soviet accounts use 23 June. The end date follows Wikipedia."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #311. The point is a placeholder anchor at Minsk (Wikidata Q2280), not a claim about the front line. Ziemke dates the start 22 June; he notes that Soviet accounts use 23 June. The end date follows Wikipedia. Checked by check-sources (PR #318): initial strengths differ between Ziemke and Wikipedia, so both are given and flagged disputed."
   },
   "time": {
     "start": "1944-06-22",
@@ -77,14 +77,25 @@
   "facts": [
     {
       "label": "Forces at the start of the offensive",
-      "value": "1.2 million Soviet combat troops against slightly over 700,000 in Army Group Center",
+      "value": "Soviet: 1.2 million combat troops (Ziemke) to 1,670,300 personnel (Wikipedia). Army Group Center: slightly over 700,000 (Ziemke) to about 849,000 (Wikipedia)",
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
           "locator": "ch. XV, p. 315",
           "quote": "the number of Soviet combat troops in the offensive zone, from west of Vitebsk to south of Bobruysk, was 1.2 million--against an Army Group Center total strength of slightly over 700,000."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bagration § Infobox (revision 1389778697)",
+          "quote": "1,670,300 personnel"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Bagration § Infobox (revision 1389778697)",
+          "quote": "~849,000 total"
         }
-      ]
+      ],
+      "disputed": true
     },
     {
       "label": "German divisions lost in the first twelve days",

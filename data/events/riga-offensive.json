@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. No casualty figures found."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. No casualty figures found. Checked by check-sources (PR #318): added cites for the Memel thrust and the isolation in Courland, which had none."
   },
   "time": {
     "start": "1944-09-14",
@@ -56,6 +56,26 @@
         "source": "cmh-stalingrad-to-berlin",
         "locator": "ch. XVIII, p. 406",
         "quote": "By the morning of 27 September the Germans were in the Segewold position"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 408",
+        "quote": "Fifth Guards Tank Army and Forty-third Army went through and two days later reached the coast north and south of Memel."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 408",
+        "quote": "he proposed giving up Riga"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 408",
+        "quote": "one had been cut off with Army Group North"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 409",
+        "quote": "he ordered Army Group North to go over to the defensive in Courland"
       },
       {
         "source": "wikipedia",

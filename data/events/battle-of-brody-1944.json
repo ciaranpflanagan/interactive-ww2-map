@@ -9,8 +9,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Ziemke does not name Brody in the encirclement passage: he places the pocket forty miles east of Lviv. The dates are those of the Wikidata record, which match Ziemke's 14 July flank attack and 22 July breakout attempt."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Ziemke does not name Brody in the encirclement passage: he places the pocket forty miles east of Lviv. The dates are those of the Wikidata record, which match Ziemke's 14 July flank attack and 22 July breakout attempt. Checked by check-sources (PR #318): sources differ on the numbers trapped and escaped, so both are given as disputed ranges."
   },
   "time": {
     "start": "1944-07-14",
@@ -44,7 +44,7 @@
     ]
   },
   "summary": {
-    "text": "Part of the Lvov–Sandomierz offensive. Soviet armoured spearheads met west of Lviv on 18 July and encircled German XIII Corps, including the SS Division Galicia; few of the trapped troops got out.",
+    "text": "Part of the Lvov–Sandomierz offensive. Soviet armoured spearheads met west of Lviv on 18 July and encircled German XIII Corps, including the SS Division Galicia; most of the trapped troops did not get out.",
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",
@@ -66,31 +66,43 @@
   "facts": [
     {
       "label": "Men in the pocket",
-      "value": "30,000",
+      "value": "30,000 (Ziemke) to 45,000 (Wikipedia)",
       "low": 30000,
-      "high": 30000,
+      "high": 45000,
       "side": "axis",
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
           "locator": "ch. XV, p. 333",
           "quote": "Of 30,000 men in the pocket no more than 5,000 escaped."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Lvov–Sandomierz offensive § Encirclement at Brody (Brody Cauldron) (revision 1386243210)",
+          "quote": "45,000 men of the XIII Army Corps were trapped around Brody"
         }
-      ]
+      ],
+      "disputed": true
     },
     {
       "label": "Men who escaped",
-      "value": "No more than 5,000",
+      "value": "No more than 5,000 (Ziemke) to approximately 15,000 (Wikipedia)",
       "low": 5000,
-      "high": 5000,
+      "high": 15000,
       "side": "axis",
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
           "locator": "ch. XV, p. 333",
           "quote": "Of 30,000 men in the pocket no more than 5,000 escaped."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Lvov–Sandomierz offensive § Annihilation at Brody: objectives redefined (revision 1386243210)",
+          "quote": "approximately 15,000 men reached German lines"
         }
-      ]
+      ],
+      "disputed": true
     }
   ],
   "participants": [

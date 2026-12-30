@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #311. The point is a placeholder anchor at Lviv (Wikidata Q36036), not a claim about the front line. Ziemke dates the opening attack 13 July; the end date follows Wikipedia."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #311. The point is a placeholder anchor at Lviv (Wikidata Q36036), not a claim about the front line. Ziemke dates the opening attack 13 July; the end date follows Wikipedia. Checked by check-sources (PR #318): added the cite that places the encirclement at Brody, and the Soviet wartime claim as the upper end of the German casualty range."
   },
   "time": {
     "start": "1944-07-13",
@@ -53,6 +53,11 @@
         "quote": "XIII Corps (five German divisions and the SS Division Galicia), was encircled."
       },
       {
+        "source": "wikipedia",
+        "locator": "Lvov–Sandomierz offensive § Encirclement at Brody (Brody Cauldron) (revision 1386243210)",
+        "quote": "45,000 men of the XIII Army Corps were trapped around Brody"
+      },
+      {
         "source": "cmh-stalingrad-to-berlin",
         "locator": "ch. XV, p. 337",
         "quote": "In two more days First Panzer Army lost L'vov"
@@ -72,9 +77,9 @@
   "facts": [
     {
       "label": "German casualties",
-      "value": "136,860 (Frieser) to 143,833 (army group casualty reports, 11 July – 31 August)",
+      "value": "136,860 (Frieser) and 143,833 (army group casualty reports, 11 July – 31 August) to 350,000 (Soviet wartime claim)",
       "low": 136860,
-      "high": 143833,
+      "high": 350000,
       "side": "axis",
       "disputed": true,
       "cite": [
@@ -87,6 +92,11 @@
           "source": "wikipedia",
           "locator": "Lvov–Sandomierz offensive § Infobox (revision 1386243210)",
           "quote": "'''143,833 in total'''"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Lvov–Sandomierz offensive § Casualty estimates (revision 1386243210)",
+          "quote": "according to an August 1944 report by the [[Soviet Information Bureau]], German forces suffered 350,000 casualties"
         }
       ]
     },

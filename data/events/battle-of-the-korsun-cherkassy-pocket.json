@@ -10,8 +10,8 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. End date 17 February follows the existing record and the breakout on the night of 16–17 February; Wikipedia's infobox gives 16 February. German loss totals in print vary very widely and are not given here."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. End date 17 February follows the existing record and the breakout on the night of 16–17 February; Wikipedia's infobox gives 16 February. German loss totals in print vary very widely and are not given here. Checked by check-sources (PR #318): numbers encircled and escaped differ between sources, so both are given as disputed ranges; the low escape figure is the sum of 27,703 Germans and 1,063 auxiliaries."
   },
   "time": {
     "start": "1944-01-24",
@@ -27,6 +27,11 @@
         "source": "cmh-stalingrad-to-berlin",
         "locator": "ch. XI, p. 234",
         "quote": "The attack began on time an hour before midnight on 16 February."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Korsun–Cherkassy § Outcome (revision 1390329041)",
+        "quote": "over the period of 24 January – 17 February 1944"
       }
     ]
   },
@@ -66,18 +71,24 @@
   },
   "facts": [
     {
-      "label": "German corps troops encircled",
-      "value": "56,000, including several thousand Russian auxiliaries",
+      "label": "Axis troops encircled",
+      "value": "56,000, including several thousand Russian auxiliaries (Ziemke), to more than 100,000 (highest estimate)",
       "low": 56000,
-      "high": 56000,
+      "high": 100000,
       "side": "axis",
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
           "locator": "ch. XI, p. 228",
           "quote": "The XI Corps and XXXXII Corps--56,000 troops, including several thousand Russian auxiliaries--were encircled."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Korsun–Cherkassy § Infobox (revision 1390329041)",
+          "quote": "60,000–100,000+ men in pocket"
         }
-      ]
+      ],
+      "disputed": true
     },
     {
       "label": "Strength of the pocket at the breakout",
@@ -95,17 +106,28 @@
     },
     {
       "label": "Troops who escaped the pocket",
-      "value": "30,000",
-      "low": 30000,
-      "high": 30000,
+      "value": "about 28,800 to 40,423 (Ziemke: 30,000)",
+      "low": 28766,
+      "high": 40423,
       "side": "axis",
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
           "locator": "ch. XI, p. 237",
           "quote": "In all, 30,000 troops escaped from the pocket."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Korsun–Cherkassy § Outcome (revision 1390329041)",
+          "quote": "27,703 German soldiers and 1,063 Russian auxiliaries breaking out unscathed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Korsun–Cherkassy § Outcome (revision 1390329041)",
+          "quote": "German official documents listed total escapees as 40,423, including the wounded flown out of the pocket"
         }
-      ]
+      ],
+      "disputed": true
     },
     {
       "label": "Soviet casualties",
