@@ -3,6 +3,7 @@
   "name": "Metgethen massacre",
   "kind": "atrocity",
   "theatre": "eastern-front",
+  "parent": "east-prussian-offensive",
   "wikidata": "Q477332",
   "wikipedia": "https://en.wikipedia.org/wiki/Metgethen_massacre",
   "zoom": {
@@ -10,40 +11,87 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). The exact date of the killings is not known (the article says circa January–February 1945), so the dates shown are the period of Soviet control of Metgethen. The article rests largely on German contemporary reports collected by Alfred de Zayas; no total death toll is established."
   },
   "time": {
-    "start": "1945-01-01",
-    "end": "1945-02-01",
-    "precision": "month",
+    "start": "1945-01-30",
+    "end": "1945-02-19",
+    "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q477332 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Metgethen massacre § Timeline (revision 1383075736)",
+        "quote": "reached the Vistula Lagoon to the west of Königsberg on January 30, taking Metgethen in the process"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Metgethen massacre § Timeline (revision 1383075736)",
+        "quote": "German forces recaptured Metgethen on 19 February"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      20.37,
-      54.72
+      20.36861111,
+      54.72611111
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q477332 P625"
+        "source": "wikipedia",
+        "locator": "Metgethen massacre § page coordinates (revision 1383075736)"
       }
     ]
   },
   "summary": {
-    "text": "1945 Soviet killing of German civilians.",
+    "text": "Red Army soldiers killed German civilians, mostly women and children, at Metgethen, a suburb of Königsberg, between the Soviet capture of the village in late January 1945 and its recapture by German forces on 19 February. Contemporary German military reports describe rape and killings.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q477332 description"
+        "source": "wikipedia",
+        "locator": "Metgethen massacre § Lead (revision 1383075736)",
+        "quote": "was a massacre of German civilians by the Red Army in the Königsberg, East Prussia, suburb Metgethen"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Metgethen massacre § Infobox (revision 1383075736)",
+        "quote": "Mostly Germans consisting of women and children"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Metgethen massacre § German findings (revision 1383075736)",
+        "quote": "there are several contemporary reports by German military personnel stating that, among other things, women had been raped, mutilated, and killed"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Civilians reported killed by an explosion on the tennis court",
+      "value": "32, according to German reports (not a total for Metgethen)",
+      "low": 32,
+      "high": 32,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Metgethen massacre § German findings (revision 1383075736)",
+          "quote": "32 civilians had been rounded up on the local tennis court and killed by an explosion"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Red Army",
+      "side": "allied",
+      "role": "Perpetrators",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Metgethen massacre § Infobox (revision 1383075736)",
+          "quote": "Red Army"
+        }
+      ]
+    }
+  ]
 }

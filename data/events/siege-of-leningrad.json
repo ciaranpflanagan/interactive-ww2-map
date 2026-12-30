@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Only the start of the siege was researched; the end date still rests on Wikidata, and the civilian toll belongs to another slice of M10."
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Only the start of the siege was researched; the end date still rests on Wikidata. Issue #313 added the civilian death toll; the estimates differ in definition and period (Glantz's figure is for civilians during the siege, excluding 400,000 deaths at evacuations; Ziemke's is deaths from starvation in the winter of 1941–42 alone)."
   },
   "time": {
     "start": "1941-09-08",
@@ -61,5 +61,41 @@
         "locator": "Q151860 P580 / P582"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Civilian deaths",
+      "value": "642,000 to more than 1 million (estimates differ)",
+      "low": 642000,
+      "high": 1000000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Leningrad § Infobox (revision 1391298539)",
+          "quote": "642,000 during the siege"
+        },
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. II, p. 23",
+          "quote": "a million or more dead of starvation alone in Leningrad during the winter of 1941-42"
+        }
+      ]
+    },
+    {
+      "label": "Civilian deaths at evacuations",
+      "value": "400,000",
+      "low": 400000,
+      "high": 400000,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Leningrad § Infobox (revision 1391298539)",
+          "quote": "400,000 at evacuations"
+        }
+      ]
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "name": "Liberation of Auschwitz concentration camp",
   "kind": "operation",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "vistula-oder-offensive",
   "wikidata": "Q83780345",
   "wikipedia": "https://en.wikipedia.org/wiki/Liberation_of_Auschwitz_concentration_camp",
   "zoom": {
@@ -11,39 +11,182 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). Kind left as imported. The point is the article's page coordinate for the Auschwitz I area; the complex covered Auschwitz I, Birkenau, Monowitz and subcamps. The death toll is for the camp's whole existence, not the liberation; it follows Franciszek Piper's figure, which the camp article describes as widely accepted and as a minimum, against higher earlier claims."
   },
   "time": {
     "start": "1945-01-27",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q83780345 P585"
+        "source": "wikipedia",
+        "locator": "Liberation of Auschwitz concentration camp § Lead (revision 1378233678)",
+        "quote": "On 27 January 1945, Auschwitz"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      19.2041,
-      50.0262
+      19.17833333,
+      50.03583333
     ],
-    "accuracy": "representative",
+    "accuracy": "approximate",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q83780345 P625"
+        "source": "wikipedia",
+        "locator": "Liberation of Auschwitz concentration camp § page coordinates (revision 1378233678)"
       }
     ]
   },
   "summary": {
-    "text": "World War II action.",
+    "text": "On 27 January 1945, during the Vistula–Oder Offensive, the Red Army liberated Auschwitz, the German concentration and extermination camp in occupied Poland. The SS had forced most of the remaining prisoners westward on death marches; about 7,000 had been left behind, most of them seriously ill. More than a million people, most of them Jews, had been murdered there.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q83780345 description"
+        "source": "wikipedia",
+        "locator": "Liberation of Auschwitz concentration camp § Lead (revision 1378233678)",
+        "quote": "was liberated by the Soviet Red Army during the Vistula–Oder Offensive"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Auschwitz concentration camp § Lead (revision 1378233678)",
+        "quote": "Although most of the prisoners had been forced onto a death march, about 7,000 had been left behind."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Auschwitz concentration camp § Lead (revision 1392474718)",
+        "quote": "the SS sent most of the camp's population west on a death march"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Liberation of Auschwitz concentration camp § Liberation (revision 1378233678)",
+        "quote": "most of whom were seriously ill due to the effects of their imprisonment"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Auschwitz concentration camp § Lead (revision 1392474718)",
+        "quote": "Of the 1.3 million people sent to Auschwitz, 1.1 million were murdered."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Prisoners left behind in the camp",
+      "value": "about 7,000",
+      "low": 7000,
+      "high": 7000,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Auschwitz concentration camp § Lead (revision 1378233678)",
+          "quote": "about 7,000 had been left behind"
+        }
+      ]
+    },
+    {
+      "label": "Prisoners forced out on death marches, January 1945",
+      "value": "about 58,000–60,000",
+      "low": 58000,
+      "high": 60000,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Auschwitz concentration camp § Death marches (revision 1392474718)",
+          "quote": "Beginning on 17 January, some 58,000 Auschwitz detainees"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Auschwitz concentration camp § Background (revision 1378233678)",
+          "quote": "almost 60,000 prisoners were forced to leave on a death march westward"
+        }
+      ]
+    },
+    {
+      "label": "Murdered at Auschwitz, 1940–45",
+      "value": "at least 1.1 million (the Soviet government stated 4 million in 1945)",
+      "low": 1100000,
+      "high": 4000000,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Auschwitz concentration camp § Infobox (revision 1392474718)",
+          "quote": "At least 1.1 million"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Auschwitz concentration camp § Death toll (revision 1392474718)",
+          "quote": "on 8 May 1945, that four million people had been murdered on the site"
+        }
+      ]
+    },
+    {
+      "label": "Jews among the murdered",
+      "value": "960,000",
+      "low": 960000,
+      "high": 960000,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Auschwitz concentration camp § Lead (revision 1392474718)",
+          "quote": "The number of victims includes 960,000 Jews (865,000 of whom were gassed on arrival)"
+        }
+      ]
+    },
+    {
+      "label": "Other victims",
+      "value": "74,000 non-Jewish Poles, 21,000 Roma, 15,000 Soviet prisoners of war and up to 15,000 others",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Auschwitz concentration camp § Lead (revision 1392474718)",
+          "quote": "74,000 non-Jewish Poles, 21,000 Romani, 15,000 Soviet prisoners of war, and up to 15,000 others"
+        }
+      ]
+    },
+    {
+      "label": "Red Army soldiers killed in the fighting around the camp and Oświęcim",
+      "value": "231",
+      "low": 231,
+      "high": 231,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Auschwitz concentration camp § Liberation (revision 1378233678)",
+          "quote": "A total of 231 Red Army soldiers died in the fighting"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "322nd Rifle Division, 60th Army, 1st Ukrainian Front",
+      "side": "allied",
+      "role": "Liberating forces",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Auschwitz concentration camp § Liberation (revision 1378233678)",
+          "quote": "Red Army soldiers from the 322nd Rifle Division arrived at Auschwitz on 27 January 1945"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Liberation of Auschwitz concentration camp § Liberation (revision 1378233678)",
+          "quote": "by the Soviet 60th Army, part of the 1st Ukrainian Front"
+        }
+      ]
+    },
+    {
+      "name": "100th Rifle Division (Monowitz)",
+      "side": "allied",
+      "role": "Liberating forces",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Auschwitz concentration camp § Liberation (revision 1392474718)",
+          "quote": "a soldier from the 100th Rifle Division of the Red Army entered the camp"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,152 @@
+{
+  "id": "soviet-prisoners-of-war-in-german-captivity",
+  "name": "Soviet prisoners of war in German captivity",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "parent": "eastern-front",
+  "wikidata": "Q2715064",
+  "wikipedia": "https://en.wikipedia.org/wiki/German_atrocities_committed_against_Soviet_prisoners_of_war",
+  "zoom": {
+    "min": 4
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). New record. It covers camps across Germany and German-occupied Europe, so it has no single location: the point is Babruysk, site of Dulag 131, one of the largest camps, standing in for the whole."
+  },
+  "time": {
+    "start": "1941-06-22",
+    "end": "1945-05-08",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "German atrocities committed against Soviet prisoners of war § Background (revision 1391184817)",
+        "quote": "invaded the Soviet Union on 22 June 1941"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, \"Surrender\", pp. 497-498",
+        "quote": "was set at 2301 Central European Time on 8 May"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      29.23333333,
+      53.15
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Babruysk § page coordinates (revision 1393815234)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German atrocities committed against Soviet prisoners of war § Winter 1941–1942 (revision 1391184817)",
+        "quote": "One of the largest camps was Dulag 131 in Bobruisk"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Soviet soldiers captured by Germany, held mainly by the German army, were starved and kept in deadly conditions; many were also shot. Around three million died in captivity, about two million of them before January 1942.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "German atrocities committed against Soviet prisoners of war § Lead (revision 1391184817)",
+        "quote": "primarily in the custody of the German Army were starved and subjected to deadly conditions"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German atrocities committed against Soviet prisoners of war § Lead (revision 1391184817)",
+        "quote": "around three million died during their imprisonment"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German atrocities committed against Soviet prisoners of war § Executions (revision 1391184817)",
+        "quote": "The death toll from direct executions, including the shooting of wounded soldiers, was probably hundreds of thousands."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "German atrocities committed against Soviet prisoners of war § Death toll (revision 1391184817)",
+        "quote": "A majority of the deaths, about two million, occurred before January 1942."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Soviet prisoners of war who died",
+      "value": "2.8–3.3 million; Viktor Zemskov estimates about 3.9 million",
+      "low": 2800000,
+      "high": 3900000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "German atrocities committed against Soviet prisoners of war § Death toll (revision 1391184817)",
+          "quote": "Dieter Pohl's 2.8 to 3 million"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "German atrocities committed against Soviet prisoners of war § Death toll (revision 1391184817)",
+          "quote": "Christian Streit's 3.3 million"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "German atrocities committed against Soviet prisoners of war § Death toll (revision 1391184817)",
+          "quote": "Zemskov estimates around 3.9 million dead out of 6.3 million captured"
+        }
+      ]
+    },
+    {
+      "label": "Soviet soldiers captured",
+      "value": "5.7–6.3 million",
+      "low": 5700000,
+      "high": 6300000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "German atrocities committed against Soviet prisoners of war § Death toll (revision 1391184817)",
+          "quote": "working from the German figure of 5.7 million captured"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "German atrocities committed against Soviet prisoners of war § Death toll (revision 1391184817)",
+          "quote": "6.3 million captured"
+        }
+      ]
+    },
+    {
+      "label": "Deaths before January 1942",
+      "value": "about 2 million",
+      "low": 2000000,
+      "high": 2000000,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "German atrocities committed against Soviet prisoners of war § Death toll (revision 1391184817)",
+          "quote": "about two million, occurred before January 1942"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "German Army",
+      "side": "axis",
+      "role": "Custodian of most prisoners",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "German atrocities committed against Soviet prisoners of war § Death toll (revision 1391184817)",
+          "quote": "Most of the Soviet prisoners of war who died did so in the custody of the German Army."
+        }
+      ]
+    }
+  ]
+}

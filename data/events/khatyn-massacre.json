@@ -1,0 +1,134 @@
+{
+  "id": "khatyn-massacre",
+  "name": "Khatyn massacre",
+  "kind": "atrocity",
+  "theatre": "eastern-front",
+  "parent": "eastern-front",
+  "wikidata": "Q430700",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khatyn_massacre",
+  "zoom": {
+    "min": 10
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). New record. Khatyn in Belarus is not Katyn, the site of the 1940 Soviet killings of Polish prisoners. The point is the article's coordinate."
+  },
+  "time": {
+    "start": "1943-03-22",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Khatyn massacre § Lead (revision 1385647860)",
+        "quote": "On 22 March 1943, almost its entire population was massacred"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.945,
+      54.335
+    ],
+    "accuracy": "approximate",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Khatyn massacre § page coordinates (revision 1385647860)"
+      }
+    ]
+  },
+  "summary": {
+    "text": "On 22 March 1943, after a partisan attack on German troops, a police battalion made up mostly of Ukrainian and other Soviet collaborators, assisted by the SS-Sonderbataillon Dirlewanger, killed almost the entire population of the Belarusian village of Khatyn. Villagers were driven into a shed that was set on fire, and the village was looted and burned.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Khatyn massacre § Lead (revision 1385647860)",
+        "quote": "in retaliation for an attack on German troops by Soviet partisans"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Khatyn massacre § Lead (revision 1385647860)",
+        "quote": "made up mostly of Ukrainian and other Soviet collaborators"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Khatyn massacre § Massacre (revision 1385647860)",
+        "quote": "drive every surviving inhabitant into a shed, which was then covered with straw and set on fire"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Khatyn massacre § Massacre (revision 1385647860)",
+        "quote": "The village was then looted and burned to the ground."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Villagers killed",
+      "value": "about 149",
+      "low": 149,
+      "high": 149,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Khatyn massacre § Massacre (revision 1385647860)",
+          "quote": "Around 149 people"
+        }
+      ]
+    },
+    {
+      "label": "Children under 16 among the dead",
+      "value": "70–75",
+      "low": 70,
+      "high": 75,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Khatyn massacre § Massacre (revision 1385647860)",
+          "quote": "including 70 (or 75) children under 16 years of age"
+        }
+      ]
+    },
+    {
+      "label": "Villagers who survived",
+      "value": "8",
+      "low": 8,
+      "high": 8,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Khatyn massacre § Survivors (revision 1385647860)",
+          "quote": "Eight inhabitants of the village survived"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Schutzmannschaft Battalion 118",
+      "side": "axis",
+      "role": "Perpetrators",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Khatyn massacre § Lead (revision 1385647860)",
+          "quote": "was massacred by the Schutzmannschaft Battalion 118"
+        }
+      ]
+    },
+    {
+      "name": "SS-Sonderbataillon Dirlewanger",
+      "side": "axis",
+      "role": "Perpetrators",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Khatyn massacre § Lead (revision 1385647860)",
+          "quote": "assisted by the SS-Sonderbataillon Dirlewanger"
+        }
+      ]
+    }
+  ]
+}

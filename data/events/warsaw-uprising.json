@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "agent-checked",
-    "notes": "Military side deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Civilian deaths, the Wola and Ochota massacres and expulsions are deliberately left to the civilian slice of M10. Checked by check-sources (PR #318): every cite verified, no values changed."
+    "status": "unreviewed",
+    "notes": "Military side deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line.  Checked by check-sources (PR #318): every cite verified, no values changed. Issue #313 added the civilian dead, the Wola and Ochota massacres and the expulsion (Wikipedia, pinned revisions); those additions await a source check. The Wola estimates range from 30,000 to over 65,000; the Wola article's lead gives 40,000–50,000."
   },
   "time": {
     "start": "1944-08-01",
@@ -45,7 +45,7 @@
     ]
   },
   "summary": {
-    "text": "The Polish Home Army rose against the German occupiers as the Red Army neared Warsaw. The insurgents took much of the city centre but not the Vistula bridges, received little Soviet help and capitulated on 2 October.",
+    "text": "The Polish Home Army rose against the German occupiers as the Red Army neared Warsaw. The insurgents took much of the city centre but not the Vistula bridges, received little Soviet help and capitulated on 2 October. German forces murdered civilians in mass executions, including in the Wola and Ochota districts, and expelled the city's population.",
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",
@@ -61,6 +61,21 @@
         "source": "cmh-stalingrad-to-berlin",
         "locator": "ch. XV, p. 345",
         "quote": "on 2 October his representatives signed the capitulation."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Wola massacre § Lead (revision 1392511587)",
+        "quote": "Tens of thousands of Polish civilians along with captured Home Army resistance fighters were murdered by the Germans in organised mass executions throughout Wola."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ochota massacre § Lead (revision 1389851332)",
+        "quote": "about 10,000 residents of Ochota were killed"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Warsaw Uprising § Aftermath (revision 1390207283)",
+        "quote": "The entire civilian population of Warsaw was expelled from the city"
       }
     ]
   },
@@ -138,6 +153,71 @@
           "source": "wikipedia",
           "locator": "Warsaw Uprising § Infobox (revision 1390207283)",
           "quote": "2,000–17,000"
+        }
+      ]
+    },
+    {
+      "label": "Polish civilians killed",
+      "value": "150,000–200,000",
+      "low": 150000,
+      "high": 200000,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Warsaw Uprising § Aftermath (revision 1390207283)",
+          "quote": "between 150,000 and 200,000 Polish civilians died, mostly from mass executions"
+        }
+      ]
+    },
+    {
+      "label": "Killed in the Wola massacre, August 1944",
+      "value": "30,000 to over 65,000 (estimates differ)",
+      "low": 30000,
+      "high": 65000,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Wola massacre § Death toll (revision 1392511587)",
+          "quote": "placed the number at between 30,000 and 40,000"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Wola massacre § Death toll (revision 1392511587)",
+          "quote": "he calculated that over 65,000 Poles were murdered during the Wola massacre"
+        }
+      ]
+    },
+    {
+      "label": "Killed in the Ochota massacre, August 1944",
+      "value": "about 10,000",
+      "low": 10000,
+      "high": 10000,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ochota massacre § Aftermath (revision 1389851332)",
+          "quote": "Approximately 10,000 people were killed in the Ochota massacre"
+        }
+      ]
+    },
+    {
+      "label": "Civilians expelled from the city",
+      "value": "up to 700,000; 350,000–550,000 passed through the Pruszków transit camp",
+      "low": 350000,
+      "high": 700000,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Warsaw Uprising § Infobox (revision 1390207283)",
+          "quote": "700,000 expelled from the city"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Warsaw Uprising § Aftermath (revision 1390207283)",
+          "quote": "Out of 350,000–550,000 civilians who passed through the camp"
         }
       ]
     }
