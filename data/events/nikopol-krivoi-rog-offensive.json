@@ -1,7 +1,7 @@
 {
   "id": "nikopol-krivoi-rog-offensive",
   "name": "Nikopol–Krivoi Rog Offensive",
-  "kind": "battle",
+  "kind": "operation",
   "theatre": "eastern-front",
   "parent": "eastern-front",
   "wikidata": "Q4321178",
@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Ziemke describes fighting in this sector from 10 January 1944; the dates here are those of the Soviet operation of that name."
   },
   "time": {
     "start": "1944-01-30",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4321178 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Nikopol–Krivoi Rog offensive § Infobox (revision 1381417687)",
+        "quote": "{{start and end date|1944|01|30|1944|02|29|df=y}}"
       }
     ]
   },
@@ -39,12 +40,76 @@
     ]
   },
   "summary": {
-    "text": "30 January – 29 February 1944 military offensive.",
+    "text": "A Soviet offensive against German Sixth Army in the great bend of the Dnieper. The Germans gave up the Nikopol bridgehead and then Krivoi Rog, losing the area's manganese and iron mines.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4321178 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XI, \"Nikopol and Krivoi Rog\", pp. 238-244"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Last German troops leave the Nikopol bridgehead",
+      "value": "7 February 1944",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XI, p. 243",
+          "quote": "On 7 February the last German troops east of Nikopol crossed the Dnepr"
+        }
+      ]
+    },
+    {
+      "label": "Strength",
+      "value": "260,000 German, 705,000 Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Nikopol–Krivoi Rog offensive § Infobox (revision 1381417687)",
+          "quote": "260,000<br>480 tanks"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Nikopol–Krivoi Rog offensive § Infobox, citing Moschansky 2011, p. 118 (revision 1381417687)",
+          "quote": "705,000<br>390 tanks"
+        }
+      ]
+    },
+    {
+      "label": "German Sixth Army casualties, February 1944",
+      "value": "24,878 including sick",
+      "low": 24878,
+      "high": 24878,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Nikopol–Krivoi Rog offensive § Infobox, citing Sixth Army loss report (revision 1381417687)",
+          "quote": "24,878 in total"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Third and Fourth Ukrainian Fronts",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XI, pp. 240-244"
+        }
+      ]
+    },
+    {
+      "name": "Sixth Army",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XI, pp. 238-244"
+        }
+      ]
+    }
+  ]
 }

@@ -3,23 +3,24 @@
   "name": "Battle of Prokhorovka",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "battle-of-kursk",
+  "parent": "operation-citadel",
   "wikidata": "Q541506",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Prokhorovka",
   "zoom": {
-    "min": 7
+    "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. The popular description of this as the largest tank battle in history is disputed by modern historians; it is deliberately not repeated. Soviet postwar claims of German losses are not recorded."
   },
   "time": {
     "start": "1943-07-12",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q541506 P585"
+        "source": "wikipedia",
+        "locator": "Battle of Prokhorovka § Infobox (revision 1391369320)",
+        "quote": "12 July 1943"
       }
     ]
   },
@@ -38,12 +39,121 @@
     ]
   },
   "summary": {
-    "text": "1943 battle during World War II.",
+    "text": "A clash on 12 July in which the Soviet 5th Guards Tank Army attacked the II SS Panzer Corps near Prokhorovka. Soviet tank losses were far heavier, but the Germans did not break through.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q541506 description"
+        "source": "wikipedia",
+        "locator": "Battle of Prokhorovka § Casualties and losses, Outcome (revision 1391369320)"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Tanks and self-propelled guns engaged",
+      "value": "294 German, 616 Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Prokhorovka § Infobox (revision 1391369320)",
+          "quote": "294 tanks and [[assault gun]]s"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Prokhorovka § Infobox (revision 1391369320)",
+          "quote": "616 tanks and [[self-propelled gun]]s"
+        }
+      ]
+    },
+    {
+      "label": "German tanks and assault guns destroyed or damaged, 12 July",
+      "value": "43–80",
+      "low": 43,
+      "high": 80,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Prokhorovka § Infobox (revision 1391369320)",
+          "quote": "43–80 tanks and assault guns destroyed or damaged"
+        }
+      ]
+    },
+    {
+      "label": "Soviet tanks and self-propelled guns destroyed or damaged, 12 July",
+      "value": "About 300 to 650",
+      "low": 300,
+      "high": 650,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Prokhorovka § Casualties and losses, citing Koltunov & Soloviev (revision 1391369320)",
+          "quote": "estimate about 300 tanks and self-propelled guns"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Prokhorovka § Casualties and losses, citing Zamulin 2017, pp. 804-805 (revision 1391369320)",
+          "quote": "340 tanks and self-propelled guns damaged or destroyed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Prokhorovka § Casualties and losses, citing Glantz & House 1995, p. 167 (revision 1391369320)",
+          "quote": "lost at least 400 tanks"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Prokhorovka § Casualties and losses, citing Nipe 2012, pp. 85-86 (revision 1391369320)",
+          "quote": "600–650 tanks of the 5th Guards Tank Army were damaged or destroyed while fighting both the II SS-Panzer Corps and III Panzer Corps on 12 July"
+        }
+      ]
+    },
+    {
+      "label": "German casualties, 12 July",
+      "value": "842 killed, wounded and missing (II SS Panzer Corps)",
+      "low": 842,
+      "high": 842,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Prokhorovka § Casualties and losses, citing Zetterling & Frankson 2000 (revision 1391369320)",
+          "quote": "842 soldiers killed, wounded, or missing for 12 July"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties, 12 July",
+      "value": "3,563 killed, wounded and missing (5th Guards Tank Army)",
+      "low": 3563,
+      "high": 3563,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Prokhorovka § Infobox, citing Zamulin 2017, pp. 802-804 (revision 1391369320)",
+          "quote": "3,563 men killed, wounded and missing"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "II SS Panzer Corps",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Prokhorovka § Casualties and losses (revision 1391369320)"
+        }
+      ]
+    },
+    {
+      "name": "5th Guards Tank Army",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Prokhorovka § Casualties and losses (revision 1391369320)"
+        }
+      ]
+    }
+  ]
 }

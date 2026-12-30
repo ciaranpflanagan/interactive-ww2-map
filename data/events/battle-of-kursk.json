@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Casualty figures are for the whole July–August battle including both Soviet counteroffensives."
   },
   "time": {
     "start": "1943-07-05",
@@ -19,8 +19,13 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q130861 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Kursk § Infobox (revision 1393909433)"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VII, \"The Offensive Begins\", p. 135",
+        "quote": "On the morning of 5 July"
       }
     ]
   },
@@ -39,12 +44,129 @@
     ]
   },
   "summary": {
-    "text": "World War II battle that took place in 1943.",
+    "text": "Germany's offensive against the Soviet salient around Kursk (Operation Zitadelle) was stopped, and Soviet counteroffensives north and south of it then retook Orel and Kharkov, leaving the Soviet Union with the initiative.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q130861 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VII, \"Hitler Cancels ZITADELLE\", pp. 137-141"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VIII, pp. 149-157"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German strength for Zitadelle",
+      "value": "780,900 men, 2,928 tanks",
+      "low": 780900,
+      "high": 780900,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kursk § Infobox, citing Glantz & House 2004, p. 338 (revision 1393909433)",
+          "quote": "780,900 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kursk § Infobox (revision 1393909433)",
+          "quote": "2,928 tanks"
+        }
+      ]
+    },
+    {
+      "label": "Soviet strength for the defence",
+      "value": "1,910,361 men, 5,128 tanks",
+      "low": 1910361,
+      "high": 1910361,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kursk § Infobox, citing Glantz & House 2004, p. 337 (revision 1393909433)",
+          "quote": "1,910,361 men (including 1,426,352 combat soldiers)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kursk § Infobox (revision 1393909433)",
+          "quote": "5,128 tanks"
+        }
+      ]
+    },
+    {
+      "label": "German casualties, whole battle",
+      "value": "165,314 to more than 500,000; German records and modern estimates differ widely",
+      "low": 165314,
+      "high": 500000,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kursk § Infobox, German medical data, citing Frieser et al. 2007 (revision 1393909433)",
+          "quote": "165,314 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kursk § Infobox, modern Western estimate, citing Bellamy and Hastings (revision 1393909433)",
+          "quote": "500,000+ killed, wounded, missing and captured"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties, whole battle",
+      "value": "863,303 (254,470 killed, captured or missing; 608,833 wounded or sick)",
+      "low": 863303,
+      "high": 863303,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kursk § Infobox, citing Töppel 2017 and Frieser 2017 (revision 1393909433)",
+          "quote": "863,303 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kursk § Infobox, citing Glantz & House 2004, pp. 427-428 (revision 1393909433)",
+          "quote": "254,470 killed, captured, or missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kursk § Infobox, citing Krivosheev 1997 (revision 1393909433)",
+          "quote": "608,833 wounded or sick"
+        }
+      ]
+    },
+    {
+      "label": "Soviet tanks and assault guns destroyed",
+      "value": "6,064–7,000",
+      "low": 6064,
+      "high": 7000,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kursk § Infobox, citing Krivosheev and Töppel (revision 1393909433)",
+          "quote": "6,064{{sfn|Krivosheev|1997|p=262}}{{efn|name=Breakdown5}}{{sfn|Frieser et al|2007|p=200}}–7,000"
+        }
+      ]
+    },
+    {
+      "label": "German tanks and assault guns destroyed",
+      "value": "760–1,200 (estimates)",
+      "low": 760,
+      "high": 1200,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kursk § Infobox (revision 1393909433)",
+          "quote": "of which 760"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kursk § Infobox, citing Töppel 2017, p. 203 (revision 1393909433)",
+          "quote": "–1,200{{sfn|Töppel|2017|p=203}} were destroyed"
+        }
+      ]
+    }
+  ]
 }

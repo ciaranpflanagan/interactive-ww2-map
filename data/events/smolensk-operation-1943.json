@@ -1,17 +1,17 @@
 {
   "id": "smolensk-operation-1943",
   "name": "Smolensk operation (1943)",
-  "kind": "battle",
+  "kind": "operation",
   "theatre": "eastern-front",
   "parent": "eastern-front",
   "wikidata": "Q275019",
   "wikipedia": "https://en.wikipedia.org/wiki/Smolensk_operation",
   "zoom": {
-    "min": 7
+    "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Wikipedia's infobox gives the 'Soviet sources' figure of 200,000–250,000 in its German casualty column, so it is a Soviet estimate of German losses."
   },
   "time": {
     "start": "1943-08-07",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q275019 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Smolensk operation § Infobox (revision 1372061006)",
+        "quote": "7 August – 2 October 1943"
       }
     ]
   },
@@ -39,12 +40,83 @@
     ]
   },
   "summary": {
-    "text": "Recapture of the city by the Soviet 39th, 43rd and 10th Guards armies.",
+    "text": "The Soviet West and Kalinin Fronts pushed Army Group Center back towards the Panther position, recapturing Smolensk.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q275019 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VIII, pp. 158-171"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Smolensk operation § Lead (revision 1372061006)"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German casualties",
+      "value": "70,593 (German medical records) to 250,000 (upper end of Soviet estimates)",
+      "low": 70593,
+      "high": 250000,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Smolensk operation § Infobox, German medical data (revision 1372061006)",
+          "quote": "70,593 killed, missing or wounded"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Smolensk operation § Infobox, Soviet sources, citing Zolotarev et al. 1998, p. 473 (revision 1372061006)",
+          "quote": "200,000 – 250,000 combat casualties"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "451,466 (107,645 killed, missing or captured; 343,821 wounded and sick)",
+      "low": 451466,
+      "high": 451466,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Smolensk operation § Infobox, citing Glantz 1995 (revision 1372061006)",
+          "quote": "451,466 overall"
+        }
+      ]
+    },
+    {
+      "label": "Army Group Center reaches the Panther position",
+      "value": "2 October 1943",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VIII, p. 171",
+          "quote": "On 2 October the last units of Army Group Center moved into the PANTHER position"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Army Group Center",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VIII, pp. 158-171"
+        }
+      ]
+    },
+    {
+      "name": "West and Kalinin Fronts",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VIII, p. 170"
+        }
+      ]
+    }
+  ]
 }

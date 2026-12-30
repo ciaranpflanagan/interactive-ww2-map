@@ -3,22 +3,29 @@
   "name": "Bukrin Bridgehead",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "battle-of-the-dnieper",
   "wikidata": "Q4098652",
   "zoom": {
-    "min": 7
+    "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. The end date is that of the last breakout attempt; the bridgehead itself was still held afterwards."
   },
   "time": {
     "start": "1943-09-22",
+    "end": "1943-10-23",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4098652 P580"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VIII, p. 170",
+        "quote": "near Bukrin, forty-eight miles southeast of Kiev, four soldiers of a guards submachine gun company crossed the Dnepr in a rowboat after dark on 22 September"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. IX, \"Kiev and the Crimea\"",
+        "quote": "from 21 to 23 October three armies had tried to break out of the bridgehead"
       }
     ]
   },
@@ -37,12 +44,40 @@
     ]
   },
   "summary": {
-    "text": "Soviet bridgehead during the 1943 Battle for the Dnieper.",
+    "text": "A Soviet foothold on the west bank of the Dnieper southeast of Kiev. Attempts to break out of it failed, and Third Guards Tank Army and the artillery were moved north to the Lyutezh bridgehead.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4098652 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VIII, pp. 170-171"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. IX, \"Kiev and the Crimea\""
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "First crossing",
+      "value": "Four soldiers of a guards submachine gun company crossed in a rowboat after dark on 22 September",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VIII, p. 170",
+          "quote": "four soldiers of a guards submachine gun company crossed the Dnepr in a rowboat after dark on 22 September"
+        }
+      ]
+    },
+    {
+      "label": "Breakout attempts",
+      "value": "12–15 and 21–23 October 1943, both unsuccessful",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. IX, \"Kiev and the Crimea\"",
+          "quote": "From 12 to 15 and from 21 to 23 October three armies had tried to break out of the bridgehead"
+        }
+      ]
+    }
+  ]
 }

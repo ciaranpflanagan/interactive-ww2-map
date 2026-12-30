@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Wikipedia ends the battle on 15 March; Ziemke dates Manstein's declaration of completion to 17 March and the fall of Belgorod to 18 March."
   },
   "time": {
     "start": "1943-02-19",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q157873 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Third Battle of Kharkov § Infobox (revision 1387414643)",
+        "quote": "19 February – 15 March 1943"
       }
     ]
   },
@@ -39,12 +40,95 @@
     ]
   },
   "summary": {
-    "text": "1943 series of battles on the Eastern Front of World War II.",
+    "text": "Army Group South's counteroffensive under Manstein, which broke up the Soviet advance towards the Dnepr, retook Kharkov with the SS Panzer Corps and then captured Belgorod.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q157873 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. V, \"The Panzer Armies Attack\" and \"Kharkov Retaken\", pp. 94-97"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Kharkov retaken",
+      "value": "The SS divisions retook the city in three days of heavy fighting that began on 11 March.",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. V, p. 97",
+          "quote": "In three days of heavy fighting the SS divisions retook the city"
+        }
+      ]
+    },
+    {
+      "label": "Belgorod captured",
+      "value": "18 March 1943",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. V, p. 97",
+          "quote": "On the morning of 18 March SS Panzer Corps, advancing along the railroad running north out of Kharkov, covered the thirty miles to Belgorod and captured the city"
+        }
+      ]
+    },
+    {
+      "label": "German operation declared complete",
+      "value": "17 March 1943",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. V, p. 97",
+          "quote": "Manstein declared the operation completed as of 17 March"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "86,469 (45,219 killed or missing, 41,250 wounded)",
+      "low": 86469,
+      "high": 86469,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Third Battle of Kharkov § Infobox, citing Glantz & House 1995, p. 296 (revision 1387414643)",
+          "quote": "86,469 casualties"
+        }
+      ]
+    },
+    {
+      "label": "German casualties (SS Panzer Corps only)",
+      "value": "11,500 (4,500 killed or missing, 7,000 wounded)",
+      "low": 11500,
+      "high": 11500,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Third Battle of Kharkov § Infobox (revision 1387414643)",
+          "quote": "11,500 casualties (SS Panzer Corps only)"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Army Group South (Manstein)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. V, pp. 91-97"
+        }
+      ]
+    },
+    {
+      "name": "Voronezh and Southwest Fronts",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. V, pp. 96-97"
+        }
+      ]
+    }
+  ]
 }

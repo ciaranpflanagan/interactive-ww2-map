@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Ziemke says fighting around the corridor went on until the first week of April; the dates here are for the operation itself."
   },
   "time": {
     "start": "1943-01-12",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q233278 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Iskra § Infobox (revision 1370633404)",
+        "quote": "{{start and end date|1943|01|12|1943|01|30|df=y}}"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VI, \"Leningrad and the Demyansk Pocket\", p. 111",
+        "quote": "The attack on the \"bottleneck\" began on 12 January"
       }
     ]
   },
@@ -39,12 +45,89 @@
     ]
   },
   "summary": {
-    "text": "1943 military operation.",
+    "text": "The Soviet Leningrad and Volkhov Fronts attacked the narrow German hold on the shore of Lake Ladoga from both sides, took Schlüsselburg and opened a land corridor to besieged Leningrad. German artillery could still reach all of it.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q233278 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VI, pp. 111-112",
+        "quote": "by the end of the first week had taken Schluesselburg and opened a corridor to Leningrad along the lake shore"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Width of the corridor held when fighting ended",
+      "value": "6 miles, all within German artillery range",
+      "low": 6,
+      "high": 6,
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VI, pp. 111-112",
+          "quote": "they held a strip 6 miles wide, all of it within range of German artillery"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "8,905 to 45,570",
+      "low": 8905,
+      "high": 45570,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Iskra § Infobox, citing Forczyk 2009, p. 76 (revision 1370633404)",
+          "quote": "8,905<ref>R. Forczyk"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Iskra § Infobox, citing Glantz, p. 285 (revision 1370633404)",
+          "quote": "45,570 casualties"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "33,940 killed and 71,142 wounded (official Soviet data compiled by Krivosheev)",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Iskra § Infobox (revision 1370633404)",
+          "quote": "33,940 killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Iskra § Infobox (revision 1370633404)",
+          "quote": "71,142 wounded"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Army Group North (18th Army sector)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VI, p. 111"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Iskra § Infobox (revision 1370633404)"
+        }
+      ]
+    },
+    {
+      "name": "Leningrad and Volkhov Fronts (67th and 2nd Shock Armies)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VI, p. 111"
+        }
+      ]
+    }
+  ]
 }
