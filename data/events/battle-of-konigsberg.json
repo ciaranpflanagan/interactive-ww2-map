@@ -3,15 +3,15 @@
   "name": "Battle of Königsberg",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "east-prussian-offensive",
   "wikidata": "Q671528",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_K%C3%B6nigsberg",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #312. Dates are the final assault; Wikipedia dates the wider siege from late January. Coordinates are still Wikidata's."
   },
   "time": {
     "start": "1945-04-06",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q671528 P580 / P582"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 470",
+        "quote": "On 6 April Vasilevskiy threw four armies into a converging attack, and on the 9th the city surrendered"
       }
     ]
   },
@@ -39,12 +40,90 @@
     ]
   },
   "summary": {
-    "text": "1945 battle of the East Prussian Offensive in World War II.",
+    "text": "The Soviet storming of the East Prussian capital. The city had been isolated by mid-February; on 6 April four Soviet armies attacked it from converging directions and it surrendered on 9 April.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q671528 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, p. 445",
+        "quote": "had isolated Koenigsberg"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 470",
+        "quote": "On 6 April Vasilevskiy threw four armies into a converging attack, and on the 9th the city surrendered"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German strength",
+      "value": "about 60,000–130,000",
+      "low": 60000,
+      "high": 130000,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Königsberg § Infobox, citing Duffy (1991) p. 207 and A. Katerusha (revision 1389731135)",
+          "quote": "60,000–130,000"
+        }
+      ]
+    },
+    {
+      "label": "German killed and wounded",
+      "value": "42,000–50,000",
+      "low": 42000,
+      "high": 50000,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Königsberg § Infobox (revision 1389731135)",
+          "quote": "50,000 killed and wounded 80,000 taken prisoner According to Soviet information, the Germans lost 42,000 soldiers killed and wounded"
+        }
+      ]
+    },
+    {
+      "label": "Taken prisoner",
+      "value": "80,000–92,000; Russian reporting cited by Wikipedia says 25,000–30,000 of them were civilians",
+      "low": 80000,
+      "high": 92000,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Königsberg § Infobox (revision 1389731135)",
+          "quote": "92,000 people were captured, about 25–30,000 of those captured were civilians"
+        }
+      ]
+    },
+    {
+      "label": "Soviet killed in the final assault",
+      "value": "at least 3,700",
+      "low": 3700,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Königsberg § Infobox, citing A. Katerusha (revision 1389731135)",
+          "quote": "at least 3,700 killed for the final assault"
+        }
+      ]
+    },
+    {
+      "label": "Fortress commander",
+      "value": "General Otto Lasch; Hitler condemned him to death in absentia after the surrender",
+      "side": "German",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 470",
+          "quote": "Hitler had the fortress commandant, General der Infanterie Otto Lasch, condemned in absentia to death by hanging"
+        }
+      ]
+    }
+  ]
 }

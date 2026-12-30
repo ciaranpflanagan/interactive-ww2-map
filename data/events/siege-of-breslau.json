@@ -10,17 +10,23 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #312. Wikidata gave a start of 23 January; changed to the encirclement date used by Wikipedia and consistent with Ziemke (mid-February). Coordinates are still Wikidata's."
   },
   "time": {
-    "start": "1945-01-23",
+    "start": "1945-02-13",
     "end": "1945-05-06",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q664581 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Siege of Breslau § Infobox (revision 1386159512)",
+        "quote": "13 February – 6 May 1945"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Siege of Breslau § Surrender (revision 1386159512)",
+        "quote": "On 6 May, after 82 days of siege"
       }
     ]
   },
@@ -39,12 +45,139 @@
     ]
   },
   "summary": {
-    "text": "1945 siege of the German city of Breslau during World War II.",
+    "text": "The Silesian city, declared a fortress by Hitler, was encircled by First Ukrainian Front in mid-February 1945 and held out until its garrison surrendered on 6 May, two days before the end of the war in Europe.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q664581 description"
+        "source": "wikipedia",
+        "locator": "Siege of Breslau § Background (revision 1386159512)",
+        "quote": "declared the city of Breslau a fortress"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, p. 442",
+        "quote": "He turned Third Guards Tank Army south and in three days' heavy fighting encircled Breslau"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Siege of Breslau § Surrender (revision 1386159512)",
+        "quote": "General Niehoff surrendered Festung Breslau to the Soviets"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German garrison",
+      "value": "35,000–50,000",
+      "low": 35000,
+      "high": 50000,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XX, p. 442",
+          "quote": "35,000 troops and 116,000 civilians stayed in the city"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Breslau § Infobox (revision 1386159512)",
+          "quote": "50,000"
+        }
+      ]
+    },
+    {
+      "label": "Civilians in the city at encirclement",
+      "value": "116,000",
+      "low": 116000,
+      "high": 116000,
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XX, p. 442",
+          "quote": "35,000 troops and 116,000 civilians stayed in the city"
+        }
+      ]
+    },
+    {
+      "label": "Civilian deaths",
+      "value": "as many as 80,000",
+      "high": 80000,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Breslau § Surrender, citing Hargreaves (2011) p. 7 (revision 1386159512)",
+          "quote": "Civilian deaths amounted to as many as 80,000"
+        }
+      ]
+    },
+    {
+      "label": "German military losses",
+      "value": "6,000 dead and 23,000 wounded",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Breslau § Surrender, citing Hargreaves (2011) p. 7 (revision 1386159512)",
+          "quote": "German forces lost 6,000 dead and 23,000 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "31,604 to possibly 60,000",
+      "low": 31604,
+      "high": 60000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Breslau § Infobox, citing Isaev (2021) p. 185 (revision 1386159512)",
+          "quote": "31,604"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Breslau § Surrender, citing Duffy (1991) p. 265 (revision 1386159512)",
+          "quote": "Soviet losses were possibly as high as 60,000"
+        }
+      ]
+    },
+    {
+      "label": "Airlift",
+      "value": "More than 2,000 Luftwaffe supply sorties from 15 February to 1 May",
+      "low": 2000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Breslau § Siege (revision 1386159512)",
+          "quote": "For 76 days, until 1 May, the Luftwaffe made more than 2,000 sorties with supplies and food"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Soviet 6th Army (Gluzdovsky)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Breslau § Infobox (revision 1386159512)",
+          "quote": "Vladimir Gluzdovsky"
+        }
+      ]
+    },
+    {
+      "name": "Fortress garrison (Ahlfen, then Niehoff)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Breslau § Siege (revision 1386159512)",
+          "quote": "Infantry General Hermann Niehoff replaced Ahlfen as garrison commander"
+        }
+      ]
+    }
+  ]
 }

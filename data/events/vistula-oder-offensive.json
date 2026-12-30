@@ -1,0 +1,185 @@
+{
+  "id": "vistula-oder-offensive",
+  "name": "Vistula–Oder Offensive",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "eastern-front",
+  "wikidata": "Q159065",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vistula%E2%80%93Oder_offensive",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Drafted for issue #312. Point is Łódź, on the line of advance, as a representative anchor, not a claim about the extent of the offensive. German strength: the two figures may count different formations."
+  },
+  "time": {
+    "start": "1945-01-12",
+    "end": "1945-02-02",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Vistula–Oder offensive § Infobox (revision 1386411452)",
+        "quote": "12 January – 2 February 1945"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, \"Breakout\", p. 421",
+        "quote": "In the early hours of 12 January"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      19.466666666667,
+      51.75
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q580 (Łódź) P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Soviet winter offensive across Poland. First Belorussian and First Ukrainian Fronts broke out of the Vistula bridgeheads from 12 January, took Warsaw, Krakow and Lodz, and by early February stood on the Oder, about forty miles from Berlin.",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, \"Breakout\", p. 421",
+        "quote": "In the early hours of 12 January"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, p. 423",
+        "quote": "First Belorussian Front took Warsaw"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, p. 424",
+        "quote": "it lost Krakow on the 19th"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Vistula–Oder offensive § Infobox image caption (revision 1386411452)",
+        "quote": "Soviet troops enter Łódź on 17 January 1945"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, \"The Thaw\", p. 428",
+        "quote": "At Kuestrin and Frankfurt the Russians were forty miles from Berlin"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Soviet strength",
+      "value": "about 2,200,000 troops, 6,400 tanks and self-propelled guns",
+      "low": 2200000,
+      "high": 2200000,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, p. 417",
+          "quote": "had a total of 2,200,000 troops, 6,400 tanks and self-propelled artillery"
+        }
+      ]
+    },
+    {
+      "label": "German strength",
+      "value": "about 400,000–800,000 troops",
+      "low": 400000,
+      "high": 800000,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, p. 417",
+          "quote": "could field about 400,000 troops"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Vistula–Oder offensive § Infobox, citing Duffy pp. 51, 59 (revision 1386411452)",
+          "quote": "450,000–800,000 men"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "43,476 killed or missing; 150,715 wounded and sick",
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Vistula–Oder offensive § Infobox, citing Glantz (1995) p. 300 (revision 1386411452)",
+          "quote": "43,476 killed or missing 150,715 wounded and sick"
+        }
+      ]
+    },
+    {
+      "label": "German casualties (Soviet estimate)",
+      "value": "626,000, of them 295,000 killed and 147,000 taken prisoner",
+      "low": 626000,
+      "high": 626000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Vistula–Oder offensive § Infobox, citing Bahm pp. 51-52 (revision 1386411452)",
+          "quote": "626,000 casualties 295,000 killed 147,000 taken prisoner"
+        }
+      ]
+    },
+    {
+      "label": "Conduct toward German civilians",
+      "value": "As Soviet armies entered Germany, civilians fled west; the US Army official history describes rape, arson, pillage and murder by Soviet troops against them.",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, \"Pursuit\", pp. 424-425",
+          "quote": "the rape, arson, pillage, and wanton murder that accompanied the Russian march into Eastern Germany"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Belorussian Front (Zhukov)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, \"The Stavka's Plans\", p. 419",
+          "quote": "First Belorussian Front, Zhukov commanding"
+        }
+      ]
+    },
+    {
+      "name": "First Ukrainian Front (Konev)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, \"The Stavka's Plans\", p. 419",
+          "quote": "Konev's First Ukrainian Front was to break out of the Baranow bridgehead"
+        }
+      ]
+    },
+    {
+      "name": "German Army Group A (Ninth, Fourth Panzer and Seventeenth Armies)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, p. 417",
+          "quote": "the German Ninth, Fourth Panzer, and Seventeenth Armies"
+        }
+      ]
+    }
+  ]
+}

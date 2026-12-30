@@ -10,17 +10,23 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #312. End changed from 16 March (Wikidata) to 15 March. Coordinates are still Wikidata's."
   },
   "time": {
     "start": "1945-03-06",
-    "end": "1945-03-16",
+    "end": "1945-03-15",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q155995 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Operation Spring Awakening § Infobox (revision 1393896465)",
+        "quote": "6–15 March 1945"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, p. 450",
+        "quote": "FRUEHLINGSERWACHEN began at midnight on 5 March"
       }
     ]
   },
@@ -39,12 +45,111 @@
     ]
   },
   "summary": {
-    "text": "Last major German offensive of World War II.",
+    "text": "The last major German offensive, launched around Lake Balaton with Sixth SS Panzer Army to push the Soviets back from the Hungarian oil fields. It gained some ground in mud against prepared defences, stalled, and was overtaken on 16 March by the Soviet offensive toward Vienna.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q155995 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, pp. 449-450",
+        "quote": "to put a more substantial buffer between the Russians and the Nagykanizsa oil fields"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XX, p. 452",
+        "quote": "On the afternoon of 16 March the Soviet offensive began"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Operation Spring Awakening § Lead (revision 1393896465)",
+        "quote": "the last major German offensive of World War II"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German strength",
+      "value": "up to 260,000 men, 650 tanks",
+      "low": 260000,
+      "high": 260000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Spring Awakening § Infobox, citing Frieser (2007) p. 930 and others (revision 1393896465)",
+          "quote": "260,000 men (max) * 650 tanks"
+        }
+      ]
+    },
+    {
+      "label": "Soviet strength",
+      "value": "465,000 men, 407 tanks",
+      "low": 465000,
+      "high": 465000,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Spring Awakening § Infobox, citing Frieser (2007) p. 930 and others (revision 1393896465)",
+          "quote": "465,000 men * 407 tanks"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "12,358–15,117 (Army Group South)",
+      "low": 12358,
+      "high": 15117,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Spring Awakening § Infobox, citing Frieser (2007) p. 941 (revision 1393896465)",
+          "quote": "12,358 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Spring Awakening § German offensive (revision 1393896465)",
+          "quote": "lost 15,117 casualties in the first eight days of the offensive"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "32,899, of them 8,492 killed or missing",
+      "low": 32899,
+      "high": 32899,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Spring Awakening § Infobox, citing Krivosheyev (1997) p. 110 (revision 1393896465)",
+          "quote": "32,899 * 8,492 killed or missing"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Third Ukrainian Front (Tolbukhin)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XX, p. 452",
+          "quote": "Third Ukrainian Front, which it had heavily reinforced"
+        }
+      ]
+    },
+    {
+      "name": "German Army Group South (Sixth SS Panzer and Second Panzer Armies)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XX, p. 450",
+          "quote": "Second Panzer Army attacked out of its center toward Kaposvar. Sixth SS Panzer Army"
+        }
+      ]
+    }
+  ]
 }

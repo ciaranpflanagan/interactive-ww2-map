@@ -3,14 +3,14 @@
   "name": "Battle of Mława (1945)",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "east-prussian-offensive",
   "wikidata": "Q132133474",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #312. Dates and point remain from Wikidata (Ziemke confirms 18 January but not the end date). No fetchable narrative of the fighting for the town itself was found (pl.wikipedia is not reachable from this environment)."
   },
   "time": {
     "start": "1945-01-18",
@@ -38,12 +38,47 @@
     ]
   },
   "summary": {
-    "text": "Armed clash during World War II (1945).",
+    "text": "Part of the opening of the Soviet East Prussian offensive: on 18 January 1945 the front of the German Second Army broke, opening a gap on both sides of Mlawa, and the army group committed its entire reserve.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q132133474 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, \"Army Group Center Isolated\", p. 429",
+        "quote": "On 18 January Second Army's front snapped, opening a gap on both sides of Mlawa"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, p. 429",
+        "quote": "Reinhardt put in a panzer corps headquarters and the entire army group reserve, seven divisions"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German reinforcement",
+      "value": "A panzer corps headquarters and the whole army group reserve of seven divisions",
+      "low": 7,
+      "high": 7,
+      "side": "German",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, p. 429",
+          "quote": "Reinhardt put in a panzer corps headquarters and the entire army group reserve, seven divisions"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "German Second Army",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XIX, p. 429",
+          "quote": "Second Army's front snapped"
+        }
+      ]
+    }
+  ]
 }

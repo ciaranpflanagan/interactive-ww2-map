@@ -7,11 +7,11 @@
   "wikidata": "Q713400",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_in_Berlin",
   "zoom": {
-    "min": 7
+    "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #312. Kept separate from battle-of-berlin: it is the urban fighting from 23 April, a child of the whole operation (16 April – 2 May), not a duplicate. Coordinates are still Wikidata's."
   },
   "time": {
     "start": "1945-04-23",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q713400 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle in Berlin § Infobox (revision 1381878787)",
+        "quote": "23 April – 2 May 1945"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 480",
+        "quote": "The next day, the 23d, the encirclement of Berlin entered its final stage"
       }
     ]
   },
@@ -39,12 +45,108 @@
     ]
   },
   "summary": {
-    "text": "1945 military operations in the city of Berlin near the end of World War II.",
+    "text": "The fighting inside the city, the last stage of the Battle of Berlin. Soviet armies closed in from all sides against a mixture of army, SS, Volkssturm and Hitler Youth defenders; Soviet troops drove to the edges of the government quarter and stormed the Reichstag, and General Weidling surrendered the city on 2 May.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q713400 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 481",
+        "quote": "the rest was held by Volkssturm, SS, and Hitler Youth formations"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 488",
+        "quote": "In Berlin eight Soviet armies had begun attacking through the S-Bahn ring on the 26th"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 488",
+        "quote": "had driven in spearheads from the north and the south to the edges of the government quarter"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 492",
+        "quote": "A quarter mile away the Russians were storming the Reichstag"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 494",
+        "quote": "At five o'clock on the morning of 2 May he crossed the lines and surrendered the city"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German defenders",
+      "value": "about 45,000 army and SS troops and 40,000 Volkssturm, with police, Hitler Youth and sailors",
+      "low": 85000,
+      "high": 85000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle in Berlin § Infobox, citing Beevor (2002) pp. 365-367, 372 (revision 1381878787)",
+          "quote": "approximately 45,000 Army soldiers and SS"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle in Berlin § Infobox, citing Beevor (2002) pp. 365-367, 372 (revision 1381878787)",
+          "quote": "40,000 Volkssturm"
+        }
+      ]
+    },
+    {
+      "label": "Rapes by Soviet troops",
+      "value": "an estimated 100,000 in Berlin",
+      "low": 100000,
+      "high": 100000,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle in Berlin § Aftermath, citing Beevor (revision 1381878787)",
+          "quote": "raped an estimated 100,000 females"
+        }
+      ]
+    },
+    {
+      "label": "Berlin defence commander",
+      "value": "General Helmuth Weidling, appointed by Hitler; he surrendered the city on 2 May",
+      "side": "German",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 480",
+          "quote": "Hitler later also made Weidling, whom he had only the day before intended to have shot, defense commandant of all Berlin"
+        },
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 494",
+          "quote": "surrendered the city"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Belorussian and First Ukrainian Fronts",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 481",
+          "quote": "the First Belorussian and First Ukrainian Fronts' forces met at Bohnsdorf"
+        }
+      ]
+    },
+    {
+      "name": "LVI Panzer Corps (Weidling)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 481",
+          "quote": "In the city LVI Panzer Corps occupied the southeast sector"
+        }
+      ]
+    }
+  ]
 }

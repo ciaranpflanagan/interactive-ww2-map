@@ -7,11 +7,11 @@
   "wikidata": "Q154182",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Berlin",
   "zoom": {
-    "min": 7
+    "min": 6
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #312. The casualty footnote's 'killed' (Beevor) and Krivosheev's 'dead or missing' are not strictly the same measure. Coordinates are still Wikidata's."
   },
   "time": {
     "start": "1945-04-16",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q154182 P580 / P582"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 474",
+        "quote": "First Belorussian and First Ukrainian Fronts attacked before dawn on 16 April"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 494",
+        "quote": "At five o'clock on the morning of 2 May he crossed the lines and surrendered the city"
       }
     ]
   },
@@ -39,12 +45,196 @@
     ]
   },
   "summary": {
-    "text": "1945 last major offensive of the European theatre of World War Il.",
+    "text": "The Soviet offensive from the Oder and Neisse that encircled and took Berlin. Attacking on 16 April, the fronts of Zhukov and Konev closed the ring around the city on 24–25 April; Hitler killed himself on 30 April and the Berlin garrison surrendered on 2 May.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q154182 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 481",
+        "quote": "to close the encirclement on the southeast and isolate Ninth Army"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 482",
+        "quote": "On 25 April the Soviet spearheads met northwest of Potsdam"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 492",
+        "quote": "Hitler and his wife committed suicide"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 494",
+        "quote": "he crossed the lines and surrendered the city"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet strength",
+      "value": "2,300,000–2,500,000 troops",
+      "low": 2300000,
+      "high": 2500000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 470",
+          "quote": "The three Soviet fronts had all together 2.5 million men, 6,250 tanks, 7,500 aircraft"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Berlin § Infobox (revision 1386101616)",
+          "quote": "Total: 2,300,000 troops"
+        }
+      ]
+    },
+    {
+      "label": "German strength",
+      "value": "766,750 troops",
+      "low": 766750,
+      "high": 766750,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Berlin § Infobox, citing Glantz (1998) p. 373 (revision 1386101616)",
+          "quote": "766,750 troops"
+        }
+      ]
+    },
+    {
+      "label": "Soviet dead",
+      "value": "78,291–81,116; Hastings puts the number killed at over 100,000",
+      "low": 78291,
+      "high": 100000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Berlin § Casualties footnote, citing Beevor (2002) p. 424 (revision 1386101616)",
+          "quote": "Beevor lists the casualties as 78,291 killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Berlin § Aftermath, citing Krivosheev (1997) p. 157 (revision 1386101616)",
+          "quote": "81,116 Soviet dead for the operation"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Berlin § Casualties footnote, citing Hastings (2005) p. 548 (revision 1386101616)",
+          "quote": "increases the number killed to over 100,000"
+        }
+      ]
+    },
+    {
+      "label": "Soviet wounded and sick",
+      "value": "274,184–280,251",
+      "low": 274184,
+      "high": 280251,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Berlin § Casualties footnote, citing Beevor (2002) p. 424 (revision 1386101616)",
+          "quote": "274,184 wounded"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Berlin § Aftermath, citing Krivosheev (1997) pp. 157-158 (revision 1386101616)",
+          "quote": "280,251 were reported wounded or sick"
+        }
+      ]
+    },
+    {
+      "label": "German military dead",
+      "value": "92,000–100,000 (estimates from incomplete records)",
+      "low": 92000,
+      "high": 100000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Berlin § Casualties footnote, citing Müller (2008) (revision 1386101616)",
+          "quote": "92,000 for Seelow, Halbe and inside Berlin; 100,000 for the Berlin area"
+        }
+      ]
+    },
+    {
+      "label": "Taken prisoner (Soviet claim)",
+      "value": "nearly 480,000",
+      "low": 480000,
+      "high": 480000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Berlin § Aftermath, citing Glantz (1998) p. 271 (revision 1386101616)",
+          "quote": "The Soviets claimed to have captured nearly 480,000 German soldiers"
+        }
+      ]
+    },
+    {
+      "label": "German civilian dead",
+      "value": "125,000",
+      "low": 125000,
+      "high": 125000,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Berlin § Infobox, citing Antill (2005) p. 85 (revision 1386101616)",
+          "quote": "125,000 German civilians dead"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First Belorussian Front (Zhukov)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 471",
+          "quote": "First Belorussian Front positioned its main force"
+        }
+      ]
+    },
+    {
+      "name": "First Ukrainian Front (Konev)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 471",
+          "quote": "First Ukrainian Front planned two thrusts"
+        }
+      ]
+    },
+    {
+      "name": "Second Belorussian Front (Rokossovsky)",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 471",
+          "quote": "Second Belorussian Front was to cross the Oder north of Schwedt"
+        }
+      ]
+    },
+    {
+      "name": "Army Group Vistula (Heinrici)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 472",
+          "quote": "On the 15th Hitler transferred command of the Berlin city defense to Army Group Vistula"
+        }
+      ]
+    }
+  ]
 }
