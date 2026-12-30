@@ -9,6 +9,46 @@
   "zoom": {
     "min": 8
   },
+  "modern": [
+    {
+      "name": "Brest Hero Fortress memorial complex",
+      "kind": "memorial",
+      "coordinates": [
+        23.652778,
+        52.083333
+      ],
+      "osm": "way/86619849",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q23868 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q23868 P10689",
+          "quote": "86619849"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Brest Fortress (revision 1391473702) § War memorial complex",
+          "quote": "the construction of the war memorial complex \"Brest Hero Fortress\" was started"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Memorial complex opened",
+          "value": "25 September 1971",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Brest Fortress (revision 1391473702) § War memorial complex",
+              "quote": "The complex was opened on 25 September 1971"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Casualty figures follow Christian Ganzer as cited by Wikipedia; only one set was found. The Army history does not mention the fortress."

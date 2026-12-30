@@ -9,6 +9,59 @@
   "zoom": {
     "min": 8
   },
+  "modern": [
+    {
+      "name": "Seelow Heights memorial and museum",
+      "kind": "memorial",
+      "coordinates": [
+        14.395833,
+        52.534722
+      ],
+      "osm": "node/297686721",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q123568503 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q123568503 P11693",
+          "quote": "297686721"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Seelow Heights Memorial (revision 1383954466) § lead",
+          "quote": "commemorates the Soviet soldiers who fought in the Battle of the Seelow Heights"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Dedicated",
+          "value": "27 November 1945",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Battle of the Seelow Heights Memorial (revision 1383954466) § History",
+              "quote": "on 27 November, the Battle of the Seelow Heights Memorial was officially dedicated"
+            }
+          ]
+        },
+        {
+          "label": "Soviet soldiers buried on the memorial's lower level",
+          "value": "66",
+          "low": 66,
+          "high": 66,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Battle of the Seelow Heights Memorial (revision 1383954466) § Design and construction",
+              "quote": "The lower level contains the graves of 66 soldiers"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Drafted for issue #312. Isaev's figure is for 1st Belorussian Front only. Coordinates are still Wikidata's."

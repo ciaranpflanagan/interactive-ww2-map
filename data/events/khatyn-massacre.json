@@ -9,6 +9,64 @@
   "zoom": {
     "min": 10
   },
+  "modern": [
+    {
+      "name": "Khatyn memorial complex",
+      "kind": "memorial",
+      "coordinates": [
+        27.944105,
+        54.335187
+      ],
+      "osm": "way/226244133",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q50024555 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q50024555 P10689",
+          "quote": "226244133"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Khatyn massacre (revision 1385647860) § Khatyn Memorial",
+          "quote": "Khatyn became a symbol of mass killings of the civilian population"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Memorial opened",
+          "value": "5 July 1969",
+          "cite": [
+            {
+              "source": "wikidata",
+              "locator": "Q50024555 P1619",
+              "quote": "5 July 1969"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "National Memorial of the Republic of Belarus (revision 1392118742) § The memorial",
+              "quote": "The memorial was inaugurated on 5 July 1969"
+            }
+          ]
+        },
+        {
+          "label": "Tombs in the Cemetery of Villages, each for a Belarusian village burned with its population",
+          "value": "185",
+          "low": 185,
+          "high": 185,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Khatyn massacre (revision 1385647860) § Khatyn Memorial",
+              "quote": "Cemetery of villages with 185 tombs"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). New record. Khatyn in Belarus is not Katyn, the site of the 1940 Soviet killings of Polish prisoners. The point is the article's coordinate. Checked by check-sources (PR #321)."

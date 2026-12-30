@@ -9,6 +9,46 @@
   "zoom": {
     "min": 5
   },
+  "modern": [
+    {
+      "name": "Auschwitz-Birkenau State Museum",
+      "kind": "museum",
+      "coordinates": [
+        19.178333,
+        50.035833
+      ],
+      "osm": "way/202526076",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q819729 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q819729 P10689",
+          "quote": "202526076"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Auschwitz-Birkenau State Museum (revision 1386058735) § lead",
+          "quote": "is a museum on the site of the Auschwitz concentration camp"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Formally founded",
+          "value": "2 July 1947",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Auschwitz-Birkenau State Museum (revision 1386058735) § Overview",
+              "quote": "It was formally founded on July 2, 1947"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). Kind left as imported. The point is the article's page coordinate for the Auschwitz I area; the complex covered Auschwitz I, Birkenau, Monowitz and subcamps. The death toll is for the camp's whole existence, not the liberation; it follows Franciszek Piper's figure, which the camp article describes as widely accepted and as a minimum. The four million announced by the Soviet government in May 1945 is an earlier estimate that this research superseded, so it is not shown as the end of a range. Checked by check-sources (PR #321)."
