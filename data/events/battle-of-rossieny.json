@@ -3,15 +3,15 @@
   "name": "Battle of Rossieny",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-barbarossa",
   "wikidata": "Q1528565",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Raseiniai",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Wikipedia's infobox gives 235–245 German and 749 Soviet tanks as the strengths of the two sides, but its notes tie those figures to one division and one corps, so the labels name them. The figure for Soviet tanks lost is from the infobox."
   },
   "time": {
     "start": "1941-06-23",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1528565 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Raseiniai § Infobox (revision 1371165072)",
+        "quote": "23–27 June 1941"
       }
     ]
   },
@@ -39,12 +40,73 @@
     ]
   },
   "summary": {
-    "text": "1941 battle on the Eastern Front of World War II.",
+    "text": "A tank battle in Lithuania in which German 4th Panzer Group met Soviet mechanized corps of Northwestern Front. Most of the front's armour was destroyed, opening the way to the Daugava crossings.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1528565 description"
+        "source": "wikipedia",
+        "locator": "Battle of Raseiniai § Lead (revision 1371165072)",
+        "quote": "The battle was fought between the elements of the German 4th Panzer Group and the Soviet 3rd Mechanized Corps with the 12th Mechanised Corps, in Lithuania"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Raseiniai § Lead (revision 1371165072)",
+        "quote": "the destruction of most of the Soviet armoured forces of the Northwestern Front, which cleared the way for the Germans to attack towards the crossings of the Daugava River"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Tanks of the German 6th Panzer Division",
+      "value": "235–245",
+      "low": 235,
+      "high": 245,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raseiniai § Infobox (revision 1371165072)",
+          "quote": "235–245 tanks"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raseiniai § Footnotes (revision 1371165072)",
+          "quote": "the 6th Panzer Division had a total of 235–245 tanks"
+        }
+      ]
+    },
+    {
+      "label": "Tanks of the Soviet 12th Mechanized Corps",
+      "value": "725–749",
+      "low": 725,
+      "high": 749,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raseiniai § Footnotes (revision 1371165072)",
+          "quote": "Robert Forczyk (2014) wrote that the 12th Mechanized Corps had 725 tanks available"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raseiniai § Footnotes (revision 1371165072)",
+          "quote": "David Glantz (1998) wrote that the 12th Mechanized Corps had 749 tanks available"
+        }
+      ],
+      "disputed": true
+    },
+    {
+      "label": "Soviet tanks lost",
+      "value": "704",
+      "low": 704,
+      "high": 704,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raseiniai § Infobox (revision 1371165072)",
+          "quote": "704 tanks"
+        }
+      ]
+    }
+  ]
 }

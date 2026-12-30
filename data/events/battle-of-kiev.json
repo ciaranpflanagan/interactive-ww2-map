@@ -3,24 +3,35 @@
   "name": "Battle of Kiev (1941)",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-barbarossa",
   "wikidata": "Q162284",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1941)",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. The imported start date (7 August, Wikidata) was replaced with 23 August. Wikipedia's infobox dates the battle from 23 August; its lead uses the longer Soviet defensive operation from 7 July, which the 700,544 casualty figure covers."
   },
   "time": {
-    "start": "1941-08-07",
+    "start": "1941-08-23",
     "end": "1941-09-26",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q162284 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Kiev (1941) § Infobox (revision 1393268871)",
+        "quote": "23 August – 26 September 1941"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 34",
+        "quote": "Second Army and Second Panzer Group started south against the relatively weak forces of Central Front on 25 August."
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 34",
+        "quote": "On the 16th, the German points met at Lokhvista, 25 miles south of Romny, and the Germans wiped out the pocket in another week, counting 665,000 prisoners."
       }
     ]
   },
@@ -39,12 +50,95 @@
     ]
   },
   "summary": {
-    "text": "1941 battle resulting in a large encirclement of Soviet troops in the vicinity of Kiev during World War II.",
+    "text": "Panzer forces driving south from Army Group Center and north from a Dnepr bridgehead met at Lokhvitsa on 16 September, encircling much of Soviet Southwest Front east of Kiev.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q162284 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 34",
+        "quote": "Second Army and Second Panzer Group started south against the relatively weak forces of Central Front on 25 August."
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 34",
+        "quote": "Kleist's First Panzer Group struck north from a bridgehead at Kremenchug on the Dnepr."
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 34",
+        "quote": "On the 16th, the German points met at Lokhvista, 25 miles south of Romny, and the Germans wiped out the pocket in another week, counting 665,000 prisoners."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Kiev (1941) § Lead (revision 1393268871)",
+        "quote": "Much of the Southwestern Front of the Red Army, commanded by Mikhail Kirponos, was encircled"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet prisoners",
+      "value": "220,000–665,000 (the higher figure is the German count)",
+      "low": 220000,
+      "high": 665000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. II, p. 34",
+          "quote": "On the 16th, the German points met at Lokhvista, 25 miles south of Romny, and the Germans wiped out the pocket in another week, counting 665,000 prisoners."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Barbarossa § Kiev (revision 1393846080)",
+          "quote": "the real figure is probably around 220,000"
+        }
+      ]
+    },
+    {
+      "label": "Soviet Southwest Front strength, start and end",
+      "value": "677,085 falling to 150,541",
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. II, p. 34",
+          "quote": "The Short History gives Southwest Front's strength as 677,085 men at the beginning of the battle and 150,541 at its end."
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties, Southwestern Front, 7 July – 26 September",
+      "value": "700,544",
+      "low": 700544,
+      "high": 700544,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kiev (1941) § Lead (revision 1393268871)",
+          "quote": "The Southwestern Front suffered 700,544 casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kiev (1941) § Lead (revision 1393268871)",
+          "quote": "The battle lasted from 7 July to 26 September 1941"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "128,670",
+      "low": 128670,
+      "high": 128670,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kiev (1941) § Infobox (revision 1393268871)",
+          "quote": "Total: 128,670"
+        }
+      ]
+    }
+  ]
 }

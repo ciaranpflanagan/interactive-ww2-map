@@ -3,15 +3,15 @@
   "name": "Siege of Odesa 1941",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-barbarossa",
   "wikidata": "Q682409",
   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Odessa",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. The lower Soviet figure is the sum of Glantz's 16,578 dead or missing and 24,690 wounded."
   },
   "time": {
     "start": "1941-08-08",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q682409 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Siege of Odessa § Infobox (revision 1390824329)",
+        "quote": "8 August – 16 October 1941"
       }
     ]
   },
@@ -39,12 +40,64 @@
     ]
   },
   "summary": {
-    "text": "1941 siege.",
+    "text": "Romanian forces, with German support, besieged the Black Sea port of Odessa. It ended in an Axis victory, but the Red Army evacuated its troops.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q682409 description"
+        "source": "wikipedia",
+        "locator": "Siege of Odessa § Lead (revision 1390824329)",
+        "quote": "In August, Odessa became a target of the Romanian 4th Army and elements of the German 11th Army."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Siege of Odessa § Infobox (revision 1390824329)",
+        "quote": "Successful evacuation of Red Army troops"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 33",
+        "quote": "General Tyulenev, commander of South Front, with the Stavka's, that is Stalin's, approval, began a retreat toward the Dnepr, leaving behind an independent force to cover Odessa."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Romanian casualties",
+      "value": "92,545, including 17,729 dead",
+      "low": 92545,
+      "high": 92545,
+      "side": "Romanian",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Odessa § Infobox (revision 1390824329)",
+          "quote": "92,545 overall"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Odessa § Infobox (revision 1390824329)",
+          "quote": "17,729 dead"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "41,268–60,000",
+      "low": 41268,
+      "high": 60000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Odessa § Aftermath (revision 1390824329)",
+          "quote": "16,578 dead or missing, and 24,690 wounded"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Odessa § Infobox (revision 1390824329)",
+          "quote": "60,000 overall"
+        }
+      ]
+    }
+  ]
 }

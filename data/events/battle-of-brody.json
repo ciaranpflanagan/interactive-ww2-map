@@ -3,15 +3,15 @@
   "name": "Battle of Brody (1941)",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-barbarossa",
   "wikidata": "Q708213",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Brody_(1941)",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. No casualty figure for this battle was found, so none is given."
   },
   "time": {
     "start": "1941-06-23",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q708213 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Brody (1941) § Lead (revision 1385162086)",
+        "quote": "23–30 June 1941"
       }
     ]
   },
@@ -39,12 +40,70 @@
     ]
   },
   "summary": {
-    "text": "Tank battle between 23 and 30 June 1941.",
+    "text": "A large tank battle between Dubno, Lutsk and Brody, in which Soviet mechanized corps counterattacked German 1st Panzer Group. The Red Army lost very heavily in tanks.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q708213 description"
+        "source": "wikipedia",
+        "locator": "Battle of Brody (1941) § Lead (revision 1385162086)",
+        "quote": "in the triangle formed by the towns of Dubno, Lutsk and Brody between 23 and 30 June 1941"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Brody (1941) § Lead (revision 1385162086)",
+        "quote": "they were outmanoeuvred and suffered enormous losses in tanks"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Brody (1941) § Disposition of forces (revision 1385162086)",
+        "quote": "were massed to take part in a concentric counter-attack through the flanks of Panzer Group 1"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German tanks",
+      "value": "about 728–750",
+      "low": 728,
+      "high": 750,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Brody (1941) § Infobox (revision 1385162086)",
+          "quote": "750 tanks"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Brody (1941) § Balance of the tank forces (revision 1385162086)",
+          "quote": "728"
+        }
+      ]
+    },
+    {
+      "label": "Soviet tanks",
+      "value": "more than 2,500 to about 3,500",
+      "low": 2500,
+      "high": 3500,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Brody (1941) § Infobox (revision 1385162086)",
+          "quote": "3,500 tanks"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Brody (1941) § Balance of the tank forces (revision 1385162086)",
+          "quote": "3429"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Brody (1941) § Disposition of forces (revision 1385162086)",
+          "quote": "Six Soviet mechanized corps, with over 2,500 tanks"
+        }
+      ]
+    }
+  ]
 }

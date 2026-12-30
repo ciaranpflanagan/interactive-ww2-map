@@ -3,15 +3,15 @@
   "name": "Battle of Smolensk (1941)",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-barbarossa",
   "wikidata": "Q162357",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1941)",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. German historiography dates the battle 8–31 July. Loss figures follow Krivosheev, Askey and Glantz as cited by Wikipedia."
   },
   "time": {
     "start": "1941-07-10",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q162357 P580 / P582"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 30",
+        "quote": "The panzer groups jumped off on 10 July"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Smolensk (1941) § Infobox (revision 1389245030)",
+        "quote": "10 July – 10 September 1941 (Soviet historiography)"
       }
     ]
   },
@@ -39,12 +45,94 @@
     ]
   },
   "summary": {
-    "text": "1941 battle during the second phase of Operation Barbarossa.",
+    "text": "The fight for the Dnepr–Dvina line on the road to Moscow. German panzer groups attacked on 10 July, took Smolensk and closed a pocket east of the city, which was liquidated on 5 August. In Soviet usage the battle lasted until 10 September.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q162357 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 30",
+        "quote": "The panzer groups jumped off on 10 July"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 30",
+        "quote": "In six days, one of Guderian's corps covered eighty miles and took Smolensk."
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 32",
+        "quote": "The Germans liquidated the Smolensk pocket on 5 August and counted over three hundred thousand prisoners and three thousand captured or destroyed tanks. Soviet accounts maintain that Sixteenth and Twentieth Armies escaped practically intact."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Smolensk (1941) § Infobox (revision 1389245030)",
+        "quote": "10 July – 10 September 1941 (Soviet historiography)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Smolensk (1941) § Lead (revision 1389245030)",
+        "quote": "encircled and destroyed just to the east of Smolensk"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet prisoners in the Smolensk pocket (German count)",
+      "value": "over 300,000; Soviet accounts say two armies escaped practically intact",
+      "low": 300000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. II, p. 32",
+          "quote": "The Germans liquidated the Smolensk pocket on 5 August and counted over three hundred thousand prisoners and three thousand captured or destroyed tanks. Soviet accounts maintain that Sixteenth and Twentieth Armies escaped practically intact."
+        }
+      ]
+    },
+    {
+      "label": "Soviet losses, 10 July – 10 September",
+      "value": "759,974–998,000",
+      "low": 759974,
+      "high": 998000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Smolensk (1941) § Infobox (revision 1389245030)",
+          "quote": "759,974 wounded or dead"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Smolensk (1941) § Infobox (revision 1389245030)",
+          "quote": "274,000 WIA Total: 998,000"
+        }
+      ]
+    },
+    {
+      "label": "German losses",
+      "value": "101,000–135,659 (the higher figure is for 21 July – 10 September; Glantz estimates about 115,500 for 10 July – 10 September)",
+      "low": 101000,
+      "high": 135659,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Smolensk (1941) § Casualties and losses (revision 1389245030)",
+          "quote": "according to one of the documents from the Russian archives, amounted to only 101,000 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Smolensk (1941) § Infobox (revision 1389245030)",
+          "quote": "135,659 men (21 July – 10 September)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Smolensk (1941) § Infobox (revision 1389245030)",
+          "quote": "~115,500 (KIA, WIA, MIA)"
+        }
+      ],
+      "disputed": true
+    }
+  ]
 }
