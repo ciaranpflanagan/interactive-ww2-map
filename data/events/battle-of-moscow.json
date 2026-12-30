@@ -10,7 +10,7 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Soviet historiography extends the battle to 20 April 1942 (the Rzhev–Vyazma operation); the record uses the 7 January 1942 end. The higher German figure is a Soviet estimate. The imported dates (30 September 1941 to 20 April 1942) came from Wikidata."
   },
   "time": {
@@ -71,6 +71,16 @@
         "source": "wikipedia",
         "locator": "Battle of Moscow § Infobox (revision 1393499996)",
         "quote": "Soviet victory"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Moscow § Infobox (revision 1393499996)",
+        "quote": "Moscow Offensive: (5 December 1941 to 7 January 1942)"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Moscow § Lead (revision 1393499996)",
+        "quote": "a Soviet strategic counter-offensive and smaller-scale offensive operations forced the German armies back"
       }
     ]
   },
@@ -110,13 +120,13 @@
         },
         {
           "source": "wikipedia",
-          "locator": "Battle of Moscow § Lead (revision 1393499996)",
+          "locator": "Battle of Moscow § Infobox (revision 1393499996)",
           "quote": "Total: 1,029,234"
         }
       ]
     },
     {
-      "label": "German casualties, October 1941 – January 1942",
+      "label": "German casualties, 1 October 1941 – 10 January 1942",
       "value": "174,194–581,000",
       "low": 174194,
       "high": 581000,
@@ -125,12 +135,12 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Moscow § Lead (revision 1393499996)",
+          "locator": "Battle of Moscow § Infobox (revision 1393499996)",
           "quote": "174,194 KIA, WIA, MIA"
         },
         {
           "source": "wikipedia",
-          "locator": "Battle of Moscow § Lead (revision 1393499996)",
+          "locator": "Battle of Moscow § Infobox (revision 1393499996)",
           "quote": "581,000 killed, missing, wounded and captured"
         }
       ]

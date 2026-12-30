@@ -9,7 +9,7 @@
     "min": 4
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New for issue #298. The point is a placeholder anchor on the frontier at Brest, not the extent of the campaign. The end date is the night of 6 December 1941, where Ziemke and Bauer close the campaign; Wikipedia's infobox gives 5 December. German and Soviet casualty figures cover different periods and definitions; see each label."
   },
   "time": {

@@ -10,7 +10,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Casualty figures follow Christian Ganzer as cited by Wikipedia; only one set was found. The Army history does not mention the fortress."
   },
   "time": {

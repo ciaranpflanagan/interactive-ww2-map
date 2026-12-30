@@ -10,7 +10,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Figures follow Glantz and House as cited by Wikipedia; they cover different periods for the two sides."
   },
   "time": {

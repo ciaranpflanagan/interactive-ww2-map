@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. The imported start date (7 August, Wikidata) was replaced with 23 August. Wikipedia's infobox dates the battle from 23 August; its lead uses the longer Soviet defensive operation from 7 July, which the 700,544 casualty figure covers."
   },
   "time": {

@@ -9,7 +9,7 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "New for issue #298. The point is Minsk (Wikidata Q2280), standing in for two pockets that stretched from Białystok to Minsk. The dates are Wikipedia's (22 June to 9 July); Ziemke and Bauer have the encirclements closed by 29 June."
   },
   "time": {
@@ -64,7 +64,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Białystok–Minsk § Notes (revision 1375278377)",
+          "locator": "Battle of Białystok–Minsk § Citations (revision 1375278377)",
           "quote": "German accounts give 287,704"
         },
         {

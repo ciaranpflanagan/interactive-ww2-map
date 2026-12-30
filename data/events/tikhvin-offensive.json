@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Covers both the German drive and the Soviet counteroffensive, as the Wikipedia article does. Casualty figures follow Glantz as cited by Wikipedia; only one set was found."
   },
   "time": {

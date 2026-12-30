@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. German historiography dates the battle 8–31 July. Loss figures follow Krivosheev, Askey and Glantz as cited by Wikipedia."
   },
   "time": {
