@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. No casualty figures found. Checked by check-sources (PR #318): added cites for the Memel thrust and the isolation in Courland, which had none."
   },
   "time": {
     "start": "1944-09-14",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2662170 P580 / P582"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 404",
+        "quote": "on the morning of 14 September when First, Second, and Third Baltic Fronts attacked"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Riga offensive (1944) § Infobox (revision 1370728606)",
+        "quote": "September 14 – October 24, 1944"
       }
     ]
   },
@@ -39,12 +45,80 @@
     ]
   },
   "summary": {
-    "text": "1944 Soviet offensive against Nazi Germany during World War II.",
+    "text": "The three Soviet Baltic fronts attacked toward Riga. German Army Group North withdrew from Estonia and northern Latvia, and after the Soviet thrust to the sea at Memel gave up the city and was cut off in Courland. Third Baltic Front took Riga on 13 October.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2662170 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 403",
+        "quote": "The Baltic fronts deployed for converging thrusts toward Riga"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 406",
+        "quote": "By the morning of 27 September the Germans were in the Segewold position"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 408",
+        "quote": "Fifth Guards Tank Army and Forty-third Army went through and two days later reached the coast north and south of Memel."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 408",
+        "quote": "he proposed giving up Riga"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 408",
+        "quote": "one had been cut off with Army Group North"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 409",
+        "quote": "he ordered Army Group North to go over to the defensive in Courland"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Riga offensive (1944) § The offensive (revision 1370728606)",
+        "quote": "Riga was taken by forces of the [[3rd Baltic Front]] on October 13."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Riga taken",
+      "value": "13 October 1944",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Riga offensive (1944) § The offensive (revision 1370728606)",
+          "quote": "Riga was taken by forces of the [[3rd Baltic Front]] on October 13."
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "First, Second and Third Baltic Fronts",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XVIII, p. 404",
+          "quote": "when First, Second, and Third Baltic Fronts attacked"
+        }
+      ]
+    },
+    {
+      "name": "Army Group North",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XVIII, p. 403",
+          "quote": "Army Group North was, by mid-September 1944, in a most dangerous position."
+        }
+      ]
+    }
+  ]
 }

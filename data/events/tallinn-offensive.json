@@ -7,11 +7,11 @@
   "wikidata": "Q481578",
   "wikipedia": "https://en.wikipedia.org/wiki/Tallinn_offensive",
   "zoom": {
-    "min": 5
+    "min": 6
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Wikipedia's strength figures were not used: their footnotes could not be matched to a side from the article text. Checked by check-sources (PR #318): every cite verified, no values changed."
   },
   "time": {
     "start": "1944-09-17",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q481578 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Tallinn offensive § Infobox (revision 1376802578)",
+        "quote": "17–26 September 1944"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 405",
+        "quote": "On the 17th Second Shock Army struck north past Tartu"
       }
     ]
   },
@@ -39,12 +45,60 @@
     ]
   },
   "summary": {
-    "text": "1944 military offensive.",
+    "text": "Soviet forces struck north from the Tartu area as German Army Detachment Narwa withdrew from mainland Estonia. The Germans had left Tallinn by 22 September, and by 26 September the Leningrad Front held the capital and the rest of the mainland.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q481578 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XVIII, p. 405",
+        "quote": "On the 17th Second Shock Army struck north past Tartu"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Tallinn offensive § lead (revision 1376802578)",
+        "quote": "the city was abandoned by the German forces by 22 September"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Tallinn offensive § lead (revision 1376802578)",
+        "quote": "took the rest of mainland Estonia by 26 September 1944"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Estonian government",
+      "value": "On 18 September the constitutional government of Estonia took the government buildings in Tallinn from the Germans",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Tallinn offensive § lead (revision 1376802578)",
+          "quote": "On 18 September, the constitutional Government of Estonia captured the government buildings"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "2nd Shock Army, 8th Army and Baltic Fleet",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Tallinn offensive § lead (revision 1376802578)",
+          "quote": "2nd Shock Army"
+        }
+      ]
+    },
+    {
+      "name": "Army Detachment Narwa",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XVIII, p. 405",
+          "quote": "breaking Armeeabteilung Narva's hold between the Vortsjaerv and Lake Peipus"
+        }
+      ]
+    }
+  ]
 }

@@ -3,23 +3,25 @@
   "name": "Šiauliai Offensive",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-bagration",
   "wikidata": "Q3077958",
   "wikipedia": "https://en.wikipedia.org/wiki/%C5%A0iauliai_offensive",
   "zoom": {
-    "min": 7
+    "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. The offensive ran past the 19 August end given for Operation Bagration as a whole; Wikipedia treats it as part of Bagration's third phase. No casualty figures found. Checked by check-sources (PR #318): every cite verified, no values changed."
   },
   "time": {
     "start": "1944-07-05",
+    "end": "1944-08-29",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3077958 P585"
+        "source": "wikipedia",
+        "locator": "Šiauliai offensive § lead (revision 1370751777)",
+        "quote": "conducted from 5 July to 29 August 1944"
       }
     ]
   },
@@ -38,12 +40,42 @@
     ]
   },
   "summary": {
-    "text": "Summer 1944 battle on Eastern Front of WW2.",
+    "text": "First Baltic Front under Bagramyan struck west through the gap between German Army Groups Center and North, passed through Šiauliai and turned north to Jelgava, cutting the last rail line to Army Group North. At the end of July Soviet troops reached the Gulf of Riga.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3077958 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 338",
+        "quote": "In the gap between Army Groups Center and North, Bagramyan's motorized columns passed through Shaulyay, turned north, covered the fifty miles to Jelgava, and cut the last rail line to Army Group North."
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XV, p. 339",
+        "quote": "On the last day of the month elements of a guards mechanized corps reached the Gulf of Riga west of Riga."
       }
     ]
-  }
+  },
+  "participants": [
+    {
+      "name": "First Baltic Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Šiauliai offensive § lead (revision 1370751777)",
+          "quote": "an operation of the Soviet forces of the [[1st Baltic Front]]"
+        }
+      ]
+    },
+    {
+      "name": "Third Panzer Army",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XV, p. 338",
+          "quote": "Third Panzer Army dispatched one panzer division on a thrust toward Panevezhis."
+        }
+      ]
+    }
+  ]
 }
