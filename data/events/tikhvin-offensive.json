@@ -25,7 +25,7 @@
       },
       {
         "source": "wikipedia",
-        "locator": "Tikhvin offensive § Lead (revision 1370750875)",
+        "locator": "Tikhvin offensive § Infobox (revision 1370750875)",
         "quote": "November 12 - December 31, 1941"
       }
     ]
@@ -66,6 +66,11 @@
         "source": "cmh-moscow-to-stalingrad",
         "locator": "ch. IV, p. 71",
         "quote": "In the afternoon, Leeb gave the order to evacuate the town."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Tikhvin offensive § Lead (revision 1370750875)",
+        "quote": "with the primary objective of cutting off the supply routes supplying Leningrad"
       }
     ]
   },
@@ -79,7 +84,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Tikhvin offensive § Lead (revision 1370750875)",
+          "locator": "Tikhvin offensive § Infobox (revision 1370750875)",
           "quote": "45,000 casualties"
         }
       ]
@@ -93,7 +98,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Tikhvin offensive § Lead (revision 1370750875)",
+          "locator": "Tikhvin offensive § Infobox (revision 1370750875)",
           "quote": "190,000 casualties (of which 80,000 are dead, imprisoned or missing)"
         }
       ]
