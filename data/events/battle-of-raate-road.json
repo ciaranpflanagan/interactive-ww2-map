@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. The Soviet commission's figures count from 1 January only, so they omit earlier losses."
+    "status": "agent-checked",
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. The Soviet commission's figures count from 1 January only, so they omit earlier losses. The article's infobox gives the Finnish estimate of 7,000–9,000 as killed, while its Casualties section says only that the Soviets lost that many men."
   },
   "time": {
     "start": "1940-01-01",
@@ -64,6 +64,16 @@
           "source": "wikipedia",
           "locator": "Battle of Raate Road § Infobox, casualties1 (citing Kantakoski 1998, p. 283) (revision 1370272574)",
           "quote": "310 killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raate Road § Infobox, casualties1 (citing Kantakoski 1998, p. 283) (revision 1370272574)",
+          "quote": "618 wounded"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raate Road § Infobox, casualties1 (citing Kantakoski 1998, p. 283) (revision 1370272574)",
+          "quote": "92 missing"
         }
       ]
     },

@@ -8,7 +8,7 @@
     "min": 4
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The single point is a placeholder anchor (the Battle of Ilomantsi position), not the extent of the war. Not placed under the Eastern Front record, which leaves Finland out."
   },
   "time": {
@@ -125,7 +125,7 @@
         {
           "source": "wikipedia",
           "locator": "Continuation War § Infobox, casualties2 (citing Krivosheev 1997 and others) (revision 1390666594)",
-          "quote": "250,000–305,000 dead"
+          "quote": "250,000–305,000 dead or missing"
         }
       ]
     },
@@ -139,7 +139,7 @@
         {
           "source": "wikipedia",
           "locator": "Continuation War § Infobox, casualties2 (revision 1390666594)",
-          "quote": "575,000 medical"
+          "quote": "575,000 medical casualties (including 385,000 wounded and 190,000 sick)"
         }
       ]
     }

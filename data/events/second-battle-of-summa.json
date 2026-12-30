@@ -9,8 +9,8 @@
     "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. Imported record dated 1940-01-01 and placed near Suomussalmi (about 64.8° N); both replaced. The point is now the Summa coordinate from Wikidata Q3486941."
+    "status": "agent-checked",
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. Imported record dated 1940-01-01 and placed near Suomussalmi (about 64.8° N); both replaced. The point is now the Summa coordinate from Wikidata Q3486941, a representative stand-in for the fighting area."
   },
   "time": {
     "start": "1940-02-01",

@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The casualty figures have no reference in the article, which marks the Soviet one with a dagger (killed). The imported point was identical to Summa's; replaced with the Solovyovo (Taipale) coordinate."
   },
   "time": {

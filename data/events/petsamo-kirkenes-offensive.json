@@ -6,10 +6,10 @@
   "wikidata": "Q705222",
   "wikipedia": "https://en.wikipedia.org/wiki/Petsamo%E2%80%93Kirkenes_offensive",
   "zoom": {
-    "min": 7
+    "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. Fought between Soviet and German forces after the Finnish–Soviet armistice, so it is not parented under the Continuation War."
   },
   "time": {
@@ -63,6 +63,11 @@
           "source": "wikipedia",
           "locator": "Petsamo–Kirkenes offensive § Infobox, casualties1 (citing Glantz 1995, p. 299) (revision 1370704110)",
           "quote": "6,084 killed or missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Petsamo–Kirkenes offensive § Infobox, casualties1 (citing Glantz 1995, p. 299) (revision 1370704110)",
+          "quote": "15,149 wounded"
         }
       ]
     },
