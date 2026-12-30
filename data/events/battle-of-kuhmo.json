@@ -3,6 +3,7 @@
   "name": "Battle of Kuhmo",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "winter-war",
   "wikidata": "Q751002",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kuhmo",
   "zoom": {

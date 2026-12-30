@@ -3,14 +3,15 @@
   "name": "Battle of Taipale",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "winter-war",
   "wikidata": "Q953326",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Taipale",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The casualty figures have no reference in the article, which marks the Soviet one with a dagger (killed). The imported point was identical to Summa's; replaced with the Solovyovo (Taipale) coordinate."
   },
   "time": {
     "start": "1939-12-06",
@@ -18,32 +19,64 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q953326 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Taipale § Lead (revision 1370275125)",
+        "quote": "from 6 to 27 December 1939"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      29.012389,
-      60.507342
+      30.5,
+      60.6333
     ],
     "accuracy": "representative",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q953326 P625"
+        "source": "wikipedia",
+        "locator": "Solovyovo, Priozersky District, Leningrad Oblast § Lead, title coordinates 60°38′N 30°30′E (revision 1375210057)"
       }
     ]
   },
   "summary": {
-    "text": "1939 battle of the Winter War.",
+    "text": "Soviet attacks across the Taipale River at the Lake Ladoga end of the Mannerheim Line failed to break through the Finnish defences.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q953326 description"
+        "source": "wikipedia",
+        "locator": "Battle of Taipale § Lead (revision 1370275125)",
+        "quote": "Despite their numerical superiority, the Soviet forces were unable to break through the Finnish defences."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Finnish casualties",
+      "value": "2,250 killed and wounded",
+      "low": 2250,
+      "high": 2250,
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Taipale § Infobox, casualties1 (revision 1370275125)",
+          "quote": "2,250 killed and wounded"
+        }
+      ]
+    },
+    {
+      "label": "Soviet losses",
+      "value": "10,000 or more",
+      "low": 10000,
+      "high": 10000,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Taipale § Infobox, casualties2 (revision 1370275125)",
+          "quote": "10,000+"
+        }
+      ]
+    }
+  ]
 }

@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. The Soviet commission's figures count from 1 January only, so they omit earlier losses. The article's infobox gives the Finnish estimate of 7,000–9,000 as killed, while its Casualties section says only that the Soviets lost that many men."
   },
   "time": {
     "start": "1940-01-01",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2446643 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Raate Road § Background (revision 1370272574)",
+        "quote": "Most military historians date the Battle of the Raate Road from 1 January to 7 January 1940."
       }
     ]
   },
@@ -39,12 +40,76 @@
     ]
   },
   "summary": {
-    "text": "1940 battle during the Winter War between Soviet Union and Finland.",
+    "text": "Part of the Battle of Suomussalmi: Finnish troops broke up the Soviet 44th Rifle Division, strung out along the Raate road, and defeated it.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2446643 description"
+        "source": "wikipedia",
+        "locator": "Battle of Raate Road § Lead (revision 1370272574)",
+        "quote": "as a part of the Battle of Suomussalmi"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Raate Road § Battle (revision 1370272574)",
+        "quote": "the Finns continued to break up the enemy forces into smaller pieces"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Finnish casualties",
+      "value": "310 killed, 618 wounded, 92 missing",
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raate Road § Infobox, casualties1 (citing Kantakoski 1998, p. 283) (revision 1370272574)",
+          "quote": "310 killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raate Road § Infobox, casualties1 (citing Kantakoski 1998, p. 283) (revision 1370272574)",
+          "quote": "618 wounded"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raate Road § Infobox, casualties1 (citing Kantakoski 1998, p. 283) (revision 1370272574)",
+          "quote": "92 missing"
+        }
+      ]
+    },
+    {
+      "label": "Soviet dead",
+      "value": "1,001–9,000",
+      "low": 1001,
+      "high": 9000,
+      "side": "Soviet Union",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raate Road § Casualties (Soviet commission, citing Raunio & Kilin 2005, p. 153) (revision 1370272574)",
+          "quote": "4,674 total casualties: 1,001 dead, 1,430 wounded and 2,243 missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raate Road § Infobox, casualties2 (Finnish estimate, citing Kulju 2007, p. 229) (revision 1370272574)",
+          "quote": "7,000–9,000 killed"
+        }
+      ]
+    },
+    {
+      "label": "Soviet prisoners (Finnish estimate)",
+      "value": "1,300",
+      "low": 1300,
+      "high": 1300,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Raate Road § Infobox, casualties2 (revision 1370272574)",
+          "quote": "1,300 captured"
+        }
+      ]
+    }
+  ]
 }

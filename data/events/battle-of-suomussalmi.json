@@ -3,23 +3,25 @@
   "name": "Battle of Suomussalmi",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "winter-war",
   "wikidata": "Q477095",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Suomussalmi",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. The 12,972 figure is Kiselev's tally of Soviet losses including frostbite; higher figures come from Western authors."
   },
   "time": {
-    "start": "1939-12-07",
+    "start": "1939-11-30",
     "end": "1940-01-08",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q477095 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Suomussalmi § Infobox, date (revision 1376141148)",
+        "quote": "30 November 1939 – 8 January 1940"
       }
     ]
   },
@@ -38,12 +40,82 @@
     ]
   },
   "summary": {
-    "text": "1939 battle fought between Finnish and Soviet forces in the Winter War.",
+    "text": "Finnish forces stopped and then destroyed or drove back Soviet divisions advancing through Suomussalmi towards Oulu, a move that would have cut Finland in two.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q477095 description"
+        "source": "wikipedia",
+        "locator": "Battle of Suomussalmi § Lead (revision 1376141148)",
+        "quote": "The outcome was a Finnish victory against superior forces."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Suomussalmi § Course of battle (revision 1376141148)",
+        "quote": "The Soviet objective was to advance to the city of Oulu, effectively cutting Finland in half."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Finnish casualties",
+      "value": "2,700",
+      "low": 2700,
+      "high": 2700,
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Suomussalmi § Infobox, casualties1 (citing Chew 1981, p. 29) (revision 1376141148)",
+          "quote": "2,700 casualties"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "12,972–29,100",
+      "low": 12972,
+      "high": 29100,
+      "side": "Soviet Union",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Suomussalmi § Infobox, casualties2 (revision 1376141148)",
+          "quote": "12,972 to 29,100 casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Suomussalmi § Casualties (citing Chew 1981, p. 29) (revision 1376141148)",
+          "quote": "22,500"
+        }
+      ]
+    },
+    {
+      "label": "Finnish strength",
+      "value": "17,000",
+      "low": 17000,
+      "high": 17000,
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Suomussalmi § Infobox, strength1 (citing Jowett & Snodgrass 2006, p. 7) (revision 1376141148)",
+          "quote": "17,000"
+        }
+      ]
+    },
+    {
+      "label": "Soviet strength",
+      "value": "48,000",
+      "low": 48000,
+      "high": 48000,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Suomussalmi § Infobox, strength2 (citing Jowett & Snodgrass 2006, p. 7) (revision 1376141148)",
+          "quote": "48,000"
+        }
+      ]
+    }
+  ]
 }

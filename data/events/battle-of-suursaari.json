@@ -3,6 +3,7 @@
   "name": "Battle of Suursaari",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q3636629",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Suursaari",
   "zoom": {

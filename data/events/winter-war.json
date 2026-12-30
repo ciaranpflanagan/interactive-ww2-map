@@ -1,0 +1,120 @@
+{
+  "id": "winter-war",
+  "name": "Winter War",
+  "kind": "campaign",
+  "theatre": "eastern-front",
+  "wikipedia": "https://en.wikipedia.org/wiki/Winter_War",
+  "zoom": {
+    "min": 4
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The single point is a placeholder anchor (the Battle of Suomussalmi position), not the extent of the war."
+  },
+  "time": {
+    "start": "1939-11-30",
+    "end": "1940-03-13",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Winter War § Infobox, date (revision 1393729728)",
+        "quote": "30 November 1939 – 13 March 1940"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      28.888888888,
+      64.888333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q477095 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The war between the Soviet Union and Finland that began with a Soviet invasion on 30 November 1939 and ended with the Moscow Peace Treaty on 13 March 1940, under which Finland ceded territory.",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Winter War § Lead (revision 1393729728)",
+        "quote": "It began with a Soviet invasion of Finland on 30 November 1939"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Winter War § Lead (revision 1393729728)",
+        "quote": "ended three and a half months later with the Moscow Peace Treaty on 13 March 1940"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Winter War § Infobox, territory (revision 1393729728)",
+        "quote": "Cession of the Gulf of Finland islands, Karelian Isthmus"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Finnish dead or missing",
+      "value": "25,904",
+      "low": 25904,
+      "high": 25904,
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Winter War § Infobox, casualties1 (citing Kurenmaa & Lentilä 2005, p. 1152) (revision 1393729728)",
+          "quote": "25,904 dead or missing"
+        }
+      ]
+    },
+    {
+      "label": "Finnish wounded",
+      "value": "43,557",
+      "low": 43557,
+      "high": 43557,
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Winter War § Infobox, casualties1 (revision 1393729728)",
+          "quote": "43,557 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Soviet dead or missing",
+      "value": "126,875–167,976",
+      "low": 126875,
+      "high": 167976,
+      "side": "Soviet Union",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Winter War § Infobox, casualties2 (citing Krivosheyev, Kilin, Petrov, Sokolov) (revision 1393729728)",
+          "quote": "126,875–167,976 dead or missing"
+        }
+      ]
+    },
+    {
+      "label": "Soviet wounded or sick",
+      "value": "188,671–207,538",
+      "low": 188671,
+      "high": 207538,
+      "side": "Soviet Union",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Winter War § Infobox, casualties2 (revision 1393729728)",
+          "quote": "188,671–207,538 wounded or sick"
+        }
+      ]
+    }
+  ]
+}

@@ -3,6 +3,7 @@
   "name": "Battle of Nietjärvi",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q2083930",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nietj%C3%A4rvi",
   "zoom": {

@@ -3,14 +3,15 @@
   "name": "Battle of Petsamo",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "winter-war",
   "wikidata": "Q2981215",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Petsamo",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. The casualty figures have no reference in the article."
   },
   "time": {
     "start": "1939-11-30",
@@ -18,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2981215 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Petsamo § Infobox, date (revision 1375847640)",
+        "quote": "30 November 1939 – 12 March 1940"
       }
     ]
   },
@@ -38,12 +40,44 @@
     ]
   },
   "summary": {
-    "text": "Military battle in 1939.",
+    "text": "Greatly outnumbered Finnish troops fell back from Petsamo in the far north and held Soviet forces near Nautsi until the war ended.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2981215 description"
+        "source": "wikipedia",
+        "locator": "Battle of Petsamo § Lead (revision 1375847640)",
+        "quote": "The Finnish troops were greatly outnumbered but managed to contain the Soviet troops"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Petsamo § The battle (revision 1375847640)",
+        "quote": "Here the troops stayed until the end of the war."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Finnish casualties",
+      "value": "89 dead, 135 wounded, 16 captured",
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Petsamo § Infobox, casualties1 (revision 1375847640)",
+          "quote": "89 dead, 135 wounded, 16 captured"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "181 dead, 301 wounded, 72 captured",
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Petsamo § Infobox, casualties2 (revision 1375847640)",
+          "quote": "181 dead, 301 wounded, 72 captured"
+        }
+      ]
+    }
+  ]
 }

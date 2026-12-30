@@ -9,17 +9,18 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. Fought between Soviet and German forces after the Finnish–Soviet armistice, so it is not parented under the Continuation War."
   },
   "time": {
     "start": "1944-10-07",
-    "end": "1944-10-31",
+    "end": "1944-10-29",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q705222 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Petsamo–Kirkenes offensive § Infobox, date (revision 1370704110)",
+        "quote": "7–29 October 1944"
       }
     ]
   },
@@ -38,12 +39,79 @@
     ]
   },
   "summary": {
-    "text": "Military offensive during World War II, mounted by the Red Army against the Wehrmacht in 1944 in the Petsamo region.",
+    "text": "A Soviet offensive that drove German forces out of the Petsamo region and back into northern Norway, though most of them withdrew intact.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q705222 description"
+        "source": "wikipedia",
+        "locator": "Petsamo–Kirkenes offensive § Lead (revision 1370704110)",
+        "quote": "driving them back into Norway"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Petsamo–Kirkenes offensive § Offensive (revision 1370704110)",
+        "quote": "the Germans escaped with the bulk of their forces intact"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet casualties",
+      "value": "6,084 killed or missing, 15,149 wounded",
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Petsamo–Kirkenes offensive § Infobox, casualties1 (citing Glantz 1995, p. 299) (revision 1370704110)",
+          "quote": "6,084 killed or missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Petsamo–Kirkenes offensive § Infobox, casualties1 (citing Glantz 1995, p. 299) (revision 1370704110)",
+          "quote": "15,149 wounded"
+        }
+      ]
+    },
+    {
+      "label": "German casualties, whole of October",
+      "value": "8,263",
+      "low": 8263,
+      "high": 8263,
+      "side": "Germany",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Petsamo–Kirkenes offensive § Infobox, casualties2 (citing Ahto 1980, p. 263) (revision 1370704110)",
+          "quote": "8,263 overall"
+        }
+      ]
+    },
+    {
+      "label": "Soviet strength",
+      "value": "133,500",
+      "low": 133500,
+      "high": 133500,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Petsamo–Kirkenes offensive § Infobox, strength1 (citing Glantz 1995, p. 299) (revision 1370704110)",
+          "quote": "133,500 men"
+        }
+      ]
+    },
+    {
+      "label": "German strength",
+      "value": "45,000",
+      "low": 45000,
+      "high": 45000,
+      "side": "Germany",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Petsamo–Kirkenes offensive § Infobox, strength2 (revision 1370704110)",
+          "quote": "45,000 men"
+        }
+      ]
+    }
+  ]
 }

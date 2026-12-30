@@ -3,14 +3,15 @@
   "name": "Battle of Kollaa",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "winter-war",
   "wikidata": "Q934266",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kollaa",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. The point is the existing Wikidata coordinate, a representative stand-in for the fighting area. The casualty figures have no reference in the article."
   },
   "time": {
     "start": "1939-12-07",
@@ -18,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q934266 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Kollaa § Infobox, date (revision 1390952875)",
+        "quote": "7 December 1939 – 13 March 1940"
       }
     ]
   },
@@ -38,12 +40,48 @@
     ]
   },
   "summary": {
-    "text": "1939 battle of the Winter War.",
+    "text": "The Finnish 12th Division held the Kollaa River line in Ladoga Karelia against much larger Soviet forces until the peace of March 1940.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q934266 description"
+        "source": "wikipedia",
+        "locator": "Battle of Kollaa § Description and outcome (revision 1390952875)",
+        "quote": "The Battle of Kollaa continued until the end of the Winter War"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Kollaa § Lead (revision 1390952875)",
+        "quote": "was fought from 7 December 1939 to 13 March 1940 in Ladoga Karelia"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Finnish casualties (estimate)",
+      "value": "1,500 dead or wounded",
+      "low": 1500,
+      "high": 1500,
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kollaa § Infobox, casualties1 (revision 1390952875)",
+          "quote": "1,500 dead or wounded (estimate)"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "8,000 dead or wounded",
+      "low": 8000,
+      "high": 8000,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kollaa § Infobox, casualties2 (revision 1390952875)",
+          "quote": "8,000 dead or wounded"
+        }
+      ]
+    }
+  ]
 }

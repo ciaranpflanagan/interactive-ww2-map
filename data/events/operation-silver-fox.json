@@ -3,6 +3,7 @@
   "name": "Operation Silver Fox",
   "kind": "operation",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q313442",
   "wikipedia": "https://en.wikipedia.org/wiki/Operation_Silver_Fox",
   "zoom": {

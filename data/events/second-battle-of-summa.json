@@ -3,45 +3,84 @@
   "name": "Second Battle of Summa",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "battle-of-summa",
   "wikidata": "Q11965395",
   "zoom": {
-    "min": 7
+    "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Claims rest on English Wikipedia (tertiary), read on 2026-12-30. The books it cites (named in the locators) were not fetched: official studies were blocked or unavailable from the research session. Imported record dated 1940-01-01 and placed near Suomussalmi (about 64.8° N); both replaced. The point is now the Summa coordinate from Wikidata Q3486941, a representative stand-in for the fighting area."
   },
   "time": {
-    "start": "1940-01-01",
-    "precision": "month",
+    "start": "1940-02-01",
+    "end": "1940-02-15",
+    "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q11965395 P585"
+        "source": "wikipedia",
+        "locator": "Battle of Summa § Infobox, date (revision 1370274871)",
+        "quote": "1–15 February 1940"
       }
     ]
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      29.32638889,
-      64.84805556
+      29.012389,
+      60.507342
     ],
     "accuracy": "representative",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q11965395 P625"
+        "locator": "Q3486941 P625"
       }
     ]
   },
   "summary": {
-    "text": "1940 battle.",
+    "text": "The February 1940 phase of the fighting at Summa: Soviet forces broke into the Mannerheim Line near Lähde, and the Finns withdrew; Summa was taken on 15 February.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q11965395 description"
+        "source": "wikipedia",
+        "locator": "Battle of Summa § Second battle in February (revision 1370274871)",
+        "quote": "On 15 February, the Soviets captured Summa after the Finnish withdrawal."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Summa § Second battle in February (revision 1370274871)",
+        "quote": "The greatest Soviet successes were at Lähde"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Finnish Isthmus Army casualties on 12 February",
+      "value": "about 1,200",
+      "low": 1200,
+      "high": 1200,
+      "side": "Finland",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Summa § Second battle in February (quoting Chew 1971) (revision 1370274871)",
+          "quote": "some 1,200 men"
+        }
+      ]
+    },
+    {
+      "label": "Soviet tank losses, first ten days of February",
+      "value": "86",
+      "low": 86,
+      "high": 86,
+      "side": "Soviet Union",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Summa § Second battle in February (revision 1370274871)",
+          "quote": "after ten days their losses amounted to 86 tanks"
+        }
+      ]
+    }
+  ]
 }

@@ -3,6 +3,7 @@
   "name": "Battle of Vuosalmi",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q2663546",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vuosalmi",
   "zoom": {

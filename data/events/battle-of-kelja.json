@@ -3,6 +3,7 @@
   "name": "Battle of Kelja",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "winter-war",
   "wikidata": "Q211211",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kelja",
   "zoom": {

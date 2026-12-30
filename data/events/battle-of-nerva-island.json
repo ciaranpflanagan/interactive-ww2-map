@@ -3,6 +3,7 @@
   "name": "Battle of Nerva Island",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "continuation-war",
   "wikidata": "Q16398194",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nerva_Island",
   "zoom": {
