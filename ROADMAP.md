@@ -149,7 +149,7 @@ the 1941–45 slices build on its ids and parent events; Finland can run alongsi
 - [ ] 1944: Korsun–Cherkassy, Operation Bagration (new record) and its offensives, Lvov–Sandomierz, Jassy–Kishinev, the Tallinn and Riga offensives, and the Warsaw Uprising are done (#311: #318). Still open (#317): the relief of Leningrad, and the Minsk, Polotsk and Lublin–Brest offensives. The 1944 Narva and Memel records are still bare imports
 - [x] 1945: Vistula–Oder, East Prussia and Königsberg, Budapest, the Seelow Heights and Berlin (#312: #319). Leftovers are in #320
 - [x] Civilian toll, prisoners and atrocities, recorded with the same care as battles: the Leningrad siege deaths, Babi Yar, Katyn, the Warsaw Uprising's civilians, the liberation of Auschwitz, and Soviet prisoners of war (#313: #321). Museum sources are blocked here, so these rest mainly on Wikipedia
-- [ ] Present-day places: memorials and cemeteries (e.g. the Mamayev Kurgan, the Piskaryovskoye Cemetery, the Brest Fortress) (#322)
+- [x] Present-day places: memorials and cemeteries (e.g. the Mamayev Kurgan, the Piskaryovskoye Cemetery, the Brest Fortress) (#322: #324)
 
 Preferred sources: the US Army Center of Military History studies, which are public domain (Ziemke, *Stalingrad to
 Berlin*; Ziemke & Bauer, *Moscow to Stalingrad*; the DA Pamphlet 20-series German-report studies). history.army.mil is
