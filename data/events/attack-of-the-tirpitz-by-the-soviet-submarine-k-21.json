@@ -11,15 +11,16 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source. Wikidata's P585 gives 5 July 1941, which contradicts its own description (5 July 1942, during convoy PQ-17); the description is followed."
   },
   "time": {
-    "start": "1941-07-05",
+    "start": "1942-07-05",
     "precision": "day",
     "cite": [
       {
         "source": "wikidata",
-        "locator": "Q105064210 P585"
+        "locator": "Q105064210 description",
+        "quote": "05 July 1942"
       }
     ]
   },

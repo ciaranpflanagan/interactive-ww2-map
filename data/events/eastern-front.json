@@ -9,8 +9,8 @@
     "min": 3
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Umbrella record for issue #296 so that 1941–45 Eastern Front records can share a parent. The point is a placeholder anchor (Minsk, Wikidata Q2280), not a claim about the front's extent. 8 May 1945 is the date the surrender took effect in Central European Time; Ziemke notes that some units did not at once comply. Poland 1939 and Finland are not under this record. No casualty or force facts yet."
+    "status": "agent-checked",
+    "notes": "Umbrella record for issue #296 so that 1941–45 Eastern Front records can share a parent. The point is a placeholder anchor (Minsk, Wikidata Q2280), not a claim about the front's extent. 8 May 1945 is the date the surrender took effect in Central European Time; Ziemke notes doubt at the time about whether it could be enforced everywhere in the east. Poland 1939 and Finland are not under this record. No casualty or force facts yet."
   },
   "time": {
     "start": "1941-06-22",
