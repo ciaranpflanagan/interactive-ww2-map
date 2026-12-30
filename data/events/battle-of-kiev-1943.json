@@ -3,7 +3,7 @@
   "name": "Battle of Kiev (1943)",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "battle-of-the-dnieper",
   "wikidata": "Q700960",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1943)",
   "zoom": {
@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. German casualties are left out: Wikipedia's only source for them is a dead link."
   },
   "time": {
     "start": "1943-11-03",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q700960 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Kiev (1943) § Infobox (revision 1387038923)",
+        "quote": "3–13 November 1943<br>(Offensive Operation)<br> 13 November – 22 December 1943"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. IX, \"Kiev and the Crimea\"",
+        "quote": "On 3 November, after several days of intense activity"
       }
     ]
   },
@@ -39,12 +45,73 @@
     ]
   },
   "summary": {
-    "text": "1943 battle, part of the Eastern Front of World War II.",
+    "text": "The 1st Ukrainian Front broke out of the Lyutezh bridgehead north of Kiev, took the city and drove on to the west and southwest until German counterattacks, which retook Zhitomir, slowed it.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q700960 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. IX, \"Kiev and the Crimea\""
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Kiev retaken",
+      "value": "6 November 1943: the last Germans left that morning",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. IX",
+          "quote": "During the night of 5 November the battle swept through the streets of Kiev, and the next morning the last Germans retreated south"
+        }
+      ]
+    },
+    {
+      "label": "Soviet strength",
+      "value": "730,000 men",
+      "low": 730000,
+      "high": 730000,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kiev (1943) § Infobox, citing Frieser et al. 2007, pp. 366-370 (revision 1387038923)",
+          "quote": "730,000 men"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "118,042 (28,141 killed, missing or captured; 89,901 wounded or sick)",
+      "low": 118042,
+      "high": 118042,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kiev (1943) § Infobox, citing Frieser et al. 2007, pp. 366-370 (revision 1387038923)",
+          "quote": "118,042 men"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "1st Ukrainian Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kiev (1943) § Infobox (revision 1387038923)"
+        }
+      ]
+    },
+    {
+      "name": "Fourth Panzer Army",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. IX"
+        }
+      ]
+    }
+  ]
 }

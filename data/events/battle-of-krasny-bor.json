@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Wikipedia's infobox says 9 February; its narrative starts the attack on 10 February, which is used here."
   },
   "time": {
     "start": "1943-02-10",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2597597 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Krasny Bor § The battle (revision 1379681038)",
+        "quote": "February 10 – day 1"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Krasny Bor § Infobox (revision 1379681038)",
+        "quote": "9–13 February 1943"
       }
     ]
   },
@@ -39,12 +45,60 @@
     ]
   },
   "summary": {
-    "text": "Battle for Krasny Bor, Leningrad Oblast, during Operation Polar Star in February 1943.",
+    "text": "A Soviet attack out of Kolpino, part of Operation Polar Star, against the line held by the Spanish Blue Division at Krasny Bor. It took the town and some ground but did not break open the German position.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2597597 description"
+        "source": "wikipedia",
+        "locator": "Battle of Krasny Bor § Background, The battle, Aftermath and consequences (revision 1379681038)"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Spanish (Blue Division) casualties",
+      "value": "3,645 killed or wounded and 300 missing or taken prisoner, as reported on 15 February",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Krasny Bor § Aftermath and consequences (revision 1379681038)",
+          "quote": "3,645 killed or wounded and 300 missing or taken prisoner"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "13,563",
+      "low": 13563,
+      "high": 13563,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Krasny Bor § Infobox (revision 1379681038)",
+          "quote": "13,563 casualties"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "250th Infantry Division (Spanish Blue Division)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Krasny Bor § The battle (revision 1379681038)"
+        }
+      ]
+    },
+    {
+      "name": "55th Army, Leningrad Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Krasny Bor § Background (revision 1379681038)"
+        }
+      ]
+    }
+  ]
 }

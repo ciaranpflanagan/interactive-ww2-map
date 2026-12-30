@@ -1,0 +1,94 @@
+{
+  "id": "battle-of-the-dnieper",
+  "name": "Battle of the Dnieper",
+  "kind": "campaign",
+  "theatre": "eastern-front",
+  "parent": "eastern-front",
+  "wikidata": "Q313836",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Dnieper",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #300. Point is Kyiv as a representative anchor for a front hundreds of miles long. Wikidata starts the battle on 24 August, Wikipedia on 26 August."
+  },
+  "time": {
+    "start": "1943-08-26",
+    "end": "1943-12-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Dnieper § Infobox (revision 1389559525)",
+        "quote": "26 August 1943 – 23 December 1943"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      30.523611,
+      50.45
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q1899 (Kyiv) P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Soviet drive to the Dnieper and across it. Army Groups Center and South fell back to the river, but the Red Army seized bridgeheads before the Germans could build a solid line, and broke out of one north of Kiev.",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VIII, \"Army Group South Goes Behind the River\", pp. 170-173"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. IX, pp. 174-196"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Soviet casualties",
+      "value": "More than 1,000,000 to 1,687,164",
+      "low": 1000000,
+      "high": 1687164,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Dnieper § Infobox, citing Forczyk 2016, p. 91 (revision 1389559525)",
+          "quote": "1,000,000+ in total"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Dnieper § Infobox, citing Krivosheev 2001 (revision 1389559525)",
+          "quote": "1,285,977 men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Dnieper § Infobox, citing Frieser et al. 2007, p. 379 (revision 1389559525)",
+          "quote": "1,687,164 men"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "More than 372,000, including 102,000 killed or missing",
+      "low": 372000,
+      "high": 372000,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Dnieper § Infobox, citing Forczyk 2016, p. 91 (revision 1389559525)",
+          "quote": "372,000+ in total"
+        }
+      ]
+    }
+  ]
+}

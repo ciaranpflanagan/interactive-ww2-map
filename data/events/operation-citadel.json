@@ -1,0 +1,113 @@
+{
+  "id": "operation-citadel",
+  "name": "Operation Citadel (Zitadelle)",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "battle-of-kursk",
+  "wikidata": "Q12136088",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Citadel",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #300. Point is the town of Kursk, the offensive's objective, used as a representative anchor. Wikipedia gives 12 July as the end on the northern side and 17 July on the southern; Ziemke dates Hitler's decision to 13 July."
+  },
+  "time": {
+    "start": "1943-07-05",
+    "end": "1943-07-17",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Citadel § Infobox (revision 1388698645)",
+        "quote": "5–17 July 1943 (Southern side: 1 week and 5 days)"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      36.187222,
+      51.737222
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3159 (Kursk) P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The German attempt to cut off the Kursk salient, with Ninth Army striking south from the Orel side and Fourth Panzer Army north from Belgorod. It failed to break through, and Hitler called it off.",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VII, \"ZITADELLE\", pp. 133-138",
+        "quote": "Ninth Army was to strike due south along the line Orel-Kursk, while Fourth Panzer Army, its flank on the east screened offensively by Armeeabteilung Kempf, advanced north from Belgorod to Kursk"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Hitler decides to stop the offensive",
+      "value": "13 July 1943",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VII, p. 137",
+          "quote": "On 13 July Hitler called Manstein and Kluge to Fuehrer headquarters. He had decided to Stop ZITADELLE"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "54,182",
+      "low": 54182,
+      "high": 54182,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Citadel § Infobox, citing Frieser 2007, p. 154 (revision 1388698645)",
+          "quote": "54,182 men"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "177,847",
+      "low": 177847,
+      "high": 177847,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Citadel § Infobox, citing Krivosheev 2001 (revision 1388698645)",
+          "quote": "177,847 men"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Army Group Center (Ninth Army) and Army Group South (Fourth Panzer Army)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VII, pp. 135-136"
+        }
+      ]
+    },
+    {
+      "name": "Central Front and Voronezh Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VII, p. 133"
+        }
+      ]
+    }
+  ]
+}

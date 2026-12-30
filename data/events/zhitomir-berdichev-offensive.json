@@ -11,16 +11,21 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Wikidata ended the operation on 14 January; Wikipedia's infobox gives 31 January, used here."
   },
   "time": {
     "start": "1943-12-24",
-    "end": "1944-01-14",
+    "end": "1944-01-31",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2525805 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Zhitomir–Berdichev offensive § Infobox (revision 1370751596)",
+        "quote": "24 December 1943 – 31 January 1944"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XI, \"The Battle Resumes West of Kiev\", p. 218"
       }
     ]
   },
@@ -39,12 +44,77 @@
     ]
   },
   "summary": {
-    "text": "1943 battle on the Eastern Front of WW2.",
+    "text": "Vatutin's 1st Ukrainian Front attacked west and southwest out of the Kiev area, driving Fourth Panzer Army back past Korosten and Berdichev and tearing wide gaps in its front.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2525805 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XI, pp. 218-226"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Zhitomir–Berdichev offensive § Zhitomir–Berdichev offensive (revision 1370751596)"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Berdichev taken",
+      "value": "5 January 1944",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Zhitomir–Berdichev offensive § Zhitomir–Berdichev offensive (revision 1370751596)",
+          "quote": "advanced further to the southwest to Berdichev (taken on 5 January)"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties (1st Ukrainian Front)",
+      "value": "100,018 (23,163 killed or missing; 76,855 wounded or sick)",
+      "low": 100018,
+      "high": 100018,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Zhitomir–Berdichev offensive § Infobox, citing Glantz & House 1995, p. 298 (revision 1370751596)",
+          "quote": "100,018 overall"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "About 40,000",
+      "low": 40000,
+      "high": 40000,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Zhitomir–Berdichev offensive § Infobox (revision 1370751596)",
+          "quote": "~40,000 overall"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "1st Ukrainian Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XI, p. 218"
+        }
+      ]
+    },
+    {
+      "name": "Fourth and First Panzer Armies",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XI, pp. 218-226"
+        }
+      ]
+    }
+  ]
 }

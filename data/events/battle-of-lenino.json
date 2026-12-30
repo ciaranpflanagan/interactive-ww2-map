@@ -7,11 +7,11 @@
   "wikidata": "Q2341305",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lenino",
   "zoom": {
-    "min": 7
+    "min": 9
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. Casualty totals in men (about 3,000 Polish, 1,800 German) are left out: Wikipedia marks them 'citation needed'."
   },
   "time": {
     "start": "1943-10-12",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2341305 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Lenino § Infobox (revision 1380693736)",
+        "quote": "12–13 October 1943"
       }
     ]
   },
@@ -39,12 +40,50 @@
     ]
   },
   "summary": {
-    "text": "World War II battle (October 1943).",
+    "text": "The first battle of the Polish 1st Tadeusz Kościuszko Infantry Division, attacking alongside Soviet troops near Lenino in Belarus. The attack made only limited gains at heavy cost and the division was withdrawn.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2341305 description"
+        "source": "wikipedia",
+        "locator": "Battle of Lenino § Lead, Main assault, Aftermath (revision 1380693736)"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Polish 1st Division losses",
+      "value": "Roughly 25–33% of its personnel",
+      "low": 25,
+      "high": 33,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Lenino § Results and casualties, citing Lerski 1996, p. 297 (revision 1380693736)",
+          "quote": "lost roughly 25-33% of its personnel"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Polish 1st Tadeusz Kościuszko Infantry Division",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Lenino § Opposing forces (revision 1380693736)"
+        }
+      ]
+    },
+    {
+      "name": "337th Infantry Division",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Lenino § Counter-attack (revision 1380693736)"
+        }
+      ]
+    }
+  ]
 }

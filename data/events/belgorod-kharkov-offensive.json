@@ -1,0 +1,130 @@
+{
+  "id": "belgorod-kharkov-offensive",
+  "name": "Belgorod–Kharkov offensive (Operation Rumyantsev)",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "battle-of-kursk",
+  "wikidata": "Q709484",
+  "wikipedia": "https://en.wikipedia.org/wiki/Belgorod%E2%80%93Kharkov_offensive_operation",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #300. Point is Belgorod as a representative anchor."
+  },
+  "time": {
+    "start": "1943-08-03",
+    "end": "1943-08-23",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Belgorod–Kharkov offensive operation § Infobox (revision 1380046813)",
+        "quote": "3–23 August 1943"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VIII, \"The Fourth Battle of Kharkov\", p. 149",
+        "quote": "On the morning of 3 August 1943"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      36.6,
+      50.6
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3323 (Belgorod) P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Soviet offensive on the south side of the Kursk salient, also called the Fourth Battle of Kharkov. It opened a gap between Fourth Panzer Army and Army Detachment Kempf, took Belgorod and then retook Kharkov for good.",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VIII, pp. 149-157"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Belgorod retaken",
+      "value": "5 August 1943",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VIII, p. 151",
+          "quote": "On 5 August the Russians marched into Belgorod"
+        }
+      ]
+    },
+    {
+      "label": "Army Group South strength, end of July",
+      "value": "822,000 German-side troops against an estimated 1,713,000 Soviet (whole army group front)",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VIII, p. 151",
+          "quote": "Army Group South had a total of 822,000 troops opposing an estimated 1,713,000 Russians"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "25,068–26,289",
+      "low": 25068,
+      "high": 26289,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Belgorod–Kharkov offensive operation § Infobox, citing Frieser 2007, p. 197 (revision 1380046813)",
+          "quote": "25,068–26,289"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "177,586–255,566",
+      "low": 177586,
+      "high": 255566,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Belgorod–Kharkov offensive operation § Infobox (revision 1380046813)",
+          "quote": "177,586–255,566"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Fourth Panzer Army and Army Detachment Kempf (Eighth Army)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VIII, pp. 149-153"
+        }
+      ]
+    },
+    {
+      "name": "Voronezh and Steppe Fronts",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VIII, p. 151"
+        }
+      ]
+    }
+  ]
+}

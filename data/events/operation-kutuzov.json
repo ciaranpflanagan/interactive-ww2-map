@@ -1,0 +1,135 @@
+{
+  "id": "operation-kutuzov",
+  "name": "Operation Kutuzov",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "battle-of-kursk",
+  "wikidata": "Q672571",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Kutuzov",
+  "zoom": {
+    "min": 7
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Drafted for issue #300. Point is the city of Orel (Oryol), the salient's centre, as a representative anchor."
+  },
+  "time": {
+    "start": "1943-07-12",
+    "end": "1943-08-18",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Kutuzov § Infobox (revision 1370693332)",
+        "quote": "12 July – 18 August 1943"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VII, p. 136",
+        "quote": "On the morning of the 12 July"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      36.069444,
+      52.968611
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q3118 (Oryol) P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The Soviet offensive against the German-held Orel salient on the north side of Kursk. Orel fell on 5 August and the German armies withdrew to the Hagen position across the base of the salient.",
+    "cite": [
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VII, \"Thrust and Counterthrust\", pp. 136-141"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. VIII, p. 151",
+        "quote": "That same day, in the Army Group Center zone, Bryansk Front captured Orel"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "German strength",
+      "value": "300,700 men",
+      "low": 300700,
+      "high": 300700,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Kutuzov § Infobox, citing Frieser 2007, p. 177 (revision 1370693332)",
+          "quote": "300,700 men"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "86,454",
+      "low": 86454,
+      "high": 86454,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Kutuzov § Infobox, citing Frieser 2007, p. 154 (revision 1370693332)",
+          "quote": "86,454 men"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "429,890 (112,529 dead or missing, 317,361 wounded or sick)",
+      "low": 429890,
+      "high": 429890,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Kutuzov § Infobox, citing Krivosheev 1997, p. 133 (revision 1370693332)",
+          "quote": "429,890 men"
+        }
+      ]
+    },
+    {
+      "label": "Germans reach the Hagen position",
+      "value": "Night of 17 August 1943",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VII, p. 141",
+          "quote": "On the night of the 17th the last troops moved into the HAGEN position"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "name": "Second Panzer and Ninth Armies",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VII, pp. 137-141"
+        }
+      ]
+    },
+    {
+      "name": "Bryansk, West and Central Fronts",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. VII, pp. 136-139"
+        }
+      ]
+    }
+  ]
+}
