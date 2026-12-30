@@ -3,15 +3,15 @@
   "name": "Battle of Stalingrad",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "case-blue",
   "wikidata": "Q38789",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Pocket shapes traced from Ziemke & Bauer Map 44 (https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/maps/USA-EF-Decision-44.jpg), georeferenced by a least-squares affine fit on Gumrak station, Karpovka, Rynok, Karpovskaya station and Beketovka (Wikidata coordinates; residuals under 0.7 km). The first shape is the 10 January front, shown from 16 December because Map 43 shows the pocket then; the outline between those dates is not mapped separately. No cited map shows it between 23 November and 15 December, so none is drawn. The start date (23 August, the panzer drive to the Volga) is one of several conventions; some start the battle on 17 July. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
     "start": "1942-08-23",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q38789 P580 / P582"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XIX, p. 386",
+        "quote": "The XIV Panzer Corps pushed out of the Vertyachiy bridgehead on the morning of 23 August"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XXIII, p. 501",
+        "quote": "At 0840 the next morning, Army Group Don received the last message from Strecker"
       }
     ]
   },
@@ -38,13 +44,865 @@
       }
     ]
   },
+  "areas": [
+    {
+      "label": "Sixth Army's pocket",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.792,
+              48.716
+            ],
+            [
+              43.799,
+              48.729
+            ],
+            [
+              43.814,
+              48.74
+            ],
+            [
+              43.832,
+              48.743
+            ],
+            [
+              43.86,
+              48.758
+            ],
+            [
+              43.886,
+              48.774
+            ],
+            [
+              43.916,
+              48.782
+            ],
+            [
+              43.944,
+              48.791
+            ],
+            [
+              43.955,
+              48.805
+            ],
+            [
+              43.995,
+              48.814
+            ],
+            [
+              44.005,
+              48.832
+            ],
+            [
+              44.021,
+              48.835
+            ],
+            [
+              44.026,
+              48.85
+            ],
+            [
+              44.052,
+              48.861
+            ],
+            [
+              44.074,
+              48.881
+            ],
+            [
+              44.101,
+              48.888
+            ],
+            [
+              44.135,
+              48.882
+            ],
+            [
+              44.171,
+              48.881
+            ],
+            [
+              44.181,
+              48.891
+            ],
+            [
+              44.215,
+              48.892
+            ],
+            [
+              44.241,
+              48.878
+            ],
+            [
+              44.245,
+              48.875
+            ],
+            [
+              44.298,
+              48.879
+            ],
+            [
+              44.309,
+              48.895
+            ],
+            [
+              44.359,
+              48.902
+            ],
+            [
+              44.409,
+              48.909
+            ],
+            [
+              44.447,
+              48.906
+            ],
+            [
+              44.467,
+              48.891
+            ],
+            [
+              44.484,
+              48.892
+            ],
+            [
+              44.488,
+              48.879
+            ],
+            [
+              44.533,
+              48.869
+            ],
+            [
+              44.577,
+              48.854
+            ],
+            [
+              44.595,
+              48.837
+            ],
+            [
+              44.608,
+              48.82
+            ],
+            [
+              44.621,
+              48.806
+            ],
+            [
+              44.61,
+              48.794
+            ],
+            [
+              44.581,
+              48.773
+            ],
+            [
+              44.543,
+              48.734
+            ],
+            [
+              44.514,
+              48.707
+            ],
+            [
+              44.476,
+              48.68
+            ],
+            [
+              44.457,
+              48.662
+            ],
+            [
+              44.435,
+              48.649
+            ],
+            [
+              44.392,
+              48.644
+            ],
+            [
+              44.364,
+              48.635
+            ],
+            [
+              44.332,
+              48.622
+            ],
+            [
+              44.308,
+              48.602
+            ],
+            [
+              44.291,
+              48.589
+            ],
+            [
+              44.252,
+              48.586
+            ],
+            [
+              44.216,
+              48.577
+            ],
+            [
+              44.184,
+              48.577
+            ],
+            [
+              44.195,
+              48.578
+            ],
+            [
+              44.161,
+              48.581
+            ],
+            [
+              44.139,
+              48.589
+            ],
+            [
+              44.104,
+              48.61
+            ],
+            [
+              44.074,
+              48.623
+            ],
+            [
+              44.066,
+              48.629
+            ],
+            [
+              44.035,
+              48.659
+            ],
+            [
+              44.031,
+              48.668
+            ],
+            [
+              44.023,
+              48.685
+            ],
+            [
+              44.008,
+              48.7
+            ],
+            [
+              43.997,
+              48.7
+            ],
+            [
+              43.983,
+              48.698
+            ],
+            [
+              43.956,
+              48.692
+            ],
+            [
+              43.929,
+              48.694
+            ],
+            [
+              43.91,
+              48.684
+            ],
+            [
+              43.882,
+              48.679
+            ],
+            [
+              43.851,
+              48.679
+            ],
+            [
+              43.81,
+              48.681
+            ],
+            [
+              43.811,
+              48.694
+            ],
+            [
+              43.794,
+              48.711
+            ],
+            [
+              43.792,
+              48.716
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "cmh-moscow-to-stalingrad",
+            "locator": "Map 44, \"Operation KOLTSO\", approximate front 10 January 1943"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1942-12-16",
+        "to": "1943-01-11",
+        "cite": [
+          {
+            "source": "cmh-moscow-to-stalingrad",
+            "locator": "Map 43, \"MALYY SATURN\", approximate front 16 December (6A pocket)"
+          },
+          {
+            "source": "cmh-moscow-to-stalingrad",
+            "locator": "ch. XXIII, p. 497",
+            "quote": "On the morning of 10 January"
+          }
+        ]
+      }
+    },
+    {
+      "label": "Sixth Army's pocket, 12 January",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.026,
+              48.85
+            ],
+            [
+              44.052,
+              48.861
+            ],
+            [
+              44.074,
+              48.881
+            ],
+            [
+              44.101,
+              48.888
+            ],
+            [
+              44.135,
+              48.882
+            ],
+            [
+              44.171,
+              48.881
+            ],
+            [
+              44.181,
+              48.891
+            ],
+            [
+              44.215,
+              48.892
+            ],
+            [
+              44.241,
+              48.878
+            ],
+            [
+              44.245,
+              48.875
+            ],
+            [
+              44.298,
+              48.879
+            ],
+            [
+              44.309,
+              48.895
+            ],
+            [
+              44.359,
+              48.902
+            ],
+            [
+              44.409,
+              48.909
+            ],
+            [
+              44.447,
+              48.906
+            ],
+            [
+              44.467,
+              48.891
+            ],
+            [
+              44.484,
+              48.892
+            ],
+            [
+              44.488,
+              48.879
+            ],
+            [
+              44.533,
+              48.869
+            ],
+            [
+              44.577,
+              48.854
+            ],
+            [
+              44.595,
+              48.837
+            ],
+            [
+              44.608,
+              48.82
+            ],
+            [
+              44.621,
+              48.806
+            ],
+            [
+              44.61,
+              48.794
+            ],
+            [
+              44.581,
+              48.773
+            ],
+            [
+              44.543,
+              48.734
+            ],
+            [
+              44.514,
+              48.707
+            ],
+            [
+              44.476,
+              48.68
+            ],
+            [
+              44.457,
+              48.662
+            ],
+            [
+              44.435,
+              48.649
+            ],
+            [
+              44.392,
+              48.644
+            ],
+            [
+              44.364,
+              48.635
+            ],
+            [
+              44.332,
+              48.622
+            ],
+            [
+              44.308,
+              48.602
+            ],
+            [
+              44.291,
+              48.589
+            ],
+            [
+              44.252,
+              48.586
+            ],
+            [
+              44.216,
+              48.577
+            ],
+            [
+              44.184,
+              48.577
+            ],
+            [
+              44.195,
+              48.578
+            ],
+            [
+              44.161,
+              48.581
+            ],
+            [
+              44.139,
+              48.589
+            ],
+            [
+              44.104,
+              48.61
+            ],
+            [
+              44.074,
+              48.623
+            ],
+            [
+              44.066,
+              48.629
+            ],
+            [
+              44.035,
+              48.659
+            ],
+            [
+              44.031,
+              48.668
+            ],
+            [
+              44.023,
+              48.685
+            ],
+            [
+              44.008,
+              48.7
+            ],
+            [
+              43.997,
+              48.7
+            ],
+            [
+              43.997,
+              48.701
+            ],
+            [
+              44.012,
+              48.717
+            ],
+            [
+              43.994,
+              48.734
+            ],
+            [
+              44.011,
+              48.751
+            ],
+            [
+              44.02,
+              48.77
+            ],
+            [
+              44.039,
+              48.793
+            ],
+            [
+              44.06,
+              48.815
+            ],
+            [
+              44.054,
+              48.826
+            ],
+            [
+              44.033,
+              48.847
+            ],
+            [
+              44.026,
+              48.85
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "cmh-moscow-to-stalingrad",
+            "locator": "Map 44, \"Operation KOLTSO\", approximate front 12 January 1943"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1943-01-12",
+        "to": "1943-01-16",
+        "cite": [
+          {
+            "source": "cmh-moscow-to-stalingrad",
+            "locator": "Map 44, fronts of 12 and 17 January"
+          }
+        ]
+      }
+    },
+    {
+      "label": "Sixth Army's pocket, 17 January",
+      "accuracy": "approximate",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.245,
+              48.875
+            ],
+            [
+              44.298,
+              48.879
+            ],
+            [
+              44.309,
+              48.895
+            ],
+            [
+              44.359,
+              48.902
+            ],
+            [
+              44.409,
+              48.909
+            ],
+            [
+              44.447,
+              48.906
+            ],
+            [
+              44.467,
+              48.891
+            ],
+            [
+              44.484,
+              48.892
+            ],
+            [
+              44.488,
+              48.879
+            ],
+            [
+              44.533,
+              48.869
+            ],
+            [
+              44.577,
+              48.854
+            ],
+            [
+              44.595,
+              48.837
+            ],
+            [
+              44.608,
+              48.82
+            ],
+            [
+              44.621,
+              48.806
+            ],
+            [
+              44.61,
+              48.794
+            ],
+            [
+              44.581,
+              48.773
+            ],
+            [
+              44.543,
+              48.734
+            ],
+            [
+              44.514,
+              48.707
+            ],
+            [
+              44.476,
+              48.68
+            ],
+            [
+              44.457,
+              48.662
+            ],
+            [
+              44.435,
+              48.649
+            ],
+            [
+              44.392,
+              48.644
+            ],
+            [
+              44.378,
+              48.642
+            ],
+            [
+              44.344,
+              48.641
+            ],
+            [
+              44.32,
+              48.645
+            ],
+            [
+              44.312,
+              48.663
+            ],
+            [
+              44.308,
+              48.678
+            ],
+            [
+              44.286,
+              48.699
+            ],
+            [
+              44.273,
+              48.737
+            ],
+            [
+              44.271,
+              48.759
+            ],
+            [
+              44.273,
+              48.779
+            ],
+            [
+              44.227,
+              48.804
+            ],
+            [
+              44.199,
+              48.819
+            ],
+            [
+              44.209,
+              48.828
+            ],
+            [
+              44.234,
+              48.853
+            ],
+            [
+              44.245,
+              48.875
+            ]
+          ]
+        ],
+        "cite": [
+          {
+            "source": "cmh-moscow-to-stalingrad",
+            "locator": "Map 44, \"Operation KOLTSO\", approximate front 17 January 1943"
+          }
+        ]
+      },
+      "valid": {
+        "from": "1943-01-17",
+        "to": "1943-01-21",
+        "cite": [
+          {
+            "source": "cmh-moscow-to-stalingrad",
+            "locator": "ch. XXIII, p. 498",
+            "quote": "Don Front completed the second stages of KOLTSO on the 17th"
+          },
+          {
+            "source": "cmh-stalingrad-to-berlin",
+            "locator": "ch. IV, p. 78",
+            "quote": "The day of 22 January marked the beginning of Sixth Army's death agony."
+          }
+        ]
+      }
+    }
+  ],
   "summary": {
-    "text": "1942 major battle of World War II.",
+    "text": "The battle for the city on the Volga. German forces reached the river north of Stalingrad on 23 August 1942 and fought through the city that autumn. A Soviet counter-offensive encircled Sixth Army in November, and the last German troops in the pocket surrendered on 2 February 1943.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q38789 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XIX, p. 386",
+        "quote": "took a handhold on the Volga north of the city"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. III, p. 53",
+        "quote": "the Russians opened the offensive at Stalingrad on 19 November 1942"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. IV, p. 79",
+        "quote": "In the Stalingrad pocket the Germans lost somewhat over 200,000 men."
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XXIII, p. 501"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German losses in the pocket",
+      "value": "somewhat over 200,000",
+      "low": 200000,
+      "high": 200000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. IV, p. 79",
+          "quote": "In the Stalingrad pocket the Germans lost somewhat over 200,000 men."
+        }
+      ]
+    },
+    {
+      "label": "Germans taken prisoner in the pocket (Soviet figure)",
+      "value": "over 91,000",
+      "low": 91000,
+      "high": 91000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. IV, p. 79",
+          "quote": "over 91,000 captured"
+        }
+      ]
+    },
+    {
+      "label": "Wounded flown out of the pocket",
+      "value": "30,000",
+      "low": 30000,
+      "high": 30000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. IV, p. 79",
+          "quote": "During the fighting 30,000 wounded were flown out."
+        }
+      ]
+    },
+    {
+      "label": "Axis casualties, whole battle",
+      "value": "800,000–1,500,000",
+      "low": 800000,
+      "high": 1500000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Stalingrad (revision 1393953496) § Casualties",
+          "quote": "The Axis suffered 800,000–1,500,000 casualties"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties (killed, missing, wounded and sick)",
+      "value": "1,129,619 (Krivosheev) – 1,347,214 (Pereslegin)",
+      "low": 1129619,
+      "high": 1347214,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Stalingrad (revision 1393953496) § infobox",
+          "quote": "Krivosheev: 1,129,619"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Stalingrad (revision 1393953496) § infobox",
+          "quote": "Pereslegin: 1,347,214"
+        }
+      ]
+    }
+  ]
 }

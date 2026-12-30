@@ -3,14 +3,14 @@
   "name": "Mozdok-Malgobek Operation",
   "kind": "operation",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "case-blue",
   "wikidata": "Q4299617",
   "zoom": {
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Start and end dates are those of the Soviet defensive operation as listed by Wikipedia; German attacks towards Ordzhonikidze continued into the autumn. No casualty figures found. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
     "start": "1942-09-01",
@@ -18,8 +18,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4299617 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of the Caucasus (revision 1389556293) § 1942",
+        "quote": "(1–28 September 1942)"
       }
     ]
   },
@@ -38,11 +39,22 @@
     ]
   },
   "summary": {
-    "text": "1942 military operation.",
+    "text": "German First Panzer Army crossed the Terek at Mozdok on 2 September 1942, aiming for Ordzhonikidze and Grozny. It stalled within a mile of Malgobek without reaching the heights to the south.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4299617 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XVIII, p. 377",
+        "quote": "On the same day First Panzer Army established a bridgehead on the Terek at Mozdok"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XVIII, p. 373",
+        "quote": "sixty-five miles from Ordzhonikidze, ninety from Groznyy"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XVIII, p. 379",
+        "quote": "it stalled there without getting onto the heights"
       }
     ]
   }

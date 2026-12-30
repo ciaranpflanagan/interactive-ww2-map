@@ -3,24 +3,30 @@
   "name": "Sinyavino Offensive",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "siege-of-leningrad",
   "wikidata": "Q478881",
   "wikipedia": "https://en.wikipedia.org/wiki/Sinyavino_offensive_(1942)",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Dates follow Ziemke & Bauer's account of the main battle; Wikipedia dates the operation 19 August – 10 October. The lower Soviet total adds Ziemke & Bauer's 12,000 prisoners to \"three times as many wounded or killed\" (about 36,000). The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
-    "start": "1942-08-19",
-    "end": "1942-10-10",
+    "start": "1942-08-27",
+    "end": "1942-10-02",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q478881 P580 / P582"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XX, p. 417, \"The MGA Bottleneck\"",
+        "quote": "27 August-25 September 1942"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XX, p. 422",
+        "quote": "The battle ended on 2 October."
       }
     ]
   },
@@ -39,12 +45,54 @@
     ]
   },
   "summary": {
-    "text": "1942 military operation.",
+    "text": "A Soviet offensive by Volkhov Front, joined from the west by Leningrad Front, to break the blockade of Leningrad at the narrow German corridor south of Lake Ladoga. A counter-attack under Manstein cut off the break-in, and the blockade held.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q478881 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XX, p. 416",
+        "quote": "an offensive to break the Leningrad blockade at the bottleneck"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XX, p. 422",
+        "quote": "Gaitolovo pocket"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet casualties",
+      "value": "about 48,000 (12,000 prisoners and an estimated three times as many killed or wounded) – 113,674",
+      "low": 48000,
+      "high": 113674,
+      "side": "allied",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. XX, pp. 422-423",
+          "quote": "twelve thousand men who were taken prisoner and an estimated three times as many wounded or killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Sinyavino offensive (1942) (revision 1389124344) § infobox",
+          "quote": "113,674"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "over 26,000",
+      "low": 26000,
+      "high": 26000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. XX, pp. 422-423",
+          "quote": "the Germans who took over twenty-six thousand casualties"
+        }
+      ]
+    }
+  ]
 }

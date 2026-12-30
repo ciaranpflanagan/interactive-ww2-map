@@ -9,8 +9,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "This record is the fighting inside the city from the 13 September assault to the eve of the Soviet counter-offensive. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
     "start": "1942-09-13",
@@ -18,8 +18,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q543166 P580 / P582"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. III, p. 42",
+        "quote": "On 13 September Sixth Army attacked into the center of the city"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XXII, p. 468",
+        "quote": "At 0720 on the 19th"
       }
     ]
   },
@@ -38,12 +44,32 @@
     ]
   },
   "summary": {
-    "text": "1942 battle.",
+    "text": "Sixth Army attacked into the centre of Stalingrad on 13 September 1942. Fighting went block by block against the Soviet Sixty-second Army, which by November held only two small footholds on the west bank of the Volga.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q543166 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. III, p. 42",
+        "quote": "single blocks and buildings became major military objectives"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. III, p. 46",
+        "quote": "By the time the freeze began Chuikov's hold at Stalingrad was reduced to two bridgeheads"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet bridgehead in the city, November 1942",
+      "value": "six miles wide and at most a mile and a half deep",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. III, p. 46",
+          "quote": "one six miles wide and at most a mile and a half deep in the city"
+        }
+      ]
+    }
+  ]
 }

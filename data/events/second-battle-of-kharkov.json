@@ -10,17 +10,23 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Dates and outcome from Ziemke & Bauer ch. XIII. Soviet and German loss figures differ in kind: the German figure is a prisoner count, the Soviet-side figure total casualties. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
     "start": "1942-05-12",
-    "end": "1942-05-29",
+    "end": "1942-05-28",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q155620 P580 / P582"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XIII, \"The Drive on Kharkov\", p. 273",
+        "quote": "On the morning of 12 May"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XIII, p. 282",
+        "quote": "The battle ended in bright sunshine on the morning of the 28th"
       }
     ]
   },
@@ -39,12 +45,77 @@
     ]
   },
   "summary": {
-    "text": "May 1942 battle during World War II.",
+    "text": "Soviet Southwest Front attacked towards Kharkov on 12 May 1942 from the Izyum bulge and the Volchansk salient. A German counter-offensive from 17 May cut off the forces in the bulge, and the battle ended on 28 May in a heavy Soviet defeat.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q155620 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XIII, pp. 273-282",
+        "quote": "On the morning of the 17th, Timoshenko committed his second-stage forces, and Kleist began FRIDERICUS"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet prisoners (German count)",
+      "value": "240,000",
+      "low": 240000,
+      "high": 240000,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. XIII, p. 282",
+          "quote": "they had captured 240,000 prisoners, over 1,200 tanks, and 2,600 artillery pieces"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties (killed, missing, captured and wounded)",
+      "value": "277,190, of which 170,958 killed, missing or captured",
+      "low": 277190,
+      "high": 277190,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Second Battle of Kharkov (revision 1390122927) § infobox",
+          "quote": "277,190 men"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "c. 20,000–30,000",
+      "low": 20000,
+      "high": 30000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Second Battle of Kharkov (revision 1390122927) § infobox",
+          "quote": "~20,000–30,000 men"
+        }
+      ]
+    },
+    {
+      "label": "Soviet tanks lost",
+      "value": "over 1,200 captured (German count); 1,250 destroyed",
+      "low": 1200,
+      "high": 1250,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. XIII, p. 282",
+          "quote": "over 1,200 tanks"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Second Battle of Kharkov (revision 1390122927) § infobox",
+          "quote": "1,250 tanks destroyed"
+        }
+      ]
+    }
+  ]
 }
