@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Ziemke dates the blow on Hungarian Second Army to 13 January; end date from Wikipedia. Loss figures are as Wikipedia reports Soviet and Hungarian sources; Soviet losses were not found with a reference. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
     "start": "1943-01-13",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q562797 P580 / P582"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. V, p. 81",
+        "quote": "On the morning of 13 January"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ostrogozhsk–Rossosh offensive (revision 1390152825) § infobox",
+        "quote": "13–27 January 1943"
       }
     ]
   },
@@ -39,12 +45,55 @@
     ]
   },
   "summary": {
-    "text": "1943 Soviet offensive of WWII.",
+    "text": "A Soviet offensive by Voronezh Front against the Hungarian Second Army and the Italian Alpini Corps on the Don south of Voronezh, which destroyed the Hungarian army as a fighting force.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q562797 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. V, p. 81",
+        "quote": "to hit Hungarian Second Army"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Ostrogozhsk–Rossosh offensive (revision 1390152825) § Aftermath",
+        "quote": "The Hungarian 2nd Army was destroyed as a fighting formation."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Axis prisoners (Soviet figures)",
+      "value": "71,000–86,000",
+      "low": 71000,
+      "high": 86000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ostrogozhsk–Rossosh offensive (revision 1390152825) § Aftermath",
+          "quote": "71,000 captured, with about 86,000 prisoners taken in total"
+        }
+      ]
+    },
+    {
+      "label": "Hungarian losses (Hungarian sources)",
+      "value": "more than 100,000 – 126,000",
+      "low": 100000,
+      "high": 126000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Ostrogozhsk–Rossosh offensive (revision 1390152825) § Hungarian losses",
+          "quote": "counted more than 100,000 casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Ostrogozhsk–Rossosh offensive (revision 1390152825) § Hungarian losses",
+          "quote": "put the loss at 126,000 men"
+        }
+      ]
+    }
+  ]
 }

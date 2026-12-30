@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "The two Soviet strength figures are close but from different historians. No Soviet loss figure for 19–23 November was found. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
     "start": "1942-11-19",
@@ -19,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q155008 P580 / P582"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. III, p. 53",
+        "quote": "the Russians opened the offensive at Stalingrad on 19 November 1942"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. III, p. 57",
+        "quote": "it was late on that day, the 23rd"
       }
     ]
   },
@@ -39,12 +45,64 @@
     ]
   },
   "summary": {
-    "text": "1942 strategic operation on the Eastern Front of World War II.",
+    "text": "The Soviet counter-offensive at Stalingrad. Attacks through the Romanian armies on both flanks met near Sovetskiy, south-east of Kalach, on 23 November and encircled Sixth Army.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q155008 description"
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. III, p. 52",
+        "quote": "tie down Sixth Army"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. III, p. 55",
+        "quote": "Rumanian VI Corps as presenting \"a fantastic picture of fleeing remnants.\""
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. III, p. 57",
+        "quote": "met IV Cavalry Corps at Sovetskiy, and closed the ring"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet troops in the offensive zone",
+      "value": "slightly over 1,000,000; 1,143,500 including reserves",
+      "low": 1000000,
+      "high": 1143500,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. III, p. 50",
+          "quote": "The number of Soviet troops in the offensive zone was slightly over one million."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Uranus (revision 1389557668) § infobox",
+          "quote": "1,143,500 personnel (including reserve)"
+        }
+      ]
+    },
+    {
+      "label": "Axis troops encircled",
+      "value": "246,000 (ration strength, 18 December) – 300,000",
+      "low": 246000,
+      "high": 300000,
+      "side": "axis",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. IV, p. 69",
+          "quote": "On 18 December the army reported a ration strength of 246,000"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Uranus (revision 1389557668) § Aftermath",
+          "quote": "trapped between 250,000 and 300,000 Axis soldiers"
+        }
+      ]
+    }
+  ]
 }

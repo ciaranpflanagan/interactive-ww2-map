@@ -11,16 +11,22 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "End date (24 November) is Wikipedia's convention; the official histories do not give a single end date. Casualty totals are Wikipedia's, citing Mercatante (2012), not seen directly. The point is the Wikidata coordinate and stands in for a wider area."
   },
   "time": {
-    "start": "1942-06-01",
+    "start": "1942-06-28",
     "end": "1942-11-24",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q158287 P580 / P582"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XVI, p. 333",
+        "quote": "At daylight on 28 June"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Case Blue (revision 1391202795) § infobox",
+        "quote": "28 June – 24 November 1942"
       }
     ]
   },
@@ -39,12 +45,76 @@
     ]
   },
   "summary": {
-    "text": "German summer offensive of 1942 in southern Russia.",
+    "text": "The German summer offensive of 1942 in southern Russia, planned under Directive 41 as a drive to the Don, the Volga and the Caucasus. It opened on 28 June and was renamed Braunschweig two days later.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q158287 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XIV, pp. 287-288",
+        "quote": "drive into the Caucasus would first have to be covered"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. XVI, pp. 333-336",
+        "quote": "replaced by BRAUNSCHWEIG for the whole offensive"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet troops, Bryansk, Southwest and South Fronts, 1 July 1942",
+      "value": "1.7 million (Soviet figure)",
+      "low": 1700000,
+      "high": 1700000,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. XV, p. 326",
+          "quote": "totals of 1.7 million troops and 2,300 tanks"
+        }
+      ]
+    },
+    {
+      "label": "Soviet prisoners by 13 July 1942",
+      "value": "88,000",
+      "low": 88000,
+      "high": 88000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. XVI, p. 348",
+          "quote": "The haul of prisoners, 88,000 thus far"
+        }
+      ]
+    },
+    {
+      "label": "Axis casualties (excluding the Caucasus)",
+      "value": "c. 350,000",
+      "low": 350000,
+      "high": 350000,
+      "side": "axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Case Blue (revision 1391202795) § infobox",
+          "quote": "Total: 350,000"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties (including the first phase of the Caucasus battle)",
+      "value": "c. 1,200,000",
+      "low": 1200000,
+      "high": 1200000,
+      "side": "allied",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Case Blue (revision 1391202795) § infobox",
+          "quote": "1,200,000"
+        }
+      ]
+    }
+  ]
 }
