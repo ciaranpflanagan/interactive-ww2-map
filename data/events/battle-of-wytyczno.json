@@ -3,6 +3,7 @@
   "name": "Battle of Wytyczno",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "soviet-invasion-of-poland",
   "wikidata": "Q617922",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wytyczno",
   "zoom": {

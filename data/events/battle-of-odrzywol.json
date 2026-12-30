@@ -3,6 +3,7 @@
   "name": "Battle of Odrzywoł",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "invasion-of-poland",
   "wikidata": "Q110390183",
   "zoom": {
     "min": 7

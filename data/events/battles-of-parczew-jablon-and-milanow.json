@@ -3,6 +3,7 @@
   "name": "Battles of Parczew, Jabłoń and Milanów",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "soviet-invasion-of-poland",
   "wikidata": "Q9173416",
   "wikipedia": "https://en.wikipedia.org/wiki/Battles_of_Parczew,_Jab%C5%82o%C5%84_and_Milan%C3%B3w",
   "zoom": {

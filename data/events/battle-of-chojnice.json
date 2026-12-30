@@ -3,6 +3,7 @@
   "name": "Battle of Chojnice",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q754923",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Chojnice_(1939)",
   "zoom": {

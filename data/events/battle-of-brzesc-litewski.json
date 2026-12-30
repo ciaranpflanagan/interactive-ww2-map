@@ -3,6 +3,7 @@
   "name": "Battle of Brześć Litewski",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q694416",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Brze%C5%9B%C4%87_Litewski",
   "zoom": {

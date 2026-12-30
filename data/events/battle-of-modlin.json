@@ -3,14 +3,15 @@
   "name": "Battle of Modlin",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q668634",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Modlin",
   "zoom": {
-    "min": 7
+    "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "German losses and Polish dead in the Wikipedia infobox carry no reference and are left out. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-09-13",
@@ -18,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q668634 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Modlin § Infobox (revision 1370450034)",
+        "quote": "13–29 September 1939"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 113",
+        "quote": "the formal surrender to Third Army's II Corps took place the following day"
       }
     ]
   },
@@ -38,12 +45,48 @@
     ]
   },
   "summary": {
-    "text": "1939 battle between Nazi Germany and Polish forces.",
+    "text": "Polish forces under General Thommée held the Modlin fortress on the Vistula below Warsaw. It held out after Warsaw's surrender under heavy bombardment, short of water and food, and surrendered on 29 September.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q668634 description"
+        "source": "da-pam-20-255",
+        "locator": "p. 113",
+        "quote": "attributed his surrender to the cutting off of the water supply"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Modlin § Introduction (revision 1370450034)",
+        "quote": "under the command of General Wiktor Thommée"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Polish troops who surrendered",
+      "value": "24,000",
+      "low": 24000,
+      "high": 24000,
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 113",
+          "quote": "Twenty-four thousand Polish troops at Modlin laid down their arms"
+        }
+      ]
+    },
+    {
+      "label": "Polish wounded",
+      "value": "4,000",
+      "low": 4000,
+      "high": 4000,
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 113",
+          "quote": "suffered 4,000 casualties in wounded alone"
+        }
+      ]
+    }
+  ]
 }

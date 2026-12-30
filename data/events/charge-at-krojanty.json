@@ -3,6 +3,7 @@
   "name": "Charge at Krojanty",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q469416",
   "wikipedia": "https://en.wikipedia.org/wiki/Charge_at_Krojanty",
   "zoom": {

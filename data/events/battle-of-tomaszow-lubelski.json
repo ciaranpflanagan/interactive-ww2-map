@@ -3,14 +3,15 @@
   "name": "Battle of Tomaszów Lubelski",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q1814334",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tomasz%C3%B3w_Lubelski",
   "zoom": {
-    "min": 7
+    "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Total casualty and prisoner figures in the Wikipedia article (infobox losses, about 11,000 captured) carry no reference and are left out. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-09-17",
@@ -18,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1814334 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Tomaszów Lubelski § Infobox (revision 1376775568)",
+        "quote": "17–26 September 1939"
       }
     ]
   },
@@ -38,12 +40,34 @@
     ]
   },
   "summary": {
-    "text": "1939 battle.",
+    "text": "Polish forces trying to break through toward the south-east fought German troops around Tomaszów Lubelski in two phases. The first ended with the surrender of the Kraków Army on 20 September; most of the remaining Polish forces from the northern front capitulated around 26 September.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1814334 description"
+        "source": "wikipedia",
+        "locator": "Battle of Tomaszów Lubelski § Introduction (revision 1376775568)",
+        "quote": "It resulted in the surrender of Army Krakow on 20 September 1939."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Tomaszów Lubelski § Second phase (revision 1376775568)",
+        "quote": "Most of the remaining Polish forces capitulated around 26 September."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Polish surrender in the Rawa Ruska area, 20 September",
+      "value": "3,000 soldiers",
+      "low": 3000,
+      "high": 3000,
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Tomaszów Lubelski § First phase, citing Seidner 1978, pp. 226–228 (revision 1376775568)",
+          "quote": "where 3,000 soldiers surrendered on 20 September"
+        }
+      ]
+    }
+  ]
 }

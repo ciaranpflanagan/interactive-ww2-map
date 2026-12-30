@@ -3,6 +3,7 @@
   "name": "Battle of Wola Cyrusowa",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4872749",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wola_Cyrusowa",
   "zoom": {

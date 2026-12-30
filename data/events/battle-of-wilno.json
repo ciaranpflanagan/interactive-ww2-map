@@ -3,6 +3,7 @@
   "name": "Battle of Wilno",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "soviet-invasion-of-poland",
   "wikidata": "Q4090297",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wilno_(1939)",
   "zoom": {

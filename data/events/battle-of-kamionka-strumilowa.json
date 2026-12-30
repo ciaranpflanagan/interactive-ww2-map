@@ -3,6 +3,7 @@
   "name": "Battle of Kamionka Strumiłowa",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "invasion-of-poland",
   "wikidata": "Q27767300",
   "zoom": {
     "min": 7

@@ -3,6 +3,7 @@
   "name": "Bombing of the railway station in Koło",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "invasion-of-poland",
   "wikidata": "Q115856951",
   "zoom": {
     "min": 8

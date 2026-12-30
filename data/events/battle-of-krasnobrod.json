@@ -3,6 +3,7 @@
   "name": "Battle of Krasnobród",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4871491",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Krasnobr%C3%B3d_(1939)",
   "zoom": {
