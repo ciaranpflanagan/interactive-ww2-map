@@ -9,6 +9,27 @@
   "zoom": {
     "min": 9
   },
+  "modern": [
+    {
+      "name": "Prokhorovka Field museum-reserve",
+      "kind": "museum",
+      "coordinates": [
+        36.676155,
+        51.019428
+      ],
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q56311363 P625"
+        },
+        {
+          "source": "wikimedia-commons",
+          "locator": "Category:Prokhorovka field (revision 855302425)",
+          "quote": "World War II memorials in Belgorod Oblast"
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Drafted for issue #300. Point is Wikidata's single representative coordinate, not a traced front line. The popular description of this as the largest tank battle in history is disputed by modern historians; it is deliberately not repeated. Soviet postwar claims of German losses are not recorded."

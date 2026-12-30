@@ -9,6 +9,110 @@
   "zoom": {
     "min": 6
   },
+  "modern": [
+    {
+      "name": "Soviet War Memorial (Treptower Park)",
+      "kind": "memorial",
+      "coordinates": [
+        13.471667,
+        52.486111
+      ],
+      "osm": "way/442879072",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q48441 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q48441 P10689",
+          "quote": "442879072"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Soviet War Memorial (Treptower Park) (revision 1383954164) § lead",
+          "quote": "Red Army soldiers who fell in the Battle of Berlin in April–May 1945"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Opened",
+          "value": "8 May 1949",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Soviet War Memorial (Treptower Park) (revision 1383954164) § lead",
+              "quote": "on 8 May 1949"
+            }
+          ]
+        },
+        {
+          "label": "Red Army soldiers buried there",
+          "value": "About 5,000",
+          "low": 5000,
+          "high": 5000,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Soviet War Memorial (Treptower Park) (revision 1383954164) § Layout",
+              "quote": "final resting place for some 5,000 soldiers of the Red Army"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soviet War Memorial (Tiergarten)",
+      "kind": "memorial",
+      "coordinates": [
+        13.371931,
+        52.516603
+      ],
+      "osm": "way/41368167",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q32660126 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q32660126 P10689",
+          "quote": "41368167"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Soviet War Memorial (Tiergarten) (revision 1386362383) § lead",
+          "quote": "who died during the Battle of Berlin in April and May 1945"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Dedicated",
+          "value": "11 November 1945",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Battle of the Seelow Heights Memorial (revision 1383954466) § History",
+              "quote": "On 11 November, the Soviet War Memorial in Tiergarten was dedicated"
+            }
+          ]
+        },
+        {
+          "label": "Soviet soldiers buried there",
+          "value": "More than 2,000",
+          "low": 2000,
+          "high": 2000,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Soviet War Memorial (Tiergarten) (revision 1386362383) § The memorial today",
+              "quote": "burial site of more than 2,000 fallen Soviet soldiers"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Drafted for issue #312. The casualty footnote's 'killed' (Beevor) and Krivosheev's 'dead or missing' are not strictly the same measure. Coordinates are still Wikidata's."

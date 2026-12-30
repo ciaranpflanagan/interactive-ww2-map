@@ -9,6 +9,78 @@
   "zoom": {
     "min": 10
   },
+  "modern": [
+    {
+      "name": "Monument to Soviet citizens and prisoners of war shot at Babi Yar",
+      "kind": "memorial",
+      "coordinates": [
+        30.44975,
+        50.474278
+      ],
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q19908613 P625"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Babi Yar memorials (revision 1390309645) § Monuments at Babi Yar",
+          "quote": "Monument to Soviet citizens and POWs shot by the Nazi occupiers at Babi Yar"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Opened",
+          "value": "July 1976",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Babi Yar memorials (revision 1390309645) § Monuments at Babi Yar",
+              "quote": "(opened in July 1976)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Menorah monument to the Jews massacred at Babi Yar",
+      "kind": "memorial",
+      "coordinates": [
+        30.4575,
+        50.475556
+      ],
+      "osm": "node/420523470",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q4343002 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q4343002 P11693",
+          "quote": "420523470"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Babi Yar memorials (revision 1390309645) § Monuments at Babi Yar",
+          "quote": "Menorah-shaped monument to the Jews"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Opened",
+          "value": "29 September 1991",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Babi Yar memorials (revision 1390309645) § Monuments at Babi Yar",
+              "quote": "opened on Sept. 29, 1991"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). New record. The dates are those of the first massacre; killings at the ravine continued until 1943. The point is the article's coordinate for the ravine. Checked by check-sources (PR #321)."

@@ -9,6 +9,59 @@
   "zoom": {
     "min": 7
   },
+  "modern": [
+    {
+      "name": "Mamayev Kurgan memorial complex (The Motherland Calls)",
+      "kind": "memorial",
+      "coordinates": [
+        44.535278,
+        48.741389
+      ],
+      "osm": "node/3201500614",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q820002 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q820002 P11693",
+          "quote": "3201500614"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Mamayev Kurgan (revision 1375928644) § lead",
+          "quote": "a memorial complex commemorating the Battle of Stalingrad"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Memorial complex dedicated",
+          "value": "15 October 1967",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Motherland Calls (revision 1380031908) § lead",
+              "quote": "was dedicated on 15 October 1967"
+            }
+          ]
+        },
+        {
+          "label": "Defenders of Stalingrad buried there",
+          "value": "34,505",
+          "low": 34505,
+          "high": 34505,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Mamayev Kurgan (revision 1375928644) § Memorial Complex",
+              "quote": "34,505 soldiers who were defenders of Stalingrad are buried there"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Pocket shapes traced from Ziemke & Bauer Map 44 (https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/maps/USA-EF-Decision-44.jpg), georeferenced by a least-squares affine fit on Gumrak station, Karpovka, Rynok, Karpovskaya station and Beketovka (Wikidata coordinates; residuals under 0.7 km). The first shape is the 10 January front, shown from 16 December because Map 43 shows the pocket then; the outline between those dates is not mapped separately. No cited map shows it between 23 November and 15 December, so none is drawn. The start date (23 August, the panzer drive to the Volga) is one of several conventions; some start the battle on 17 July. The point is the Wikidata coordinate and stands in for a wider area."

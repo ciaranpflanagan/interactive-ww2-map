@@ -9,6 +9,72 @@
   "zoom": {
     "min": 8
   },
+  "modern": [
+    {
+      "name": "Piskaryovskoye Memorial Cemetery",
+      "kind": "cemetery",
+      "coordinates": [
+        30.42213,
+        59.996486
+      ],
+      "osm": "way/9890438",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q2097034 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q2097034 P10689",
+          "quote": "9890438"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Piskaryovskoye Memorial Cemetery (revision 1365557968) § lead",
+          "quote": "dedicated mostly to the victims of the siege of Leningrad"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Memorial complex opened",
+          "value": "9 May 1960",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Piskaryovskoye Memorial Cemetery (revision 1365557968) § Memorial complex",
+              "quote": "was opened on May 9, 1960"
+            }
+          ]
+        },
+        {
+          "label": "Civilians buried in mass graves",
+          "value": "About 420,000",
+          "low": 420000,
+          "high": 420000,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Piskaryovskoye Memorial Cemetery (revision 1365557968) § Memorial complex",
+              "quote": "About 420,000 civilians and 50,000 soldiers of the Leningrad Front were buried in 186 mass grave"
+            }
+          ]
+        },
+        {
+          "label": "Soldiers of the Leningrad Front buried in mass graves",
+          "value": "About 50,000",
+          "low": 50000,
+          "high": 50000,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Piskaryovskoye Memorial Cemetery (revision 1365557968) § Memorial complex",
+              "quote": "About 420,000 civilians and 50,000 soldiers of the Leningrad Front were buried in 186 mass grave"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. The end date is from Wikidata and the Wikipedia article. Issue #313 added the civilian death toll; the estimates differ in definition and period (Glantz's figure is for civilians during the siege, excluding 400,000 deaths at evacuations; Ziemke's is deaths from starvation in the winter of 1941–42 alone). Checked by check-sources (PR #321)."

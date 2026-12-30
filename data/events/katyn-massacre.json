@@ -9,6 +9,59 @@
   "zoom": {
     "min": 10
   },
+  "modern": [
+    {
+      "name": "Katyn war cemetery",
+      "kind": "cemetery",
+      "coordinates": [
+        31.789697,
+        54.774119
+      ],
+      "osm": "node/2471871230",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q2119632 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q2119632 P11693",
+          "quote": "2471871230"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Katyn Polish War Cemetery (revision 1380030734) § lead",
+          "quote": "who were murdered in 1940 in what is called the Katyn massacre"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Opened to the public",
+          "value": "28 July 2000",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Katyn Polish War Cemetery (revision 1380030734) § History",
+              "quote": "it was opened to the public on July 28, 2000"
+            }
+          ]
+        },
+        {
+          "label": "Polish officers of the Kozelsk camp whose remains are in the cemetery",
+          "value": "4,412",
+          "low": 4412,
+          "high": 4412,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Katyn Polish War Cemetery (revision 1380030734) § lead",
+              "quote": "It contains the remnants of 4,412 Polish officers of the Kozelsk prisoner of war camp"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). The point is the article's page coordinate for Katyn forest; the killings also took place in NKVD prisons at Kalinin, Kharkiv and elsewhere, which are not mapped. Checked by check-sources (PR #321)."

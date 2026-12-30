@@ -9,6 +9,84 @@
   "zoom": {
     "min": 8
   },
+  "modern": [
+    {
+      "name": "Warsaw Rising Museum",
+      "kind": "museum",
+      "coordinates": [
+        20.980833,
+        52.232222
+      ],
+      "osm": "way/167109428",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q574328 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q574328 P10689",
+          "quote": "167109428"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Warsaw Rising Museum (revision 1370315013) § lead",
+          "quote": "is dedicated to the Warsaw Uprising of 1944"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Opened",
+          "value": "31 July 2004",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Warsaw Rising Museum (revision 1370315013) § lead",
+              "quote": "It opened on July 31, 2004"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warsaw Uprising Monument",
+      "kind": "memorial",
+      "coordinates": [
+        21.005833,
+        52.249444
+      ],
+      "osm": "way/1327606552",
+      "cite": [
+        {
+          "source": "wikidata",
+          "locator": "Q450966 P625"
+        },
+        {
+          "source": "wikidata",
+          "locator": "Q450966 P10689",
+          "quote": "1327606552"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Warsaw Uprising Monument (revision 1370314648) § lead",
+          "quote": "dedicated to the Warsaw Uprising of 1944"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Unveiled",
+          "value": "1 August 1989",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Warsaw Uprising Monument (revision 1370314648) § History",
+              "quote": "It was unveiled on 1 August 1989"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "review": {
     "status": "agent-checked",
     "notes": "Military side deepened for issue #311. Point is Wikidata's single representative coordinate, not a traced front line. Checked by check-sources (PR #318): every cite verified, no values changed. Issue #313 added the civilian dead, the Wola and Ochota massacres and the expulsion (Wikipedia, pinned revisions); checked by check-sources (PR #321). The Wola estimates run from Hans von Krannhals's 10,000–15,000 to Antoni Przygoński's over 65,000; the Wola article's lead gives 40,000–50,000."
