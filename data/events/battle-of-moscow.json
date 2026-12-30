@@ -3,24 +3,30 @@
   "name": "Battle of Moscow",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-barbarossa",
   "wikidata": "Q151290",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Moscow",
   "zoom": {
-    "min": 7
+    "min": 6
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Soviet historiography extends the battle to 20 April 1942 (the Rzhev–Vyazma operation); the record uses the 7 January 1942 end. The higher German figure is a Soviet estimate. The imported dates (30 September 1941 to 20 April 1942) came from Wikidata."
   },
   "time": {
-    "start": "1941-09-30",
-    "end": "1942-04-20",
+    "start": "1941-10-02",
+    "end": "1942-01-07",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q151290 P580 / P582"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 36",
+        "quote": "The quiet west of Moscow ended on 2 October."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Moscow § Infobox (revision 1393499996)",
+        "quote": "2 October 1941 – 7 January 1942"
       }
     ]
   },
@@ -39,12 +45,95 @@
     ]
   },
   "summary": {
-    "text": "1941 World War II campaign in Russia.",
+    "text": "Operation Typhoon, Army Group Center's drive on Moscow, began with great encirclements at Vyazma and Bryansk, stalled short of the city, and was thrown back by the Soviet counteroffensive that opened in early December.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q151290 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 36",
+        "quote": "The quiet west of Moscow ended on 2 October."
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 37",
+        "quote": "Within a week they had encircled six Soviet armies west of Vyazma"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 40",
+        "quote": "At the end of October, Army Group Center was practically at a standstill"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. III, p. 67",
+        "quote": "Along the front around Moscow at daybreak on 6 December"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Moscow § Infobox (revision 1393499996)",
+        "quote": "Soviet victory"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet prisoners at Vyazma and Bryansk",
+      "value": "514,000 to about 763,000",
+      "low": 514000,
+      "high": 763000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. II, p. 37",
+          "quote": "The German final count of prisoners from the Vyazma pocket was 663,000 and from those near Bryansk about one hundred thousand."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Moscow § Battles of Vyazma and Bryansk (revision 1393499996)",
+          "quote": "a lower—but still enormous—figure of 514,000 prisoners"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties, to 7 January 1942",
+      "value": "about 654,000–1,029,000",
+      "low": 653924,
+      "high": 1029234,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Moscow § Soviet losses (revision 1393499996)",
+          "quote": "653,924 Soviet casualties between October 1941 and January 1942"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Moscow § Lead (revision 1393499996)",
+          "quote": "Total: 1,029,234"
+        }
+      ]
+    },
+    {
+      "label": "German casualties, October 1941 – January 1942",
+      "value": "174,194–581,000",
+      "low": 174194,
+      "high": 581000,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Moscow § Lead (revision 1393499996)",
+          "quote": "174,194 KIA, WIA, MIA"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Moscow § Lead (revision 1393499996)",
+          "quote": "581,000 killed, missing, wounded and captured"
+        }
+      ]
+    }
+  ]
 }

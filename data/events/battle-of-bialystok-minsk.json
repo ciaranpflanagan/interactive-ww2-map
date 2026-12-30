@@ -1,0 +1,107 @@
+{
+  "id": "battle-of-bialystok-minsk",
+  "name": "Battle of Białystok–Minsk",
+  "kind": "battle",
+  "theatre": "eastern-front",
+  "parent": "operation-barbarossa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bia%C5%82ystok%E2%80%93Minsk",
+  "zoom": {
+    "min": 6
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New for issue #298. The point is Minsk (Wikidata Q2280), standing in for two pockets that stretched from Białystok to Minsk. The dates are Wikipedia's (22 June to 9 July); Ziemke and Bauer have the encirclements closed by 29 June."
+  },
+  "time": {
+    "start": "1941-06-22",
+    "end": "1941-07-09",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Białystok–Minsk § Lead (revision 1375278377)",
+        "quote": "22 June – 9 July 1941"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.561837,
+      53.902246
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q2280 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Panzer groups and infantry armies of Army Group Center closed two large pockets around Soviet West Front, east of Białystok and east of Minsk.",
+    "cite": [
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 27",
+        "quote": "By 29 June, on the direct route to Moscow, Second and Third Panzer Groups and Fourth and Ninth Armies had closed two large encirclements around the fronts, east of Bialystok and east of Minsk, that would yield over three hundred thousand prisoners."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Soviet prisoners",
+      "value": "287,704 to more than 300,000",
+      "low": 287704,
+      "high": 300000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Białystok–Minsk § Lead (revision 1375278377)",
+          "quote": "German accounts give 287,704"
+        },
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. II, p. 27",
+          "quote": "By 29 June, on the direct route to Moscow, Second and Third Panzer Groups and Fourth and Ninth Armies had closed two large encirclements around the fronts, east of Bialystok and east of Minsk, that would yield over three hundred thousand prisoners."
+        }
+      ]
+    },
+    {
+      "label": "Soviet losses",
+      "value": "about 418,000–474,000, of which 341,000–397,000 killed, missing or captured",
+      "low": 417729,
+      "high": 474000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Białystok–Minsk § Casualties (revision 1375278377)",
+          "quote": "lost 417,729 men, including 341,012 killed or missing and 76,717 wounded or sick"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Białystok–Minsk § Lead (revision 1375278377)",
+          "quote": "397,000 KIA and MIA, 77,000 WIA Total: 474,000"
+        }
+      ]
+    },
+    {
+      "label": "German losses",
+      "value": "12,157",
+      "low": 12157,
+      "high": 12157,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Białystok–Minsk § Lead (revision 1375278377)",
+          "quote": "12,157"
+        }
+      ]
+    }
+  ]
+}

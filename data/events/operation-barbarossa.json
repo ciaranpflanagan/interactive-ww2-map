@@ -1,0 +1,277 @@
+{
+  "id": "operation-barbarossa",
+  "name": "Operation Barbarossa",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "eastern-front",
+  "wikipedia": "https://en.wikipedia.org/wiki/Operation_Barbarossa",
+  "zoom": {
+    "min": 4
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "New for issue #298. The point is a placeholder anchor on the frontier at Brest, not the extent of the campaign. The end date is the night of 6 December 1941, where Ziemke and Bauer close the campaign; Wikipedia's infobox gives 5 December. German and Soviet casualty figures cover different periods and definitions; see each label."
+  },
+  "time": {
+    "start": "1941-06-22",
+    "end": "1941-12-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. I, p. 3",
+        "quote": "At first light on 22 June 1941 German troops stormed into the Soviet Union. Operation BARBAROSSA had begun."
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. III, p. 68",
+        "quote": "From Tikhvin, to Moscow, to the Mius River, the BARBAROSSA campaign had run its course."
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. III, p. 67",
+        "quote": "Along the front around Moscow at daybreak on 6 December"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.652777777,
+      52.083333333
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q611789 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "The German invasion of the Soviet Union. Army Group North attacked toward Leningrad, Army Group Center toward Moscow by way of Minsk and Smolensk, and Army Group South toward Kiev. The campaign ran its course in early December 1941 with the Soviet counteroffensive.",
+    "cite": [
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. I, p. 3",
+        "quote": "At first light on 22 June 1941 German troops stormed into the Soviet Union. Operation BARBAROSSA had begun."
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. I, p. 5",
+        "quote": "Army Group North, led by Generalfeldmarschall Wilhelm von Leeb, was to attack out of East Prussia, through the Baltic States toward Leningrad"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. I, p. 5",
+        "quote": "Army Group Center, under Generalfeldmarschall Fedor von Bock, assembled on the frontier east of Warsaw for a thrust via Minsk and Smolensk toward Moscow"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. I, p. 5",
+        "quote": "Army Group South, Generalfeldmarschall Gerd von Rundstedt commanding, was responsible for the sector between the Pripyat Marshes and the Black Sea and was to drive toward Kiev"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. III, p. 68",
+        "quote": "From Tikhvin, to Moscow, to the Mius River, the BARBAROSSA campaign had run its course."
+      }
+    ]
+  },
+  "participants": [
+    {
+      "name": "Army Group North (Leeb)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. I, p. 5",
+          "quote": "Army Group North, led by Generalfeldmarschall Wilhelm von Leeb, was to attack out of East Prussia, through the Baltic States toward Leningrad"
+        }
+      ]
+    },
+    {
+      "name": "Army Group Center (Bock)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. I, p. 5",
+          "quote": "Army Group Center, under Generalfeldmarschall Fedor von Bock, assembled on the frontier east of Warsaw for a thrust via Minsk and Smolensk toward Moscow"
+        }
+      ]
+    },
+    {
+      "name": "Army Group South (Rundstedt)",
+      "side": "axis",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. I, p. 5",
+          "quote": "Army Group South, Generalfeldmarschall Gerd von Rundstedt commanding, was responsible for the sector between the Pripyat Marshes and the Black Sea and was to drive toward Kiev"
+        }
+      ]
+    },
+    {
+      "name": "Northwest Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. I, p. 8",
+          "quote": "Baltic Special, also with three armies and under General Polkovnik F. I. Kuznetsov, became Northwest Front"
+        }
+      ]
+    },
+    {
+      "name": "West Front and Southwest Front",
+      "side": "allied",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. I, p. 8",
+          "quote": "Western Special and Kiev Special became West Front (four armies under General Armii D. G. Pavlov) and Southwest Front"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "label": "German Army strength assigned",
+      "value": "3,050,000 men in 148 divisions",
+      "low": 3050000,
+      "high": 3050000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. I, p. 7",
+          "quote": "The OKH assigned 3,050,000 men and 148 divisions, including 19 panzer and 15 motorized divisions"
+        }
+      ]
+    },
+    {
+      "label": "Axis invasion force, allies included",
+      "value": "more than 3.8 million",
+      "low": 3800000,
+      "side": "Axis",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Barbarossa § Lead (revision 1393846080)",
+          "quote": "More than 3.8 million Axis troops invaded the western Soviet Union"
+        }
+      ]
+    },
+    {
+      "label": "Soviet strength in the west, 22 June",
+      "value": "2.6–2.9 million",
+      "low": 2600000,
+      "high": 2900000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Barbarossa § Infobox (revision 1393846080)",
+          "quote": "2.6–2.9 million personnel"
+        },
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. I, p. 12",
+          "quote": "the western military districts had 2.9 million men"
+        }
+      ]
+    },
+    {
+      "label": "German tanks at the start",
+      "value": "3,350–3,795",
+      "low": 3350,
+      "high": 3795,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. I, p. 7",
+          "quote": "The BARBAROSSA force initially had 3,350 tanks"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Barbarossa § Infobox (revision 1393846080)",
+          "quote": "3,350–3,795 tanks"
+        }
+      ]
+    },
+    {
+      "label": "German casualties to 1 November",
+      "value": "686,000",
+      "low": 686000,
+      "high": 686000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. II, p. 45",
+          "quote": "German casualties stood, as of 1 November, at 686,000 men"
+        }
+      ]
+    },
+    {
+      "label": "German casualties in 1941 (army medical reports)",
+      "value": "186,452 killed, 40,157 missing, 655,179 wounded",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Barbarossa § Infobox (revision 1393846080)",
+          "quote": "186,452 killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Barbarossa § Infobox (revision 1393846080)",
+          "quote": "40,157 missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Barbarossa § Infobox (revision 1393846080)",
+          "quote": "655,179 wounded in action"
+        }
+      ]
+    },
+    {
+      "label": "Soviet killed in action, 1941",
+      "value": "566,852 (Krivosheev)",
+      "low": 566852,
+      "high": 566852,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Barbarossa § Lead (revision 1393846080)",
+          "quote": "566,852 killed in action"
+        }
+      ]
+    },
+    {
+      "label": "Soviet missing or captured",
+      "value": "2,335,482 in 1941 (Soviet archives) to about 3 million prisoners claimed taken by mid-October",
+      "low": 2335482,
+      "high": 3000000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Operation Barbarossa § Lead (revision 1393846080)",
+          "quote": "2,335,482 missing in action or captured"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Operation Barbarossa § Battle of Moscow (revision 1393846080)",
+          "quote": "bringing the tally since the start of the invasion to three million"
+        }
+      ]
+    }
+  ]
+}

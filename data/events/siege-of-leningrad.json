@@ -11,13 +11,18 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Only the start of the siege was researched; the end date still rests on Wikidata, and the civilian toll belongs to another slice of M10."
   },
   "time": {
     "start": "1941-09-08",
     "end": "1944-01-27",
     "precision": "day",
     "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Operation Barbarossa § Lead (revision 1393846080)",
+        "quote": "on 8 September 1941 began a siege of Leningrad"
+      },
       {
         "source": "wikidata",
         "locator": "Q151860 P580 / P582"
@@ -39,11 +44,21 @@
     ]
   },
   "summary": {
-    "text": "8 September 1941 – 27 January 1944 blockade of Leningrad by the Axis.",
+    "text": "The Axis blockade of Leningrad. It began in September 1941, when Army Group North took Schlüsselburg on Lake Ladoga and cut the city's land connection with the rest of the Soviet Union, and lasted until January 1944.",
     "cite": [
       {
+        "source": "wikipedia",
+        "locator": "Operation Barbarossa § Lead (revision 1393846080)",
+        "quote": "on 8 September 1941 began a siege of Leningrad"
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 35",
+        "quote": "Army Group North had taken Schluesselburg on the Neva River at Lake Ladoga, thereby cutting Leningrad's contact by land with the Soviet interior"
+      },
+      {
         "source": "wikidata",
-        "locator": "Q151860 description"
+        "locator": "Q151860 P580 / P582"
       }
     ]
   }

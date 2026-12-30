@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Figures follow Glantz and House as cited by Wikipedia; they cover different periods for the two sides."
   },
   "time": {
     "start": "1941-08-30",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714211 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Yelnya offensive § Lead (revision 1376570552)",
+        "quote": "August 30 – September 8, 1941"
       }
     ]
   },
@@ -39,12 +40,48 @@
     ]
   },
   "summary": {
-    "text": "1941 military offensive.",
+    "text": "A Soviet offensive against the German salient at Yelnya, during the Battle of Smolensk. It ended in a Soviet victory.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q714211 description"
+        "source": "wikipedia",
+        "locator": "Yelnya offensive § Lead (revision 1376570552)",
+        "quote": "August 30 – September 8, 1941"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Yelnya offensive § Lead (revision 1376570552)",
+        "quote": "Soviet victory"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet casualties",
+      "value": "31,853, of whom 10,701 killed or missing",
+      "low": 31853,
+      "high": 31853,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Yelnya offensive § Lead (revision 1376570552)",
+          "quote": "31,853 overall"
+        }
+      ]
+    },
+    {
+      "label": "German casualties (XX Army Corps, 8 August – 8 September)",
+      "value": "23,000",
+      "low": 23000,
+      "high": 23000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Yelnya offensive § Lead (revision 1376570552)",
+          "quote": "23,000 (XX Army Corps for the period from August 8 to Sept 8)"
+        }
+      ]
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "name": "Tikhvin offensive",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-barbarossa",
   "wikidata": "Q1657889",
   "wikipedia": "https://en.wikipedia.org/wiki/Tikhvin_Offensive",
   "zoom": {
@@ -11,16 +11,22 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Covers both the German drive and the Soviet counteroffensive, as the Wikipedia article does. Casualty figures follow Glantz as cited by Wikipedia; only one set was found."
   },
   "time": {
-    "start": "1941-11-10",
-    "end": "1941-12-30",
+    "start": "1941-10-14",
+    "end": "1941-12-31",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1657889 P580 / P582"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 40",
+        "quote": "had begun a thrust east on 14 October aimed from Chudovo northeast past Tikhvin to the Finnish line on the lower Svir River."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Tikhvin offensive § Lead (revision 1370750875)",
+        "quote": "November 12 - December 31, 1941"
       }
     ]
   },
@@ -39,12 +45,58 @@
     ]
   },
   "summary": {
-    "text": "1941 military operation undertaken by Nazi Germany during WWII.",
+    "text": "Army Group North thrust past Tikhvin to cut off Leningrad further, and took the town on 8 November. A Soviet counteroffensive nearly encircled the spearhead, and on 7 December the Germans ordered the town evacuated.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q1657889 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 40",
+        "quote": "had begun a thrust east on 14 October aimed from Chudovo northeast past Tikhvin to the Finnish line on the lower Svir River."
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 42",
+        "quote": "to take Tikhvin on the 8th."
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. IV, p. 71",
+        "quote": "At Tikhvin, on the 7th, in a blizzard that also spread over the Moscow region in the afternoon, the Army Group North spearhead was almost encircled."
+      },
+      {
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. IV, p. 71",
+        "quote": "In the afternoon, Leeb gave the order to evacuate the town."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German casualties",
+      "value": "45,000",
+      "low": 45000,
+      "high": 45000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Tikhvin offensive § Lead (revision 1370750875)",
+          "quote": "45,000 casualties"
+        }
+      ]
+    },
+    {
+      "label": "Soviet casualties",
+      "value": "190,000, of which 80,000 dead, captured or missing",
+      "low": 190000,
+      "high": 190000,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Tikhvin offensive § Lead (revision 1370750875)",
+          "quote": "190,000 casualties (of which 80,000 are dead, imprisoned or missing)"
+        }
+      ]
+    }
+  ]
 }

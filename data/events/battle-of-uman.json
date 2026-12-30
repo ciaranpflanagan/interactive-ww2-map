@@ -3,7 +3,7 @@
   "name": "Battle of Uman",
   "kind": "battle",
   "theatre": "eastern-front",
-  "parent": "eastern-front",
+  "parent": "operation-barbarossa",
   "wikidata": "Q327078",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Uman",
   "zoom": {
@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. "
   },
   "time": {
     "start": "1941-07-15",
@@ -19,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q327078 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Uman § Lead (revision 1391979764)",
+        "quote": "15 July–8 August 1941"
       }
     ]
   },
@@ -39,12 +40,62 @@
     ]
   },
   "summary": {
-    "text": "Encirclement of the 6th and 12th Soviet armies during 1941 German offensive on the Eastern Front.",
+    "text": "In early August, First Panzer Group and Seventeenth Army trapped parts of two Soviet armies in a pocket between Uman and Pervomaysk.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q327078 description"
+        "source": "cmh-moscow-to-stalingrad",
+        "locator": "ch. II, p. 32",
+        "quote": "Kleist and Generaloberst Carl-Heinrich von Stuelpnagel, commander of Seventeenth Army, maneuvered parts of two Soviet armies into a pocket between Uman and Pervomaysk and took over a hundred thousand prisoners."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Soviet prisoners",
+      "value": "100,000–103,000",
+      "low": 100000,
+      "high": 103000,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "cmh-moscow-to-stalingrad",
+          "locator": "ch. II, p. 32",
+          "quote": "Kleist and Generaloberst Carl-Heinrich von Stuelpnagel, commander of Seventeenth Army, maneuvered parts of two Soviet armies into a pocket between Uman and Pervomaysk and took over a hundred thousand prisoners."
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Uman § Lead (revision 1391979764)",
+          "quote": "Captured: 103,000"
+        }
+      ]
+    },
+    {
+      "label": "Soviet total losses",
+      "value": "203,000",
+      "low": 203000,
+      "high": 203000,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Uman § Lead (revision 1391979764)",
+          "quote": "Total: 203,000"
+        }
+      ]
+    },
+    {
+      "label": "German losses (17th Army and 1st Panzer Army, 20 July – 10 August)",
+      "value": "20,853",
+      "low": 20853,
+      "high": 20853,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Uman § Lead (revision 1391979764)",
+          "quote": "Total: 20,853"
+        }
+      ]
+    }
+  ]
 }
