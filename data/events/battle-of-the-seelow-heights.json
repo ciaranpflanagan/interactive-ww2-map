@@ -10,7 +10,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #312. Isaev's figure is for 1st Belorussian Front only. Coordinates are still Wikidata's."
   },
   "time": {
@@ -40,7 +40,7 @@
     ]
   },
   "summary": {
-    "text": "First Belorussian Front's assault on the heights west of the Oder, the main German line in front of Berlin. The opening attack on 16 April, lit by searchlights, became confused and failed to break the line; Soviet forces broke in further on 18 April and through by 19 April.",
+    "text": "First Belorussian Front's assault on the heights west of the Oder, the last major German defensive line outside Berlin. The opening attack on 16 April, lit by searchlights, became confused and failed to break the line; Soviet forces broke in further on 18 April and through by 19 April.",
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",
@@ -54,8 +54,13 @@
       },
       {
         "source": "wikipedia",
-        "locator": "Battle of the Seelow Heights § Infobox (revision 1392573275)",
-        "quote": "16–19 April 1945"
+        "locator": "Battle of the Seelow Heights § Battle (revision 1392573275)",
+        "quote": "On 19 April, the 1st Belorussian Front eventually broke through the final defensive line of the Seelow Heights"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Seelow Heights § Aftermath and analysis (revision 1392573275)",
+        "quote": "The defensive line on the Seelow Heights was the last major defensive line outside Berlin"
       }
     ]
   },

@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #312. Coordinates are still Wikidata's."
   },
   "time": {

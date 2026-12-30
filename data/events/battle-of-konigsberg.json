@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #312. Dates are the final assault; Wikipedia dates the wider siege from late January. Coordinates are still Wikidata's."
   },
   "time": {
@@ -40,7 +40,7 @@
     ]
   },
   "summary": {
-    "text": "The Soviet storming of the East Prussian capital. The city had been isolated since February; on 6 April four Soviet armies attacked it from converging directions and it surrendered on 9 April.",
+    "text": "The Soviet storming of the East Prussian capital. The city had been isolated by mid-February; on 6 April four Soviet armies attacked it from converging directions and it surrendered on 9 April.",
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",

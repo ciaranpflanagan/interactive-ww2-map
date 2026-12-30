@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #312. Wikidata gave a start of 23 January; changed to the encirclement date used by Wikipedia and consistent with Ziemke (mid-February). Coordinates are still Wikidata's."
   },
   "time": {
@@ -48,8 +48,13 @@
     "text": "The Silesian city, declared a fortress by Hitler, was encircled by First Ukrainian Front in mid-February 1945 and held out until its garrison surrendered on 6 May, two days before the end of the war in Europe.",
     "cite": [
       {
+        "source": "wikipedia",
+        "locator": "Siege of Breslau § Background (revision 1386159512)",
+        "quote": "declared the city of Breslau a fortress"
+      },
+      {
         "source": "cmh-stalingrad-to-berlin",
-        "locator": "ch. XX, p. 441",
+        "locator": "ch. XX, p. 442",
         "quote": "He turned Third Guards Tank Army south and in three days' heavy fighting encircled Breslau"
       },
       {
@@ -70,7 +75,7 @@
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
-          "locator": "ch. XX, p. 441",
+          "locator": "ch. XX, p. 442",
           "quote": "35,000 troops and 116,000 civilians stayed in the city"
         },
         {
@@ -88,7 +93,7 @@
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
-          "locator": "ch. XX, p. 441",
+          "locator": "ch. XX, p. 442",
           "quote": "35,000 troops and 116,000 civilians stayed in the city"
         }
       ]

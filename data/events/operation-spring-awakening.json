@@ -10,7 +10,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #312. End changed from 16 March (Wikidata) to 15 March. Coordinates are still Wikidata's."
   },
   "time": {
@@ -75,7 +75,7 @@
         {
           "source": "wikipedia",
           "locator": "Operation Spring Awakening § Infobox, citing Frieser (2007) p. 930 and others (revision 1393896465)",
-          "quote": "260,000 men (max)"
+          "quote": "260,000 men (max) * 650 tanks"
         }
       ]
     },
@@ -89,7 +89,7 @@
         {
           "source": "wikipedia",
           "locator": "Operation Spring Awakening § Infobox, citing Frieser (2007) p. 930 and others (revision 1393896465)",
-          "quote": "465,000 men"
+          "quote": "465,000 men * 407 tanks"
         }
       ]
     },
@@ -135,7 +135,7 @@
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
-          "locator": "ch. XX, p. 451",
+          "locator": "ch. XX, p. 452",
           "quote": "Third Ukrainian Front, which it had heavily reinforced"
         }
       ]

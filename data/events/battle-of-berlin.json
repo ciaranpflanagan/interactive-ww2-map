@@ -10,7 +10,7 @@
     "min": 6
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #312. The casualty footnote's 'killed' (Beevor) and Krivosheev's 'dead or missing' are not strictly the same measure. Coordinates are still Wikidata's."
   },
   "time": {
@@ -106,9 +106,9 @@
     },
     {
       "label": "Soviet dead",
-      "value": "78,291–81,116",
+      "value": "78,291–81,116; Hastings puts the number killed at over 100,000",
       "low": 78291,
-      "high": 81116,
+      "high": 100000,
       "side": "Soviet",
       "disputed": true,
       "cite": [
@@ -121,6 +121,11 @@
           "source": "wikipedia",
           "locator": "Battle of Berlin § Aftermath, citing Krivosheev (1997) p. 157 (revision 1386101616)",
           "quote": "81,116 Soviet dead for the operation"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Berlin § Casualties footnote, citing Hastings (2005) p. 548 (revision 1386101616)",
+          "quote": "increases the number killed to over 100,000"
         }
       ]
     },
@@ -193,7 +198,7 @@
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
-          "locator": "ch. XXI, p. 470",
+          "locator": "ch. XXI, p. 471",
           "quote": "First Belorussian Front positioned its main force"
         }
       ]

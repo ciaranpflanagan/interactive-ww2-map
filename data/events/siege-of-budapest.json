@@ -10,8 +10,8 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Drafted for issue #312. Start moved from 29 December (Wikidata; the date of the Soviet surrender ultimatum) to the encirclement on 26 December. Civilian figures include deaths caused by both sides; Wikipedia's 76,000 total (including deaths in labour and prisoner camps) is left out. Coordinates are still Wikidata's."
+    "status": "agent-checked",
+    "notes": "Drafted for issue #312. Start moved from 29 December (Wikidata; the date of the Soviet surrender ultimatum) to the encirclement on 26 December. Civilian figures include deaths caused by both sides; Wikipedia's 76,000 total (including deaths in labour and prisoner camps) is left out. Coordinates are still Wikidata's. Wikipedia does not say whether the 5,000–200,000 rape estimates are for the city alone or for Hungary."
   },
   "time": {
     "start": "1944-12-26",
@@ -40,7 +40,7 @@
     ]
   },
   "summary": {
-    "text": "The Soviet siege of the Hungarian capital, with its civilian population trapped inside. German relief attacks in January 1945 failed, the garrison abandoned Pest on 18 January, and a breakout from Buda on the night of 11 February was destroyed with very heavy loss. The city fell on 13 February.",
+    "text": "The Soviet siege of the Hungarian capital, with its civilian population trapped inside. German relief attacks in January 1945 failed, the garrison abandoned Pest in mid-January, and a breakout from Buda on the night of 11 February was destroyed with very heavy loss. The city fell on 13 February.",
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",

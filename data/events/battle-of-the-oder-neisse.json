@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #312. Dates were month-precision from Wikidata. The strength and casualty figures in the Wikipedia infobox have no reference and are left out. Coordinates are still Wikidata's."
   },
   "time": {
@@ -51,6 +51,21 @@
         "source": "wikipedia",
         "locator": "Battle of the Oder–Neisse § Lead (revision 1392577034)",
         "quote": "initial breakthrough phase was fought over four days"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Oder–Neisse § Combat operations (revision 1392577034)",
+        "quote": "the 1st Belorussian Front attacked across the Oder, and the 1st Ukrainian Front attacked across the Neisse"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, \"Konev Breaks Through\", p. 474",
+        "quote": "Konev's infantry crossed the Neisse between Muskau and Forst and north of Goerlitz, breaking in as deep as six miles"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, \"Konev Breaks Through\", p. 474",
+        "quote": "were all still in front of the German main battle line"
       }
     ]
   },
@@ -99,8 +114,8 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of the Oder–Neisse § Infobox (revision 1392577034)",
-          "quote": "Gotthard Heinrici Ferdinand Schörner"
+          "locator": "Battle of the Oder–Neisse § Lead (revision 1392577034)",
+          "quote": "Army Group Vistula commanded by Colonel-General"
         }
       ]
     }

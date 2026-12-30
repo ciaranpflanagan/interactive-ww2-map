@@ -9,7 +9,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #312. Dates and point remain from Wikidata (Ziemke confirms 18 January but not the end date). No fetchable narrative of the fighting for the town itself was found (pl.wikipedia is not reachable from this environment)."
   },
   "time": {
@@ -38,12 +38,17 @@
     ]
   },
   "summary": {
-    "text": "Part of the opening of the Soviet East Prussian offensive: on 18 January 1945 the front of the German Second Army broke, opening a gap on both sides of Mlawa despite the commitment of the army group's reserve.",
+    "text": "Part of the opening of the Soviet East Prussian offensive: on 18 January 1945 the front of the German Second Army broke, opening a gap on both sides of Mlawa, and the army group committed its entire reserve.",
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",
         "locator": "ch. XIX, \"Army Group Center Isolated\", p. 429",
         "quote": "On 18 January Second Army's front snapped, opening a gap on both sides of Mlawa"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, p. 429",
+        "quote": "Reinhardt put in a panzer corps headquarters and the entire army group reserve, seven divisions"
       }
     ]
   },

@@ -10,7 +10,7 @@
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #312. Start date and the Soviet loss claim come from Wikipedia only. Coordinates are still Wikidata's."
   },
   "time": {
@@ -66,7 +66,12 @@
       "cite": [
         {
           "source": "cmh-stalingrad-to-berlin",
-          "locator": "ch. XX, pp. 445, 461",
+          "locator": "ch. XX, p. 445",
+          "quote": "confined Fourth Army to a 35- by 15-mile beachhead around Heiligenbeil"
+        },
+        {
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XX, p. 461",
           "quote": "Third Belorussian Front had pushed Fourth Army into a ten by two mile beachhead west of Heiligenbeil"
         }
       ]

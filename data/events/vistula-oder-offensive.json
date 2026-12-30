@@ -10,7 +10,7 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #312. Point is Łódź, on the line of advance, as a representative anchor, not a claim about the extent of the offensive. German strength: the two figures may count different formations."
   },
   "time": {
@@ -49,8 +49,23 @@
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",
-        "locator": "ch. XIX, \"Breakout\", pp. 421-423",
+        "locator": "ch. XIX, \"Breakout\", p. 421",
         "quote": "In the early hours of 12 January"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, p. 423",
+        "quote": "First Belorussian Front took Warsaw"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XIX, p. 424",
+        "quote": "it lost Krakow on the 19th"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Vistula–Oder offensive § Infobox image caption (revision 1386411452)",
+        "quote": "Soviet troops enter Łódź on 17 January 1945"
       },
       {
         "source": "cmh-stalingrad-to-berlin",
@@ -102,7 +117,7 @@
         {
           "source": "wikipedia",
           "locator": "Vistula–Oder offensive § Infobox, citing Glantz (1995) p. 300 (revision 1386411452)",
-          "quote": "43,476 killed or missing"
+          "quote": "43,476 killed or missing 150,715 wounded and sick"
         }
       ]
     },
@@ -116,7 +131,7 @@
         {
           "source": "wikipedia",
           "locator": "Vistula–Oder offensive § Infobox, citing Bahm pp. 51-52 (revision 1386411452)",
-          "quote": "626,000 casualties"
+          "quote": "626,000 casualties 295,000 killed 147,000 taken prisoner"
         }
       ]
     },

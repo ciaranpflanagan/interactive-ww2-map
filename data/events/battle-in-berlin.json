@@ -10,7 +10,7 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
+    "status": "agent-checked",
     "notes": "Drafted for issue #312. Kept separate from battle-of-berlin: it is the urban fighting from 23 April, a child of the whole operation (16 April – 2 May), not a duplicate. Coordinates are still Wikidata's."
   },
   "time": {
@@ -45,7 +45,7 @@
     ]
   },
   "summary": {
-    "text": "The fighting inside the city, the last stage of the Battle of Berlin. Soviet armies closed in from all sides against a mixture of army, SS, Volkssturm and Hitler Youth defenders; the government quarter and the Reichstag were stormed, and General Weidling surrendered the city on 2 May.",
+    "text": "The fighting inside the city, the last stage of the Battle of Berlin. Soviet armies closed in from all sides against a mixture of army, SS, Volkssturm and Hitler Youth defenders; Soviet troops drove to the edges of the government quarter and stormed the Reichstag, and General Weidling surrendered the city on 2 May.",
     "cite": [
       {
         "source": "cmh-stalingrad-to-berlin",
@@ -54,8 +54,18 @@
       },
       {
         "source": "cmh-stalingrad-to-berlin",
-        "locator": "ch. XXI, p. 487",
+        "locator": "ch. XXI, p. 488",
         "quote": "In Berlin eight Soviet armies had begun attacking through the S-Bahn ring on the 26th"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 488",
+        "quote": "had driven in spearheads from the north and the south to the edges of the government quarter"
+      },
+      {
+        "source": "cmh-stalingrad-to-berlin",
+        "locator": "ch. XXI, p. 492",
+        "quote": "A quarter mile away the Russians were storming the Reichstag"
       },
       {
         "source": "cmh-stalingrad-to-berlin",
@@ -74,8 +84,13 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle in Berlin § Infobox, citing Beevor (2002) pp. 365-372 (revision 1381878787)",
+          "locator": "Battle in Berlin § Infobox, citing Beevor (2002) pp. 365-367, 372 (revision 1381878787)",
           "quote": "approximately 45,000 Army soldiers and SS"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle in Berlin § Infobox, citing Beevor (2002) pp. 365-367, 372 (revision 1381878787)",
+          "quote": "40,000 Volkssturm"
         }
       ]
     },
@@ -116,9 +131,9 @@
       "side": "allied",
       "cite": [
         {
-          "source": "wikipedia",
-          "locator": "Battle in Berlin § Infobox (revision 1381878787)",
-          "quote": "Georgy Zhukov"
+          "source": "cmh-stalingrad-to-berlin",
+          "locator": "ch. XXI, p. 481",
+          "quote": "the First Belorussian and First Ukrainian Fronts' forces met at Bohnsdorf"
         }
       ]
     },
