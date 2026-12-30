@@ -10,8 +10,8 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). Dated to 1941, when most of the victims were killed; shootings and the ghetto continued after that. The point is the article's single coordinate for Liepāja; the shootings took place at several sites, the largest at Šķēde north of the city. The article gives two slightly different counts for 15–17 December."
+    "status": "agent-checked",
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). Dated to 1941, when most of the victims were killed; shootings and the ghetto continued after that. The point is the article's single coordinate for Liepāja; the shootings took place at several sites, the largest at Šķēde north of the city. The article gives two slightly different counts for 15–17 December. Checked by check-sources (PR #321)."
   },
   "time": {
     "start": "1941-06-29",
@@ -97,23 +97,29 @@
         },
         {
           "source": "wikipedia",
-          "locator": "Liepāja massacres § Table of shootings (revision 1374372563)",
+          "locator": "Liepāja massacres § Tabular summary (revision 1374372563)",
           "quote": "2,749"
         }
       ]
     },
     {
       "label": "Roma killed",
-      "value": "about 100",
+      "value": "about 100; a German police log of May 1942 records 174",
       "low": 100,
-      "high": 100,
+      "high": 174,
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Liepāja massacres § Lead (revision 1374372563)",
           "quote": "also killed Roma (c.100)"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Liepāja massacres § Massacres of the Roma (revision 1374372563)",
+          "quote": "174 Roma had been killed by shooting"
         }
-      ]
+      ],
+      "disputed": true
     }
   ],
   "participants": [

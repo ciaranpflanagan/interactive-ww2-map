@@ -10,8 +10,8 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). Details and numbers are disputed and the event was used in German wartime propaganda; the counts are the article infobox's. The point is the article's coordinate for Nemmersdorf (present-day Mayakovskoye)."
+    "status": "agent-checked",
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). Details and numbers are disputed and the event was used in German wartime propaganda; the counts are the article infobox's. The point is the article's coordinate for Nemmersdorf (present-day Mayakovskoye). Checked by check-sources (PR #321)."
   },
   "time": {
     "start": "1944-10-21",

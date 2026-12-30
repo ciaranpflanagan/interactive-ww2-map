@@ -10,8 +10,8 @@
     "min": 5
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). Kind left as imported. The point is the article's page coordinate for the Auschwitz I area; the complex covered Auschwitz I, Birkenau, Monowitz and subcamps. The death toll is for the camp's whole existence, not the liberation; it follows Franciszek Piper's figure, which the camp article describes as widely accepted and as a minimum, against higher earlier claims."
+    "status": "agent-checked",
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). Kind left as imported. The point is the article's page coordinate for the Auschwitz I area; the complex covered Auschwitz I, Birkenau, Monowitz and subcamps. The death toll is for the camp's whole existence, not the liberation; it follows Franciszek Piper's figure, which the camp article describes as widely accepted and as a minimum. The four million announced by the Soviet government in May 1945 is an earlier estimate that this research superseded, so it is not shown as the end of a range. Checked by check-sources (PR #321)."
   },
   "time": {
     "start": "1945-01-27",
@@ -90,7 +90,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Auschwitz concentration camp § Death marches (revision 1392474718)",
+          "locator": "Auschwitz concentration camp § Evacuation and death marches (revision 1392474718)",
           "quote": "Beginning on 17 January, some 58,000 Auschwitz detainees"
         },
         {
@@ -102,20 +102,13 @@
     },
     {
       "label": "Murdered at Auschwitz, 1940–45",
-      "value": "at least 1.1 million (the Soviet government stated 4 million in 1945)",
+      "value": "at least 1.1 million",
       "low": 1100000,
-      "high": 4000000,
-      "disputed": true,
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Auschwitz concentration camp § Infobox (revision 1392474718)",
           "quote": "At least 1.1 million"
-        },
-        {
-          "source": "wikipedia",
-          "locator": "Auschwitz concentration camp § Death toll (revision 1392474718)",
-          "quote": "on 8 May 1945, that four million people had been murdered on the site"
         }
       ]
     },

@@ -10,8 +10,8 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). The exact date of the killings is not known (the article says circa January–February 1945), so the dates shown are the period of Soviet control of Metgethen. The article rests largely on German contemporary reports collected by Alfred de Zayas; no total death toll is established."
+    "status": "agent-checked",
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). The exact date of the killings is not known (the article says circa January–February 1945), so the dates shown are the period of Soviet control of Metgethen. The article rests largely on German contemporary reports collected by Alfred de Zayas; no total death toll is established. Checked by check-sources (PR #321)."
   },
   "time": {
     "start": "1945-01-30",

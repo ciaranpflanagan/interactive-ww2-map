@@ -10,8 +10,8 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). New record. Khatyn in Belarus is not Katyn, the site of the 1940 Soviet killings of Polish prisoners. The point is the article's coordinate."
+    "status": "agent-checked",
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). New record. Khatyn in Belarus is not Katyn, the site of the 1940 Soviet killings of Polish prisoners. The point is the article's coordinate. Checked by check-sources (PR #321)."
   },
   "time": {
     "start": "1943-03-22",

@@ -10,8 +10,8 @@
     "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). New record. The dates are those of the first massacre; killings at the ravine continued until 1943. The point is the article's coordinate for the ravine."
+    "status": "agent-checked",
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). New record. The dates are those of the first massacre; killings at the ravine continued until 1943. The point is the article's coordinate for the ravine. Checked by check-sources (PR #321)."
   },
   "time": {
     "start": "1941-09-29",

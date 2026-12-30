@@ -10,8 +10,8 @@
     "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. Only the start of the siege was researched; the end date still rests on Wikidata. Issue #313 added the civilian death toll; the estimates differ in definition and period (Glantz's figure is for civilians during the siege, excluding 400,000 deaths at evacuations; Ziemke's is deaths from starvation in the winter of 1941–42 alone)."
+    "status": "agent-checked",
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. The end date is from Wikidata and the Wikipedia article. Issue #313 added the civilian death toll; the estimates differ in definition and period (Glantz's figure is for civilians during the siege, excluding 400,000 deaths at evacuations; Ziemke's is deaths from starvation in the winter of 1941–42 alone). Checked by check-sources (PR #321)."
   },
   "time": {
     "start": "1941-09-08",
@@ -26,6 +26,11 @@
       {
         "source": "wikidata",
         "locator": "Q151860 P580 / P582"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Siege of Leningrad § Lead (revision 1391298539)",
+        "quote": "the siege was not fully broken until 27 January 1944"
       }
     ]
   },
@@ -59,6 +64,11 @@
       {
         "source": "wikidata",
         "locator": "Q151860 P580 / P582"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Siege of Leningrad § Lead (revision 1391298539)",
+        "quote": "the siege was not fully broken until 27 January 1944"
       }
     ]
   },

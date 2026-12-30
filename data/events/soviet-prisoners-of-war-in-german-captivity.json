@@ -10,8 +10,8 @@
     "min": 4
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). New record. It covers camps across Germany and German-occupied Europe, so it has no single location: the point is Babruysk, site of Dulag 131, one of the largest camps, standing in for the whole."
+    "status": "agent-checked",
+    "notes": "Researched for issue #313 from English Wikipedia at the revisions pinned in each locator (the USHMM, Yad Vashem and Auschwitz Museum hosts are blocked from the research environment, so no museum source was read). New record. It covers camps across Germany and German-occupied Europe, so it has no single location: the point is Babruysk, site of Dulag 131, one of the largest camps, standing in for the whole. Zemskov's 3.9 million includes 200,000 killed as military collaborators. Checked by check-sources (PR #321)."
   },
   "time": {
     "start": "1941-06-22",
@@ -44,7 +44,7 @@
       },
       {
         "source": "wikipedia",
-        "locator": "German atrocities committed against Soviet prisoners of war § Winter 1941–1942 (revision 1391184817)",
+        "locator": "German atrocities committed against Soviet prisoners of war § Housing conditions (revision 1391184817)",
         "quote": "One of the largest camps was Dulag 131 in Bobruisk"
       }
     ]
@@ -64,7 +64,7 @@
       },
       {
         "source": "wikipedia",
-        "locator": "German atrocities committed against Soviet prisoners of war § Executions (revision 1391184817)",
+        "locator": "German atrocities committed against Soviet prisoners of war § Selective killings (revision 1391184817)",
         "quote": "The death toll from direct executions, including the shooting of wounded soldiers, was probably hundreds of thousands."
       },
       {
