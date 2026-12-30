@@ -3,6 +3,7 @@
   "name": "Battle of Tuchola Forest",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q473983",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tuchola_Forest",
   "zoom": {

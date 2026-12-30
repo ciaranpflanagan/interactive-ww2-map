@@ -3,14 +3,15 @@
   "name": "Battle of Wizna",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q694500",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wizna",
   "zoom": {
-    "min": 7
+    "min": 9
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "The infobox mentions far higher estimates of German dead (about 900) without a clear source; not recorded as a range. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-09-07",
@@ -18,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q694500 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Wizna § Introduction (revision 1391309844)",
+        "quote": "between September 7 and September 10, 1939"
       }
     ]
   },
@@ -38,12 +40,67 @@
     ]
   },
   "summary": {
-    "text": "1939 early battle of World War II.",
+    "text": "A small Polish force in bunkers along the Narew near Wizna held up a much larger German force, including Guderian's XIX Corps, for three days until the last bunkers were taken on 10 September. The commander, Captain Władysław Raginis, killed himself after ordering his men to surrender.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q694500 description"
+        "source": "wikipedia",
+        "locator": "Battle of Wizna § Introduction (revision 1391309844)",
+        "quote": "the Polish defence stalled the attacking forces for three days"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Wizna § Introduction (revision 1391309844)",
+        "quote": "committed suicide by detonating a grenade"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 95",
+        "quote": "The XIX Corps' 10th Panzer Division crossed the Narew at Wizna"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Polish defenders",
+      "value": "350–720",
+      "low": 350,
+      "high": 720,
+      "side": "Polish",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Wizna § Introduction, citing Moczulski, p. 765 (revision 1391309844)",
+          "quote": "between 350 and 720 Poles defended a fortified line"
+        }
+      ]
+    },
+    {
+      "label": "Polish survivors",
+      "value": "About 70 of 720",
+      "low": 70,
+      "high": 70,
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Wizna § Casualties, citing Komorowski, p. 451 (revision 1391309844)",
+          "quote": "Out of 720 Polish soldiers, only approximately 70 survived."
+        }
+      ]
+    },
+    {
+      "label": "German dead",
+      "value": "'Several dozen' in the Wehrmacht's own release; true losses unknown",
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Wizna § Casualties, citing Wiśniewski, p. 35 (revision 1391309844)",
+          "quote": "An official release by the Wehrmacht mentioned \"several dozen dead\"."
+        }
+      ]
+    }
+  ]
 }

@@ -3,6 +3,7 @@
   "name": "Battle of Wólka Węglowa",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4872757",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_W%C3%B3lka_W%C4%99glowa",
   "zoom": {

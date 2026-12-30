@@ -1,0 +1,167 @@
+{
+  "id": "invasion-of-poland",
+  "name": "Invasion of Poland (1939)",
+  "kind": "campaign",
+  "theatre": "eastern-front",
+  "wikidata": "Q150812",
+  "wikipedia": "https://en.wikipedia.org/wiki/Invasion_of_Poland",
+  "zoom": {
+    "min": 4
+  },
+  "review": {
+    "status": "unreviewed",
+    "notes": "Umbrella record for issue #310. The point is a placeholder anchor (Warsaw, Wikidata Q270). The German Army figures are from a post-war US Army study using German records; Wikipedia figures were not traced further."
+  },
+  "time": {
+    "start": "1939-09-01",
+    "end": "1939-10-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 78",
+        "quote": "The German Air Force commenced hostilities at 0440"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 119",
+        "quote": "the Kock force surrendered on 6 October"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      21.011111,
+      52.23
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q270 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Germany attacked Poland on 1 September 1939 and the Soviet Union invaded from the east on 17 September. The last large Polish force surrendered at Kock on 6 October, and Poland was partitioned between the two powers.",
+    "cite": [
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 78",
+        "quote": "The German Air Force commenced hostilities at 0440"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 124",
+        "quote": "the Russian movement into Poland did not conflict with the nonaggression pact"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 119",
+        "quote": "the Kock force surrendered on 6 October"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Soviet invasion of Poland § Introduction (revision 1381244379)",
+        "quote": "two-way division and annexation of the entire territory of the Second Polish Republic"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "Polish military killed",
+      "value": "63,000–66,300",
+      "low": 63000,
+      "high": 66300,
+      "side": "Polish",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Invasion of Poland § Notes (revision 1393490302)",
+          "quote": "Poland: 63,000 to 66,300 KIA"
+        }
+      ]
+    },
+    {
+      "label": "Polish military wounded",
+      "value": "About 134,000",
+      "low": 134000,
+      "high": 134000,
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Invasion of Poland § Notes (revision 1393490302)",
+          "quote": "134,000 WIA"
+        }
+      ]
+    },
+    {
+      "label": "Polish prisoners taken by the Germans",
+      "value": "420,000–694,000 (the higher figure is a German claim)",
+      "low": 420000,
+      "high": 694000,
+      "side": "Polish",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Invasion of Poland § Aftermath (revision 1393490302)",
+          "quote": "with 420,000 others being captured by the Germans"
+        },
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 120",
+          "quote": "The Germans claimed 694,000 prisoners of war"
+        }
+      ]
+    },
+    {
+      "label": "German killed",
+      "value": "8,082–16,343",
+      "low": 8082,
+      "high": 16343,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 120",
+          "quote": "The German Army suffered a total of 8,082 officers and men killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Invasion of Poland § Notes (revision 1393490302)",
+          "quote": "8,082 to 16,343 KIA"
+        }
+      ]
+    },
+    {
+      "label": "Soviet killed or missing",
+      "value": "737–3,000",
+      "low": 737,
+      "high": 3000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Soviet invasion of Poland § Aftermath, citing Molotov, October 1939 (revision 1381244379)",
+          "quote": "the Red Army had suffered 737 deaths"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Soviet invasion of Poland § Notes, citing Krivosheev (revision 1381244379)",
+          "quote": "currently estimated at 1,475 KIA or MIA presumed dead"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Soviet invasion of Poland § Aftermath (revision 1381244379)",
+          "quote": "Polish specialist's claims of up to 3,000 deaths"
+        }
+      ]
+    }
+  ]
+}

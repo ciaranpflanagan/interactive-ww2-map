@@ -3,22 +3,24 @@
   "name": "Battle of Mokra",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4871764",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mokra",
   "zoom": {
-    "min": 7
+    "min": 9
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Aftermath figures are cited through Wikipedia to works that were not read; the article infobox gives a combined 500 Polish killed, missing or wounded. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-09-01",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4871764 P585"
+        "source": "wikipedia",
+        "locator": "Battle of Mokra § Introduction (revision 1381886049)",
+        "quote": "took place on 1 September 1939 near the village of Mokra"
       }
     ]
   },
@@ -37,12 +39,60 @@
     ]
   },
   "summary": {
-    "text": "1939 one of the first battles of the Invasion of Poland in World War II.",
+    "text": "On the first day of the invasion the Polish Volhynian Cavalry Brigade, supported by an armoured train, held off German armoured attacks near the village of Mokra, north-west of Częstochowa.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q4871764 description"
+        "source": "wikipedia",
+        "locator": "Battle of Mokra § Introduction (revision 1381886049)",
+        "quote": "took place on 1 September 1939 near the village of Mokra"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Mokra § German assault (revision 1381886049)",
+        "quote": "Armored train Śmiały arrived in the area"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German losses",
+      "value": "About 800 killed, captured, wounded or missing",
+      "low": 800,
+      "high": 800,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Mokra § Casualties, citing Neumann 1989 and Polskie Siły Zbrojne 1954 (revision 1381886049)",
+          "quote": "The Germans lost approximately 800 men (killed, captured, wounded or missing)"
+        }
+      ]
+    },
+    {
+      "label": "German armoured vehicles lost",
+      "value": "100–160, at least 50 of them tanks",
+      "low": 100,
+      "high": 160,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Mokra § Casualties, citing Neumann 1989 and Polskie Siły Zbrojne 1954 (revision 1381886049)",
+          "quote": "between 100 and 160 AFVs (at least 50 of them tanks)"
+        }
+      ]
+    },
+    {
+      "label": "Polish casualties",
+      "value": "200 killed, 300 wounded",
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Mokra § Casualties, citing Neumann 1989 and Polskie Siły Zbrojne 1954 (revision 1381886049)",
+          "quote": "The Polish brigade lost 200 killed and 300 wounded"
+        }
+      ]
+    }
+  ]
 }

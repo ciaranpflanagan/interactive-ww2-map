@@ -3,6 +3,7 @@
   "name": "Battle of Biłgoraj",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "invasion-of-poland",
   "wikidata": "Q63373294",
   "zoom": {
     "min": 7

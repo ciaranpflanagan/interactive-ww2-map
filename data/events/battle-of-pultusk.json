@@ -3,6 +3,7 @@
   "name": "Battle of Pułtusk",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q3180520",
   "zoom": {
     "min": 7

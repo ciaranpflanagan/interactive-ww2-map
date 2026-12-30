@@ -3,6 +3,7 @@
   "name": "Battle of Jordanów",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q679556",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Jordan%C3%B3w",
   "zoom": {

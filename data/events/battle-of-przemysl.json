@@ -3,6 +3,7 @@
   "name": "Battle of Przemyśl",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4872121",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Przemy%C5%9Bl_(1939)",
   "zoom": {

@@ -3,6 +3,7 @@
   "name": "Battle of Grodno",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "soviet-invasion-of-poland",
   "wikidata": "Q2630512",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Grodno_(1939)",
   "zoom": {

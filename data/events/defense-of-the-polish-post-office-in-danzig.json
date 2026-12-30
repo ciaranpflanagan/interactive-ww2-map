@@ -3,22 +3,24 @@
   "name": "Defense of the Polish Post Office in Danzig",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q564388",
   "wikipedia": "https://en.wikipedia.org/wiki/Defence_of_the_Polish_Post_Office_in_Danzig",
   "zoom": {
-    "min": 7
+    "min": 12
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Cited to Wikipedia (tertiary). The casualty figures rest on a Polish web article that was not read. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-09-01",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q564388 P585"
+        "source": "wikipedia",
+        "locator": "Defence of the Polish Post Office in Danzig § Infobox (revision 1375764049)",
+        "quote": "1 September 1939"
       }
     ]
   },
@@ -37,12 +39,63 @@
     ]
   },
   "summary": {
-    "text": "1939 battle.",
+    "text": "On 1 September 1939 staff of the Polish Post Office in Danzig defended the building for about 15 hours against Danzig police and SS and SA units before surrendering. Captured defenders were later sentenced to death by a German military court and most were executed on 5 October.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q564388 description"
+        "source": "wikipedia",
+        "locator": "Defence of the Polish Post Office in Danzig § Introduction (revision 1375764049)",
+        "quote": "Polish personnel defended the building for some 15 hours"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Defence of the Polish Post Office in Danzig § Courts martial and executions (revision 1375764049)",
+        "quote": "The prisoners were mostly executed by firing squad"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Polish losses",
+      "value": "8 killed, 14 wounded (6 of whom died later), 38 captured",
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Defence of the Polish Post Office in Danzig § Infobox (revision 1375764049)",
+          "quote": "8 killed 14 wounded (6 died later) 38 captured"
+        }
+      ]
+    },
+    {
+      "label": "German and Danzig losses",
+      "value": "8–10 killed, 21–22 wounded",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Defence of the Polish Post Office in Danzig § Infobox (revision 1375764049)",
+          "quote": "8–10 killed 21–22 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Defenders sentenced to death",
+      "value": "38, in two trials (28 and 10)",
+      "low": 38,
+      "high": 38,
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Defence of the Polish Post Office in Danzig § Courts martial and executions (revision 1375764049)",
+          "quote": "A first group of 28 Victoriaschule prisoners"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Defence of the Polish Post Office in Danzig § Courts martial and executions (revision 1375764049)",
+          "quote": "a second group of 10, who recovered in the hospital, on 30 September. All were sentenced to death"
+        }
+      ]
+    }
+  ]
 }

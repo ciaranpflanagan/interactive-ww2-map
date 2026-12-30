@@ -3,6 +3,7 @@
   "name": "Battle of Kampinos Forest",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q440331",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kampinos_Forest",
   "zoom": {

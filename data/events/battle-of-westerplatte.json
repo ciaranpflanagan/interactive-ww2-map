@@ -3,14 +3,15 @@
   "name": "Battle of Westerplatte",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q533034",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Westerplatte",
   "zoom": {
-    "min": 7
+    "min": 11
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Casualties are cited through Wikipedia to Komorowski, which was not read. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-09-01",
@@ -18,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q533034 P580 / P582"
+        "source": "da-pam-20-255",
+        "locator": "p. 78",
+        "quote": "A few minutes later the Schleswig-Holstein commenced shelling the Polish fortress of Westerplatte"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Westerplatte § Infobox (revision 1376572257)",
+        "quote": "1–7 September 1939"
       }
     ]
   },
@@ -38,12 +45,58 @@
     ]
   },
   "summary": {
-    "text": "First battle in the invasion of Poland, the beginning of the Second World War.",
+    "text": "German forces attacked the Polish military depot on the Westerplatte peninsula in Danzig harbour on the morning of 1 September 1939, beginning with shelling by the battleship Schleswig-Holstein. The small garrison held out until it surrendered on 7 September.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q533034 description"
+        "source": "da-pam-20-255",
+        "locator": "p. 78",
+        "quote": "A few minutes later the Schleswig-Holstein commenced shelling the Polish fortress of Westerplatte"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Westerplatte § Battle (revision 1376572257)",
+        "quote": "Sucharski surrendered the post to Kleikamp"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "German casualties",
+      "value": "50 killed, about 150 wounded",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Westerplatte § Battle, citing Komorowski 2009, p. 447 (revision 1376572257)",
+          "quote": "German casualties totalled 50 killed (16 from the Kriegsmarine[19]) and 150 wounded."
+        }
+      ]
+    },
+    {
+      "label": "Polish casualties",
+      "value": "15 killed, at least 40 wounded",
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Westerplatte § Battle, citing Komorowski 2009, p. 447 (revision 1376572257)",
+          "quote": "The Poles had lost 15 men and had sustained at least 40 wounded."
+        }
+      ]
+    },
+    {
+      "label": "Polish garrison",
+      "value": "182–240 soldiers",
+      "low": 182,
+      "high": 240,
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Westerplatte § Infobox (revision 1376572257)",
+          "quote": "182–240 soldiers"
+        }
+      ]
+    }
+  ]
 }

@@ -3,6 +3,7 @@
   "name": "Battle of Lwów (1939)",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "invasion-of-poland",
   "wikidata": "Q3636512",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lw%C3%B3w_(1939)",
   "zoom": {

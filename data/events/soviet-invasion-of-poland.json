@@ -3,14 +3,15 @@
   "name": "Soviet invasion of Poland",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "invasion-of-poland",
   "wikidata": "Q2305266",
   "wikipedia": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Poland",
   "zoom": {
-    "min": 8
+    "min": 5
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "notes": "Losses are cited through Wikipedia; Krivosheev was not read. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-09-17",
@@ -18,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2305266 P580 / P582"
+        "source": "da-pam-20-255",
+        "locator": "p. 123",
+        "quote": "that Soviet troops would move into Poland at 0600 that same day"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Soviet invasion of Poland § Introduction (revision 1381244379)",
+        "quote": "ended on 6 October 1939"
       }
     ]
   },
@@ -38,12 +45,134 @@
     ]
   },
   "summary": {
-    "text": "Large-scale military attack performed by the USSR on the Second Polish Republic year 1939.",
+    "text": "The Red Army crossed Poland's eastern frontier on 17 September 1939 without a declaration of war, while Polish forces were still fighting Germany. It advanced to meet German troops, and the two powers divided the country between them.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q2305266 description"
+        "source": "wikipedia",
+        "locator": "Soviet invasion of Poland § Introduction (revision 1381244379)",
+        "quote": "without a formal declaration of war, on 17 September 1939"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 124–125",
+        "quote": "The Red Army crossed the border into eastern Poland with two army groups"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Soviet invasion of Poland § Introduction (revision 1381244379)",
+        "quote": "two-way division and annexation of the entire territory of the Second Polish Republic"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Red Army troops",
+      "value": "600,000–800,000",
+      "low": 600000,
+      "high": 800000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Soviet invasion of Poland § Infobox (revision 1381244379)",
+          "quote": "600,000–800,000 troops"
+        }
+      ]
+    },
+    {
+      "label": "Red Army infantry divisions committed (German estimate)",
+      "value": "At least 20–24",
+      "low": 20,
+      "high": 24,
+      "side": "Soviet",
+      "cite": [
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 125",
+          "quote": "a total of at least 20 to 24 infantry divisions"
+        }
+      ]
+    },
+    {
+      "label": "Soviet killed or missing",
+      "value": "737–3,000",
+      "low": 737,
+      "high": 3000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Soviet invasion of Poland § Aftermath, citing Molotov, October 1939 (revision 1381244379)",
+          "quote": "the Red Army had suffered 737 deaths"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Soviet invasion of Poland § Notes, citing Krivosheev (revision 1381244379)",
+          "quote": "currently estimated at 1,475 KIA or MIA presumed dead"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Soviet invasion of Poland § Aftermath (revision 1381244379)",
+          "quote": "Polish specialist's claims of up to 3,000 deaths"
+        }
+      ]
+    },
+    {
+      "label": "Soviet wounded",
+      "value": "1,862–10,000",
+      "low": 1862,
+      "high": 10000,
+      "side": "Soviet",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Soviet invasion of Poland § Aftermath, citing Molotov, October 1939 (revision 1381244379)",
+          "quote": "1,862 wounded men"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Soviet invasion of Poland § Notes, citing Krivosheev (revision 1381244379)",
+          "quote": "and 2,383 WIA"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Soviet invasion of Poland § Aftermath (revision 1381244379)",
+          "quote": "8,000 to 10,000 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Polish soldiers killed fighting the Red Army",
+      "value": "3,000–7,000",
+      "low": 3000,
+      "high": 7000,
+      "side": "Polish",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Soviet invasion of Poland § Aftermath (revision 1381244379)",
+          "quote": "3,000 to 7,000 soldiers died fighting the Red Army"
+        }
+      ]
+    },
+    {
+      "label": "Polish prisoners taken by the Red Army",
+      "value": "230,000–450,000",
+      "low": 230000,
+      "high": 450000,
+      "side": "Polish",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Soviet invasion of Poland § Aftermath (revision 1381244379)",
+          "quote": "between 230,000 and 450,000 men were taken prisoners"
+        }
+      ]
+    }
+  ]
 }

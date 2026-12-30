@@ -3,6 +3,7 @@
   "name": "Battle of Tomaszów Mazowiecki",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q3180547",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tomasz%C3%B3w_Mazowiecki",
   "zoom": {

@@ -3,6 +3,7 @@
   "name": "Battle of Borowa Góra",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4870527",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Borowa_G%C3%B3ra",
   "zoom": {
