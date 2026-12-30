@@ -43,6 +43,11 @@
               "source": "wikidata",
               "locator": "Q50024555 P1619",
               "quote": "5 July 1969"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "National Memorial of the Republic of Belarus (revision 1392118742) § The memorial",
+              "quote": "The memorial was inaugurated on 5 July 1969"
             }
           ]
         },
