@@ -3,6 +3,7 @@
   "name": "Battle of Węgierska Górka",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4872759",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_W%C4%99gierska_G%C3%B3rka",
   "zoom": {

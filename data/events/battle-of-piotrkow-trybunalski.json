@@ -3,6 +3,7 @@
   "name": "Battle of Piotrków Trybunalski",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4872049",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Piotrk%C3%B3w_Trybunalski",
   "zoom": {

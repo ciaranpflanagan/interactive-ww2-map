@@ -3,22 +3,24 @@
   "name": "Bombing of Wieluń",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q3846240",
   "wikipedia": "https://en.wikipedia.org/wiki/Bombing_of_Wielu%C5%84",
   "zoom": {
-    "min": 8
+    "min": 10
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Cited to Wikipedia; the underlying works were not read. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-09-01",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3846240 P585"
+        "source": "wikipedia",
+        "locator": "Bombing of Wieluń § Infobox (revision 1386059550)",
+        "quote": "1 September 1939"
       }
     ]
   },
@@ -37,12 +39,93 @@
     ]
   },
   "summary": {
-    "text": "Luftwaffe air strikes on Wieluń on 1st September 1939, starting World War II.",
+    "text": "German Stuka dive bombers attacked the Polish town of Wieluń in the early hours of the invasion, hitting the hospital and destroying much of the town centre. The exact time of the first bombs is debated.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q3846240 description"
+        "source": "wikipedia",
+        "locator": "Bombing of Wieluń § Introduction (revision 1386059550)",
+        "quote": "they reached Wieluń by 04:40–45"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Bombing of Wieluń § Events (revision 1386059550)",
+        "quote": "One of the first places hit was the hospital"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Civilians killed",
+      "value": "127 confirmed to 1,290; an early post-war figure of 2,169 has since been revised down",
+      "low": 127,
+      "high": 1290,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Bombing of Wieluń § Events, citing Piątkowski (revision 1386059550)",
+          "quote": "the number of confirmed casualties is 127"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Bombing of Wieluń § Events, citing Norman Davies, The Independent, 2009 (revision 1386059550)",
+          "quote": "\"1,290 townspeople killed\""
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Bombing of Wieluń § Events (revision 1386059550)",
+          "quote": "gave a number of 2169 fatalities"
+        }
+      ]
+    },
+    {
+      "label": "Killed in the hospital",
+      "value": "32",
+      "low": 32,
+      "high": 32,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Bombing of Wieluń § Events, citing Olejnik 2004, p. 19 (revision 1386059550)",
+          "quote": "32 persons in the hospital were killed"
+        }
+      ]
+    },
+    {
+      "label": "Buildings destroyed",
+      "value": "70–75% of the town",
+      "low": 70,
+      "high": 75,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Bombing of Wieluń § Events (revision 1386059550)",
+          "quote": "destroying 70% of the town's buildings"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Bombing of Wieluń § Events (revision 1386059550)",
+          "quote": "Other estimates have suggested 75% of buildings destroyed."
+        }
+      ]
+    },
+    {
+      "label": "Time of the first bombs",
+      "value": "04:40 (most Polish accounts) or 05:40 (German flight documents)",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Bombing of Wieluń § Timing (revision 1386059550)",
+          "quote": "The time given by most Polish sources is 04:40"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Bombing of Wieluń § Timing (revision 1386059550)",
+          "quote": "German sources report the time as 05:40"
+        }
+      ]
+    }
+  ]
 }

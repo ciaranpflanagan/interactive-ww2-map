@@ -3,6 +3,7 @@
   "name": "Battle of Mikołów",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4871734",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Miko%C5%82%C3%B3w",
   "zoom": {

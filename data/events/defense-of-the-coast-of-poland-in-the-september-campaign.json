@@ -3,6 +3,7 @@
   "name": "Defense of the Coast of Poland in the September Campaign",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q13569936",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Danzig_Bay",
   "zoom": {

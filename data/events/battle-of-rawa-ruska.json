@@ -3,6 +3,7 @@
   "name": "Battle of Rawa Ruska",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "invasion-of-poland",
   "wikidata": "Q27767483",
   "zoom": {
     "min": 7

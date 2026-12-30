@@ -3,6 +3,7 @@
   "name": "Battle of Szack",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "soviet-invasion-of-poland",
   "wikidata": "Q1809645",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Szack",
   "zoom": {

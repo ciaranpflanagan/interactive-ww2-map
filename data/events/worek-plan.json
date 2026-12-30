@@ -3,6 +3,7 @@
   "name": "Worek Plan",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q531554",
   "wikipedia": "https://en.wikipedia.org/wiki/Worek_Plan",
   "zoom": {

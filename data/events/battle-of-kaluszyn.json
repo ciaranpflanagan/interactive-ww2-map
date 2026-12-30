@@ -3,6 +3,7 @@
   "name": "Battle of Kałuszyn",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4871407",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ka%C5%82uszyn",
   "zoom": {

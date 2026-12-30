@@ -3,6 +3,7 @@
   "name": "Battle of Radom",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q440402",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Radom",
   "zoom": {

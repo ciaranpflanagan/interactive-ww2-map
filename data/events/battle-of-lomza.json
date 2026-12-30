@@ -3,6 +3,7 @@
   "name": "Battle of Łomża",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q3019352",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_%C5%81om%C5%BCa_(1939)",
   "zoom": {

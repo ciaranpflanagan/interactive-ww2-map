@@ -3,14 +3,15 @@
   "name": "Battle of the Bzura",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q165549",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Bzura",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Dead and total prisoners are cited through Wikipedia to works not read. The 40,000 figure is one day's prisoners, not a competing total. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-09-09",
@@ -18,8 +19,9 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q165549 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of the Bzura § Infobox (revision 1371163611)",
+        "quote": "9–19 September"
       }
     ]
   },
@@ -38,12 +40,82 @@
     ]
   },
   "summary": {
-    "text": "Battle in the opening campaign of World War II during the 1939 German invasion of Poland.",
+    "text": "The largest battle of the campaign: the Polish Poznań Army, joined by units of the Pomorze Army, attacked the northern flank of the German Eighth Army from the Bzura river. After early gains the Poles were encircled near Kutno and most of the force was destroyed or captured; some units broke out to Warsaw and Modlin.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q165549 description"
+        "source": "wikipedia",
+        "locator": "Battle of the Bzura § Battle (revision 1371163611)",
+        "quote": "On the night of 9 September, the Polish Poznań Army commenced a counterattack"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 101–103",
+        "quote": "The Polish defensive organization collapsed"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of the Bzura § Aftermath (revision 1371163611)",
+        "quote": "Only a few Polish units managed to break out of the encirclement."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Polish dead",
+      "value": "18,000–20,000",
+      "low": 18000,
+      "high": 20000,
+      "side": "Polish",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bzura § Infobox, citing Historia Polski and Cisowski & Zalewski (revision 1371163611)",
+          "quote": "18,000[2]–20,000[1] dead"
+        }
+      ]
+    },
+    {
+      "label": "German dead",
+      "value": "8,000",
+      "low": 8000,
+      "high": 8000,
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bzura § Infobox, citing Historia Polski (revision 1371163611)",
+          "quote": "8,000 dead"
+        }
+      ]
+    },
+    {
+      "label": "Polish prisoners (whole battle)",
+      "value": "170,000",
+      "low": 170000,
+      "high": 170000,
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of the Bzura § Infobox, citing Historia Polski (revision 1371163611)",
+          "quote": "170,000 captured"
+        }
+      ]
+    },
+    {
+      "label": "Prisoners taken at the collapse on 17 September",
+      "value": "40,000",
+      "low": 40000,
+      "high": 40000,
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 103",
+          "quote": "and 40,000 prisoners were taken"
+        }
+      ]
+    }
+  ]
 }

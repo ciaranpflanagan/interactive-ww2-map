@@ -3,6 +3,7 @@
   "name": "Battle of Husynne",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "soviet-invasion-of-poland",
   "wikidata": "Q9173033",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Husynne",
   "zoom": {

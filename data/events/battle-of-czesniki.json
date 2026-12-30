@@ -3,6 +3,7 @@
   "name": "Battle of Cześniki",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q9172900",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cze%C5%9Bniki",
   "zoom": {

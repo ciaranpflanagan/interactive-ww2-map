@@ -3,6 +3,7 @@
   "name": "Skirmish near Kalety",
   "kind": "other",
   "theatre": "eastern-front",
+  "parent": "invasion-of-poland",
   "wikidata": "Q135278591",
   "zoom": {
     "min": 8

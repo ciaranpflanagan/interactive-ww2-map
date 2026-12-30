@@ -3,6 +3,7 @@
   "name": "Defense of Katowice",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q85756209",
   "wikipedia": "https://en.wikipedia.org/wiki/Defense_of_Katowice",
   "zoom": {

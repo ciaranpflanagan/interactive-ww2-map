@@ -3,6 +3,7 @@
   "name": "Battle of Kępa Oksywska",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4087314",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_K%C4%99pa_Oksywska",
   "zoom": {

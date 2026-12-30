@@ -3,6 +3,7 @@
   "name": "Battle of Jarosław",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4871309",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Jaros%C5%82aw",
   "zoom": {

@@ -3,14 +3,15 @@
   "name": "Siege of Warsaw",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q182240",
   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Warsaw_(1939)",
   "zoom": {
     "min": 7
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Military dead in the Wikipedia infobox carry no reference and are left out. The 15,000–25,000 civilian range is read from the invasion article's account of civilian losses in Warsaw during the campaign. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-09-08",
@@ -18,8 +19,14 @@
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q182240 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Siege of Warsaw (1939) § Infobox (revision 1391457323)",
+        "quote": "8–28 September 1939"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 113",
+        "quote": "Hostilities ceased at 1400 on 27 September"
       }
     ]
   },
@@ -38,12 +45,72 @@
     ]
   },
   "summary": {
-    "text": "1939 battle during WWII.",
+    "text": "German armoured units reached Warsaw on 8 September 1939 and were repulsed. The city was then besieged, shelled and bombed until the garrison capitulated at the end of the month.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q182240 description"
+        "source": "wikipedia",
+        "locator": "Siege of Warsaw (1939) § Introduction (revision 1391457323)",
+        "quote": "The siege lasted until September 28"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 110–113",
+        "quote": "Progress was slow in reducing the city of Warsaw by artillery fire and air bombardment."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Polish troops who surrendered",
+      "value": "About 140,000",
+      "low": 140000,
+      "high": 140000,
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 113",
+          "quote": "and 140,000 Polish troops lay down their arms"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Warsaw (1939) § Infobox, citing Zaloga 2002, p. 78 (revision 1391457323)",
+          "quote": "140,000 captured"
+        }
+      ]
+    },
+    {
+      "label": "Wounded in the garrison",
+      "value": "Over 16,000",
+      "low": 16000,
+      "high": 16000,
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 113",
+          "quote": "with over 16,000 of the garrison wounded"
+        }
+      ]
+    },
+    {
+      "label": "Civilians killed",
+      "value": "15,000–25,000 (18,000 in Zaloga)",
+      "low": 15000,
+      "high": 25000,
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Siege of Warsaw (1939) § Infobox, citing Zaloga 2002, p. 78 (revision 1391457323)",
+          "quote": "18,000 civilians killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Invasion of Poland § Civilian deaths (revision 1393490302)",
+          "quote": "In Warsaw alone, 15,000 to 25,000 civilians lost their lives."
+        }
+      ]
+    }
+  ]
 }

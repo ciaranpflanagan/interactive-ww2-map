@@ -1,0 +1,142 @@
+{
+  "id": "german-invasion-of-poland",
+  "name": "German invasion of Poland",
+  "kind": "operation",
+  "theatre": "eastern-front",
+  "parent": "invasion-of-poland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Invasion_of_Poland",
+  "zoom": {
+    "min": 5
+  },
+  "review": {
+    "status": "agent-checked",
+    "notes": "Groups the German side of the 1939 campaign. The point is a placeholder anchor (Łódź, Wikidata Q580)."
+  },
+  "time": {
+    "start": "1939-09-01",
+    "end": "1939-10-06",
+    "precision": "day",
+    "cite": [
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 78",
+        "quote": "The German Air Force commenced hostilities at 0440"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 119",
+        "quote": "the Kock force surrendered on 6 October"
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      19.466667,
+      51.75
+    ],
+    "accuracy": "representative",
+    "cite": [
+      {
+        "source": "wikidata",
+        "locator": "Q580 P625"
+      }
+    ]
+  },
+  "summary": {
+    "text": "German army groups attacked from the north and south on 1 September 1939, supported by the air force and navy, encircled the main Polish armies west of the Vistula and besieged Warsaw and Modlin.",
+    "cite": [
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 78",
+        "quote": "The German Air Force commenced hostilities at 0440"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 102",
+        "quote": "was to become a focal point of attention in the campaign"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 109",
+        "quote": "capturing the capital and other key fortress areas"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "label": "German killed",
+      "value": "8,082–16,343",
+      "low": 8082,
+      "high": 16343,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 120",
+          "quote": "The German Army suffered a total of 8,082 officers and men killed"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Invasion of Poland § Notes (revision 1393490302)",
+          "quote": "8,082 to 16,343 KIA"
+        }
+      ]
+    },
+    {
+      "label": "German wounded",
+      "value": "27,278–34,136",
+      "low": 27278,
+      "high": 34136,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 120",
+          "quote": "27,278 wounded"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Invasion of Poland § Notes (revision 1393490302)",
+          "quote": "27,280 to 34,136 WIA"
+        }
+      ]
+    },
+    {
+      "label": "German missing",
+      "value": "320–5,029",
+      "low": 320,
+      "high": 5029,
+      "side": "German",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 120",
+          "quote": "and 5,029 missing"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Invasion of Poland § Notes (revision 1393490302)",
+          "quote": "320 to 5,029 MIA"
+        }
+      ]
+    },
+    {
+      "label": "German tanks destroyed, 1–30 September",
+      "value": "217",
+      "low": 217,
+      "high": 217,
+      "side": "German",
+      "cite": [
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 120",
+          "quote": "Two hundred and seventeen tanks were destroyed during the period 1-30 September"
+        }
+      ]
+    }
+  ]
+}

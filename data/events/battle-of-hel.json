@@ -3,23 +3,30 @@
   "name": "Battle of Hel",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q704550",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hel",
   "zoom": {
-    "min": 7
+    "min": 9
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "The import dated the start 9 September (the start of the land assault on the peninsula); the article dates the battle from 1 September. Point is the Wikidata coordinate (representative)."
   },
   "time": {
-    "start": "1939-09-09",
+    "start": "1939-09-01",
     "end": "1939-10-02",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q704550 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Hel § Infobox (revision 1374024553)",
+        "quote": "1 September – 2 October 1939"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 115",
+        "quote": "On 1 October Rear Admiral J. Unrug, commander at Hela, requested a surrender parley."
       }
     ]
   },
@@ -38,12 +45,64 @@
     ]
   },
   "summary": {
-    "text": "1939 battle during WWII.",
+    "text": "The Polish garrison on the Hel Peninsula was cut off and bombarded from land, sea and air. It was the last Polish stronghold on the coast; Rear Admiral Unrug agreed to surrender on 1 October and the Germans occupied the peninsula by 2 October.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q704550 description"
+        "source": "da-pam-20-255",
+        "locator": "p. 114–115",
+        "quote": "The Polish force at Hela was completely cut off from land contact with the mainland on 12 September"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Hel § Battle (revision 1374024553)",
+        "quote": "The Germans occupied the Hel Peninsula by 2 October."
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Polish casualties",
+      "value": "About 50 dead, 150 wounded",
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Hel § Aftermath, citing Komorowski 2009 (revision 1374024553)",
+          "quote": "some 50 dead and 150 wounded"
+        }
+      ]
+    },
+    {
+      "label": "Polish prisoners",
+      "value": "3,600–5,000",
+      "low": 3600,
+      "high": 5000,
+      "side": "Polish",
+      "disputed": true,
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Hel § Aftermath, citing Komorowski 2009 (revision 1374024553)",
+          "quote": "About 3,600 Polish soldiers and sailors were taken prisoner."
+        },
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 115",
+          "quote": "A total of 5,000 prisoners was taken at Hela"
+        }
+      ]
+    },
+    {
+      "label": "German casualties",
+      "value": "A few dozen dead and wounded",
+      "side": "German",
+      "cite": [
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Hel § Aftermath, citing Komorowski 2009 (revision 1374024553)",
+          "quote": "German losses were similar, estimated at a few dozen dead and wounded."
+        }
+      ]
+    }
+  ]
 }

@@ -3,6 +3,7 @@
   "name": "Battle of Krasną",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "invasion-of-poland",
   "wikidata": "Q114949753",
   "zoom": {
     "min": 7

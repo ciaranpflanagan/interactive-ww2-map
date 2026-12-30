@@ -3,6 +3,7 @@
   "name": "Battle of Kobryń",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q3646725",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kobry%C5%84",
   "zoom": {

@@ -3,23 +3,30 @@
   "name": "Battle of Kock",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q641183",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kock_(1939)",
   "zoom": {
-    "min": 7
+    "min": 8
   },
   "review": {
-    "status": "unreviewed",
-    "notes": "Imported from Wikidata. Single representative coordinate; dates and placement not yet verified against a primary or official source."
+    "status": "agent-checked",
+    "notes": "Casualty figures for the fighting in the Wikipedia article carry no reference and are left out. Wikipedia dates the fighting 2–5 October, Kennedy 4–6 October. Point is the Wikidata coordinate (representative)."
   },
   "time": {
     "start": "1939-10-02",
-    "end": "1939-10-05",
+    "end": "1939-10-06",
     "precision": "day",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q641183 P580 / P582"
+        "source": "wikipedia",
+        "locator": "Battle of Kock (1939) § Introduction (revision 1382949215)",
+        "quote": "It took place from 2 to 5 October 1939"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 119",
+        "quote": "where heavy fighting raged from 4 to 6 October"
       }
     ]
   },
@@ -38,12 +45,39 @@
     ]
   },
   "summary": {
-    "text": "Final battle in the Invasion of Poland (1939).",
+    "text": "The last battle of the campaign: General Kleeberg's Independent Operational Group Polesie fought the German XIV Motorized Corps near Kock and, short of ammunition and food, surrendered on 6 October.",
     "cite": [
       {
-        "source": "wikidata",
-        "locator": "Q641183 description"
+        "source": "wikipedia",
+        "locator": "Battle of Kock (1939) § Introduction (revision 1382949215)",
+        "quote": "The Independent Operational Group Polesie, led by General Franciszek Kleeberg"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Kock (1939) § Fighting in Wojcieszków, Gułów and Adamów (revision 1382949215)",
+        "quote": "The Independent Operational Group Polesie surrendered on 6 October"
+      },
+      {
+        "source": "da-pam-20-255",
+        "locator": "p. 119",
+        "quote": "the Kock force surrendered on 6 October"
       }
     ]
-  }
+  },
+  "facts": [
+    {
+      "label": "Polish prisoners",
+      "value": "17,000",
+      "low": 17000,
+      "high": 17000,
+      "side": "Polish",
+      "cite": [
+        {
+          "source": "da-pam-20-255",
+          "locator": "p. 119",
+          "quote": "adding 17,000 more to the total of prisoners taken by the Germans"
+        }
+      ]
+    }
+  ]
 }

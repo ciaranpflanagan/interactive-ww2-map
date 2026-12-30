@@ -3,6 +3,7 @@
   "name": "Battle of Różan",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4872223",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_R%C3%B3%C5%BCan",
   "zoom": {

@@ -3,6 +3,7 @@
   "name": "Battle of Jaworow",
   "kind": "battle",
   "theatre": "eastern-front",
+  "parent": "german-invasion-of-poland",
   "wikidata": "Q4871316",
   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Jawor%C3%B3w",
   "zoom": {
