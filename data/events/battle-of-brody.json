@@ -51,6 +51,11 @@
         "source": "wikipedia",
         "locator": "Battle of Brody (1941) § Lead (revision 1385162086)",
         "quote": "they were outmanoeuvred and suffered enormous losses in tanks"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Brody (1941) § Disposition of forces (revision 1385162086)",
+        "quote": "were massed to take part in a concentric counter-attack through the flanks of Panzer Group 1"
       }
     ]
   },
@@ -65,7 +70,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Brody (1941) § Lead (revision 1385162086)",
+          "locator": "Battle of Brody (1941) § Infobox (revision 1385162086)",
           "quote": "750 tanks"
         },
         {
@@ -77,21 +82,26 @@
     },
     {
       "label": "Soviet tanks",
-      "value": "about 3,429–3,500",
-      "low": 3429,
+      "value": "more than 2,500 to about 3,500",
+      "low": 2500,
       "high": 3500,
       "side": "Soviet",
       "disputed": true,
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Brody (1941) § Lead (revision 1385162086)",
+          "locator": "Battle of Brody (1941) § Infobox (revision 1385162086)",
           "quote": "3,500 tanks"
         },
         {
           "source": "wikipedia",
           "locator": "Battle of Brody (1941) § Balance of the tank forces (revision 1385162086)",
           "quote": "3429"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Brody (1941) § Disposition of forces (revision 1385162086)",
+          "quote": "Six Soviet mechanized corps, with over 2,500 tanks"
         }
       ]
     }

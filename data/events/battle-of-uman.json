@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. "
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting."
   },
   "time": {
     "start": "1941-07-15",
@@ -20,7 +20,7 @@
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Battle of Uman § Lead (revision 1391979764)",
+        "locator": "Battle of Uman § Infobox (revision 1391979764)",
         "quote": "15 July–8 August 1941"
       }
     ]
@@ -64,7 +64,7 @@
         },
         {
           "source": "wikipedia",
-          "locator": "Battle of Uman § Lead (revision 1391979764)",
+          "locator": "Battle of Uman § Infobox (revision 1391979764)",
           "quote": "Captured: 103,000"
         }
       ]
@@ -78,7 +78,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Uman § Lead (revision 1391979764)",
+          "locator": "Battle of Uman § Infobox (revision 1391979764)",
           "quote": "Total: 203,000"
         }
       ]
@@ -92,8 +92,13 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Uman § Lead (revision 1391979764)",
+          "locator": "Battle of Uman § Infobox (revision 1391979764)",
           "quote": "Total: 20,853"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Uman § Notes (revision 1391979764)",
+          "quote": "Estimated losses: 20 July – 10 August 1941 (17th Army and 1st Panzer Army only)"
         }
       ]
     }

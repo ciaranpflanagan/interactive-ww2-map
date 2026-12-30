@@ -11,7 +11,7 @@
   },
   "review": {
     "status": "unreviewed",
-    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. The imported start date (7 August, Wikidata) was replaced with 23 August."
+    "notes": "Researched for issue #298. The point is Wikidata's single coordinate, standing in for the area of the fighting. The imported start date (7 August, Wikidata) was replaced with 23 August. Wikipedia's infobox dates the battle from 23 August; its lead uses the longer Soviet defensive operation from 7 July, which the 700,544 casualty figure covers."
   },
   "time": {
     "start": "1941-08-23",
@@ -20,7 +20,7 @@
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Battle of Kiev (1941) § Lead (revision 1393268871)",
+        "locator": "Battle of Kiev (1941) § Infobox (revision 1393268871)",
         "quote": "23 August – 26 September 1941"
       },
       {
@@ -50,7 +50,7 @@
     ]
   },
   "summary": {
-    "text": "Panzer forces driving south from Army Group Center and north from a Dnepr bridgehead met at Lokhvitsa on 16 September, encircling most of Soviet Southwest Front east of Kiev.",
+    "text": "Panzer forces driving south from Army Group Center and north from a Dnepr bridgehead met at Lokhvitsa on 16 September, encircling much of Soviet Southwest Front east of Kiev.",
     "cite": [
       {
         "source": "cmh-moscow-to-stalingrad",
@@ -66,6 +66,11 @@
         "source": "cmh-moscow-to-stalingrad",
         "locator": "ch. II, p. 34",
         "quote": "On the 16th, the German points met at Lokhvista, 25 miles south of Romny, and the Germans wiped out the pocket in another week, counting 665,000 prisoners."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Kiev (1941) § Lead (revision 1393268871)",
+        "quote": "Much of the Southwestern Front of the Red Army, commanded by Mikhail Kirponos, was encircled"
       }
     ]
   },
@@ -103,7 +108,7 @@
       ]
     },
     {
-      "label": "Soviet total casualties",
+      "label": "Soviet casualties, Southwestern Front, 7 July – 26 September",
       "value": "700,544",
       "low": 700544,
       "high": 700544,
@@ -112,7 +117,12 @@
         {
           "source": "wikipedia",
           "locator": "Battle of Kiev (1941) § Lead (revision 1393268871)",
-          "quote": "700,544 men"
+          "quote": "The Southwestern Front suffered 700,544 casualties"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Battle of Kiev (1941) § Lead (revision 1393268871)",
+          "quote": "The battle lasted from 7 July to 26 September 1941"
         }
       ]
     },
@@ -125,7 +135,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Kiev (1941) § Lead (revision 1393268871)",
+          "locator": "Battle of Kiev (1941) § Infobox (revision 1393268871)",
           "quote": "Total: 128,670"
         }
       ]

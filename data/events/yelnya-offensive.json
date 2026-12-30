@@ -20,7 +20,7 @@
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Yelnya offensive § Lead (revision 1376570552)",
+        "locator": "Yelnya offensive § Infobox (revision 1376570552)",
         "quote": "August 30 – September 8, 1941"
       }
     ]
@@ -44,13 +44,18 @@
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Yelnya offensive § Lead (revision 1376570552)",
+        "locator": "Yelnya offensive § Infobox (revision 1376570552)",
         "quote": "August 30 – September 8, 1941"
       },
       {
         "source": "wikipedia",
-        "locator": "Yelnya offensive § Lead (revision 1376570552)",
+        "locator": "Yelnya offensive § Infobox (revision 1376570552)",
         "quote": "Soviet victory"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Yelnya offensive § Lead (revision 1376570552)",
+        "quote": "The offensive was an attack against the semi-circular Yelnya salient"
       }
     ]
   },
@@ -64,8 +69,13 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Yelnya offensive § Lead (revision 1376570552)",
+          "locator": "Yelnya offensive § Infobox (revision 1376570552)",
           "quote": "31,853 overall"
+        },
+        {
+          "source": "wikipedia",
+          "locator": "Yelnya offensive § Infobox (revision 1376570552)",
+          "quote": "10,701 killed or missing"
         }
       ]
     },
@@ -78,7 +88,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Yelnya offensive § Lead (revision 1376570552)",
+          "locator": "Yelnya offensive § Infobox (revision 1376570552)",
           "quote": "23,000 (XX Army Corps for the period from August 8 to Sept 8)"
         }
       ]

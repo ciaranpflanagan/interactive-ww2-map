@@ -19,7 +19,7 @@
     "cite": [
       {
         "source": "wikipedia",
-        "locator": "Battle of Białystok–Minsk § Lead (revision 1375278377)",
+        "locator": "Battle of Białystok–Minsk § Infobox (revision 1375278377)",
         "quote": "22 June – 9 July 1941"
       }
     ]
@@ -45,6 +45,11 @@
         "source": "cmh-moscow-to-stalingrad",
         "locator": "ch. II, p. 27",
         "quote": "By 29 June, on the direct route to Moscow, Second and Third Panzer Groups and Fourth and Ninth Armies had closed two large encirclements around the fronts, east of Bialystok and east of Minsk, that would yield over three hundred thousand prisoners."
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Battle of Białystok–Minsk § Lead (revision 1375278377)",
+        "quote": "encircled four Soviet Armies of the Red Army's Western Front near Białystok and Minsk by 30 June"
       }
     ]
   },
@@ -59,7 +64,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Battle of Białystok–Minsk § Lead (revision 1375278377)",
+          "locator": "Battle of Białystok–Minsk § Notes (revision 1375278377)",
           "quote": "German accounts give 287,704"
         },
         {
@@ -84,24 +89,25 @@
         },
         {
           "source": "wikipedia",
-          "locator": "Battle of Białystok–Minsk § Lead (revision 1375278377)",
+          "locator": "Battle of Białystok–Minsk § Infobox (revision 1375278377)",
           "quote": "397,000 KIA and MIA, 77,000 WIA Total: 474,000"
         }
       ]
     },
     {
       "label": "German losses",
-      "value": "12,157",
+      "value": "12,157–67,244",
       "low": 12157,
-      "high": 12157,
+      "high": 67244,
       "side": "German",
       "cite": [
         {
           "source": "wikipedia",
           "locator": "Battle of Białystok–Minsk § Lead (revision 1375278377)",
-          "quote": "12,157"
+          "quote": "Wehrmacht casualties estimated between 12,157 and 67,244"
         }
-      ]
+      ],
+      "disputed": true
     }
   ]
 }

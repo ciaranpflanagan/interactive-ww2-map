@@ -248,14 +248,14 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Operation Barbarossa § Lead (revision 1393846080)",
+          "locator": "Operation Barbarossa § Infobox (revision 1393846080)",
           "quote": "566,852 killed in action"
         }
       ]
     },
     {
       "label": "Soviet missing or captured",
-      "value": "2,335,482 in 1941 (Soviet archives) to about 3 million prisoners claimed taken by mid-October",
+      "value": "2,335,482 in 1941 (Soviet archives) to about 3 million prisoners by mid-October",
       "low": 2335482,
       "high": 3000000,
       "side": "Soviet",
@@ -263,7 +263,7 @@
       "cite": [
         {
           "source": "wikipedia",
-          "locator": "Operation Barbarossa § Lead (revision 1393846080)",
+          "locator": "Operation Barbarossa § Infobox (revision 1393846080)",
           "quote": "2,335,482 missing in action or captured"
         },
         {
