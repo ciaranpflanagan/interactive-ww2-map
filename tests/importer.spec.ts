@@ -1,6 +1,6 @@
 // Unit-style tests for the Wikidata importer's pure logic (theatre assignment, dedupe, parents). Fixtures only, no network.
 import { test, expect } from './helpers/base';
-import { assignTheatre, collapse, plan, pointErrors, theatreByRegion, type PartGraph, type Row } from '../scripts/wikidata-lib.ts';
+import { assignTheatre, collapse, plan, pointErrors, slug, theatreByRegion, type PartGraph, type Row } from '../scripts/wikidata-lib.ts';
 
 const v = (value: string) => ({ value });
 const E = 'http://www.wikidata.org/entity/';
@@ -19,6 +19,17 @@ const graph = (edges: [string, string][]): PartGraph => {
   return g;
 };
 const none = { qids: new Map<string, string>(), ids: new Set<string>() };
+
+test.describe('slug', () => {
+  test('transliterates letters that do not decompose instead of dropping them', () => {
+    expect(slug('Battle of Mława')).toBe('battle-of-mlawa');
+    expect(slug('ł Ł ø Ø đ Đ ß ẞ æ Æ œ Œ ı ð Ð ħ Ħ þ Þ')).toBe('l-l-o-o-d-d-ss-ss-ae-ae-oe-oe-i-d-d-h-h-th-th');
+  });
+  test('still strips accents, including from a transliterated letter', () => {
+    expect(slug('Łódź')).toBe('lodz');
+    expect(slug('Ǿ İzmir')).toBe('o-izmir');
+  });
+});
 
 test.describe('theatre assignment', () => {
   test('nearest theatre root up the part-of chain wins', () => {
